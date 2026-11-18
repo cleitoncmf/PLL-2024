@@ -1,18 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a200tfbg676-2" LaunchTime="1793986850">
-  <File Type="PA-TCL" Name="design_2_wrapper.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="design_2_wrapper_drc_synth.rpt"/>
-  <File Type="REPORTS-TCL" Name="design_2_wrapper_reports.tcl"/>
-  <File Type="RDS-RDS" Name="design_2_wrapper.vds"/>
-  <File Type="RDS-UTIL" Name="design_2_wrapper_utilization_synth.rpt"/>
-  <File Type="RDS-UTIL-PB" Name="design_2_wrapper_utilization_synth.pb"/>
-  <File Type="RDS-DCP" Name="design_2_wrapper.dcp"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="design_2_wrapper_timing_summary_synth.rpt"/>
-  <File Type="VDS-TIMING-PB" Name="design_2_wrapper_timing_summary_synth.pb"/>
+<GenRun Id="synth_1" LaunchPart="xc7a200tfbg676-2" LaunchTime="1795030611">
+  <File Type="PA-TCL" Name="design_3_wrapper.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="design_3_wrapper_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="design_3_wrapper_reports.tcl"/>
+  <File Type="RDS-RDS" Name="design_3_wrapper.vds"/>
+  <File Type="RDS-UTIL" Name="design_3_wrapper_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="design_3_wrapper_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="design_3_wrapper.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="design_3_wrapper_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="design_3_wrapper_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/bd/design_3/design_3.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/design_3/hdl/design_3_wrapper.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/bd/design_2/design_2.bd">
       <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -20,6 +35,7 @@
     </File>
     <File Path="$PGENDIR/sources_1/bd/design_2/hdl/design_2_wrapper.v">
       <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -43,7 +59,7 @@
     </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
-      <Option Name="TopModule" Val="design_2_wrapper"/>
+      <Option Name="TopModule" Val="design_3_wrapper"/>
     </Config>
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
@@ -69,6 +85,7 @@
     <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
     <Step Id="synth_design"/>
   </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="design_3_config_source_x64_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_2_pwmExport_fixed64_0_3"/>
   <BlockFileSet Type="BlockSrcs" Name="design_2_pwmExport_fixed64_3_1"/>
   <BlockFileSet Type="BlockSrcs" Name="design_2_FreqDiV_0_0"/>
@@ -81,6 +98,10 @@
   <BlockFileSet Type="BlockSrcs" Name="design_2_pwmExport_fixed64_0_1"/>
   <BlockFileSet Type="BlockSrcs" Name="design_2_pwmExport_fixed64_3_2"/>
   <BlockFileSet Type="BlockSrcs" Name="design_2_pwmExport_fixed64_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="design_2_PLL2026_x64_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_2_sin_gen_varAmp2_3phi_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_3_FreqDiV_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_3_PLL2026_x64_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_3_clk_wiz_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_3_sin_gen_varAmp2_3phi_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_3_pwmExport_PLL2026_x64_0_0"/>
 </GenRun>

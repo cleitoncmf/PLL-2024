@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-// Date        : Fri Nov  6 14:41:23 2026
+// Date        : Wed Nov 18 15:51:09 2026
 // Host        : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim
 //               c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_2/ip/design_2_clk_wiz_0_0/design_2_clk_wiz_0_0_sim_netlist.v
@@ -35,7 +35,7 @@ module design_2_clk_wiz_0_0
   wire clk_out2;
   wire clk_out3;
   wire locked;
-  wire reset;
+  (* RTL_KEEP = "yes" *) wire reset;
 
   design_2_clk_wiz_0_0_design_2_clk_wiz_0_0_clk_wiz inst
        (.clk_in1_n(clk_in1_n),

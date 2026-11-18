@@ -1,0 +1,4 @@
+
+*** Running vivado
+    with args -log design_3_sin_gen_varAmp2_3phi_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_3_sin_gen_varAmp2_3phi_0_0.tcl
+

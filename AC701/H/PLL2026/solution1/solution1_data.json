@@ -1500,7 +1500,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2026-11-06 14:48:15 -0300",
+    "Time": "2026-11-18 15:13:28 -0300",
     "ToolName": "vivado_hls",
     "ToolVersion": "2020.2"
   }

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'INV_LUT'
 ================================================================
-* Date:           Fri Nov  6 14:47:58 2026
+* Date:           Wed Nov 18 15:13:10 2026
 
 * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
 * Project:        PLL2026
@@ -165,8 +165,8 @@ The critical path consists of the following:
 The critical path consists of the following:
 	'load' operation ('table_mark_V_1_load') on array 'table_mark_V_1' [28]  (2.77 ns)
 	'icmp' operation ('icmp_ln1494') [30]  (2.34 ns)
-	'select' operation ('intervalo_begin', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:978) [31]  (0.773 ns)
-	'phi' operation ('intervalo_begin') with incoming values : ('intervalo_begin', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:978) [14]  (0 ns)
+	'select' operation ('intervalo_end', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:978) [32]  (0.773 ns)
+	'phi' operation ('intervalo_end') with incoming values : ('intervalo_end', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:978) [15]  (0 ns)
 	'sub' operation ('sub_ln971', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:971) [17]  (2.18 ns)
 	'add' operation ('half_list', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:974) [25]  (2.18 ns)
 	'getelementptr' operation ('table_mark_V_1_addr') [27]  (0 ns)

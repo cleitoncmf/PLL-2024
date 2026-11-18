@@ -1,0 +1,483 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xAAE2528FD787C599",
+      "device": "xc7a200tfbg676-2",
+      "gen_directory": "../../../../prj_pll_2026b.gen/sources_1/bd/design_3",
+      "name": "design_3",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2020.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "FreqDiV_0": "",
+      "PLL2026_x64_0": "",
+      "clk_wiz_0": "",
+      "config_source_x64_0": "",
+      "sin_gen_varAmp2_3phi_0": "",
+      "xlconstant_0": "",
+      "xlconstant_13": "",
+      "xlconstant_16": "",
+      "xlconstant_17": "",
+      "xlconstant_6": "",
+      "pwmExport_PLL2026_x64_0": "",
+      "xlconstant_7": ""
+    },
+    "interface_ports": {
+      "sys_diff_clock": {
+        "mode": "Slave",
+        "vlnv": "xilinx.com:interface:diff_clock_rtl:1.0",
+        "parameters": {
+          "CAN_DEBUG": {
+            "value": "false",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "200000000"
+          }
+        }
+      }
+    },
+    "ports": {
+      "Sel_1": {
+        "direction": "I",
+        "left": "4",
+        "right": "0"
+      },
+      "reset": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_HIGH"
+          }
+        }
+      },
+      "pwm0_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "pwm0_n_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "pwm1_n_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "pwm1_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "Sel_0": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
+      }
+    },
+    "components": {
+      "FreqDiV_0": {
+        "vlnv": "xilinx.com:user:FreqDiV:1.0",
+        "xci_name": "design_3_FreqDiV_0_0",
+        "xci_path": "ip\\design_3_FreqDiV_0_0\\design_3_FreqDiV_0_0.xci",
+        "inst_hier_path": "FreqDiV_0"
+      },
+      "PLL2026_x64_0": {
+        "vlnv": "xilinx.com:user:PLL2026_x64:1.0",
+        "xci_name": "design_3_PLL2026_x64_0_0",
+        "xci_path": "ip\\design_3_PLL2026_x64_0_0\\design_3_PLL2026_x64_0_0.xci",
+        "inst_hier_path": "PLL2026_x64_0"
+      },
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "xci_name": "design_3_clk_wiz_0_0",
+        "xci_path": "ip\\design_3_clk_wiz_0_0\\design_3_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "parameters": {
+          "CLKOUT1_JITTER": {
+            "value": "112.316"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "89.971"
+          },
+          "CLKOUT2_JITTER": {
+            "value": "178.053"
+          },
+          "CLKOUT2_PHASE_ERROR": {
+            "value": "89.971"
+          },
+          "CLKOUT2_REQUESTED_OUT_FREQ": {
+            "value": "10.000"
+          },
+          "CLKOUT2_USED": {
+            "value": "true"
+          },
+          "CLKOUT3_JITTER": {
+            "value": "129.198"
+          },
+          "CLKOUT3_PHASE_ERROR": {
+            "value": "89.971"
+          },
+          "CLKOUT3_REQUESTED_OUT_FREQ": {
+            "value": "50"
+          },
+          "CLKOUT3_USED": {
+            "value": "true"
+          },
+          "CLK_IN1_BOARD_INTERFACE": {
+            "value": "sys_diff_clock"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "5.000"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "10.000"
+          },
+          "MMCM_CLKOUT1_DIVIDE": {
+            "value": "100"
+          },
+          "MMCM_CLKOUT2_DIVIDE": {
+            "value": "20"
+          },
+          "NUM_OUT_CLKS": {
+            "value": "3"
+          },
+          "RESET_BOARD_INTERFACE": {
+            "value": "reset"
+          },
+          "USE_BOARD_FLOW": {
+            "value": "true"
+          }
+        }
+      },
+      "config_source_x64_0": {
+        "vlnv": "xilinx.com:user:config_source_x64:1.0",
+        "xci_name": "design_3_config_source_x64_0_0",
+        "xci_path": "ip\\design_3_config_source_x64_0_0\\design_3_config_source_x64_0_0.xci",
+        "inst_hier_path": "config_source_x64_0"
+      },
+      "sin_gen_varAmp2_3phi_0": {
+        "vlnv": "xilinx.com:user:sin_gen_varAmp2_3phi_x64:1.0",
+        "xci_name": "design_3_sin_gen_varAmp2_3phi_0_0",
+        "xci_path": "ip\\design_3_sin_gen_varAmp2_3phi_0_0\\design_3_sin_gen_varAmp2_3phi_0_0.xci",
+        "inst_hier_path": "sin_gen_varAmp2_3phi_0"
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_3_xlconstant_0_0",
+        "xci_path": "ip\\design_3_xlconstant_0_0\\design_3_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0"
+      },
+      "xlconstant_13": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_3_xlconstant_13_0",
+        "xci_path": "ip\\design_3_xlconstant_13_0\\design_3_xlconstant_13_0.xci",
+        "inst_hier_path": "xlconstant_13"
+      },
+      "xlconstant_16": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_3_xlconstant_16_0",
+        "xci_path": "ip\\design_3_xlconstant_16_0\\design_3_xlconstant_16_0.xci",
+        "inst_hier_path": "xlconstant_16"
+      },
+      "xlconstant_17": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_3_xlconstant_17_0",
+        "xci_path": "ip\\design_3_xlconstant_17_0\\design_3_xlconstant_17_0.xci",
+        "inst_hier_path": "xlconstant_17",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "10"
+          },
+          "CONST_WIDTH": {
+            "value": "32"
+          }
+        }
+      },
+      "xlconstant_6": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_3_xlconstant_6_0",
+        "xci_path": "ip\\design_3_xlconstant_6_0\\design_3_xlconstant_6_0.xci",
+        "inst_hier_path": "xlconstant_6"
+      },
+      "pwmExport_PLL2026_x64_0": {
+        "vlnv": "xilinx.com:user:pwmExport_PLL2026_x64:1.0",
+        "xci_name": "design_3_pwmExport_PLL2026_x64_0_0",
+        "xci_path": "ip\\design_3_pwmExport_PLL2026_x64_0_0\\design_3_pwmExport_PLL2026_x64_0_0.xci",
+        "inst_hier_path": "pwmExport_PLL2026_x64_0"
+      },
+      "xlconstant_7": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_3_xlconstant_6_1",
+        "xci_path": "ip\\design_3_xlconstant_6_1\\design_3_xlconstant_6_1.xci",
+        "inst_hier_path": "xlconstant_7"
+      }
+    },
+    "interface_nets": {
+      "sys_diff_clock_1": {
+        "interface_ports": [
+          "sys_diff_clock",
+          "clk_wiz_0/CLK_IN1_D"
+        ]
+      }
+    },
+    "nets": {
+      "FreqDiV_0_outPulse": {
+        "ports": [
+          "FreqDiV_0/outPulse",
+          "config_source_x64_0/sinc",
+          "sin_gen_varAmp2_3phi_0/sinc",
+          "PLL2026_x64_0/sinc",
+          "pwmExport_PLL2026_x64_0/sinc"
+        ]
+      },
+      "Sel_1_1": {
+        "ports": [
+          "Sel_1",
+          "config_source_x64_0/Sel"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "FreqDiV_0/ap_clk",
+          "config_source_x64_0/ap_clk",
+          "sin_gen_varAmp2_3phi_0/ap_clk"
+        ]
+      },
+      "clk_wiz_0_clk_out2": {
+        "ports": [
+          "clk_wiz_0/clk_out2",
+          "FreqDiV_0/sinc"
+        ]
+      },
+      "clk_wiz_0_clk_out3": {
+        "ports": [
+          "clk_wiz_0/clk_out3",
+          "PLL2026_x64_0/ap_clk",
+          "pwmExport_PLL2026_x64_0/ap_clk"
+        ]
+      },
+      "config_source_x64_0_A_1n": {
+        "ports": [
+          "config_source_x64_0/A_1n",
+          "sin_gen_varAmp2_3phi_0/A_1n"
+        ]
+      },
+      "config_source_x64_0_A_1p": {
+        "ports": [
+          "config_source_x64_0/A_1p",
+          "sin_gen_varAmp2_3phi_0/A_1p"
+        ]
+      },
+      "config_source_x64_0_A_5n": {
+        "ports": [
+          "config_source_x64_0/A_5n",
+          "sin_gen_varAmp2_3phi_0/A_5n"
+        ]
+      },
+      "config_source_x64_0_A_5p": {
+        "ports": [
+          "config_source_x64_0/A_5p",
+          "sin_gen_varAmp2_3phi_0/A_5p"
+        ]
+      },
+      "config_source_x64_0_A_7n": {
+        "ports": [
+          "config_source_x64_0/A_7n",
+          "sin_gen_varAmp2_3phi_0/A_7n"
+        ]
+      },
+      "config_source_x64_0_A_7p": {
+        "ports": [
+          "config_source_x64_0/A_7p",
+          "sin_gen_varAmp2_3phi_0/A_7p"
+        ]
+      },
+      "config_source_x64_0_Ang_1n": {
+        "ports": [
+          "config_source_x64_0/Ang_1n",
+          "sin_gen_varAmp2_3phi_0/Ang_1n"
+        ]
+      },
+      "config_source_x64_0_Ang_1p": {
+        "ports": [
+          "config_source_x64_0/Ang_1p",
+          "sin_gen_varAmp2_3phi_0/Ang_1p"
+        ]
+      },
+      "config_source_x64_0_Ang_5n": {
+        "ports": [
+          "config_source_x64_0/Ang_5n",
+          "sin_gen_varAmp2_3phi_0/Ang_5n"
+        ]
+      },
+      "config_source_x64_0_Ang_5p": {
+        "ports": [
+          "config_source_x64_0/Ang_5p",
+          "sin_gen_varAmp2_3phi_0/Ang_5p"
+        ]
+      },
+      "config_source_x64_0_Ang_7n": {
+        "ports": [
+          "config_source_x64_0/Ang_7n",
+          "sin_gen_varAmp2_3phi_0/Ang_7n"
+        ]
+      },
+      "config_source_x64_0_Ang_7p": {
+        "ports": [
+          "config_source_x64_0/Ang_7p",
+          "sin_gen_varAmp2_3phi_0/Ang_7p"
+        ]
+      },
+      "config_source_x64_0_f": {
+        "ports": [
+          "config_source_x64_0/f",
+          "sin_gen_varAmp2_3phi_0/f"
+        ]
+      },
+      "reset_1": {
+        "ports": [
+          "reset",
+          "clk_wiz_0/reset"
+        ]
+      },
+      "sin_gen_varAmp2_3phi_0_vout_a": {
+        "ports": [
+          "sin_gen_varAmp2_3phi_0/vout_a",
+          "PLL2026_x64_0/vin_a",
+          "pwmExport_PLL2026_x64_0/IN_vin_beta"
+        ]
+      },
+      "sin_gen_varAmp2_3phi_0_vout_b": {
+        "ports": [
+          "sin_gen_varAmp2_3phi_0/vout_b",
+          "PLL2026_x64_0/vin_b"
+        ]
+      },
+      "sin_gen_varAmp2_3phi_0_vout_c": {
+        "ports": [
+          "sin_gen_varAmp2_3phi_0/vout_c",
+          "PLL2026_x64_0/vin_c"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "sin_gen_varAmp2_3phi_0/ap_start"
+        ]
+      },
+      "xlconstant_13_dout": {
+        "ports": [
+          "xlconstant_13/dout",
+          "config_source_x64_0/ap_start"
+        ]
+      },
+      "xlconstant_16_dout": {
+        "ports": [
+          "xlconstant_16/dout",
+          "FreqDiV_0/ap_start"
+        ]
+      },
+      "xlconstant_17_dout": {
+        "ports": [
+          "xlconstant_17/dout",
+          "FreqDiV_0/DIV"
+        ]
+      },
+      "xlconstant_6_dout": {
+        "ports": [
+          "xlconstant_6/dout",
+          "PLL2026_x64_0/ap_start"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm0": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm0",
+          "pwm0_0"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm0_n": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm0_n",
+          "pwm0_n_0"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm1_n": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm1_n",
+          "pwm1_n_0"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm1": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm1",
+          "pwm1_0"
+        ]
+      },
+      "xlconstant_7_dout": {
+        "ports": [
+          "xlconstant_7/dout",
+          "pwmExport_PLL2026_x64_0/ap_start"
+        ]
+      },
+      "Sel_0_1": {
+        "ports": [
+          "Sel_0",
+          "pwmExport_PLL2026_x64_0/Sel"
+        ]
+      },
+      "PLL2026_x64_0_pll_alpha_out": {
+        "ports": [
+          "PLL2026_x64_0/pll_alpha_out",
+          "pwmExport_PLL2026_x64_0/IN_pll_alpha"
+        ]
+      },
+      "PLL2026_x64_0_pll_beta_out": {
+        "ports": [
+          "PLL2026_x64_0/pll_beta_out",
+          "pwmExport_PLL2026_x64_0/IN_pll_beta"
+        ]
+      },
+      "PLL2026_x64_0_v_alfa_in": {
+        "ports": [
+          "PLL2026_x64_0/v_alfa_in",
+          "pwmExport_PLL2026_x64_0/IN_vin_alpha"
+        ]
+      },
+      "PLL2026_x64_0_w_out": {
+        "ports": [
+          "PLL2026_x64_0/w_out",
+          "pwmExport_PLL2026_x64_0/IN_wout"
+        ]
+      },
+      "PLL2026_x64_0_theta_out": {
+        "ports": [
+          "PLL2026_x64_0/theta_out",
+          "pwmExport_PLL2026_x64_0/IN_theta"
+        ]
+      },
+      "PLL2026_x64_0_amp_vPos_out": {
+        "ports": [
+          "PLL2026_x64_0/amp_vPos_out",
+          "pwmExport_PLL2026_x64_0/IN_Amp_pos"
+        ]
+      },
+      "PLL2026_x64_0_Amp_vneg_out": {
+        "ports": [
+          "PLL2026_x64_0/Amp_vneg_out",
+          "pwmExport_PLL2026_x64_0/IN_Amp_neg"
+        ]
+      }
+    }
+  }
+}

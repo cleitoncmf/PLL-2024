@@ -6,11 +6,11 @@ import numpy as np
 
 
 # PLL_alpha e PLL_beta 
-# Range: +/- 1
+# Range: +/- 50
 
 
 
-pll_alpha_beta_scale = 85
+pll_alpha_beta_scale = 1.5
 
 bin_pll_alpha_beta_scale = getFixedPoint(floatValue=pll_alpha_beta_scale,Nbits=64,Lpoint=16)
 

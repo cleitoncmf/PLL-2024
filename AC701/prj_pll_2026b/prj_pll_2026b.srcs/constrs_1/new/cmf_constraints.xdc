@@ -69,12 +69,28 @@ set_property -dict {PACKAGE_PIN R5 IOSTANDARD LVCMOS15} [get_ports {Sel_1[4]}]
 # J48.6 -> +3,3 V
 # ============================================================================
 
-set_property -dict {PACKAGE_PIN P26 IOSTANDARD LVCMOS33} [get_ports {pwm0_0[0]}]
+#set_property -dict {PACKAGE_PIN P26 IOSTANDARD LVCMOS33} [get_ports {pwm0_0[0]}]
 
-set_property -dict {PACKAGE_PIN T22 IOSTANDARD LVCMOS33} [get_ports {pwm0_n_0[0]}]
+#set_property -dict {PACKAGE_PIN T22 IOSTANDARD LVCMOS33} [get_ports {pwm0_n_0[0]}]
 
-set_property -dict {PACKAGE_PIN R22 IOSTANDARD LVCMOS33} [get_ports {pwm1_0[0]}]
+#set_property -dict {PACKAGE_PIN R22 IOSTANDARD LVCMOS33} [get_ports {pwm1_0[0]}]
 
-set_property -dict {PACKAGE_PIN T23 IOSTANDARD LVCMOS33} [get_ports {pwm1_n_0[0]}]
+#set_property -dict {PACKAGE_PIN T23 IOSTANDARD LVCMOS33} [get_ports {pwm1_n_0[0]}]
 
-set_property IOSTANDARD LVDS_25 [get_ports sys_diff_clock_clk_p]
+
+
+set_property PACKAGE_PIN P26 [get_ports {pwm0_0[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {pwm0_0[0]}]
+
+set_property PACKAGE_PIN T22 [get_ports {pwm0_n_0[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {pwm0_n_0[0]}]
+
+set_property PACKAGE_PIN R22 [get_ports {pwm1_0[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {pwm1_0[0]}]
+
+set_property PACKAGE_PIN T23 [get_ports {pwm1_n_0[0]}]
+set_property IOSTANDARD LVCMOS18 [get_ports {pwm1_n_0[0]}]
+
+
+
+# set_property IOSTANDARD LVDS_25 [get_ports sys_diff_clock_clk_p]

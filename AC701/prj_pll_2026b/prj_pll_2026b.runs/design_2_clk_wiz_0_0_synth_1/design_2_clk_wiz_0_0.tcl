@@ -70,8 +70,6 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "design_2_clk_wiz_0_0_synth_1" START { ROLLUP_AUTO }
-set_param chipscope.maxJobs 3
-set_param xicom.use_bs_reader 1
 set_param project.vivado.isBlockSynthRun true
 set_msg_config -msgmgr_mode ooc_run
 OPTRACE "Creating in-memory project" START { }
@@ -88,6 +86,7 @@ set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property board_part xilinx.com:ac701:part0:1.4 [current_project]
 set_property ip_repo_paths {
+  c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/pwmExport_PLL2026_x64
   c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64
   c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/muxPWMout_x64
   c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64

@@ -1,0 +1,1081 @@
+<profile>
+    <ReportVersion>
+        <Version>2020.2</Version>
+    </ReportVersion>
+    <UserAssignments>
+        <unit>ns</unit>
+        <ProductFamily>artix7</ProductFamily>
+        <Part>xc7a200t-fbg676-2</Part>
+        <TopModelName>pwmExport_PLL2026_x64</TopModelName>
+        <TargetClockPeriod>20.00</TargetClockPeriod>
+        <ClockUncertainty>5.40</ClockUncertainty>
+        <FlowTarget>vivado</FlowTarget>
+    </UserAssignments>
+    <PerformanceEstimates>
+        <PipelineType>none</PipelineType>
+        <SummaryOfTimingAnalysis>
+            <unit>ns</unit>
+            <EstimatedClockPeriod>12.112</EstimatedClockPeriod>
+        </SummaryOfTimingAnalysis>
+        <SummaryOfOverallLatency>
+            <unit>clock cycles</unit>
+            <Best-caseLatency>1</Best-caseLatency>
+            <Average-caseLatency>2</Average-caseLatency>
+            <Worst-caseLatency>2</Worst-caseLatency>
+            <Best-caseRealTimeLatency>20.000 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>40.000 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>40.000 ns</Worst-caseRealTimeLatency>
+            <Interval-min>2</Interval-min>
+            <Interval-max>3</Interval-max>
+        </SummaryOfOverallLatency>
+    </PerformanceEstimates>
+    <AreaEstimates>
+        <Resources>
+            <DSP>8</DSP>
+            <FF>269</FF>
+            <LUT>808</LUT>
+            <BRAM_18K>0</BRAM_18K>
+            <URAM>0</URAM>
+        </Resources>
+        <AvailableResources>
+            <BRAM_18K>730</BRAM_18K>
+            <DSP>740</DSP>
+            <FF>269200</FF>
+            <LUT>134600</LUT>
+            <URAM>0</URAM>
+        </AvailableResources>
+    </AreaEstimates>
+    <InterfaceSummary>
+        <RtlPorts>
+            <name>ap_clk</name>
+            <Object>pwmExport_PLL2026_x64</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_rst</name>
+            <Object>pwmExport_PLL2026_x64</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_start</name>
+            <Object>pwmExport_PLL2026_x64</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_done</name>
+            <Object>pwmExport_PLL2026_x64</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_idle</name>
+            <Object>pwmExport_PLL2026_x64</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_ready</name>
+            <Object>pwmExport_PLL2026_x64</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>sinc</name>
+            <Object>sinc</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>Sel</name>
+            <Object>Sel</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>4</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_pll_alpha</name>
+            <Object>IN_pll_alpha</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_pll_beta</name>
+            <Object>IN_pll_beta</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_vin_alpha</name>
+            <Object>IN_vin_alpha</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_vin_beta</name>
+            <Object>IN_vin_beta</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_wout</name>
+            <Object>IN_wout</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_theta</name>
+            <Object>IN_theta</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_Amp_pos</name>
+            <Object>IN_Amp_pos</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>IN_Amp_neg</name>
+            <Object>IN_Amp_neg</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm0</name>
+            <Object>pwm0</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm0_ap_vld</name>
+            <Object>pwm0</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm0_n</name>
+            <Object>pwm0_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm0_n_ap_vld</name>
+            <Object>pwm0_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm1</name>
+            <Object>pwm1</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm1_ap_vld</name>
+            <Object>pwm1</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm1_n</name>
+            <Object>pwm1_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>pwm1_n_ap_vld</name>
+            <Object>pwm1_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>trig</name>
+            <Object>trig</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>trig_ap_vld</name>
+            <Object>trig</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+    </InterfaceSummary>
+    <RTLDesignHierarchy>
+        <TopModule>
+            <ModuleName>pwmExport_PLL2026_x64</ModuleName>
+        </TopModule>
+    </RTLDesignHierarchy>
+    <ModuleInformation>
+        <Module>
+            <Name>pwmExport_PLL2026_x64</Name>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>20.00</TargetClockPeriod>
+                    <ClockUncertainty>5.40</ClockUncertainty>
+                    <EstimatedClockPeriod>12.112</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1</Best-caseLatency>
+                    <Average-caseLatency>2</Average-caseLatency>
+                    <Worst-caseLatency>2</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>20.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>40.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>40.000 ns</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>2 ~ 3</PipelineInitiationInterval>
+                    <PipelineType>none</PipelineType>
+                </SummaryOfOverallLatency>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <DSP>8</DSP>
+                    <AVAIL_DSP>740</AVAIL_DSP>
+                    <UTIL_DSP>1</UTIL_DSP>
+                    <FF>269</FF>
+                    <AVAIL_FF>269200</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>808</LUT>
+                    <AVAIL_LUT>134600</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>730</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <InterfaceSummary>
+                <RtlPorts>
+                    <name>ap_clk</name>
+                    <Object>pwmExport_PLL2026_x64</Object>
+                    <Type>return value</Type>
+                    <Scope/>
+                    <IOProtocol>ap_ctrl_hs</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>ap_rst</name>
+                    <Object>pwmExport_PLL2026_x64</Object>
+                    <Type>return value</Type>
+                    <Scope/>
+                    <IOProtocol>ap_ctrl_hs</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>ap_start</name>
+                    <Object>pwmExport_PLL2026_x64</Object>
+                    <Type>return value</Type>
+                    <Scope/>
+                    <IOProtocol>ap_ctrl_hs</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>ap_done</name>
+                    <Object>pwmExport_PLL2026_x64</Object>
+                    <Type>return value</Type>
+                    <Scope/>
+                    <IOProtocol>ap_ctrl_hs</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>ap_idle</name>
+                    <Object>pwmExport_PLL2026_x64</Object>
+                    <Type>return value</Type>
+                    <Scope/>
+                    <IOProtocol>ap_ctrl_hs</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>ap_ready</name>
+                    <Object>pwmExport_PLL2026_x64</Object>
+                    <Type>return value</Type>
+                    <Scope/>
+                    <IOProtocol>ap_ctrl_hs</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>sinc</name>
+                    <Object>sinc</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>Sel</name>
+                    <Object>Sel</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>4</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_pll_alpha</name>
+                    <Object>IN_pll_alpha</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_pll_beta</name>
+                    <Object>IN_pll_beta</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_vin_alpha</name>
+                    <Object>IN_vin_alpha</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_vin_beta</name>
+                    <Object>IN_vin_beta</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_wout</name>
+                    <Object>IN_wout</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_theta</name>
+                    <Object>IN_theta</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_Amp_pos</name>
+                    <Object>IN_Amp_pos</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>IN_Amp_neg</name>
+                    <Object>IN_Amp_neg</Object>
+                    <Type>scalar</Type>
+                    <Scope/>
+                    <IOProtocol>ap_none</IOProtocol>
+                    <IOConfig/>
+                    <Dir>in</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm0</name>
+                    <Object>pwm0</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm0_ap_vld</name>
+                    <Object>pwm0</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm0_n</name>
+                    <Object>pwm0_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm0_n_ap_vld</name>
+                    <Object>pwm0_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm1</name>
+                    <Object>pwm1</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm1_ap_vld</name>
+                    <Object>pwm1</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm1_n</name>
+                    <Object>pwm1_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>pwm1_n_ap_vld</name>
+                    <Object>pwm1_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>trig</name>
+                    <Object>trig</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>trig_ap_vld</name>
+                    <Object>trig</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+            </InterfaceSummary>
+        </Module>
+    </ModuleInformation>
+    <FIFOInformation/>
+    <Args>
+        <Arg ArgName="sinc" index="0" direction="in" srcType="ap_uint&lt;1&gt;" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="sinc" name="sinc" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="Sel" index="1" direction="in" srcType="ap_uint&lt;4&gt;" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="Sel" name="Sel" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_pll_alpha" index="2" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_pll_alpha" name="IN_pll_alpha" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_pll_beta" index="3" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_pll_beta" name="IN_pll_beta" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_vin_alpha" index="4" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_vin_alpha" name="IN_vin_alpha" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_vin_beta" index="5" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_vin_beta" name="IN_vin_beta" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_wout" index="6" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_wout" name="IN_wout" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_theta" index="7" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_theta" name="IN_theta" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_Amp_pos" index="8" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_Amp_pos" name="IN_Amp_pos" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="IN_Amp_neg" index="9" direction="in" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="IN_Amp_neg" name="IN_Amp_neg" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="pwm0" index="10" direction="out" srcType="ap_uint&lt;1&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="pwm0" name="pwm0" usage="data" direction="out"/>
+                <hwRef type="port" interface="pwm0_ap_vld" name="pwm0_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="pwm0_n" index="11" direction="out" srcType="ap_uint&lt;1&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="pwm0_n" name="pwm0_n" usage="data" direction="out"/>
+                <hwRef type="port" interface="pwm0_n_ap_vld" name="pwm0_n_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="pwm1" index="12" direction="out" srcType="ap_uint&lt;1&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="pwm1" name="pwm1" usage="data" direction="out"/>
+                <hwRef type="port" interface="pwm1_ap_vld" name="pwm1_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="pwm1_n" index="13" direction="out" srcType="ap_uint&lt;1&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="pwm1_n" name="pwm1_n" usage="data" direction="out"/>
+                <hwRef type="port" interface="pwm1_n_ap_vld" name="pwm1_n_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="trig" index="14" direction="out" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="trig" name="trig" usage="data" direction="out"/>
+                <hwRef type="port" interface="trig_ap_vld" name="trig_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+    </Args>
+    <Interfaces>
+        <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
+            <busParams>
+                <busParam busParamName="ASSOCIATED_RESET">ap_rst</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_clk">CLK</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_clk</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_ctrl" type="ap_ctrl" busTypeName="acc_handshake" mode="slave">
+            <portMaps>
+                <portMap portMapName="ap_start">start</portMap>
+                <portMap portMapName="ap_done">done</portMap>
+                <portMap portMapName="ap_idle">idle</portMap>
+                <portMap portMapName="ap_ready">ready</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_done</port>
+                <port>ap_idle</port>
+                <port>ap_ready</port>
+                <port>ap_start</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_rst" type="reset" busTypeName="reset" mode="slave">
+            <busParams>
+                <busParam busParamName="POLARITY">ACTIVE_HIGH</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_rst">RST</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_rst</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="IN_Amp_neg" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_Amp_neg">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_Amp_neg</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_Amp_neg"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_Amp_pos" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_Amp_pos">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_Amp_pos</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_Amp_pos"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_pll_alpha" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_pll_alpha">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_pll_alpha</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_pll_alpha"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_pll_beta" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_pll_beta">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_pll_beta</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_pll_beta"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_theta" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_theta">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_theta</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_theta"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_vin_alpha" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_vin_alpha">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_vin_alpha</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_vin_alpha"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_vin_beta" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_vin_beta">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_vin_beta</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_vin_beta"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="IN_wout" type="data" busTypeName="data" mode="slave" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="IN_wout">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>IN_wout</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_wout"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="pwm0" type="data" busTypeName="data" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="pwm0">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>pwm0</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="pwm0"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="pwm0_n" type="data" busTypeName="data" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="pwm0_n">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>pwm0_n</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="pwm0_n"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="pwm1" type="data" busTypeName="data" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="pwm1">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>pwm1</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="pwm1"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="pwm1_n" type="data" busTypeName="data" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="pwm1_n">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>pwm1_n</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="pwm1_n"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="Sel" type="data" busTypeName="data" mode="slave" dataWidth="4">
+            <portMaps>
+                <portMap portMapName="Sel">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>Sel</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="Sel"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="sinc" type="data" busTypeName="data" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="sinc">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>sinc</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="sinc"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="trig" type="data" busTypeName="data" mode="master" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="trig">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>trig</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="trig"/>
+            </constraints>
+        </Interface>
+    </Interfaces>
+    <ReportHWInterface>
+        <section name="HW Interfaces" level="0">
+            <item name="REGISTER">
+                <table>
+                    <keys size="3">Interface, Mode, Bitwidth</keys>
+                    <column name="IN_Amp_neg">ap_none, 64</column>
+                    <column name="IN_Amp_pos">ap_none, 64</column>
+                    <column name="IN_pll_alpha">ap_none, 64</column>
+                    <column name="IN_pll_beta">ap_none, 64</column>
+                    <column name="IN_theta">ap_none, 64</column>
+                    <column name="IN_vin_alpha">ap_none, 64</column>
+                    <column name="IN_vin_beta">ap_none, 64</column>
+                    <column name="IN_wout">ap_none, 64</column>
+                    <column name="Sel">ap_none, 4</column>
+                    <column name="pwm0">ap_none, 1</column>
+                    <column name="pwm0_n">ap_none, 1</column>
+                    <column name="pwm1">ap_none, 1</column>
+                    <column name="pwm1_n">ap_none, 1</column>
+                    <column name="sinc">ap_none, 1</column>
+                    <column name="trig">ap_none, 64</column>
+                </table>
+            </item>
+            <item name="TOP LEVEL CONTROL">
+                <table>
+                    <keys size="3">Interface, Type, Ports</keys>
+                    <column name="ap_clk">clock, ap_clk</column>
+                    <column name="ap_rst">reset, ap_rst</column>
+                    <column name="ap_ctrl">ap_ctrl_hs, ap_done ap_idle ap_ready ap_start</column>
+                </table>
+            </item>
+        </section>
+    </ReportHWInterface>
+    <ReportSWInterface>
+        <section name="SW I/O Information" level="0">
+            <item name="Top Function Arguments">
+                <table isCollapsed="1">
+                    <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="sinc">in, ap_uint&lt;1&gt;</column>
+                    <column name="Sel">in, ap_uint&lt;4&gt;</column>
+                    <column name="IN_pll_alpha">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_pll_beta">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_vin_alpha">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_vin_beta">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_wout">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_theta">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_Amp_pos">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="IN_Amp_neg">in, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;</column>
+                    <column name="pwm0">out, ap_uint&lt;1&gt;*</column>
+                    <column name="pwm0_n">out, ap_uint&lt;1&gt;*</column>
+                    <column name="pwm1">out, ap_uint&lt;1&gt;*</column>
+                    <column name="pwm1_n">out, ap_uint&lt;1&gt;*</column>
+                    <column name="trig">out, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;*</column>
+                </table>
+            </item>
+            <item name="SW-to-HW Mapping">
+                <table isCollapsed="1">
+                    <keys size="3">Argument, HW Name, HW Type</keys>
+                    <column name="sinc">sinc, port</column>
+                    <column name="Sel">Sel, port</column>
+                    <column name="IN_pll_alpha">IN_pll_alpha, port</column>
+                    <column name="IN_pll_beta">IN_pll_beta, port</column>
+                    <column name="IN_vin_alpha">IN_vin_alpha, port</column>
+                    <column name="IN_vin_beta">IN_vin_beta, port</column>
+                    <column name="IN_wout">IN_wout, port</column>
+                    <column name="IN_theta">IN_theta, port</column>
+                    <column name="IN_Amp_pos">IN_Amp_pos, port</column>
+                    <column name="IN_Amp_neg">IN_Amp_neg, port</column>
+                    <column name="pwm0">pwm0, port</column>
+                    <column name="pwm0">pwm0_ap_vld, port</column>
+                    <column name="pwm0_n">pwm0_n, port</column>
+                    <column name="pwm0_n">pwm0_n_ap_vld, port</column>
+                    <column name="pwm1">pwm1, port</column>
+                    <column name="pwm1">pwm1_ap_vld, port</column>
+                    <column name="pwm1_n">pwm1_n, port</column>
+                    <column name="pwm1_n">pwm1_n_ap_vld, port</column>
+                    <column name="trig">trig, port</column>
+                    <column name="trig">trig_ap_vld, port</column>
+                </table>
+            </item>
+        </section>
+    </ReportSWInterface>
+    <ReportBurst>
+        <section name="M_AXI Burst Information" level="0"/>
+    </ReportBurst>
+</profile>
+

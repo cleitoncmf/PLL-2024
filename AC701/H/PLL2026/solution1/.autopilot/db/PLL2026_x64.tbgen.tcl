@@ -221,10 +221,10 @@ set RtlHierarchyInfo {[
 			{"Name" : "time_V", "Type" : "OVld", "Direction" : "IO"},
 			{"Name" : "table_V", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "19", "SubInstance" : "grp_cos_2000_fu_571", "Port" : "table_V"},
 					{"ID" : "22", "SubInstance" : "grp_cos_2000_fu_578", "Port" : "table_V"},
-					{"ID" : "25", "SubInstance" : "grp_sin_2000_fu_585", "Port" : "table_V"},
-					{"ID" : "28", "SubInstance" : "grp_sin_2000_fu_592", "Port" : "table_V"}]},
+					{"ID" : "28", "SubInstance" : "grp_sin_2000_fu_592", "Port" : "table_V"},
+					{"ID" : "19", "SubInstance" : "grp_cos_2000_fu_571", "Port" : "table_V"},
+					{"ID" : "25", "SubInstance" : "grp_sin_2000_fu_585", "Port" : "table_V"}]},
 			{"Name" : "v1_q_V", "Type" : "OVld", "Direction" : "IO"},
 			{"Name" : "v1_d_V", "Type" : "OVld", "Direction" : "IO"},
 			{"Name" : "v2_q_V", "Type" : "OVld", "Direction" : "IO"},

@@ -3,7 +3,7 @@
    "Default View_ScaleFactor":"1.14323",
    "Default View_TopLeft":"-136,297",
    "ExpandedHierarchyInLayout":"",
-   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS-threadsafe
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
 #  -string -flagsOSRD
 preplace inst xlconstant_0 -pg 1 -lvl 1 -x 100 -y 160 -defaultsOSRD
 preplace inst sim_clk_gen_0 -pg 1 -lvl 1 -x 100 -y 50 -defaultsOSRD
@@ -31,21 +31,21 @@ preplace netloc sim_clk_gen_0_clk 1 1 1 230J 40n
 preplace netloc sim_clk_gen_1_clk 1 1 1 230J 230n
 preplace netloc xlconstant_1_dout 1 1 1 200J 270n
 preplace netloc xlconstant_2_dout 1 1 1 210J 290n
-preplace netloc sin_gen_varAmp2_3phi_0_vout_a 1 2 1 550 280n
-preplace netloc sin_gen_varAmp2_3phi_0_vout_b 1 2 1 530 320n
-preplace netloc sin_gen_varAmp2_3phi_0_vout_c 1 2 1 510 360n
-preplace netloc xlconstant_3_dout 1 2 1 550J 1340n
-preplace netloc xlconstant_4_dout 1 2 1 560J 1360n
-preplace netloc xlconstant_5_dout 1 2 1 570J 1380n
-preplace netloc sim_clk_gen_2_clk 1 2 1 570J 710n
-preplace netloc xlconstant_6_dout 1 2 1 540J 830n
-preplace netloc sim_clk_gen_3_clk 1 2 1 520J 930n
-preplace netloc xlconstant_7_dout 1 2 1 540J 1260n
-preplace netloc xlconstant_10_dout 1 2 1 520J 1240n
-preplace netloc xlconstant_11_dout 1 2 1 500J 1220n
-preplace netloc xlconstant_12_dout 1 2 1 490J 1200n
-preplace netloc xlconstant_9_dout 1 2 1 490J 1150n
-preplace netloc xlconstant_8_dout 1 2 1 500J 1050n
+preplace netloc sin_gen_varAmp2_3phi_0_vout_a 1 2 1 540 280n
+preplace netloc sin_gen_varAmp2_3phi_0_vout_b 1 2 1 520 320n
+preplace netloc sin_gen_varAmp2_3phi_0_vout_c 1 2 1 500 360n
+preplace netloc xlconstant_3_dout 1 2 1 NJ 1650
+preplace netloc xlconstant_4_dout 1 2 1 NJ 1750
+preplace netloc xlconstant_5_dout 1 2 1 NJ 1850
+preplace netloc sim_clk_gen_2_clk 1 2 1 530J 710n
+preplace netloc xlconstant_6_dout 1 2 1 510J 830n
+preplace netloc sim_clk_gen_3_clk 1 2 1 490J 930n
+preplace netloc xlconstant_7_dout 1 2 1 NJ 1550
+preplace netloc xlconstant_10_dout 1 2 1 NJ 1450
+preplace netloc xlconstant_11_dout 1 2 1 NJ 1350
+preplace netloc xlconstant_12_dout 1 2 1 NJ 1250
+preplace netloc xlconstant_9_dout 1 2 1 NJ 1150
+preplace netloc xlconstant_8_dout 1 2 1 NJ 1050
 preplace netloc xlconstant_13_dout 1 1 1 220 330n
 preplace netloc xlconstant_14_dout 1 1 1 230 350n
 levelinfo -pg 1 -10 100 360 740 1000

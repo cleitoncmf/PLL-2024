@@ -1,0 +1,716 @@
+{
+  "Top": "pwmExport_PLL2026_x64",
+  "RtlTop": "pwmExport_PLL2026_x64",
+  "RtlPrefix": "",
+  "RtlSubPrefix": "pwmExport_PLL2026_x64_",
+  "SourceLanguage": "cpp",
+  "HostMachineBits": "64",
+  "FunctionProtocol": "ap_ctrl_hs",
+  "ResetStyle": "control",
+  "Target": {
+    "Family": "artix7",
+    "Device": "xc7a200t",
+    "Package": "-fbg676",
+    "Speed": "-2",
+    "Triple": "fpga64-xilinx-none"
+  },
+  "Args": {
+    "sinc": {
+      "index": "0",
+      "direction": "in",
+      "srcType": "ap_uint<1>",
+      "srcSize": "8",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "sinc",
+          "name": "sinc",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "Sel": {
+      "index": "1",
+      "direction": "in",
+      "srcType": "ap_uint<4>",
+      "srcSize": "8",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "Sel",
+          "name": "Sel",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_pll_alpha": {
+      "index": "2",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_pll_alpha",
+          "name": "IN_pll_alpha",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_pll_beta": {
+      "index": "3",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_pll_beta",
+          "name": "IN_pll_beta",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_vin_alpha": {
+      "index": "4",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_vin_alpha",
+          "name": "IN_vin_alpha",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_vin_beta": {
+      "index": "5",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_vin_beta",
+          "name": "IN_vin_beta",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_wout": {
+      "index": "6",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_wout",
+          "name": "IN_wout",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_theta": {
+      "index": "7",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_theta",
+          "name": "IN_theta",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_Amp_pos": {
+      "index": "8",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_Amp_pos",
+          "name": "IN_Amp_pos",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "IN_Amp_neg": {
+      "index": "9",
+      "direction": "in",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>",
+      "srcSize": "64",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "IN_Amp_neg",
+          "name": "IN_Amp_neg",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "pwm0": {
+      "index": "10",
+      "direction": "out",
+      "srcType": "ap_uint<1>*",
+      "srcSize": "8",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "pwm0",
+          "name": "pwm0",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "pwm0_ap_vld",
+          "name": "pwm0_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "pwm0_n": {
+      "index": "11",
+      "direction": "out",
+      "srcType": "ap_uint<1>*",
+      "srcSize": "8",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "pwm0_n",
+          "name": "pwm0_n",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "pwm0_n_ap_vld",
+          "name": "pwm0_n_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "pwm1": {
+      "index": "12",
+      "direction": "out",
+      "srcType": "ap_uint<1>*",
+      "srcSize": "8",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "pwm1",
+          "name": "pwm1",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "pwm1_ap_vld",
+          "name": "pwm1_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "pwm1_n": {
+      "index": "13",
+      "direction": "out",
+      "srcType": "ap_uint<1>*",
+      "srcSize": "8",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "pwm1_n",
+          "name": "pwm1_n",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "pwm1_n_ap_vld",
+          "name": "pwm1_n_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "trig": {
+      "index": "14",
+      "direction": "out",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "trig",
+          "name": "trig",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "trig_ap_vld",
+          "name": "trig_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    }
+  },
+  "HlsSolution": {
+    "FlowTarget": "vivado",
+    "DirectiveTcl": ["set_directive_top pwmExport_PLL2026_x64 -name pwmExport_PLL2026_x64"],
+    "ProfileOption": "0",
+    "ProfileType": "none",
+    "KernelName": "pwmExport_PLL2026_x64"
+  },
+  "ClockInfo": {
+    "ClockName": "ap_clk",
+    "ClockPeriod": "20",
+    "Uncertainty": "5.4",
+    "IsCombinational": "0",
+    "II": "x",
+    "Latency": "1"
+  },
+  "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 20.000 [get_ports ap_clk]"]},
+  "Ipx": {
+    "Vendor": "xilinx.com",
+    "Library": "hls",
+    "Name": "pwmExport_PLL2026_x64",
+    "Version": "1.0",
+    "DisplayName": "Pwmexport_pll2026_x64",
+    "Revision": "",
+    "Description": "An IP generated by Vitis HLS",
+    "Taxonomy": "\/VITIS_HLS_IP",
+    "AutoFamilySupport": "",
+    "ZipFile": "xilinx_com_hls_pwmExport_PLL2026_x64_1_0.zip"
+  },
+  "Files": {
+    "CSource": ["..\/..\/..\/..\/C-Codes\/Fixed_x64\/pwmExport_PLL2026_x64.cpp"],
+    "Vhdl": [
+      "impl\/vhdl\/pwmExport_PLL2026_x64_mul_64s_50ns_112_1_1.vhd",
+      "impl\/vhdl\/pwmExport_PLL2026_x64_mul_64s_53ns_112_1_1.vhd",
+      "impl\/vhdl\/pwmExport_PLL2026_x64.vhd"
+    ],
+    "Verilog": [
+      "impl\/verilog\/pwmExport_PLL2026_x64_mul_64s_50ns_112_1_1.v",
+      "impl\/verilog\/pwmExport_PLL2026_x64_mul_64s_53ns_112_1_1.v",
+      "impl\/verilog\/pwmExport_PLL2026_x64.v"
+    ],
+    "IpMisc": ["impl\/misc\/logo.png"],
+    "DesignXml": ".autopilot\/db\/pwmExport_PLL2026_x64.design.xml",
+    "DebugDir": ".debug",
+    "ProtoInst": ["C:\/Users\/cleit\/OneDrive\/Documents\/GitHub\/PLL-2024\/AC701\/H\/pwmExport_PLL2026_x64\/solution1\/.debug\/pwmExport_PLL2026_x64.protoinst"]
+  },
+  "SubcoreInfo": {
+    "HasXpmMemory": false,
+    "HasClockedDsp": false,
+    "Ip": []
+  },
+  "Interfaces": {
+    "ap_clk": {
+      "type": "clock",
+      "busTypeName": "clock",
+      "mode": "slave",
+      "busParams": {"ASSOCIATED_RESET": "ap_rst"},
+      "portMap": {"ap_clk": "CLK"},
+      "ports": ["ap_clk"]
+    },
+    "ap_ctrl": {
+      "type": "ap_ctrl",
+      "busTypeName": "acc_handshake",
+      "mode": "slave",
+      "portMap": {
+        "ap_start": "start",
+        "ap_done": "done",
+        "ap_idle": "idle",
+        "ap_ready": "ready"
+      },
+      "ports": [
+        "ap_done",
+        "ap_idle",
+        "ap_ready",
+        "ap_start"
+      ]
+    },
+    "ap_rst": {
+      "type": "reset",
+      "busTypeName": "reset",
+      "mode": "slave",
+      "busParams": {"POLARITY": "ACTIVE_HIGH"},
+      "portMap": {"ap_rst": "RST"},
+      "ports": ["ap_rst"]
+    },
+    "IN_Amp_neg": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_Amp_neg": "DATA"},
+      "ports": ["IN_Amp_neg"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_Amp_neg"
+        }]
+    },
+    "IN_Amp_pos": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_Amp_pos": "DATA"},
+      "ports": ["IN_Amp_pos"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_Amp_pos"
+        }]
+    },
+    "IN_pll_alpha": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_pll_alpha": "DATA"},
+      "ports": ["IN_pll_alpha"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_pll_alpha"
+        }]
+    },
+    "IN_pll_beta": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_pll_beta": "DATA"},
+      "ports": ["IN_pll_beta"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_pll_beta"
+        }]
+    },
+    "IN_theta": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_theta": "DATA"},
+      "ports": ["IN_theta"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_theta"
+        }]
+    },
+    "IN_vin_alpha": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_vin_alpha": "DATA"},
+      "ports": ["IN_vin_alpha"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_vin_alpha"
+        }]
+    },
+    "IN_vin_beta": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_vin_beta": "DATA"},
+      "ports": ["IN_vin_beta"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_vin_beta"
+        }]
+    },
+    "IN_wout": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "64",
+      "portMap": {"IN_wout": "DATA"},
+      "ports": ["IN_wout"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "IN_wout"
+        }]
+    },
+    "pwm0": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"pwm0": "DATA"},
+      "ports": ["pwm0"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "pwm0"
+        }]
+    },
+    "pwm0_n": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"pwm0_n": "DATA"},
+      "ports": ["pwm0_n"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "pwm0_n"
+        }]
+    },
+    "pwm1": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"pwm1": "DATA"},
+      "ports": ["pwm1"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "pwm1"
+        }]
+    },
+    "pwm1_n": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"pwm1_n": "DATA"},
+      "ports": ["pwm1_n"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "pwm1_n"
+        }]
+    },
+    "Sel": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "4",
+      "portMap": {"Sel": "DATA"},
+      "ports": ["Sel"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "Sel"
+        }]
+    },
+    "sinc": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"sinc": "DATA"},
+      "ports": ["sinc"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "sinc"
+        }]
+    },
+    "trig": {
+      "type": "data",
+      "busTypeName": "data",
+      "mode": "master",
+      "dataWidth": "64",
+      "portMap": {"trig": "DATA"},
+      "ports": ["trig"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "trig"
+        }]
+    }
+  },
+  "RtlPorts": {
+    "ap_clk": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_rst": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_start": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_done": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ap_idle": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ap_ready": {
+      "dir": "out",
+      "width": "1"
+    },
+    "sinc": {
+      "dir": "in",
+      "width": "1",
+      "isVector": "true"
+    },
+    "Sel": {
+      "dir": "in",
+      "width": "4"
+    },
+    "IN_pll_alpha": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_pll_beta": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_vin_alpha": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_vin_beta": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_wout": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_theta": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_Amp_pos": {
+      "dir": "in",
+      "width": "64"
+    },
+    "IN_Amp_neg": {
+      "dir": "in",
+      "width": "64"
+    },
+    "pwm0": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "pwm0_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "pwm0_n": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "pwm0_n_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "pwm1": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "pwm1_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "pwm1_n": {
+      "dir": "out",
+      "width": "1",
+      "isVector": "true"
+    },
+    "pwm1_n_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "trig": {
+      "dir": "out",
+      "width": "64"
+    },
+    "trig_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    }
+  },
+  "ModuleInfo": {
+    "Hierarchy": {"ModuleName": "pwmExport_PLL2026_x64"},
+    "Info": {"pwmExport_PLL2026_x64": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      }},
+    "Metrics": {"pwmExport_PLL2026_x64": {
+        "Latency": {
+          "LatencyBest": "1",
+          "LatencyAvg": "2",
+          "LatencyWorst": "2",
+          "PipelineIIMin": "2",
+          "PipelineIIMax": "3",
+          "PipelineII": "2 ~ 3",
+          "PipelineDepth": "",
+          "PipelineType": "none"
+        },
+        "Timing": {
+          "Target": "20.00",
+          "Uncertainty": "5.40",
+          "Estimate": "12.112"
+        },
+        "Area": {
+          "DSP": "8",
+          "AVAIL_DSP": "740",
+          "UTIL_DSP": "1",
+          "FF": "269",
+          "AVAIL_FF": "269200",
+          "UTIL_FF": "~0",
+          "LUT": "808",
+          "AVAIL_LUT": "134600",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "730",
+          "UTIL_BRAM": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      }}
+  },
+  "GenerateBdFiles": "0",
+  "GenData": {
+    "DataVersion": "0.2",
+    "Time": "2026-11-18 14:59:27 -0300",
+    "ToolName": "vivado_hls",
+    "ToolVersion": "2020.2"
+  }
+}
