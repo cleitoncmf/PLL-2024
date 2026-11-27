@@ -1,0 +1,182 @@
+
+
+================================================================
+== Vitis HLS Report for 'config_source_x64'
+================================================================
+* Date:           Wed Nov 25 15:04:37 2026
+
+* Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
+* Project:        config_source_x64
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a200t-fbg676-2
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  2.124 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    1|    1|     none|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 0
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 1
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 2.12>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%Sel_read = read i5 @_ssdm_op_Read.ap_auto.i5, i5 %Sel"   --->   Operation 2 'read' 'Sel_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%sinc_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %sinc"   --->   Operation 3 'read' 'sinc_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%empty = trunc i5 %Sel_read"   --->   Operation 4 'trunc' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %sinc"   --->   Operation 5 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i5 %Sel"   --->   Operation 6 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %f"   --->   Operation 7 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %A_1p"   --->   Operation 8 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %Ang_1p"   --->   Operation 9 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %A_1n"   --->   Operation 10 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %Ang_1n"   --->   Operation 11 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %A_5p"   --->   Operation 12 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %Ang_5p"   --->   Operation 13 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %A_5n"   --->   Operation 14 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %Ang_5n"   --->   Operation 15 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %A_7p"   --->   Operation 16 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %Ang_7p"   --->   Operation 17 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %A_7n"   --->   Operation 18 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %Ang_7n"   --->   Operation 19 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%spectopmodule_ln0 = spectopmodule void @_ssdm_op_SpecTopModule, void @config_source_x64_str"   --->   Operation 20 'spectopmodule' 'spectopmodule_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%aux_sinc_V_load = load i1 %aux_sinc_V"   --->   Operation 21 'load' 'aux_sinc_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.80ns)   --->   "%xor_ln870 = xor i1 %aux_sinc_V_load, i1 %sinc_read"   --->   Operation 22 'xor' 'xor_ln870' <Predicate = true> <Delay = 0.80> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%br_ln47 = br i1 %xor_ln870, void %._crit_edge, void %_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit226" [../../C-Codes/Fixed_x64/config_source_x64.cpp:47]   --->   Operation 23 'br' 'br_ln47' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%store_ln51 = store i1 %sinc_read, i1 %aux_sinc_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:51]   --->   Operation 24 'store' 'store_ln51' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.75ns)   --->   "%select_ln62 = select i1 %empty, i51 1688849860263936, i51 1125899906842624" [../../C-Codes/Fixed_x64/config_source_x64.cpp:62]   --->   Operation 25 'select' 'select_ln62' <Predicate = (xor_ln870)> <Delay = 0.75> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%store_ln63 = store i51 %select_ln62, i51 %aux_f_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:63]   --->   Operation 26 'store' 'store_ln63' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i5.i32, i5 %Sel_read, i32 1"   --->   Operation 27 'bitselect' 'tmp' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.74ns)   --->   "%select_ln71 = select i1 %tmp, i50 831142125980992, i50 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:71]   --->   Operation 28 'select' 'select_ln71' <Predicate = (xor_ln870)> <Delay = 0.74> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%store_ln819 = store i1 %tmp, i1 %aux_A_5n_V"   --->   Operation 29 'store' 'store_ln819' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%store_ln76 = store i50 %select_ln71, i50 %aux_Ang_5n_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:76]   --->   Operation 30 'store' 'store_ln76' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%store_ln819 = store i1 %tmp, i1 %aux_A_7p_V"   --->   Operation 31 'store' 'store_ln819' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%store_ln80 = store i50 %select_ln71, i50 %aux_Ang_7p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:80]   --->   Operation 32 'store' 'store_ln80' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%tmp_1 = bitselect i1 @_ssdm_op_BitSelect.i1.i5.i32, i5 %Sel_read, i32 2"   --->   Operation 33 'bitselect' 'tmp_1' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.74ns)   --->   "%select_ln101 = select i1 %tmp_1, i50 831142125980992, i50 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:101]   --->   Operation 34 'select' 'select_ln101' <Predicate = (xor_ln870)> <Delay = 0.74> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%store_ln819 = store i1 %tmp_1, i1 %aux_A_1n_V"   --->   Operation 35 'store' 'store_ln819' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln103 = store i50 %select_ln101, i50 %aux_Ang_1n_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:103]   --->   Operation 36 'store' 'store_ln103' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%tmp_2 = bitselect i1 @_ssdm_op_BitSelect.i1.i5.i32, i5 %Sel_read, i32 3"   --->   Operation 37 'bitselect' 'tmp_2' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.73ns)   --->   "%select_ln112 = select i1 %tmp_2, i49 415572470365379, i49 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:112]   --->   Operation 38 'select' 'select_ln112' <Predicate = (xor_ln870)> <Delay = 0.73> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%store_ln113 = store i49 %select_ln112, i49 %aux_Ang_1p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:113]   --->   Operation 39 'store' 'store_ln113' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%p_Result_s = bitselect i1 @_ssdm_op_BitSelect.i1.i5.i32, i5 %Sel_read, i32 4"   --->   Operation 40 'bitselect' 'p_Result_s' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%br_ln121 = br i1 %p_Result_s, void %_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit, void %_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit13" [../../C-Codes/Fixed_x64/config_source_x64.cpp:121]   --->   Operation 41 'br' 'br_ln121' <Predicate = (xor_ln870)> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (1.32ns)   --->   "%store_ln125 = store i53 8444249301319680, i53 %aux_A_1p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:125]   --->   Operation 42 'store' 'store_ln125' <Predicate = (xor_ln870 & !p_Result_s)> <Delay = 1.32>
+ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%br_ln0 = br void %._crit_edge"   --->   Operation 43 'br' 'br_ln0' <Predicate = (xor_ln870 & !p_Result_s)> <Delay = 0.00>
+ST_1 : Operation 44 [1/1] (1.32ns)   --->   "%store_ln122 = store i53 5629499534213120, i53 %aux_A_1p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:122]   --->   Operation 44 'store' 'store_ln122' <Predicate = (xor_ln870 & p_Result_s)> <Delay = 1.32>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%br_ln123 = br void %._crit_edge" [../../C-Codes/Fixed_x64/config_source_x64.cpp:123]   --->   Operation 45 'br' 'br_ln123' <Predicate = (xor_ln870 & p_Result_s)> <Delay = 0.00>
+ST_1 : Operation 46 [1/1] (0.00ns)   --->   "%aux_f_V_load = load i51 %aux_f_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:132]   --->   Operation 46 'load' 'aux_f_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%sext_ln132 = sext i51 %aux_f_V_load" [../../C-Codes/Fixed_x64/config_source_x64.cpp:132]   --->   Operation 47 'sext' 'sext_ln132' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 48 [1/1] (0.00ns)   --->   "%zext_ln132 = zext i54 %sext_ln132" [../../C-Codes/Fixed_x64/config_source_x64.cpp:132]   --->   Operation 48 'zext' 'zext_ln132' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 49 [1/1] (0.00ns)   --->   "%write_ln132 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %f, i64 %zext_ln132" [../../C-Codes/Fixed_x64/config_source_x64.cpp:132]   --->   Operation 49 'write' 'write_ln132' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 50 [1/1] (0.00ns)   --->   "%aux_A_1p_V_load = load i53 %aux_A_1p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:133]   --->   Operation 50 'load' 'aux_A_1p_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 51 [1/1] (0.00ns)   --->   "%zext_ln133 = zext i53 %aux_A_1p_V_load" [../../C-Codes/Fixed_x64/config_source_x64.cpp:133]   --->   Operation 51 'zext' 'zext_ln133' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 52 [1/1] (0.00ns)   --->   "%write_ln133 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %A_1p, i64 %zext_ln133" [../../C-Codes/Fixed_x64/config_source_x64.cpp:133]   --->   Operation 52 'write' 'write_ln133' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 53 [1/1] (0.00ns)   --->   "%aux_Ang_1p_V_load = load i49 %aux_Ang_1p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:134]   --->   Operation 53 'load' 'aux_Ang_1p_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 54 [1/1] (0.00ns)   --->   "%sext_ln134 = sext i49 %aux_Ang_1p_V_load" [../../C-Codes/Fixed_x64/config_source_x64.cpp:134]   --->   Operation 54 'sext' 'sext_ln134' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 55 [1/1] (0.00ns)   --->   "%write_ln134 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %Ang_1p, i64 %sext_ln134" [../../C-Codes/Fixed_x64/config_source_x64.cpp:134]   --->   Operation 55 'write' 'write_ln134' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%aux_A_1n_V_load = load i1 %aux_A_1n_V"   --->   Operation 56 'load' 'aux_A_1n_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 57 [1/1] (0.75ns)   --->   "%select_ln135 = select i1 %aux_A_1n_V_load, i64 1407374883553280, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:135]   --->   Operation 57 'select' 'select_ln135' <Predicate = true> <Delay = 0.75> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 58 [1/1] (0.00ns)   --->   "%write_ln135 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %A_1n, i64 %select_ln135" [../../C-Codes/Fixed_x64/config_source_x64.cpp:135]   --->   Operation 58 'write' 'write_ln135' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 59 [1/1] (0.00ns)   --->   "%aux_Ang_1n_V_load = load i50 %aux_Ang_1n_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:136]   --->   Operation 59 'load' 'aux_Ang_1n_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%sext_ln136 = sext i50 %aux_Ang_1n_V_load" [../../C-Codes/Fixed_x64/config_source_x64.cpp:136]   --->   Operation 60 'sext' 'sext_ln136' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.00ns)   --->   "%write_ln136 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %Ang_1n, i64 %sext_ln136" [../../C-Codes/Fixed_x64/config_source_x64.cpp:136]   --->   Operation 61 'write' 'write_ln136' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 62 [1/1] (0.00ns)   --->   "%write_ln137 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %A_5p, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:137]   --->   Operation 62 'write' 'write_ln137' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 63 [1/1] (0.00ns)   --->   "%write_ln138 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %Ang_5p, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:138]   --->   Operation 63 'write' 'write_ln138' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 64 [1/1] (0.00ns)   --->   "%aux_A_5n_V_load = load i1 %aux_A_5n_V"   --->   Operation 64 'load' 'aux_A_5n_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 65 [1/1] (0.75ns)   --->   "%select_ln139 = select i1 %aux_A_5n_V_load, i64 1407374883553280, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:139]   --->   Operation 65 'select' 'select_ln139' <Predicate = true> <Delay = 0.75> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 66 [1/1] (0.00ns)   --->   "%write_ln139 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %A_5n, i64 %select_ln139" [../../C-Codes/Fixed_x64/config_source_x64.cpp:139]   --->   Operation 66 'write' 'write_ln139' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 67 [1/1] (0.00ns)   --->   "%aux_Ang_5n_V_load = load i50 %aux_Ang_5n_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:140]   --->   Operation 67 'load' 'aux_Ang_5n_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 68 [1/1] (0.00ns)   --->   "%sext_ln140 = sext i50 %aux_Ang_5n_V_load" [../../C-Codes/Fixed_x64/config_source_x64.cpp:140]   --->   Operation 68 'sext' 'sext_ln140' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 69 [1/1] (0.00ns)   --->   "%write_ln140 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %Ang_5n, i64 %sext_ln140" [../../C-Codes/Fixed_x64/config_source_x64.cpp:140]   --->   Operation 69 'write' 'write_ln140' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 70 [1/1] (0.00ns)   --->   "%aux_A_7p_V_load = load i1 %aux_A_7p_V"   --->   Operation 70 'load' 'aux_A_7p_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 71 [1/1] (0.75ns)   --->   "%select_ln141 = select i1 %aux_A_7p_V_load, i64 562949953421312, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:141]   --->   Operation 71 'select' 'select_ln141' <Predicate = true> <Delay = 0.75> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 72 [1/1] (0.00ns)   --->   "%write_ln141 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %A_7p, i64 %select_ln141" [../../C-Codes/Fixed_x64/config_source_x64.cpp:141]   --->   Operation 72 'write' 'write_ln141' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 73 [1/1] (0.00ns)   --->   "%aux_Ang_7p_V_load = load i50 %aux_Ang_7p_V" [../../C-Codes/Fixed_x64/config_source_x64.cpp:142]   --->   Operation 73 'load' 'aux_Ang_7p_V_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 74 [1/1] (0.00ns)   --->   "%sext_ln142 = sext i50 %aux_Ang_7p_V_load" [../../C-Codes/Fixed_x64/config_source_x64.cpp:142]   --->   Operation 74 'sext' 'sext_ln142' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 75 [1/1] (0.00ns)   --->   "%write_ln142 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %Ang_7p, i64 %sext_ln142" [../../C-Codes/Fixed_x64/config_source_x64.cpp:142]   --->   Operation 75 'write' 'write_ln142' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 76 [1/1] (0.00ns)   --->   "%write_ln143 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %A_7n, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:143]   --->   Operation 76 'write' 'write_ln143' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 77 [1/1] (0.00ns)   --->   "%write_ln144 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %Ang_7n, i64 0" [../../C-Codes/Fixed_x64/config_source_x64.cpp:144]   --->   Operation 77 'write' 'write_ln144' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 78 [1/1] (0.00ns)   --->   "%ret_ln148 = ret" [../../C-Codes/Fixed_x64/config_source_x64.cpp:148]   --->   Operation 78 'ret' 'ret_ln148' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10ns, clock uncertainty: 2.7ns.
+
+ <State 1>: 2.12ns
+The critical path consists of the following:
+	'store' operation ('store_ln125', ../../C-Codes/Fixed_x64/config_source_x64.cpp:125) of constant 8444249301319680 on static variable 'aux_A_1p_V' [73]  (1.32 ns)
+	blocking operation 0.8 ns on control path)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

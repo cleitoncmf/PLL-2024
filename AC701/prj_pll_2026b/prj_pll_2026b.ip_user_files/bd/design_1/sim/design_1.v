@@ -1,7 +1,7 @@
 //Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-//Date        : Wed Jul 22 15:29:19 2026
+//Date        : Wed Nov 25 13:28:18 2026
 //Host        : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -37,18 +37,9 @@ module design_1
   wire [0:0]xlconstant_9_dout;
 
   design_1_PLL2026_x64_0_0 PLL2026_x64_0
-       (.EN1(xlconstant_8_dout),
-        .EN2(xlconstant_9_dout),
-        .EN3(xlconstant_12_dout),
-        .EN4(xlconstant_11_dout),
-        .EN5(xlconstant_10_dout),
-        .EN6(xlconstant_7_dout),
-        .ap_clk(sim_clk_gen_2_clk),
+       (.ap_clk(sim_clk_gen_2_clk),
         .ap_rst(1'b0),
         .ap_start(xlconstant_6_dout),
-        .in_1(xlconstant_3_dout),
-        .in_2(xlconstant_4_dout),
-        .in_3(xlconstant_5_dout),
         .sinc(sim_clk_gen_3_clk),
         .vin_a(sin_gen_varAmp2_3phi_0_vout_a),
         .vin_b(sin_gen_varAmp2_3phi_0_vout_b),

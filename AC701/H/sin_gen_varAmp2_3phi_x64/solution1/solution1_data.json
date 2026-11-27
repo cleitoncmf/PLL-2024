@@ -356,7 +356,7 @@
     "CSource": ["..\/..\/..\/..\/C-Codes\/Fixed_x64\/sin_gen_varAmp2_3phi_x64.cpp"],
     "Vhdl": [
       "impl\/vhdl\/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1.vhd",
-      "impl\/vhdl\/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.vhd",
+      "impl\/vhdl\/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.vhd",
       "impl\/vhdl\/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1.vhd",
       "impl\/vhdl\/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1.vhd",
       "impl\/vhdl\/sin_gen_varAmp2_3phi_x64_sin_2000.vhd",
@@ -365,7 +365,7 @@
     ],
     "Verilog": [
       "impl\/verilog\/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1.v",
-      "impl\/verilog\/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.v",
+      "impl\/verilog\/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.v",
       "impl\/verilog\/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1.v",
       "impl\/verilog\/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1.v",
       "impl\/verilog\/sin_gen_varAmp2_3phi_x64_sin_2000.v",
@@ -932,7 +932,7 @@
           "DSP": "52",
           "AVAIL_DSP": "740",
           "UTIL_DSP": "7",
-          "FF": "13657",
+          "FF": "13653",
           "AVAIL_FF": "269200",
           "UTIL_FF": "5",
           "LUT": "19527",
@@ -948,7 +948,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2026-11-06 10:53:21 -0300",
+    "Time": "2026-11-27 10:46:15 -0300",
     "ToolName": "vivado_hls",
     "ToolVersion": "2020.2"
   }

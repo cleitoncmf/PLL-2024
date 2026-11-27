@@ -1,0 +1,65 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/d0f7" --include "../../../../prj_pll_2026b.gen/sources_1/bd/design_4/ipshared/d0f7" --include "../../../../prj_pll_2026b.gen/sources_1/bd/design_2/ipshared/d0f7" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/0ff5/solution1/impl/verilog/FreqDiV.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_table_n_V.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_table_mark_V.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_table_m_V.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_sin_2000_table_V.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_sin_2000.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_65s_49ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_65s_45ns_109_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_65s_43ns_107_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_64s_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_64ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_58ns_121_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_54ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_50s_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_42ns_105_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_64s_32ns_95_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_63s_64ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_50s_64s_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_49ns_64ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_48ns_64s_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_mul_113s_49ns_160_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_cos_2000.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_INV_LUT_table_n_V_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_INV_LUT_table_mark_V_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_INV_LUT_table_m_V_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_INV_LUT.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_ATAN_LUT_table_n_V_2.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_ATAN_LUT_table_mark_V_2.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_ATAN_LUT_table_m_V_2.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_ATAN_LUT.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64_ATAN2_LUT.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/283a/solution1/impl/verilog/PLL2026_x64.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/994d/solution1/impl/verilog/config_source_x64.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/91e7/solution1/impl/verilog/pwmExport_PLL2026_x64_mul_64s_53ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/91e7/solution1/impl/verilog/pwmExport_PLL2026_x64_mul_64s_50ns_112_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/91e7/solution1/impl/verilog/pwmExport_PLL2026_x64.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_sin_2000_table_r.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_sin_2000.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ipshared/4588/solution1/impl/verilog/sin_gen_varAmp2_3phi_x64.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_0_1/sim/design_5_xlconstant_0_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_13_0/sim/design_5_xlconstant_13_0.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_16_0/sim/design_5_xlconstant_16_0.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_17_1/sim/design_5_xlconstant_17_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_18_0/sim/design_5_xlconstant_18_0.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_6_1/sim/design_5_xlconstant_6_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_7_1/sim/design_5_xlconstant_7_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_sim_clk_gen_0_0/sim/design_5_sim_clk_gen_0_0.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_sim_clk_gen_0_1/sim/design_5_sim_clk_gen_0_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_sim_clk_gen_0_2/sim/design_5_sim_clk_gen_0_2.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_0_2/sim/design_5_xlconstant_0_2.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/ip/design_5_xlconstant_1_1/sim/design_5_xlconstant_1_1.v" \
+"../../../../prj_pll_2026b.ip_user_files/bd/design_5/sim/design_5.v" \
+"../../../../prj_pll_2026b.gen/sources_1/bd/design_5/hdl/design_5_wrapper.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

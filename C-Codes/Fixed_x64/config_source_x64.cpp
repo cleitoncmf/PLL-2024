@@ -5,19 +5,19 @@
 
 
 void config_source_x64(uint1_t sinc, uint5_t Sel, 
-                    uint1_t *f,
-                    uint1_t *A_1p,
-                    uint1_t *Ang_1p,
-                    uint1_t *A_1n,
-                    uint1_t *Ang_1n,
-                    uint1_t *A_5p,
-                    uint1_t *Ang_5p,
-                    uint1_t *A_5n,
-                    uint1_t *Ang_5n,
-                    uint1_t *A_7p,
-                    uint1_t *Ang_7p,
-                    uint1_t *A_7n,
-                    uint1_t *Ang_7n){
+						data_t *f,
+						data_t *A_1p,
+						data_t *Ang_1p,
+						data_t *A_1n,
+						data_t *Ang_1n,
+						data_t *A_5p,
+						data_t *Ang_5p,
+						data_t *A_5n,
+						data_t *Ang_5n,
+						data_t *A_7p,
+						data_t *Ang_7p,
+						data_t *A_7n,
+						data_t *Ang_7n){
 
     
     

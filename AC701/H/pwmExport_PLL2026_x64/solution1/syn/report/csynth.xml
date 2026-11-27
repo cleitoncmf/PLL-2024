@@ -7,33 +7,33 @@
         <ProductFamily>artix7</ProductFamily>
         <Part>xc7a200t-fbg676-2</Part>
         <TopModelName>pwmExport_PLL2026_x64</TopModelName>
-        <TargetClockPeriod>20.00</TargetClockPeriod>
-        <ClockUncertainty>5.40</ClockUncertainty>
+        <TargetClockPeriod>10.00</TargetClockPeriod>
+        <ClockUncertainty>2.70</ClockUncertainty>
         <FlowTarget>vivado</FlowTarget>
     </UserAssignments>
     <PerformanceEstimates>
         <PipelineType>none</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>12.112</EstimatedClockPeriod>
+            <EstimatedClockPeriod>7.463</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
             <Best-caseLatency>1</Best-caseLatency>
-            <Average-caseLatency>2</Average-caseLatency>
-            <Worst-caseLatency>2</Worst-caseLatency>
-            <Best-caseRealTimeLatency>20.000 ns</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>40.000 ns</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>40.000 ns</Worst-caseRealTimeLatency>
+            <Average-caseLatency>8</Average-caseLatency>
+            <Worst-caseLatency>11</Worst-caseLatency>
+            <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>0.110 us</Worst-caseRealTimeLatency>
             <Interval-min>2</Interval-min>
-            <Interval-max>3</Interval-max>
+            <Interval-max>12</Interval-max>
         </SummaryOfOverallLatency>
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
-            <DSP>8</DSP>
-            <FF>269</FF>
-            <LUT>808</LUT>
+            <DSP>18</DSP>
+            <FF>4789</FF>
+            <LUT>3300</LUT>
             <BRAM_18K>0</BRAM_18K>
             <URAM>0</URAM>
         </Resources>
@@ -352,6 +352,102 @@
             <Attribute>control</Attribute>
             <CType>int</CType>
         </RtlPorts>
+        <RtlPorts>
+            <name>mod0</name>
+            <Object>mod0</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod0_ap_vld</name>
+            <Object>mod0</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod0_n</name>
+            <Object>mod0_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod0_n_ap_vld</name>
+            <Object>mod0_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod1</name>
+            <Object>mod1</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod1_ap_vld</name>
+            <Object>mod1</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod1_n</name>
+            <Object>mod1_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>64</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>mod1_n_ap_vld</name>
+            <Object>mod1_n</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
     </InterfaceSummary>
     <RTLDesignHierarchy>
         <TopModule>
@@ -363,32 +459,32 @@
             <Name>pwmExport_PLL2026_x64</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>20.00</TargetClockPeriod>
-                    <ClockUncertainty>5.40</ClockUncertainty>
-                    <EstimatedClockPeriod>12.112</EstimatedClockPeriod>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>7.463</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>1</Best-caseLatency>
-                    <Average-caseLatency>2</Average-caseLatency>
-                    <Worst-caseLatency>2</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>20.000 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>40.000 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>40.000 ns</Worst-caseRealTimeLatency>
-                    <PipelineInitiationInterval>2 ~ 3</PipelineInitiationInterval>
+                    <Average-caseLatency>8</Average-caseLatency>
+                    <Worst-caseLatency>11</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>80.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.110 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>2 ~ 12</PipelineInitiationInterval>
                     <PipelineType>none</PipelineType>
                 </SummaryOfOverallLatency>
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <DSP>8</DSP>
+                    <DSP>18</DSP>
                     <AVAIL_DSP>740</AVAIL_DSP>
-                    <UTIL_DSP>1</UTIL_DSP>
-                    <FF>269</FF>
+                    <UTIL_DSP>2</UTIL_DSP>
+                    <FF>4789</FF>
                     <AVAIL_FF>269200</AVAIL_FF>
-                    <UTIL_FF>~0</UTIL_FF>
-                    <LUT>808</LUT>
+                    <UTIL_FF>1</UTIL_FF>
+                    <LUT>3300</LUT>
                     <AVAIL_LUT>134600</AVAIL_LUT>
-                    <UTIL_LUT>~0</UTIL_LUT>
+                    <UTIL_LUT>2</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>
                     <AVAIL_BRAM>730</AVAIL_BRAM>
                     <UTIL_BRAM>0</UTIL_BRAM>
@@ -704,6 +800,102 @@
                     <Attribute>control</Attribute>
                     <CType>int</CType>
                 </RtlPorts>
+                <RtlPorts>
+                    <name>mod0</name>
+                    <Object>mod0</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod0_ap_vld</name>
+                    <Object>mod0</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod0_n</name>
+                    <Object>mod0_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod0_n_ap_vld</name>
+                    <Object>mod0_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod1</name>
+                    <Object>mod1</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod1_ap_vld</name>
+                    <Object>mod1</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod1_n</name>
+                    <Object>mod1_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>64</Bits>
+                    <Attribute>data</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
+                <RtlPorts>
+                    <name>mod1_n_ap_vld</name>
+                    <Object>mod1_n</Object>
+                    <Type>pointer</Type>
+                    <Scope/>
+                    <IOProtocol>ap_vld</IOProtocol>
+                    <IOConfig/>
+                    <Dir>out</Dir>
+                    <Bits>1</Bits>
+                    <Attribute>control</Attribute>
+                    <CType>int</CType>
+                </RtlPorts>
             </InterfaceSummary>
         </Module>
     </ModuleInformation>
@@ -787,6 +979,30 @@
             <hwRefs>
                 <hwRef type="port" interface="trig" name="trig" usage="data" direction="out"/>
                 <hwRef type="port" interface="trig_ap_vld" name="trig_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="mod0" index="15" direction="out" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="mod0" name="mod0" usage="data" direction="out"/>
+                <hwRef type="port" interface="mod0_ap_vld" name="mod0_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="mod0_n" index="16" direction="out" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="mod0_n" name="mod0_n" usage="data" direction="out"/>
+                <hwRef type="port" interface="mod0_n_ap_vld" name="mod0_n_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="mod1" index="17" direction="out" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="mod1" name="mod1" usage="data" direction="out"/>
+                <hwRef type="port" interface="mod1_ap_vld" name="mod1_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="mod1_n" index="18" direction="out" srcType="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" srcSize="64">
+            <hwRefs>
+                <hwRef type="port" interface="mod1_n" name="mod1_n" usage="data" direction="out"/>
+                <hwRef type="port" interface="mod1_n_ap_vld" name="mod1_n_ap_vld" usage="control" direction="out"/>
             </hwRefs>
         </Arg>
     </Args>
@@ -915,6 +1131,50 @@
                 <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="IN_wout"/>
             </constraints>
         </Interface>
+        <Interface InterfaceName="mod0" type="data" busTypeName="data" mode="master" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="mod0">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>mod0</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="mod0"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="mod0_n" type="data" busTypeName="data" mode="master" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="mod0_n">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>mod0_n</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="mod0_n"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="mod1" type="data" busTypeName="data" mode="master" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="mod1">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>mod1</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="mod1"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="mod1_n" type="data" busTypeName="data" mode="master" dataWidth="64">
+            <portMaps>
+                <portMap portMapName="mod1_n">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>mod1_n</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="mod1_n"/>
+            </constraints>
+        </Interface>
         <Interface InterfaceName="pwm0" type="data" busTypeName="data" mode="master" dataWidth="1">
             <portMaps>
                 <portMap portMapName="pwm0">DATA</portMap>
@@ -1007,6 +1267,10 @@
                     <column name="IN_vin_beta">ap_none, 64</column>
                     <column name="IN_wout">ap_none, 64</column>
                     <column name="Sel">ap_none, 4</column>
+                    <column name="mod0">ap_none, 64</column>
+                    <column name="mod0_n">ap_none, 64</column>
+                    <column name="mod1">ap_none, 64</column>
+                    <column name="mod1_n">ap_none, 64</column>
                     <column name="pwm0">ap_none, 1</column>
                     <column name="pwm0_n">ap_none, 1</column>
                     <column name="pwm1">ap_none, 1</column>
@@ -1045,6 +1309,10 @@
                     <column name="pwm1">out, ap_uint&lt;1&gt;*</column>
                     <column name="pwm1_n">out, ap_uint&lt;1&gt;*</column>
                     <column name="trig">out, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;*</column>
+                    <column name="mod0">out, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;*</column>
+                    <column name="mod0_n">out, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;*</column>
+                    <column name="mod1">out, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;*</column>
+                    <column name="mod1_n">out, ap_fixed&lt;64 16 AP_TRN AP_WRAP 0&gt;*</column>
                 </table>
             </item>
             <item name="SW-to-HW Mapping">
@@ -1070,6 +1338,14 @@
                     <column name="pwm1_n">pwm1_n_ap_vld, port</column>
                     <column name="trig">trig, port</column>
                     <column name="trig">trig_ap_vld, port</column>
+                    <column name="mod0">mod0, port</column>
+                    <column name="mod0">mod0_ap_vld, port</column>
+                    <column name="mod0_n">mod0_n, port</column>
+                    <column name="mod0_n">mod0_n_ap_vld, port</column>
+                    <column name="mod1">mod1, port</column>
+                    <column name="mod1">mod1_ap_vld, port</column>
+                    <column name="mod1_n">mod1_n, port</column>
+                    <column name="mod1_n">mod1_n_ap_vld, port</column>
                 </table>
             </item>
         </section>

@@ -20,10 +20,10 @@ Para evitar qualquer slack, foi considerado um período de 20 ns, que correspond
 
 ## IP <code>PLL2026_x64</code>
 
-Para evitar qualquer slack, foi considerado um período de 20 ns, que corresponde a um clock de 50 MHz. A imagem a seguir apresenta o relatório de síntese. O Sinal de sincronismo, no entanto, foi mantido em 100 kHz. Como os passos de integração ocorrem nas duas bordas do sinal de sincronismo, isso garante um máximo de ciclos de calculo por passo de integração igual a:
+Para evitar qualquer slack, foi considerado um período de 20 ns, que corresponde a um clock de 50 MHz. A imagem a seguir apresenta o relatório de síntese. O Sinal de sincronismo foi mantido em 250 kHz. Como os passos de integração ocorrem nas duas bordas do sinal de sincronismo, isso garante um máximo de ciclos de calculo por passo de integração igual a:
 
 $$
-\text{calculos} = \frac{\frac{1}{20~ns}}{2 \times 100~\text{kHz}} = 250
+\text{Cálculos} = \frac{\frac{1}{20~ns}}{2 \times 250~\text{kHz}} = 100
 $$
 
 

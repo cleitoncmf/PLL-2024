@@ -36,11 +36,11 @@ typedef ap_uint<4> uint4_t;
 //#define Offset_vin_beta data_t(0)
 
 //  0 < w < 1000
-#define Scale_w_out data_t(0.1)
+#define Scale_w_out data_t(0.16)
 //#define Offset_w_out data_t(0)
 
 // -100 < amp_pos < 100
-#define Scale_Amp_pos data_t(1)
+#define Scale_Amp_pos data_t(1.5)
 //#define Offset_Amp_pos data_t(0)
     
 
@@ -59,7 +59,7 @@ typedef ap_uint<4> uint4_t;
 //#define Offset_theta_out data_t(-90)
 
 // -100 < amp_neg < 100
-#define Scale_Amp_neg data_t(1)
+#define Scale_Amp_neg data_t(1.5)
 //#define Offset_Amp_neg data_t(0)
 
 
@@ -73,7 +73,8 @@ void pwmExport_PLL2026_x64(uint1_t sinc, uint4_t Sel,
     data_t IN_theta,
     data_t IN_Amp_pos,
     data_t IN_Amp_neg, 
-    uint1_t *pwm0, uint1_t *pwm0_n, uint1_t *pwm1, uint1_t *pwm1_n, data_t *trig);
+    uint1_t *pwm0, uint1_t *pwm0_n, uint1_t *pwm1, uint1_t *pwm1_n, data_t *trig,
+	data_t *mod0, data_t *mod0_n, data_t *mod1, data_t *mod1_n);
 
 
 #endif

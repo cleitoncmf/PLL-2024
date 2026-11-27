@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date             : Wed Nov 18 16:44:45 2026
+| Date             : Fri Nov 27 14:18:36 2026
 | Host             : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
 | Command          : report_power -file design_3_wrapper_power_routed.rpt -pb design_3_wrapper_power_summary_routed.pb -rpx design_3_wrapper_power_routed.rpx
 | Design           : design_3_wrapper
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.629        |
+| Total On-Chip Power (W)  | 0.743        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.494        |
+| Dynamic (W)              | 0.607        |
 | Device Static (W)        | 0.135        |
 | Effective TJA (C/W)      | 1.9          |
-| Max Ambient (C)          | 83.8         |
-| Junction Temperature (C) | 26.2         |
+| Max Ambient (C)          | 83.6         |
+| Junction Temperature (C) | 26.4         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,19 +52,19 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |     0.044 |        7 |       --- |             --- |
-| Slice Logic    |     0.053 |    48487 |       --- |             --- |
-|   LUT as Logic |     0.045 |    26024 |    133800 |           19.45 |
-|   CARRY4       |     0.006 |     5214 |     33450 |           15.59 |
-|   Register     |     0.001 |    10783 |    267600 |            4.03 |
-|   Others       |     0.000 |      309 |       --- |             --- |
-| Signals        |     0.097 |    68069 |       --- |             --- |
-| Block RAM      |     0.003 |       43 |       365 |           11.78 |
+| Clocks         |     0.052 |        7 |       --- |             --- |
+| Slice Logic    |     0.068 |    51844 |       --- |             --- |
+|   LUT as Logic |     0.058 |    27299 |    133800 |           20.40 |
+|   CARRY4       |     0.008 |     5426 |     33450 |           16.22 |
+|   Register     |     0.002 |    12440 |    267600 |            4.65 |
+|   Others       |     0.000 |      327 |       --- |             --- |
+| Signals        |     0.142 |    73517 |       --- |             --- |
+| Block RAM      |     0.005 |       43 |       365 |           11.78 |
 | MMCM           |     0.107 |        1 |        10 |           10.00 |
-| DSPs           |     0.187 |      600 |       740 |           81.08 |
-| I/O            |     0.004 |       11 |       400 |            2.75 |
+| DSPs           |     0.230 |      665 |       740 |           89.86 |
+| I/O            |     0.004 |       16 |       400 |            4.00 |
 | Static Power   |     0.135 |          |           |                 |
-| Total          |     0.629 |          |           |                 |
+| Total          |     0.743 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -74,7 +74,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.417 |       0.384 |      0.033 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.531 |       0.498 |      0.033 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.091 |       0.060 |      0.031 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -147,16 +147,16 @@ Table of Contents
 +-----------------------------+-----------+
 | Name                        | Power (W) |
 +-----------------------------+-----------+
-| design_3_wrapper            |     0.494 |
-|   design_3_i                |     0.493 |
-|     PLL2026_x64_0           |     0.242 |
-|       U0                    |     0.238 |
+| design_3_wrapper            |     0.607 |
+|   design_3_i                |     0.606 |
+|     PLL2026_x64_0           |     0.269 |
+|       U0                    |     0.261 |
 |     clk_wiz_0               |     0.111 |
 |       inst                  |     0.111 |
-|     pwmExport_PLL2026_x64_0 |     0.003 |
-|       U0                    |     0.003 |
-|     sin_gen_varAmp2_3phi_0  |     0.136 |
-|       U0                    |     0.134 |
+|     pwmExport_PLL2026_x64_0 |     0.033 |
+|       U0                    |     0.033 |
+|     sin_gen_varAmp2_3phi_0  |     0.193 |
+|       U0                    |     0.190 |
 +-----------------------------+-----------+
 
 

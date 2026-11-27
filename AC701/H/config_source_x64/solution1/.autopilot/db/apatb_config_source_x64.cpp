@@ -245,7 +245,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > f_pc_buffer(1);
+          std::vector<sc_bv<64> > f_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -264,7 +264,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_f)[0] = f_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_f)[0] = f_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -288,7 +288,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > A_1p_pc_buffer(1);
+          std::vector<sc_bv<64> > A_1p_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -307,7 +307,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_A_1p)[0] = A_1p_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_A_1p)[0] = A_1p_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -331,7 +331,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > Ang_1p_pc_buffer(1);
+          std::vector<sc_bv<64> > Ang_1p_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -350,7 +350,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_Ang_1p)[0] = Ang_1p_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_Ang_1p)[0] = Ang_1p_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -374,7 +374,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > A_1n_pc_buffer(1);
+          std::vector<sc_bv<64> > A_1n_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -393,7 +393,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_A_1n)[0] = A_1n_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_A_1n)[0] = A_1n_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -417,7 +417,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > Ang_1n_pc_buffer(1);
+          std::vector<sc_bv<64> > Ang_1n_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -436,7 +436,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_Ang_1n)[0] = Ang_1n_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_Ang_1n)[0] = Ang_1n_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -460,7 +460,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > A_5p_pc_buffer(1);
+          std::vector<sc_bv<64> > A_5p_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -479,7 +479,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_A_5p)[0] = A_5p_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_A_5p)[0] = A_5p_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -503,7 +503,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > Ang_5p_pc_buffer(1);
+          std::vector<sc_bv<64> > Ang_5p_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -522,7 +522,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_Ang_5p)[0] = Ang_5p_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_Ang_5p)[0] = Ang_5p_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -546,7 +546,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > A_5n_pc_buffer(1);
+          std::vector<sc_bv<64> > A_5n_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -565,7 +565,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_A_5n)[0] = A_5n_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_A_5n)[0] = A_5n_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -589,7 +589,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > Ang_5n_pc_buffer(1);
+          std::vector<sc_bv<64> > Ang_5n_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -608,7 +608,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_Ang_5n)[0] = Ang_5n_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_Ang_5n)[0] = Ang_5n_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -632,7 +632,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > A_7p_pc_buffer(1);
+          std::vector<sc_bv<64> > A_7p_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -651,7 +651,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_A_7p)[0] = A_7p_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_A_7p)[0] = A_7p_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -675,7 +675,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > Ang_7p_pc_buffer(1);
+          std::vector<sc_bv<64> > Ang_7p_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -694,7 +694,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_Ang_7p)[0] = Ang_7p_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_Ang_7p)[0] = Ang_7p_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -718,7 +718,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > A_7n_pc_buffer(1);
+          std::vector<sc_bv<64> > A_7n_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -737,7 +737,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_A_7n)[0] = A_7n_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_A_7n)[0] = A_7n_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -761,7 +761,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
           exit(1);
         }
         if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
-          std::vector<sc_bv<1> > Ang_7n_pc_buffer(1);
+          std::vector<sc_bv<64> > Ang_7n_pc_buffer(1);
           int i = 0;
 
           rtl_tv_out_file >> AESL_token; //data
@@ -780,7 +780,7 @@ extern "C" void apatb_config_source_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc,
               exit(1);
           }
           if (i > 0) {
-            ((char*)__xlx_apatb_param_Ang_7n)[0] = Ang_7n_pc_buffer[0].to_uint64();
+            ((long long*)__xlx_apatb_param_Ang_7n)[0] = Ang_7n_pc_buffer[0].to_int64();
           }
         } // end transaction
       } // end file is good
@@ -873,7 +873,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_f, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_f);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_f);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_f, __xlx_sprintf_buffer.data()); 
@@ -887,7 +887,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_A_1p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_1p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_1p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_A_1p, __xlx_sprintf_buffer.data()); 
@@ -901,7 +901,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_Ang_1p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_1p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_1p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_Ang_1p, __xlx_sprintf_buffer.data()); 
@@ -915,7 +915,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_A_1n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_1n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_1n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_A_1n, __xlx_sprintf_buffer.data()); 
@@ -929,7 +929,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_Ang_1n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_1n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_1n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_Ang_1n, __xlx_sprintf_buffer.data()); 
@@ -943,7 +943,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_A_5p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_5p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_5p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_A_5p, __xlx_sprintf_buffer.data()); 
@@ -957,7 +957,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_Ang_5p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_5p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_5p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_Ang_5p, __xlx_sprintf_buffer.data()); 
@@ -971,7 +971,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_A_5n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_5n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_5n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_A_5n, __xlx_sprintf_buffer.data()); 
@@ -985,7 +985,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_Ang_5n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_5n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_5n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_Ang_5n, __xlx_sprintf_buffer.data()); 
@@ -999,7 +999,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_A_7p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_7p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_7p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_A_7p, __xlx_sprintf_buffer.data()); 
@@ -1013,7 +1013,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_Ang_7p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_7p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_7p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_Ang_7p, __xlx_sprintf_buffer.data()); 
@@ -1027,7 +1027,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_A_7n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_7n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_7n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_A_7n, __xlx_sprintf_buffer.data()); 
@@ -1041,7 +1041,7 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVIN_Ang_7n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_7n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_7n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVIN_Ang_7n, __xlx_sprintf_buffer.data()); 
@@ -1058,7 +1058,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_f, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_f);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_f);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_f, __xlx_sprintf_buffer.data()); 
@@ -1072,7 +1072,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_A_1p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_1p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_1p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_A_1p, __xlx_sprintf_buffer.data()); 
@@ -1086,7 +1086,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_Ang_1p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_1p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_1p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_Ang_1p, __xlx_sprintf_buffer.data()); 
@@ -1100,7 +1100,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_A_1n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_1n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_1n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_A_1n, __xlx_sprintf_buffer.data()); 
@@ -1114,7 +1114,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_Ang_1n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_1n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_1n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_Ang_1n, __xlx_sprintf_buffer.data()); 
@@ -1128,7 +1128,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_A_5p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_5p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_5p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_A_5p, __xlx_sprintf_buffer.data()); 
@@ -1142,7 +1142,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_Ang_5p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_5p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_5p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_Ang_5p, __xlx_sprintf_buffer.data()); 
@@ -1156,7 +1156,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_A_5n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_5n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_5n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_A_5n, __xlx_sprintf_buffer.data()); 
@@ -1170,7 +1170,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_Ang_5n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_5n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_5n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_Ang_5n, __xlx_sprintf_buffer.data()); 
@@ -1184,7 +1184,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_A_7p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_7p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_7p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_A_7p, __xlx_sprintf_buffer.data()); 
@@ -1198,7 +1198,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_Ang_7p, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_7p);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_7p);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_Ang_7p, __xlx_sprintf_buffer.data()); 
@@ -1212,7 +1212,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_A_7n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_A_7n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_A_7n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_A_7n, __xlx_sprintf_buffer.data()); 
@@ -1226,7 +1226,7 @@ CodeState = DUMP_OUTPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
   aesl_fh.write(AUTOTB_TVOUT_Ang_7n, __xlx_sprintf_buffer.data());
   {
-    sc_bv<1> __xlx_tmp_lv = *((char*)__xlx_apatb_param_Ang_7n);
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_Ang_7n);
 
     sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
     aesl_fh.write(AUTOTB_TVOUT_Ang_7n, __xlx_sprintf_buffer.data()); 

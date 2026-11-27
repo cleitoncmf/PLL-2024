@@ -14,27 +14,35 @@ target triple = "fpga64-xilinx-none"
 %struct.ssdm_int.3 = type { i64 }
 
 ; Function Attrs: noinline
-define void @apatb_pwmExport_PLL2026_x64_ir(%struct.ap_uint* nocapture readonly %sinc, %struct.ap_uint.0* nocapture readonly %Sel, %struct.ap_fixed* nocapture readonly %IN_pll_alpha, %struct.ap_fixed* nocapture readonly %IN_pll_beta, %struct.ap_fixed* nocapture readonly %IN_vin_alpha, %struct.ap_fixed* nocapture readonly %IN_vin_beta, %struct.ap_fixed* nocapture readonly %IN_wout, %struct.ap_fixed* nocapture readonly %IN_theta, %struct.ap_fixed* nocapture readonly %IN_Amp_pos, %struct.ap_fixed* nocapture readonly %IN_Amp_neg, %struct.ap_uint* %pwm0, %struct.ap_uint* %pwm0_n, %struct.ap_uint* %pwm1, %struct.ap_uint* %pwm1_n, %struct.ap_fixed* %trig) local_unnamed_addr #0 {
+define void @apatb_pwmExport_PLL2026_x64_ir(%struct.ap_uint* nocapture readonly %sinc, %struct.ap_uint.0* nocapture readonly %Sel, %struct.ap_fixed* nocapture readonly %IN_pll_alpha, %struct.ap_fixed* nocapture readonly %IN_pll_beta, %struct.ap_fixed* nocapture readonly %IN_vin_alpha, %struct.ap_fixed* nocapture readonly %IN_vin_beta, %struct.ap_fixed* nocapture readonly %IN_wout, %struct.ap_fixed* nocapture readonly %IN_theta, %struct.ap_fixed* nocapture readonly %IN_Amp_pos, %struct.ap_fixed* nocapture readonly %IN_Amp_neg, %struct.ap_uint* %pwm0, %struct.ap_uint* %pwm0_n, %struct.ap_uint* %pwm1, %struct.ap_uint* %pwm1_n, %struct.ap_fixed* %trig, %struct.ap_fixed* %mod0, %struct.ap_fixed* %mod0_n, %struct.ap_fixed* %mod1, %struct.ap_fixed* %mod1_n) local_unnamed_addr #0 {
 entry:
   %pwm0_copy1 = alloca %struct.ap_uint, align 512
   %pwm0_n_copy2 = alloca %struct.ap_uint, align 512
   %pwm1_copy3 = alloca %struct.ap_uint, align 512
   %pwm1_n_copy4 = alloca %struct.ap_uint, align 512
   %trig_copy5 = alloca %struct.ap_fixed, align 512
-  call fastcc void @copy_in(%struct.ap_uint* %pwm0, %struct.ap_uint* nonnull align 512 %pwm0_copy1, %struct.ap_uint* %pwm0_n, %struct.ap_uint* nonnull align 512 %pwm0_n_copy2, %struct.ap_uint* %pwm1, %struct.ap_uint* nonnull align 512 %pwm1_copy3, %struct.ap_uint* %pwm1_n, %struct.ap_uint* nonnull align 512 %pwm1_n_copy4, %struct.ap_fixed* %trig, %struct.ap_fixed* nonnull align 512 %trig_copy5)
-  call void @apatb_pwmExport_PLL2026_x64_hw(%struct.ap_uint* %sinc, %struct.ap_uint.0* %Sel, %struct.ap_fixed* %IN_pll_alpha, %struct.ap_fixed* %IN_pll_beta, %struct.ap_fixed* %IN_vin_alpha, %struct.ap_fixed* %IN_vin_beta, %struct.ap_fixed* %IN_wout, %struct.ap_fixed* %IN_theta, %struct.ap_fixed* %IN_Amp_pos, %struct.ap_fixed* %IN_Amp_neg, %struct.ap_uint* %pwm0_copy1, %struct.ap_uint* %pwm0_n_copy2, %struct.ap_uint* %pwm1_copy3, %struct.ap_uint* %pwm1_n_copy4, %struct.ap_fixed* %trig_copy5)
-  call fastcc void @copy_out(%struct.ap_uint* %pwm0, %struct.ap_uint* nonnull align 512 %pwm0_copy1, %struct.ap_uint* %pwm0_n, %struct.ap_uint* nonnull align 512 %pwm0_n_copy2, %struct.ap_uint* %pwm1, %struct.ap_uint* nonnull align 512 %pwm1_copy3, %struct.ap_uint* %pwm1_n, %struct.ap_uint* nonnull align 512 %pwm1_n_copy4, %struct.ap_fixed* %trig, %struct.ap_fixed* nonnull align 512 %trig_copy5)
+  %mod0_copy6 = alloca %struct.ap_fixed, align 512
+  %mod0_n_copy7 = alloca %struct.ap_fixed, align 512
+  %mod1_copy8 = alloca %struct.ap_fixed, align 512
+  %mod1_n_copy9 = alloca %struct.ap_fixed, align 512
+  call fastcc void @copy_in(%struct.ap_uint* %pwm0, %struct.ap_uint* nonnull align 512 %pwm0_copy1, %struct.ap_uint* %pwm0_n, %struct.ap_uint* nonnull align 512 %pwm0_n_copy2, %struct.ap_uint* %pwm1, %struct.ap_uint* nonnull align 512 %pwm1_copy3, %struct.ap_uint* %pwm1_n, %struct.ap_uint* nonnull align 512 %pwm1_n_copy4, %struct.ap_fixed* %trig, %struct.ap_fixed* nonnull align 512 %trig_copy5, %struct.ap_fixed* %mod0, %struct.ap_fixed* nonnull align 512 %mod0_copy6, %struct.ap_fixed* %mod0_n, %struct.ap_fixed* nonnull align 512 %mod0_n_copy7, %struct.ap_fixed* %mod1, %struct.ap_fixed* nonnull align 512 %mod1_copy8, %struct.ap_fixed* %mod1_n, %struct.ap_fixed* nonnull align 512 %mod1_n_copy9)
+  call void @apatb_pwmExport_PLL2026_x64_hw(%struct.ap_uint* %sinc, %struct.ap_uint.0* %Sel, %struct.ap_fixed* %IN_pll_alpha, %struct.ap_fixed* %IN_pll_beta, %struct.ap_fixed* %IN_vin_alpha, %struct.ap_fixed* %IN_vin_beta, %struct.ap_fixed* %IN_wout, %struct.ap_fixed* %IN_theta, %struct.ap_fixed* %IN_Amp_pos, %struct.ap_fixed* %IN_Amp_neg, %struct.ap_uint* %pwm0_copy1, %struct.ap_uint* %pwm0_n_copy2, %struct.ap_uint* %pwm1_copy3, %struct.ap_uint* %pwm1_n_copy4, %struct.ap_fixed* %trig_copy5, %struct.ap_fixed* %mod0_copy6, %struct.ap_fixed* %mod0_n_copy7, %struct.ap_fixed* %mod1_copy8, %struct.ap_fixed* %mod1_n_copy9)
+  call fastcc void @copy_out(%struct.ap_uint* %pwm0, %struct.ap_uint* nonnull align 512 %pwm0_copy1, %struct.ap_uint* %pwm0_n, %struct.ap_uint* nonnull align 512 %pwm0_n_copy2, %struct.ap_uint* %pwm1, %struct.ap_uint* nonnull align 512 %pwm1_copy3, %struct.ap_uint* %pwm1_n, %struct.ap_uint* nonnull align 512 %pwm1_n_copy4, %struct.ap_fixed* %trig, %struct.ap_fixed* nonnull align 512 %trig_copy5, %struct.ap_fixed* %mod0, %struct.ap_fixed* nonnull align 512 %mod0_copy6, %struct.ap_fixed* %mod0_n, %struct.ap_fixed* nonnull align 512 %mod0_n_copy7, %struct.ap_fixed* %mod1, %struct.ap_fixed* nonnull align 512 %mod1_copy8, %struct.ap_fixed* %mod1_n, %struct.ap_fixed* nonnull align 512 %mod1_n_copy9)
   ret void
 }
 
 ; Function Attrs: noinline
-define internal fastcc void @copy_in(%struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512) unnamed_addr #1 {
+define internal fastcc void @copy_in(%struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512) unnamed_addr #1 {
 entry:
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* align 512 %1, %struct.ap_uint* %0)
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* align 512 %3, %struct.ap_uint* %2)
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* align 512 %5, %struct.ap_uint* %4)
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* align 512 %7, %struct.ap_uint* %6)
   call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* align 512 %9, %struct.ap_fixed* %8)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* align 512 %11, %struct.ap_fixed* %10)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* align 512 %13, %struct.ap_fixed* %12)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* align 512 %15, %struct.ap_fixed* %14)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* align 512 %17, %struct.ap_fixed* %16)
   ret void
 }
 
@@ -306,27 +314,31 @@ ret:                                              ; preds = %empty
 }
 
 ; Function Attrs: noinline
-define internal fastcc void @copy_out(%struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512) unnamed_addr #5 {
+define internal fastcc void @copy_out(%struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_uint*, %struct.ap_uint* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512, %struct.ap_fixed*, %struct.ap_fixed* noalias align 512) unnamed_addr #5 {
 entry:
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* %0, %struct.ap_uint* align 512 %1)
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* %2, %struct.ap_uint* align 512 %3)
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* %4, %struct.ap_uint* align 512 %5)
   call fastcc void @onebyonecpy_hls.p0struct.ap_uint(%struct.ap_uint* %6, %struct.ap_uint* align 512 %7)
   call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* %8, %struct.ap_fixed* align 512 %9)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* %10, %struct.ap_fixed* align 512 %11)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* %12, %struct.ap_fixed* align 512 %13)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* %14, %struct.ap_fixed* align 512 %15)
+  call fastcc void @onebyonecpy_hls.p0struct.ap_fixed(%struct.ap_fixed* %16, %struct.ap_fixed* align 512 %17)
   ret void
 }
 
-declare void @apatb_pwmExport_PLL2026_x64_hw(%struct.ap_uint*, %struct.ap_uint.0*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_fixed*)
+declare void @apatb_pwmExport_PLL2026_x64_hw(%struct.ap_uint*, %struct.ap_uint.0*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*)
 
-define void @pwmExport_PLL2026_x64_hw_stub_wrapper(%struct.ap_uint*, %struct.ap_uint.0*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_fixed*) #6 {
+define void @pwmExport_PLL2026_x64_hw_stub_wrapper(%struct.ap_uint*, %struct.ap_uint.0*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*) #6 {
 entry:
-  call void @copy_out(%struct.ap_uint* null, %struct.ap_uint* %10, %struct.ap_uint* null, %struct.ap_uint* %11, %struct.ap_uint* null, %struct.ap_uint* %12, %struct.ap_uint* null, %struct.ap_uint* %13, %struct.ap_fixed* null, %struct.ap_fixed* %14)
-  call void @pwmExport_PLL2026_x64_hw_stub(%struct.ap_uint* %0, %struct.ap_uint.0* %1, %struct.ap_fixed* %2, %struct.ap_fixed* %3, %struct.ap_fixed* %4, %struct.ap_fixed* %5, %struct.ap_fixed* %6, %struct.ap_fixed* %7, %struct.ap_fixed* %8, %struct.ap_fixed* %9, %struct.ap_uint* %10, %struct.ap_uint* %11, %struct.ap_uint* %12, %struct.ap_uint* %13, %struct.ap_fixed* %14)
-  call void @copy_in(%struct.ap_uint* null, %struct.ap_uint* %10, %struct.ap_uint* null, %struct.ap_uint* %11, %struct.ap_uint* null, %struct.ap_uint* %12, %struct.ap_uint* null, %struct.ap_uint* %13, %struct.ap_fixed* null, %struct.ap_fixed* %14)
+  call void @copy_out(%struct.ap_uint* null, %struct.ap_uint* %10, %struct.ap_uint* null, %struct.ap_uint* %11, %struct.ap_uint* null, %struct.ap_uint* %12, %struct.ap_uint* null, %struct.ap_uint* %13, %struct.ap_fixed* null, %struct.ap_fixed* %14, %struct.ap_fixed* null, %struct.ap_fixed* %15, %struct.ap_fixed* null, %struct.ap_fixed* %16, %struct.ap_fixed* null, %struct.ap_fixed* %17, %struct.ap_fixed* null, %struct.ap_fixed* %18)
+  call void @pwmExport_PLL2026_x64_hw_stub(%struct.ap_uint* %0, %struct.ap_uint.0* %1, %struct.ap_fixed* %2, %struct.ap_fixed* %3, %struct.ap_fixed* %4, %struct.ap_fixed* %5, %struct.ap_fixed* %6, %struct.ap_fixed* %7, %struct.ap_fixed* %8, %struct.ap_fixed* %9, %struct.ap_uint* %10, %struct.ap_uint* %11, %struct.ap_uint* %12, %struct.ap_uint* %13, %struct.ap_fixed* %14, %struct.ap_fixed* %15, %struct.ap_fixed* %16, %struct.ap_fixed* %17, %struct.ap_fixed* %18)
+  call void @copy_in(%struct.ap_uint* null, %struct.ap_uint* %10, %struct.ap_uint* null, %struct.ap_uint* %11, %struct.ap_uint* null, %struct.ap_uint* %12, %struct.ap_uint* null, %struct.ap_uint* %13, %struct.ap_fixed* null, %struct.ap_fixed* %14, %struct.ap_fixed* null, %struct.ap_fixed* %15, %struct.ap_fixed* null, %struct.ap_fixed* %16, %struct.ap_fixed* null, %struct.ap_fixed* %17, %struct.ap_fixed* null, %struct.ap_fixed* %18)
   ret void
 }
 
-declare void @pwmExport_PLL2026_x64_hw_stub(%struct.ap_uint*, %struct.ap_uint.0*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_fixed*)
+declare void @pwmExport_PLL2026_x64_hw_stub(%struct.ap_uint*, %struct.ap_uint.0*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_uint*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*, %struct.ap_fixed*)
 
 declare i1 @fpga_fifo_not_empty_1(i8*)
 

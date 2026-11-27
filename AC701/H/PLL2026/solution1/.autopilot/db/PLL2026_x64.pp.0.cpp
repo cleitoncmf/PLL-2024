@@ -26341,7 +26341,7 @@ __attribute__((sdx_kernel("PLL2026_x64", 0))) void PLL2026_x64(uint1_t sinc,
 
         time_old = time;
         if(time<data_t(30000)){
-         time = time_old + data_t(5e-6);
+         time = time_old + data_t(2e-6);
         }
 
 
@@ -26397,8 +26397,8 @@ __attribute__((sdx_kernel("PLL2026_x64", 0))) void PLL2026_x64(uint1_t sinc,
   v2_q_limpo = v2_q - sen_teta2 * amp_vPos;
   v2_d_limpo = v2_d + cos_teta2 * amp_vPos;
 # 202 "../../C-Codes/Fixed_x64/PLL2026_x64.cpp"
-  wi = wi_old + data_t(0.005000000000000) * v1_q_limpo;
-  w = data_t(300) + wi + data_t(20) * v1_q_limpo;
+  wi = wi_old + data_t(0.000400) * v1_q_limpo;
+  w = data_t(300) + wi + data_t(4) * v1_q_limpo;
 
 
 
@@ -26409,7 +26409,7 @@ __attribute__((sdx_kernel("PLL2026_x64", 0))) void PLL2026_x64(uint1_t sinc,
    theta1 = data_t(0);
   }
   else{
-   theta1 = theta1_old + data_t(5e-6)*w;
+   theta1 = theta1_old + data_t(2e-6)*w;
   }
 
 
@@ -26439,11 +26439,11 @@ __attribute__((sdx_kernel("PLL2026_x64", 0))) void PLL2026_x64(uint1_t sinc,
 
 
 
-  delta = delta_old + data_t(0.009424750000000)*(delta_raw - delta_old);
+  delta = delta_old + data_t(0.0037699)*(delta_raw - delta_old);
 
 
 
-  Amp_vneg = Amp_vneg_old + data_t(0.037699100000000)*(Amp_vneg_raw - Amp_vneg_old);
+  Amp_vneg = Amp_vneg_old + data_t(0.01507964)*(Amp_vneg_raw - Amp_vneg_old);
 # 261 "../../C-Codes/Fixed_x64/PLL2026_x64.cpp"
   theta1_2x_d = theta1_2x + delta;
 # 277 "../../C-Codes/Fixed_x64/PLL2026_x64.cpp"

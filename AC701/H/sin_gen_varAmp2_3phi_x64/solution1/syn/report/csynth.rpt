@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'sin_gen_varAmp2_3phi_x64'
 ================================================================
 + General Information: 
-    * Date:           Fri Nov  6 10:53:19 2026
+    * Date:           Fri Nov 27 10:46:13 2026
     * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
     * Project:        sin_gen_varAmp2_3phi_x64
     * Solution:       solution1 (Vivado IP Flow Target)
@@ -19,7 +19,7 @@
     |           Modules          |  Issue |       | Latency | Latency | Iteration|         | Trip |          |         |         |            |             |     |
     |           & Loops          |  Type  | Slack | (cycles)|   (ns)  |  Latency | Interval| Count| Pipelined|  BRAM   |   DSP   |     FF     |     LUT     | URAM|
     +----------------------------+--------+-------+---------+---------+----------+---------+------+----------+---------+---------+------------+-------------+-----+
-    |+ sin_gen_varAmp2_3phi_x64  |  Timing|   0.00|       41|  410.000|         -|       42|     -|        no|  42 (5%)|  52 (7%)|  13657 (5%)|  19527 (14%)|    -|
+    |+ sin_gen_varAmp2_3phi_x64  |  Timing|   0.00|       41|  410.000|         -|       42|     -|        no|  42 (5%)|  52 (7%)|  13653 (5%)|  19527 (14%)|    -|
     | + grp_sin_2000_fu_191      |       -|  -0.15|       11|  110.000|         -|       11|     -|        no|  6 (~0%)|  4 (~0%)|   885 (~0%)|    2151 (1%)|    -|
     | + grp_sin_2000_fu_198      |       -|  -0.15|       11|  110.000|         -|       11|     -|        no|  6 (~0%)|  4 (~0%)|   885 (~0%)|    2151 (1%)|    -|
     | + grp_sin_2000_fu_205      |       -|  -0.15|       11|  110.000|         -|       11|     -|        no|  6 (~0%)|  4 (~0%)|   885 (~0%)|    2151 (1%)|    -|

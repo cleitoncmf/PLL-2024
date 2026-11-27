@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'sin_gen_varAmp2_3phi_x64'
 ================================================================
-* Date:           Fri Nov  6 10:53:16 2026
+* Date:           Fri Nov 27 10:46:10 2026
 
 * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
 * Project:        sin_gen_varAmp2_3phi_x64
@@ -160,24 +160,24 @@ ST_1 : Operation 72 [1/1] (0.00ns)   --->   "%wt_V_load = load i64 %wt_V" [../..
 ST_1 : Operation 73 [1/1] (1.32ns)   --->   "%br_ln32 = br i1 %xor_ln870, void %._crit_edge, void %_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi128ELi32ELb1ELS0_5ELS1_3ELi0EEERK13ap_fixed_baseIXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:32]   --->   Operation 73 'br' 'br_ln32' <Predicate = true> <Delay = 1.32>
 ST_1 : Operation 74 [1/1] (0.00ns)   --->   "%store_ln36 = store i1 %sinc_read, i1 %aux_sinc_V" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:36]   --->   Operation 74 'store' 'store_ln36' <Predicate = (xor_ln870)> <Delay = 0.00>
 ST_1 : Operation 75 [1/1] (0.00ns)   --->   "%sext_ln1118 = sext i64 %f_read"   --->   Operation 75 'sext' 'sext_ln1118' <Predicate = (xor_ln870)> <Delay = 0.00>
-ST_1 : Operation 76 [5/5] (5.71ns)   --->   "%r_V = mul i98 %sext_ln1118, i98 8842797190"   --->   Operation 76 'mul' 'r_V' <Predicate = (xor_ln870)> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 76 [5/5] (5.71ns)   --->   "%r_V = mul i96 %sext_ln1118, i96 3537118876"   --->   Operation 76 'mul' 'r_V' <Predicate = (xor_ln870)> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 2 <SV = 1> <Delay = 5.71>
-ST_2 : Operation 77 [4/5] (5.71ns)   --->   "%r_V = mul i98 %sext_ln1118, i98 8842797190"   --->   Operation 77 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 77 [4/5] (5.71ns)   --->   "%r_V = mul i96 %sext_ln1118, i96 3537118876"   --->   Operation 77 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 3 <SV = 2> <Delay = 5.71>
-ST_3 : Operation 78 [3/5] (5.71ns)   --->   "%r_V = mul i98 %sext_ln1118, i98 8842797190"   --->   Operation 78 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 78 [3/5] (5.71ns)   --->   "%r_V = mul i96 %sext_ln1118, i96 3537118876"   --->   Operation 78 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 4 <SV = 3> <Delay = 5.71>
-ST_4 : Operation 79 [2/5] (5.71ns)   --->   "%r_V = mul i98 %sext_ln1118, i98 8842797190"   --->   Operation 79 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 79 [2/5] (5.71ns)   --->   "%r_V = mul i96 %sext_ln1118, i96 3537118876"   --->   Operation 79 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 5 <SV = 4> <Delay = 5.71>
-ST_5 : Operation 80 [1/5] (5.71ns)   --->   "%r_V = mul i98 %sext_ln1118, i98 8842797190"   --->   Operation 80 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_5 : Operation 81 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i50 @_ssdm_op_PartSelect.i50.i98.i32.i32, i98 %r_V, i32 48, i32 97"   --->   Operation 81 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 82 [1/1] (0.00ns)   --->   "%store_ln41 = store i50 %trunc_ln, i50 %dwt_V" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:41]   --->   Operation 82 'store' 'store_ln41' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 80 [1/5] (5.71ns)   --->   "%r_V = mul i96 %sext_ln1118, i96 3537118876"   --->   Operation 80 'mul' 'r_V' <Predicate = true> <Delay = 5.71> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 4> <II = 1> <Delay = 5.71> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 81 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i48 @_ssdm_op_PartSelect.i48.i96.i32.i32, i96 %r_V, i32 48, i32 95"   --->   Operation 81 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 82 [1/1] (0.00ns)   --->   "%store_ln41 = store i48 %trunc_ln, i48 %dwt_V" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:41]   --->   Operation 82 'store' 'store_ln41' <Predicate = true> <Delay = 0.00>
 
 State 6 <SV = 5> <Delay = 3.82>
-ST_6 : Operation 83 [1/1] (0.00ns)   --->   "%sext_ln708 = sext i50 %trunc_ln"   --->   Operation 83 'sext' 'sext_ln708' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 83 [1/1] (0.00ns)   --->   "%sext_ln708 = sext i48 %trunc_ln"   --->   Operation 83 'sext' 'sext_ln708' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 84 [1/1] (2.34ns)   --->   "%icmp_ln1495 = icmp_slt  i64 %wt_V_load, i64 1768559438007110"   --->   Operation 84 'icmp' 'icmp_ln1495' <Predicate = true> <Delay = 2.34> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.34> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
 ST_6 : Operation 85 [1/1] (2.99ns)   --->   "%add_ln703 = add i64 %wt_V_load, i64 %sext_ln708"   --->   Operation 85 'add' 'add_ln703' <Predicate = true> <Delay = 2.99> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.99> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
 ST_6 : Operation 86 [1/1] (0.83ns)   --->   "%r_V_1 = select i1 %icmp_ln1495, i64 %add_ln703, i64 0" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:43]   --->   Operation 86 'select' 'r_V_1' <Predicate = true> <Delay = 0.83> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.83> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
@@ -322,8 +322,8 @@ ST_20 : Operation 196 [1/1] (0.00ns)   --->   "%vb_V_load = load i64 %vb_V" [../
 ST_20 : Operation 197 [1/1] (0.00ns)   --->   "%write_ln109 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %vout_b, i64 %vb_V_load" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:109]   --->   Operation 197 'write' 'write_ln109' <Predicate = true> <Delay = 0.00>
 ST_20 : Operation 198 [1/1] (0.00ns)   --->   "%vc_V_load = load i64 %vc_V" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:110]   --->   Operation 198 'load' 'vc_V_load' <Predicate = true> <Delay = 0.00>
 ST_20 : Operation 199 [1/1] (0.00ns)   --->   "%write_ln110 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %vout_c, i64 %vc_V_load" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:110]   --->   Operation 199 'write' 'write_ln110' <Predicate = true> <Delay = 0.00>
-ST_20 : Operation 200 [1/1] (0.00ns)   --->   "%dwt_V_load = load i50 %dwt_V" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:111]   --->   Operation 200 'load' 'dwt_V_load' <Predicate = true> <Delay = 0.00>
-ST_20 : Operation 201 [1/1] (0.00ns)   --->   "%sext_ln111 = sext i50 %dwt_V_load" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:111]   --->   Operation 201 'sext' 'sext_ln111' <Predicate = true> <Delay = 0.00>
+ST_20 : Operation 200 [1/1] (0.00ns)   --->   "%dwt_V_load = load i48 %dwt_V" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:111]   --->   Operation 200 'load' 'dwt_V_load' <Predicate = true> <Delay = 0.00>
+ST_20 : Operation 201 [1/1] (0.00ns)   --->   "%sext_ln111 = sext i48 %dwt_V_load" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:111]   --->   Operation 201 'sext' 'sext_ln111' <Predicate = true> <Delay = 0.00>
 ST_20 : Operation 202 [1/1] (0.00ns)   --->   "%write_ln111 = write void @_ssdm_op_Write.ap_auto.i64P0A, i64 %dwtout, i64 %sext_ln111" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:111]   --->   Operation 202 'write' 'write_ln111' <Predicate = true> <Delay = 0.00>
 ST_20 : Operation 203 [1/1] (0.00ns)   --->   "%ret_ln115 = ret" [../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:115]   --->   Operation 203 'ret' 'ret_ln115' <Predicate = true> <Delay = 0.00>
 
@@ -846,7 +846,7 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 <pin id="75" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_PartSelect.i50.i98.i32.i32"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_PartSelect.i48.i96.i32.i32"/></StgValue>
 </bind>
 </comp>
 
@@ -1101,7 +1101,7 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 <pin_list>
 <pin id="175" dir="0" index="0" bw="0" slack="0"/>
 <pin id="176" dir="0" index="1" bw="64" slack="0"/>
-<pin id="177" dir="0" index="2" bw="50" slack="0"/>
+<pin id="177" dir="0" index="2" bw="48" slack="0"/>
 <pin id="178" dir="1" index="3" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -1274,7 +1274,7 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 <comp id="260" class="1004" name="sext_ln1118_fu_260">
 <pin_list>
 <pin id="261" dir="0" index="0" bw="64" slack="0"/>
-<pin id="262" dir="1" index="1" bw="98" slack="0"/>
+<pin id="262" dir="1" index="1" bw="96" slack="0"/>
 </pin_list>
 <bind>
 <opcode="sext(35) " fcode="sext"/>
@@ -1285,8 +1285,8 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 <comp id="264" class="1004" name="grp_fu_264">
 <pin_list>
 <pin id="265" dir="0" index="0" bw="64" slack="0"/>
-<pin id="266" dir="0" index="1" bw="35" slack="0"/>
-<pin id="267" dir="1" index="2" bw="98" slack="0"/>
+<pin id="266" dir="0" index="1" bw="33" slack="0"/>
+<pin id="267" dir="1" index="2" bw="96" slack="0"/>
 </pin_list>
 <bind>
 <opcode="mul(12) " fcode="mul"/>
@@ -1296,11 +1296,11 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="270" class="1004" name="trunc_ln_fu_270">
 <pin_list>
-<pin id="271" dir="0" index="0" bw="50" slack="0"/>
-<pin id="272" dir="0" index="1" bw="98" slack="0"/>
+<pin id="271" dir="0" index="0" bw="48" slack="0"/>
+<pin id="272" dir="0" index="1" bw="96" slack="0"/>
 <pin id="273" dir="0" index="2" bw="7" slack="0"/>
 <pin id="274" dir="0" index="3" bw="8" slack="0"/>
-<pin id="275" dir="1" index="4" bw="50" slack="0"/>
+<pin id="275" dir="1" index="4" bw="48" slack="0"/>
 </pin_list>
 <bind>
 <opcode="partselect(1002) " fcode="partselect"/>
@@ -1310,8 +1310,8 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="280" class="1004" name="store_ln41_store_fu_280">
 <pin_list>
-<pin id="281" dir="0" index="0" bw="50" slack="0"/>
-<pin id="282" dir="0" index="1" bw="50" slack="0"/>
+<pin id="281" dir="0" index="0" bw="48" slack="0"/>
+<pin id="282" dir="0" index="1" bw="48" slack="0"/>
 <pin id="283" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -1322,7 +1322,7 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="286" class="1004" name="sext_ln708_fu_286">
 <pin_list>
-<pin id="287" dir="0" index="0" bw="50" slack="1"/>
+<pin id="287" dir="0" index="0" bw="48" slack="1"/>
 <pin id="288" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
@@ -1346,7 +1346,7 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 <comp id="294" class="1004" name="add_ln703_fu_294">
 <pin_list>
 <pin id="295" dir="0" index="0" bw="64" slack="2147483647"/>
-<pin id="296" dir="0" index="1" bw="50" slack="0"/>
+<pin id="296" dir="0" index="1" bw="48" slack="0"/>
 <pin id="297" dir="1" index="2" bw="64" slack="0"/>
 </pin_list>
 <bind>
@@ -1950,8 +1950,8 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="556" class="1004" name="dwt_V_load_load_fu_556">
 <pin_list>
-<pin id="557" dir="0" index="0" bw="50" slack="0"/>
-<pin id="558" dir="1" index="1" bw="50" slack="0"/>
+<pin id="557" dir="0" index="0" bw="48" slack="0"/>
+<pin id="558" dir="1" index="1" bw="48" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
@@ -1961,7 +1961,7 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="560" class="1004" name="sext_ln111_fu_560">
 <pin_list>
-<pin id="561" dir="0" index="0" bw="50" slack="0"/>
+<pin id="561" dir="0" index="0" bw="48" slack="0"/>
 <pin id="562" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
@@ -2052,8 +2052,8 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="604" class="1005" name="sext_ln1118_reg_604">
 <pin_list>
-<pin id="605" dir="0" index="0" bw="98" slack="1"/>
-<pin id="606" dir="1" index="1" bw="98" slack="1"/>
+<pin id="605" dir="0" index="0" bw="96" slack="1"/>
+<pin id="606" dir="1" index="1" bw="96" slack="1"/>
 </pin_list>
 <bind>
 <opset="sext_ln1118 "/>
@@ -2062,8 +2062,8 @@ ret_ln115         (ret          ) [ 000000000000000000000]
 
 <comp id="609" class="1005" name="trunc_ln_reg_609">
 <pin_list>
-<pin id="610" dir="0" index="0" bw="50" slack="1"/>
-<pin id="611" dir="1" index="1" bw="50" slack="1"/>
+<pin id="610" dir="0" index="0" bw="48" slack="1"/>
+<pin id="611" dir="1" index="1" bw="48" slack="1"/>
 </pin_list>
 <bind>
 <opset="trunc_ln "/>
@@ -3221,14 +3221,14 @@ Memories:
 |sext_ln1118_7_reg_777|   112  |
 |sext_ln1118_8_reg_782|   112  |
 |sext_ln1118_9_reg_787|   112  |
-| sext_ln1118_reg_604 |   98   |
+| sext_ln1118_reg_604 |   96   |
 |trunc_ln708_1_reg_627|   64   |
-|   trunc_ln_reg_609  |   50   |
+|   trunc_ln_reg_609  |   48   |
 |  wt_V_load_reg_599  |   64   |
 |  wt_V_loc_0_reg_181 |   64   |
 |  xor_ln870_reg_595  |    1   |
 +---------------------+--------+
-|        Total        |  4279  |
+|        Total        |  4275  |
 +---------------------+--------+
 
 * Multiplexer (MUX) list: 
@@ -3270,7 +3270,7 @@ Memories:
 |  Function |    -   |   52   |   37   |  12068 |  19210 |
 |   Memory  |    6   |    -   |    -   |    0   |    0   |
 |Multiplexer|    -   |    -   |   29   |    -   |   198  |
-|  Register |    -   |    -   |    -   |  4279  |    -   |
+|  Register |    -   |    -   |    -   |  4275  |    -   |
 +-----------+--------+--------+--------+--------+--------+
-|   Total   |    6   |   52   |   66   |  16347 |  19408 |
+|   Total   |    6   |   52   |   66   |  16343 |  19408 |
 +-----------+--------+--------+--------+--------+--------+

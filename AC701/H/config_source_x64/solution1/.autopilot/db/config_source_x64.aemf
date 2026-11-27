@@ -1,175 +1,185 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1793819039988">
-  <ports id="1" name="sinc" type="PortType" originalName="sinc.V" coreId="824195685" bitwidth="1">
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1795629974760">
+  <ports id="1" name="sinc" type="PortType" originalName="sinc.V" coreId="1" bitwidth="1">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="2" name="Sel" type="PortType" originalName="Sel.V" coreId="1" bitwidth="5">
+  <ports id="2" name="Sel" type="PortType" originalName="Sel.V" coreId="3779819712" bitwidth="5">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="3" name="f" type="PortType" originalName="f" coreId="4294967292" bitwidth="1" direction="DirOut">
+  <ports id="3" name="f" type="PortType" originalName="f" coreId="0" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="4" name="A_1p" type="PortType" originalName="A_1p" coreId="1397485344" bitwidth="1" direction="DirOut">
+  <ports id="4" name="A_1p" type="PortType" originalName="A_1p" coreId="3778158256" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="5" name="Ang_1p" type="PortType" originalName="Ang_1p" coreId="1" bitwidth="1" direction="DirOut">
+  <ports id="5" name="Ang_1p" type="PortType" originalName="Ang_1p" coreId="1633836916" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="6" name="A_1n" type="PortType" originalName="A_1n" coreId="0" bitwidth="1" direction="DirOut">
+  <ports id="6" name="A_1n" type="PortType" originalName="A_1n" coreId="4294967295" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="7" name="Ang_1n" type="PortType" originalName="Ang_1n" coreId="1397487984" bitwidth="1" direction="DirOut">
+  <ports id="7" name="Ang_1n" type="PortType" originalName="Ang_1n" coreId="2385592830" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="8" name="A_5p" type="PortType" originalName="A_5p" coreId="1953393013" bitwidth="1" direction="DirOut">
+  <ports id="8" name="A_5p" type="PortType" originalName="A_5p" coreId="4294967295" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="9" name="Ang_5p" type="PortType" originalName="Ang_5p" coreId="1601200416" bitwidth="1" direction="DirOut">
+  <ports id="9" name="Ang_5p" type="PortType" originalName="Ang_5p" coreId="0" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="10" name="A_5n" type="PortType" originalName="A_5n" coreId="4294967295" bitwidth="1" direction="DirOut">
+  <ports id="10" name="A_5n" type="PortType" originalName="A_5n" coreId="4294967295" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="11" name="Ang_5n" type="PortType" originalName="Ang_5n" coreId="1853187616" bitwidth="1" direction="DirOut">
+  <ports id="11" name="Ang_5n" type="PortType" originalName="Ang_5n" coreId="4294967295" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="12" name="A_7p" type="PortType" originalName="A_7p" coreId="825897012" bitwidth="1" direction="DirOut">
+  <ports id="12" name="A_7p" type="PortType" originalName="A_7p" coreId="3780658016" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="13" name="Ang_7p" type="PortType" originalName="Ang_7p" coreId="1600480114" bitwidth="1" direction="DirOut">
+  <ports id="13" name="Ang_7p" type="PortType" originalName="Ang_7p" coreId="2402567813" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="14" name="A_7n" type="PortType" originalName="A_7n" coreId="1852405087" bitwidth="1" direction="DirOut">
+  <ports id="14" name="A_7n" type="PortType" originalName="A_7n" coreId="4294967295" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="15" name="Ang_7n" type="PortType" originalName="Ang_7n" coreId="1885413420" bitwidth="1" direction="DirOut">
+  <ports id="15" name="Ang_7n" type="PortType" originalName="Ang_7n" coreId="3778611328" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <edges id="125" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.0"/>
-  <edges id="128" source_obj="//@ports.0" sink_obj="//@blocks.0/@node_objs.1"/>
-  <edges id="129" sink_obj="//@blocks.0/@node_objs.2"/>
-  <edges id="130" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.0/@node_objs.3"/>
-  <edges id="131" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.0/@node_objs.3"/>
-  <edges id="132" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.4"/>
-  <edges id="133" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.0/@node_objs.4"/>
-  <edges id="134" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.0/@node_objs.4"/>
-  <edges id="135" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.1/@node_objs.0"/>
-  <edges id="136" sink_obj="//@blocks.1/@node_objs.0"/>
-  <edges id="139" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.1"/>
-  <edges id="142" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.2"/>
-  <edges id="146" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.3"/>
-  <edges id="147" sink_obj="//@blocks.1/@node_objs.3"/>
-  <edges id="148" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.1/@node_objs.4"/>
-  <edges id="149" sink_obj="//@blocks.1/@node_objs.4"/>
-  <edges id="150" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.1/@node_objs.5"/>
-  <edges id="151" sink_obj="//@blocks.1/@node_objs.5"/>
-  <edges id="153" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.6"/>
-  <edges id="156" source_obj="//@blocks.1/@node_objs.6" sink_obj="//@blocks.1/@node_objs.7"/>
-  <edges id="159" source_obj="//@blocks.1/@node_objs.6" sink_obj="//@blocks.1/@node_objs.8"/>
-  <edges id="160" sink_obj="//@blocks.1/@node_objs.8"/>
-  <edges id="161" source_obj="//@blocks.1/@node_objs.7" sink_obj="//@blocks.1/@node_objs.9"/>
-  <edges id="162" sink_obj="//@blocks.1/@node_objs.9"/>
-  <edges id="164" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.10"/>
-  <edges id="167" source_obj="//@blocks.1/@node_objs.10" sink_obj="//@blocks.1/@node_objs.11"/>
-  <edges id="171" source_obj="//@blocks.1/@node_objs.11" sink_obj="//@blocks.1/@node_objs.12"/>
-  <edges id="172" sink_obj="//@blocks.1/@node_objs.12"/>
-  <edges id="173" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.1/@node_objs.13"/>
-  <edges id="176" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@ports.2"/>
-  <edges id="179" source_obj="//@blocks.2/@node_objs.1" sink_obj="//@ports.3"/>
-  <edges id="181" sink_obj="//@blocks.2/@node_objs.2"/>
-  <edges id="184" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.3"/>
-  <edges id="188" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.4"/>
-  <edges id="190" source_obj="//@blocks.2/@node_objs.2" sink_obj="//@blocks.2/@node_objs.5"/>
-  <edges id="191" source_obj="//@blocks.2/@node_objs.5" sink_obj="//@blocks.2/@node_objs.6"/>
-  <edges id="194" source_obj="//@blocks.2/@node_objs.4" sink_obj="//@blocks.2/@node_objs.7"/>
-  <edges id="195" source_obj="//@blocks.2/@node_objs.6" sink_obj="//@blocks.2/@node_objs.7"/>
-  <edges id="196" source_obj="//@blocks.2/@node_objs.3" sink_obj="//@blocks.2/@node_objs.8"/>
-  <edges id="197" source_obj="//@blocks.2/@node_objs.7" sink_obj="//@blocks.2/@node_objs.8"/>
-  <edges id="199" source_obj="//@blocks.2/@node_objs.9" sink_obj="//@ports.4"/>
-  <edges id="200" source_obj="//@blocks.2/@node_objs.8" sink_obj="//@blocks.2/@node_objs.9"/>
-  <edges id="201" sink_obj="//@blocks.2/@node_objs.10"/>
-  <edges id="203" source_obj="//@blocks.2/@node_objs.11" sink_obj="//@ports.5"/>
-  <edges id="204" source_obj="//@blocks.2/@node_objs.10" sink_obj="//@blocks.2/@node_objs.11"/>
-  <edges id="205" sink_obj="//@blocks.2/@node_objs.12"/>
-  <edges id="208" source_obj="//@blocks.2/@node_objs.12" sink_obj="//@blocks.2/@node_objs.13"/>
-  <edges id="211" source_obj="//@blocks.2/@node_objs.12" sink_obj="//@blocks.2/@node_objs.14"/>
-  <edges id="214" source_obj="//@blocks.2/@node_objs.12" sink_obj="//@blocks.2/@node_objs.15"/>
-  <edges id="215" source_obj="//@blocks.2/@node_objs.15" sink_obj="//@blocks.2/@node_objs.16"/>
-  <edges id="217" source_obj="//@blocks.2/@node_objs.14" sink_obj="//@blocks.2/@node_objs.17"/>
-  <edges id="218" source_obj="//@blocks.2/@node_objs.16" sink_obj="//@blocks.2/@node_objs.17"/>
-  <edges id="219" source_obj="//@blocks.2/@node_objs.13" sink_obj="//@blocks.2/@node_objs.18"/>
-  <edges id="220" source_obj="//@blocks.2/@node_objs.17" sink_obj="//@blocks.2/@node_objs.18"/>
-  <edges id="222" source_obj="//@blocks.2/@node_objs.19" sink_obj="//@ports.6"/>
-  <edges id="223" source_obj="//@blocks.2/@node_objs.18" sink_obj="//@blocks.2/@node_objs.19"/>
-  <edges id="225" source_obj="//@blocks.2/@node_objs.20" sink_obj="//@ports.7"/>
-  <edges id="228" source_obj="//@blocks.2/@node_objs.21" sink_obj="//@ports.8"/>
-  <edges id="230" sink_obj="//@blocks.2/@node_objs.22"/>
-  <edges id="232" source_obj="//@blocks.2/@node_objs.23" sink_obj="//@ports.9"/>
-  <edges id="233" source_obj="//@blocks.2/@node_objs.22" sink_obj="//@blocks.2/@node_objs.23"/>
-  <edges id="234" sink_obj="//@blocks.2/@node_objs.24"/>
-  <edges id="236" source_obj="//@blocks.2/@node_objs.24" sink_obj="//@blocks.2/@node_objs.25"/>
-  <edges id="239" source_obj="//@blocks.2/@node_objs.24" sink_obj="//@blocks.2/@node_objs.26"/>
-  <edges id="241" source_obj="//@blocks.2/@node_objs.24" sink_obj="//@blocks.2/@node_objs.27"/>
-  <edges id="242" source_obj="//@blocks.2/@node_objs.27" sink_obj="//@blocks.2/@node_objs.28"/>
-  <edges id="244" source_obj="//@blocks.2/@node_objs.26" sink_obj="//@blocks.2/@node_objs.29"/>
-  <edges id="245" source_obj="//@blocks.2/@node_objs.28" sink_obj="//@blocks.2/@node_objs.29"/>
-  <edges id="246" source_obj="//@blocks.2/@node_objs.25" sink_obj="//@blocks.2/@node_objs.30"/>
-  <edges id="247" source_obj="//@blocks.2/@node_objs.29" sink_obj="//@blocks.2/@node_objs.30"/>
-  <edges id="249" source_obj="//@blocks.2/@node_objs.31" sink_obj="//@ports.10"/>
-  <edges id="250" source_obj="//@blocks.2/@node_objs.30" sink_obj="//@blocks.2/@node_objs.31"/>
-  <edges id="252" source_obj="//@blocks.2/@node_objs.32" sink_obj="//@ports.11"/>
-  <edges id="254" sink_obj="//@blocks.2/@node_objs.33"/>
-  <edges id="256" source_obj="//@blocks.2/@node_objs.33" sink_obj="//@blocks.2/@node_objs.34"/>
-  <edges id="259" source_obj="//@blocks.2/@node_objs.33" sink_obj="//@blocks.2/@node_objs.35"/>
-  <edges id="261" source_obj="//@blocks.2/@node_objs.33" sink_obj="//@blocks.2/@node_objs.36"/>
-  <edges id="262" source_obj="//@blocks.2/@node_objs.36" sink_obj="//@blocks.2/@node_objs.37"/>
-  <edges id="264" source_obj="//@blocks.2/@node_objs.35" sink_obj="//@blocks.2/@node_objs.38"/>
-  <edges id="265" source_obj="//@blocks.2/@node_objs.37" sink_obj="//@blocks.2/@node_objs.38"/>
-  <edges id="266" source_obj="//@blocks.2/@node_objs.34" sink_obj="//@blocks.2/@node_objs.39"/>
-  <edges id="267" source_obj="//@blocks.2/@node_objs.38" sink_obj="//@blocks.2/@node_objs.39"/>
-  <edges id="269" source_obj="//@blocks.2/@node_objs.40" sink_obj="//@ports.12"/>
-  <edges id="270" source_obj="//@blocks.2/@node_objs.39" sink_obj="//@blocks.2/@node_objs.40"/>
-  <edges id="272" source_obj="//@blocks.2/@node_objs.41" sink_obj="//@ports.13"/>
-  <edges id="275" source_obj="//@blocks.2/@node_objs.42" sink_obj="//@ports.14"/>
-  <edges id="574" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.1"/>
-  <edges id="575" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.2"/>
-  <edges id="576" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.2"/>
-  <edges id="577" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.1/@node_objs.0"/>
-  <edges id="578" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.3" sink_obj="//@blocks.2/@node_objs.22"/>
-  <edges id="579" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.4" sink_obj="//@blocks.2/@node_objs.24"/>
-  <edges id="580" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.5" sink_obj="//@blocks.2/@node_objs.33"/>
-  <edges id="581" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.8" sink_obj="//@blocks.2/@node_objs.10"/>
-  <edges id="582" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.9" sink_obj="//@blocks.2/@node_objs.12"/>
-  <edges id="583" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.12" sink_obj="//@blocks.2/@node_objs.2"/>
-  <blocks id="62" name="block_62" type="BlockType">
-    <controlOutputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit506</controlOutputObjs>
-    <controlOutputObjs>._crit_edge_ifconv</controlOutputObjs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="26" name="Sel_read" coreId="1836825784" bitwidth="5" opcode="read" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
+  <edges id="130" source_obj="//@ports.1" sink_obj="//@blocks.0/@node_objs.0"/>
+  <edges id="133" source_obj="//@ports.0" sink_obj="//@blocks.0/@node_objs.1"/>
+  <edges id="134" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.0/@node_objs.2"/>
+  <edges id="135" sink_obj="//@blocks.0/@node_objs.3"/>
+  <edges id="136" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.0/@node_objs.4"/>
+  <edges id="137" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.0/@node_objs.4"/>
+  <edges id="138" source_obj="//@blocks.0/@node_objs.4" sink_obj="//@blocks.0/@node_objs.5"/>
+  <edges id="139" edge_type="CtrlEdge" source_obj="//@blocks.4" sink_obj="//@blocks.0/@node_objs.5"/>
+  <edges id="140" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.0/@node_objs.5"/>
+  <edges id="141" source_obj="//@blocks.0/@node_objs.1" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="142" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="143" source_obj="//@blocks.0/@node_objs.2" sink_obj="//@blocks.1/@node_objs.1"/>
+  <edges id="148" source_obj="//@blocks.1/@node_objs.1" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="149" sink_obj="//@blocks.1/@node_objs.2"/>
+  <edges id="152" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.3"/>
+  <edges id="155" source_obj="//@blocks.1/@node_objs.3" sink_obj="//@blocks.1/@node_objs.4"/>
+  <edges id="159" source_obj="//@blocks.1/@node_objs.3" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="160" sink_obj="//@blocks.1/@node_objs.5"/>
+  <edges id="161" source_obj="//@blocks.1/@node_objs.4" sink_obj="//@blocks.1/@node_objs.6"/>
+  <edges id="162" sink_obj="//@blocks.1/@node_objs.6"/>
+  <edges id="163" source_obj="//@blocks.1/@node_objs.3" sink_obj="//@blocks.1/@node_objs.7"/>
+  <edges id="164" sink_obj="//@blocks.1/@node_objs.7"/>
+  <edges id="165" source_obj="//@blocks.1/@node_objs.4" sink_obj="//@blocks.1/@node_objs.8"/>
+  <edges id="166" sink_obj="//@blocks.1/@node_objs.8"/>
+  <edges id="168" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.9"/>
+  <edges id="171" source_obj="//@blocks.1/@node_objs.9" sink_obj="//@blocks.1/@node_objs.10"/>
+  <edges id="174" source_obj="//@blocks.1/@node_objs.9" sink_obj="//@blocks.1/@node_objs.11"/>
+  <edges id="175" sink_obj="//@blocks.1/@node_objs.11"/>
+  <edges id="176" source_obj="//@blocks.1/@node_objs.10" sink_obj="//@blocks.1/@node_objs.12"/>
+  <edges id="177" sink_obj="//@blocks.1/@node_objs.12"/>
+  <edges id="179" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.13"/>
+  <edges id="182" source_obj="//@blocks.1/@node_objs.13" sink_obj="//@blocks.1/@node_objs.14"/>
+  <edges id="186" source_obj="//@blocks.1/@node_objs.14" sink_obj="//@blocks.1/@node_objs.15"/>
+  <edges id="187" sink_obj="//@blocks.1/@node_objs.15"/>
+  <edges id="189" source_obj="//@blocks.0/@node_objs.0" sink_obj="//@blocks.1/@node_objs.16"/>
+  <edges id="192" source_obj="//@blocks.1/@node_objs.16" sink_obj="//@blocks.1/@node_objs.17"/>
+  <edges id="193" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.1/@node_objs.17"/>
+  <edges id="194" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.1/@node_objs.17"/>
+  <edges id="197" sink_obj="//@blocks.3/@node_objs.0"/>
+  <edges id="198" edge_type="CtrlEdge" source_obj="//@blocks.4" sink_obj="//@blocks.3/@node_objs.1"/>
+  <edges id="201" sink_obj="//@blocks.2/@node_objs.0"/>
+  <edges id="202" edge_type="CtrlEdge" source_obj="//@blocks.4" sink_obj="//@blocks.2/@node_objs.1"/>
+  <edges id="203" sink_obj="//@blocks.4/@node_objs.0"/>
+  <edges id="204" source_obj="//@blocks.4/@node_objs.0" sink_obj="//@blocks.4/@node_objs.1"/>
+  <edges id="205" source_obj="//@blocks.4/@node_objs.1" sink_obj="//@blocks.4/@node_objs.2"/>
+  <edges id="208" source_obj="//@blocks.4/@node_objs.3" sink_obj="//@ports.2"/>
+  <edges id="209" source_obj="//@blocks.4/@node_objs.2" sink_obj="//@blocks.4/@node_objs.3"/>
+  <edges id="210" sink_obj="//@blocks.4/@node_objs.4"/>
+  <edges id="211" source_obj="//@blocks.4/@node_objs.4" sink_obj="//@blocks.4/@node_objs.5"/>
+  <edges id="213" source_obj="//@blocks.4/@node_objs.6" sink_obj="//@ports.3"/>
+  <edges id="214" source_obj="//@blocks.4/@node_objs.5" sink_obj="//@blocks.4/@node_objs.6"/>
+  <edges id="215" sink_obj="//@blocks.4/@node_objs.7"/>
+  <edges id="216" source_obj="//@blocks.4/@node_objs.7" sink_obj="//@blocks.4/@node_objs.8"/>
+  <edges id="218" source_obj="//@blocks.4/@node_objs.9" sink_obj="//@ports.4"/>
+  <edges id="219" source_obj="//@blocks.4/@node_objs.8" sink_obj="//@blocks.4/@node_objs.9"/>
+  <edges id="220" sink_obj="//@blocks.4/@node_objs.10"/>
+  <edges id="221" source_obj="//@blocks.4/@node_objs.10" sink_obj="//@blocks.4/@node_objs.11"/>
+  <edges id="227" source_obj="//@blocks.4/@node_objs.12" sink_obj="//@ports.5"/>
+  <edges id="228" source_obj="//@blocks.4/@node_objs.11" sink_obj="//@blocks.4/@node_objs.12"/>
+  <edges id="229" sink_obj="//@blocks.4/@node_objs.13"/>
+  <edges id="230" source_obj="//@blocks.4/@node_objs.13" sink_obj="//@blocks.4/@node_objs.14"/>
+  <edges id="232" source_obj="//@blocks.4/@node_objs.15" sink_obj="//@ports.6"/>
+  <edges id="233" source_obj="//@blocks.4/@node_objs.14" sink_obj="//@blocks.4/@node_objs.15"/>
+  <edges id="235" source_obj="//@blocks.4/@node_objs.16" sink_obj="//@ports.7"/>
+  <edges id="238" source_obj="//@blocks.4/@node_objs.17" sink_obj="//@ports.8"/>
+  <edges id="240" sink_obj="//@blocks.4/@node_objs.18"/>
+  <edges id="241" source_obj="//@blocks.4/@node_objs.18" sink_obj="//@blocks.4/@node_objs.19"/>
+  <edges id="245" source_obj="//@blocks.4/@node_objs.20" sink_obj="//@ports.9"/>
+  <edges id="246" source_obj="//@blocks.4/@node_objs.19" sink_obj="//@blocks.4/@node_objs.20"/>
+  <edges id="247" sink_obj="//@blocks.4/@node_objs.21"/>
+  <edges id="248" source_obj="//@blocks.4/@node_objs.21" sink_obj="//@blocks.4/@node_objs.22"/>
+  <edges id="250" source_obj="//@blocks.4/@node_objs.23" sink_obj="//@ports.10"/>
+  <edges id="251" source_obj="//@blocks.4/@node_objs.22" sink_obj="//@blocks.4/@node_objs.23"/>
+  <edges id="252" sink_obj="//@blocks.4/@node_objs.24"/>
+  <edges id="253" source_obj="//@blocks.4/@node_objs.24" sink_obj="//@blocks.4/@node_objs.25"/>
+  <edges id="258" source_obj="//@blocks.4/@node_objs.26" sink_obj="//@ports.11"/>
+  <edges id="259" source_obj="//@blocks.4/@node_objs.25" sink_obj="//@blocks.4/@node_objs.26"/>
+  <edges id="260" sink_obj="//@blocks.4/@node_objs.27"/>
+  <edges id="261" source_obj="//@blocks.4/@node_objs.27" sink_obj="//@blocks.4/@node_objs.28"/>
+  <edges id="263" source_obj="//@blocks.4/@node_objs.29" sink_obj="//@ports.12"/>
+  <edges id="264" source_obj="//@blocks.4/@node_objs.28" sink_obj="//@blocks.4/@node_objs.29"/>
+  <edges id="266" source_obj="//@blocks.4/@node_objs.30" sink_obj="//@ports.13"/>
+  <edges id="269" source_obj="//@blocks.4/@node_objs.31" sink_obj="//@ports.14"/>
+  <edges id="568" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.1"/>
+  <edges id="569" edge_type="CtrlEdge" source_obj="//@blocks.0" sink_obj="//@blocks.4"/>
+  <edges id="570" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.3"/>
+  <edges id="571" edge_type="CtrlEdge" source_obj="//@blocks.1" sink_obj="//@blocks.2"/>
+  <edges id="572" edge_type="CtrlEdge" source_obj="//@blocks.2" sink_obj="//@blocks.4"/>
+  <edges id="573" edge_type="CtrlEdge" source_obj="//@blocks.3" sink_obj="//@blocks.4"/>
+  <edges id="574" edge_type="VirtEdge" source_obj="//@blocks.0/@node_objs.3" sink_obj="//@blocks.1/@node_objs.0"/>
+  <edges id="575" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.2" sink_obj="//@blocks.4/@node_objs.0"/>
+  <edges id="576" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.5" sink_obj="//@blocks.4/@node_objs.18"/>
+  <edges id="577" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.6" sink_obj="//@blocks.4/@node_objs.21"/>
+  <edges id="578" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.7" sink_obj="//@blocks.4/@node_objs.24"/>
+  <edges id="579" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.8" sink_obj="//@blocks.4/@node_objs.27"/>
+  <edges id="580" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.11" sink_obj="//@blocks.4/@node_objs.10"/>
+  <edges id="581" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.12" sink_obj="//@blocks.4/@node_objs.13"/>
+  <edges id="582" edge_type="VirtEdge" source_obj="//@blocks.1/@node_objs.15" sink_obj="//@blocks.4/@node_objs.7"/>
+  <edges id="583" edge_type="VirtEdge" source_obj="//@blocks.2/@node_objs.0" sink_obj="//@blocks.4/@node_objs.4"/>
+  <edges id="584" edge_type="VirtEdge" source_obj="//@blocks.3/@node_objs.0" sink_obj="//@blocks.4/@node_objs.4"/>
+  <blocks id="68" name="block_68" type="BlockType">
+    <controlOutputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit226</controlOutputObjs>
+    <controlOutputObjs>._crit_edge</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="31" name="Sel_read" coreId="0" bitwidth="5" opcode="read" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
       <dataInputObjs>Sel</dataInputObjs>
+      <dataOutputObjs>trunc</dataOutputObjs>
+      <dataOutputObjs>bitselect</dataOutputObjs>
       <dataOutputObjs>bitselect</dataOutputObjs>
       <dataOutputObjs>bitselect</dataOutputObjs>
       <dataOutputObjs>bitselect</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="27" name="sinc_read" coreId="4258082148" bitwidth="1" opcode="read" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="32" name="sinc_read" coreId="4234552080" bitwidth="1" opcode="read" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
       <dataInputObjs>sinc</dataInputObjs>
       <dataOutputObjs>xor</dataOutputObjs>
       <dataOutputObjs>store</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="59" name="aux_sinc_V_load" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." coreId="1819324000" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="load" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="33" name="empty" rtlName="empty_fu_209_p1" coreId="4294967295" bitwidth="1" opcode="trunc" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="65" name="aux_sinc_V_load" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." coreId="4242065888" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="load" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="870" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator==&amp;lt;1, false&amp;gt;"/>
       <dataOutputObjs>xor</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="60" name="xor_ln870" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="xor_ln870_fu_206_p2" opType="xor" coreId="50" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="4" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="66" name="xor_ln870" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="xor_ln870_fu_217_p2" opType="xor" coreId="0" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="5" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="870" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator==&amp;lt;1, false&amp;gt;"/>
       <dataInputObjs>load</dataInputObjs>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>br</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="61" name="br_ln47" lineNumber="47" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="93" contextFuncName="config_source_x64" opcode="br" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="67" name="br_ln47" lineNumber="47" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="50" contextFuncName="config_source_x64" opcode="br" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="47" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>xor</dataInputObjs>
-      <controlInputObjs>._crit_edge_ifconv</controlInputObjs>
-      <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit506</controlInputObjs>
+      <controlInputObjs>._crit_edge</controlInputObjs>
+      <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit226</controlInputObjs>
     </node_objs>
     <fileValidLineNumbers fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp">
       <validLinenumbers>47</validLinenumbers>
@@ -178,83 +188,109 @@
       <validLinenumbers>870</validLinenumbers>
     </fileValidLineNumbers>
   </blocks>
-  <blocks id="77" name="_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit506" type="BlockType">
-    <controlInputObjs>block_62</controlInputObjs>
+  <blocks id="87" name="_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit226" type="BlockType">
+    <controlInputObjs>block_68</controlInputObjs>
     <controlOutputObjs>br</controlOutputObjs>
-    <controlOutputObjs>._crit_edge_ifconv</controlOutputObjs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="63" name="aux_sinc_V_write_ln51" lineNumber="51" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1836825504" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+    <controlOutputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit13</controlOutputObjs>
+    <controlOutputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="69" name="aux_sinc_V_write_ln51" lineNumber="51" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="51" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>read</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="64" name="tmp" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="tmp_fu_218_p3" coreId="1836829264" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="70" name="select_ln62" lineNumber="62" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln62_fu_229_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="51" opcode="select" m_display="0" m_delay="0.75" m_topoIndex="8" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="62" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>trunc</dataInputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="71" name="aux_f_V_write_ln63" lineNumber="63" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="63" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>select</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="72" name="tmp" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="tmp_fu_243_p3" coreId="4234544385" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="10" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>select</dataOutputObjs>
       <dataOutputObjs>store</dataOutputObjs>
+      <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="65" name="select_ln71" lineNumber="71" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln71_fu_226_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="50" opcode="select" m_display="0" m_delay="0.74" m_topoIndex="8" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="73" name="select_ln71" lineNumber="71" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln71_fu_251_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="50" opcode="select" m_display="0" m_delay="0.74" m_topoIndex="11" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="71" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>bitselect</dataInputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="66" name="aux_A_5n_V_write_ln819" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." coreId="64" contextFuncName="operator_bool" opcode="store" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="74" name="aux_A_5n_V_write_ln819" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." coreId="3694544265" contextFuncName="operator_bool" opcode="store" m_display="0" m_topoIndex="12" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
       <dataInputObjs>bitselect</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="67" name="aux_Ang_5n_V_write_ln76" lineNumber="76" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1836826320" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="10" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="75" name="aux_Ang_5n_V_write_ln76" lineNumber="76" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="4242067520" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="76" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>select</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="68" name="aux_Ang_7p_V_write_ln80" lineNumber="80" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="76" name="aux_A_7p_V_write_ln819" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." coreId="4242904576" contextFuncName="operator_bool" opcode="store" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
+      <dataInputObjs>bitselect</dataInputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="77" name="aux_Ang_7p_V_write_ln80" lineNumber="80" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="15" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="80" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>select</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="69" name="tmp_1" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="tmp_1_fu_252_p3" coreId="1836827904" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="12" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="78" name="tmp_1" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="tmp_1_fu_283_p3" coreId="0" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>select</dataOutputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="70" name="select_ln101" lineNumber="101" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln101_fu_260_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="50" opcode="select" m_display="0" m_delay="0.74" m_topoIndex="13" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="79" name="select_ln101" lineNumber="101" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln101_fu_291_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="50" opcode="select" m_display="0" m_delay="0.74" m_topoIndex="17" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="101" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>bitselect</dataInputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="71" name="aux_A_1n_V_write_ln819" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." coreId="1807600352" contextFuncName="operator_bool" opcode="store" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="80" name="aux_A_1n_V_write_ln819" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." coreId="2382188234" contextFuncName="operator_bool" opcode="store" m_display="0" m_topoIndex="18" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
       <dataInputObjs>bitselect</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="72" name="aux_Ang_1n_V_write_ln103" lineNumber="103" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1836828448" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="15" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="81" name="aux_Ang_1n_V_write_ln103" lineNumber="103" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2362722797" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="19" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="103" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>select</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="73" name="tmp_2" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="tmp_2_fu_280_p3" coreId="2" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="82" name="tmp_2" lineNumber="819" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="tmp_2_fu_311_p3" coreId="2408467783" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="20" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>select</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="74" name="select_ln112" lineNumber="112" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln112_fu_288_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="49" opcode="select" m_display="0" m_delay="0.73" m_topoIndex="17" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="83" name="select_ln112" lineNumber="112" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="select_ln112_fu_319_p3" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="49" opcode="select" m_display="0" m_delay="0.73" m_topoIndex="21" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="112" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>bitselect</dataInputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="75" name="aux_Ang_1p_V_write_ln113" lineNumber="113" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="18" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="84" name="aux_Ang_1p_V_write_ln113" lineNumber="113" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2404470118" contextFuncName="config_source_x64" opcode="store" m_display="0" m_topoIndex="22" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="113" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>select</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="76" name="br_ln121" lineNumber="121" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1440895045" contextFuncName="config_source_x64" opcode="br" m_display="0" m_topoIndex="19" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="85" name="p_Result_s" lineNumber="819" originalName="__Result__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" fileDirectory=".." rtlName="p_Result_s_fu_333_p3" coreId="2397392850" contextFuncName="operator_bool" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="23" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_ref.h" linenumber="819" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator bool"/>
+      <dataInputObjs>read</dataInputObjs>
+      <dataOutputObjs>br</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="86" name="br_ln121" lineNumber="121" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2410630308" contextFuncName="config_source_x64" opcode="br" m_display="0" m_topoIndex="24" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="121" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <controlInputObjs>._crit_edge_ifconv</controlInputObjs>
+      <dataInputObjs>bitselect</dataInputObjs>
+      <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit</controlInputObjs>
+      <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit13</controlInputObjs>
     </node_objs>
     <fileValidLineNumbers fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp">
       <validLinenumbers>51</validLinenumbers>
+      <validLinenumbers>62</validLinenumbers>
+      <validLinenumbers>63</validLinenumbers>
       <validLinenumbers>71</validLinenumbers>
       <validLinenumbers>76</validLinenumbers>
       <validLinenumbers>80</validLinenumbers>
@@ -268,247 +304,197 @@
       <validLinenumbers>819</validLinenumbers>
     </fileValidLineNumbers>
   </blocks>
-  <blocks id="122" name="._crit_edge_ifconv" type="BlockType">
-    <controlInputObjs>block_62</controlInputObjs>
-    <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit506</controlInputObjs>
+  <blocks id="90" name="_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit" type="BlockType">
+    <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit226</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>._crit_edge</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="88" name="aux_A_1p_V_write_ln125" lineNumber="125" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2393329564" contextFuncName="config_source_x64" opcode="store" m_display="0" m_delay="1.32" m_topoIndex="25" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="125" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="89" name="br_ln0" coreId="2375962295" opcode="br" m_display="0" m_topoIndex="26" m_clusterGroupNumber="-1">
+      <controlInputObjs>._crit_edge</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp">
+      <validLinenumbers>125</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="93" name="_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit13" type="BlockType">
+    <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit226</controlInputObjs>
+    <controlOutputObjs>br</controlOutputObjs>
+    <controlOutputObjs>._crit_edge</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="91" name="aux_A_1p_V_write_ln122" lineNumber="122" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2412530821" contextFuncName="config_source_x64" opcode="store" m_display="0" m_delay="1.32" m_topoIndex="27" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="122" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="92" name="br_ln123" lineNumber="123" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2369802097" contextFuncName="config_source_x64" opcode="br" m_display="0" m_topoIndex="28" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="123" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <controlInputObjs>._crit_edge</controlInputObjs>
+    </node_objs>
+    <fileValidLineNumbers fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp">
+      <validLinenumbers>122</validLinenumbers>
+      <validLinenumbers>123</validLinenumbers>
+    </fileValidLineNumbers>
+  </blocks>
+  <blocks id="127" name="._crit_edge" type="BlockType">
+    <controlInputObjs>block_68</controlInputObjs>
+    <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit</controlInputObjs>
+    <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit13</controlInputObjs>
     <controlOutputObjs>br</controlOutputObjs>
     <controlOutputObjs>br</controlOutputObjs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="78" name="f_write_ln132" lineNumber="132" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="20" m_clusterGroupNumber="-1">
+    <controlOutputObjs>br</controlOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="94" name="aux_f_V_load" lineNumber="132" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2365738803" contextFuncName="config_source_x64" bitwidth="51" opcode="load" m_display="0" m_topoIndex="29" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="132" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <dataOutputObjs>f</dataOutputObjs>
-      <constName>empty</constName>
+      <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="79" name="A_1p_write_ln133" lineNumber="133" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="10" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="21" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="133" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <dataOutputObjs>A_1p</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="80" name="p_Val2_s" lineNumber="249" originalName="__Val2__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" fileDirectory=".." coreId="1838750976" contextFuncName="ap_uint_64_16_AP_TRN_AP_WRAP_0_s" bitwidth="49" opcode="load" m_display="0" m_topoIndex="22" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" linenumber="249" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_uint&amp;lt;64, 16, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>trunc</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="81" name="tmp_3" lineNumber="831" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="tmp_3_fu_306_p3" coreId="0" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="23" m_clusterGroupNumber="1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="831" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
+    <node_objs xsi:type="cdfg:CdfgNode" id="95" name="sext_ln132" lineNumber="132" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="sext_ln132_fu_357_p1" coreId="2389265502" contextFuncName="config_source_x64" bitwidth="54" opcode="sext" m_display="0" m_topoIndex="30" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="132" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-      <constName>empty</constName>
+      <dataOutputObjs>zext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="82" name="p_Result_s" lineNumber="850" originalName="__Result__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="p_Result_s_fu_314_p3" coreId="2880539340" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="24" m_clusterGroupNumber="1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="83" name="trunc_ln851" lineNumber="851" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln851_fu_322_p1" coreId="1852405087" contextFuncName="to_ap_int_base" bitwidth="48" opcode="trunc" m_display="0" m_topoIndex="25" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="851" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>icmp</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="84" name="icmp_ln850" lineNumber="850" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="icmp_ln850_fu_326_p2" opType="icmp" coreId="1663056756" contextFuncName="to_ap_int_base" bitwidth="1" opcode="icmp" m_display="0" m_delay="2.3" m_topoIndex="26" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>trunc</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="85" name="and_ln353" lineNumber="353" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="and_ln353_fu_332_p2" opType="and" coreId="1043276322" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="and" m_display="0" m_topoIndex="27" m_clusterGroupNumber="1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>icmp</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="86" name="ret_V" lineNumber="353" originalName="ret.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="Ang_1p" opType="xor" coreId="1601200416" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="28" m_clusterGroupNumber="1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>and</dataInputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="96" name="zext_ln132" lineNumber="132" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="f" coreId="2364885442" contextFuncName="config_source_x64" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="31" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="132" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>write</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="87" name="Ang_1p_write_ln134" lineNumber="134" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="708539495" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="29" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="97" name="f_write_ln132" lineNumber="132" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2333231395" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="32" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="132" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>f</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="98" name="aux_A_1p_V_load" lineNumber="133" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2367901456" contextFuncName="config_source_x64" bitwidth="53" opcode="load" m_display="0" m_topoIndex="33" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="133" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataOutputObjs>zext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="99" name="zext_ln133" lineNumber="133" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="A_1p" coreId="2378124948" contextFuncName="config_source_x64" bitwidth="64" opcode="zext" m_display="0" m_topoIndex="34" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="133" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>write</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="100" name="A_1p_write_ln133" lineNumber="133" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2356760142" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="35" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="133" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>zext</dataInputObjs>
+      <dataOutputObjs>A_1p</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="101" name="aux_Ang_1p_V_load" lineNumber="134" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2395230205" contextFuncName="config_source_x64" bitwidth="49" opcode="load" m_display="0" m_topoIndex="36" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="134" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <dataInputObjs>xor</dataInputObjs>
+      <dataOutputObjs>sext</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="102" name="sext_ln134" lineNumber="134" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="Ang_1p" coreId="2400406816" contextFuncName="config_source_x64" bitwidth="64" opcode="sext" m_display="0" m_topoIndex="37" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="134" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>write</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="103" name="Ang_1p_write_ln134" lineNumber="134" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2335394048" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="38" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="134" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>Ang_1p</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="88" name="aux_A_1n_V_load" coreId="1629498410" bitwidth="1" opcode="load" m_display="0" m_topoIndex="30" m_clusterGroupNumber="-1">
-      <dataOutputObjs>write</dataOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="104" name="aux_A_1n_V_load" coreId="2383039547" bitwidth="1" opcode="load" m_display="0" m_topoIndex="39" m_clusterGroupNumber="-1">
+      <dataOutputObjs>select</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="89" name="A_1n_write_ln135" lineNumber="135" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1769299824" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="31" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="105" name="select_ln135" lineNumber="135" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="A_1n" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="64" opcode="select" m_display="0" m_delay="0.75" m_topoIndex="40" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="135" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>write</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="106" name="A_1n_write_ln135" lineNumber="135" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2402307329" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="41" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="135" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>select</dataInputObjs>
       <dataOutputObjs>A_1n</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="90" name="p_Val2_1" lineNumber="249" originalName="__Val2__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" fileDirectory=".." coreId="1970040691" contextFuncName="ap_uint_64_16_AP_TRN_AP_WRAP_0_s" bitwidth="50" opcode="load" m_display="0" m_topoIndex="32" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" linenumber="249" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_uint&amp;lt;64, 16, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>trunc</dataOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="107" name="aux_Ang_1n_V_load" lineNumber="136" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2339457350" contextFuncName="config_source_x64" bitwidth="50" opcode="load" m_display="0" m_topoIndex="42" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="136" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="91" name="tmp_5" lineNumber="831" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="tmp_5_fu_354_p3" coreId="690386035" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="33" m_clusterGroupNumber="2">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="831" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
+    <node_objs xsi:type="cdfg:CdfgNode" id="108" name="sext_ln136" lineNumber="136" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="Ang_1n" coreId="2350534187" contextFuncName="config_source_x64" bitwidth="64" opcode="sext" m_display="0" m_topoIndex="43" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="136" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="92" name="p_Result_1" lineNumber="850" originalName="__Result__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="p_Result_1_fu_362_p3" coreId="807414835" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="34" m_clusterGroupNumber="2">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="93" name="trunc_ln851_1" lineNumber="851" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln851_1_fu_370_p1" coreId="1702129263" contextFuncName="to_ap_int_base" bitwidth="48" opcode="trunc" m_display="0" m_topoIndex="35" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="851" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>icmp</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="94" name="icmp_ln850_1" lineNumber="850" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="icmp_ln850_1_fu_374_p2" opType="icmp" coreId="1920213036" contextFuncName="to_ap_int_base" bitwidth="1" opcode="icmp" m_display="0" m_delay="2.3" m_topoIndex="36" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>trunc</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="95" name="and_ln353_1" lineNumber="353" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="and_ln353_1_fu_380_p2" opType="and" coreId="1634887024" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="and" m_display="0" m_topoIndex="37" m_clusterGroupNumber="2">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>icmp</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="96" name="ret_V_1" lineNumber="353" originalName="ret.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="Ang_1n" opType="xor" coreId="778400609" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="38" m_clusterGroupNumber="2">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>and</dataInputObjs>
       <dataOutputObjs>write</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="97" name="Ang_1n_write_ln136" lineNumber="136" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1919906913" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="39" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="109" name="Ang_1n_write_ln136" lineNumber="136" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2360822156" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="44" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="136" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <dataInputObjs>xor</dataInputObjs>
+      <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>Ang_1n</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="98" name="A_5p_write_ln137" lineNumber="137" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="694510703" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="40" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="110" name="A_5p_write_ln137" lineNumber="137" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2352696840" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="45" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="137" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataOutputObjs>A_5p</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="99" name="Ang_5p_write_ln138" lineNumber="138" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1853187616" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="41" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="111" name="Ang_5p_write_ln138" lineNumber="138" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2391166911" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="46" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="138" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataOutputObjs>Ang_5p</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="100" name="aux_A_5n_V_load" coreId="1969188961" bitwidth="1" opcode="load" m_display="0" m_topoIndex="42" m_clusterGroupNumber="-1">
-      <dataOutputObjs>write</dataOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="112" name="aux_A_5n_V_load" coreId="2414693594" bitwidth="1" opcode="load" m_display="0" m_topoIndex="47" m_clusterGroupNumber="-1">
+      <dataOutputObjs>select</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="101" name="A_5n_write_ln139" lineNumber="139" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="536881465" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="43" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="113" name="select_ln139" lineNumber="139" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="A_5n" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="64" opcode="select" m_display="0" m_delay="0.75" m_topoIndex="48" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="139" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>write</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="114" name="A_5n_write_ln139" lineNumber="139" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2343454887" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="49" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="139" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>select</dataInputObjs>
       <dataOutputObjs>A_5n</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="102" name="p_Val2_2" lineNumber="249" originalName="__Val2__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" fileDirectory=".." coreId="1702063201" contextFuncName="ap_uint_64_16_AP_TRN_AP_WRAP_0_s" bitwidth="50" opcode="load" m_display="0" m_topoIndex="44" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" linenumber="249" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_uint&amp;lt;64, 16, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>trunc</dataOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="115" name="aux_Ang_5n_V_load" lineNumber="140" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2354597481" contextFuncName="config_source_x64" bitwidth="50" opcode="load" m_display="0" m_topoIndex="50" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="140" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="103" name="tmp_7" lineNumber="831" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="tmp_7_fu_402_p3" coreId="1869438833" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="45" m_clusterGroupNumber="3">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="831" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
+    <node_objs xsi:type="cdfg:CdfgNode" id="116" name="sext_ln140" lineNumber="140" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="Ang_5n" coreId="2345617540" contextFuncName="config_source_x64" bitwidth="64" opcode="sext" m_display="0" m_topoIndex="51" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="140" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="104" name="p_Result_2" lineNumber="850" originalName="__Result__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="p_Result_2_fu_410_p3" coreId="1445951598" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="46" m_clusterGroupNumber="3">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="105" name="trunc_ln851_2" lineNumber="851" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln851_2_fu_418_p1" coreId="1952917093" contextFuncName="to_ap_int_base" bitwidth="48" opcode="trunc" m_display="0" m_topoIndex="47" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="851" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>icmp</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="106" name="icmp_ln850_2" lineNumber="850" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="icmp_ln850_2_fu_422_p2" opType="icmp" coreId="1952917040" contextFuncName="to_ap_int_base" bitwidth="1" opcode="icmp" m_display="0" m_delay="2.3" m_topoIndex="48" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>trunc</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="107" name="and_ln353_2" lineNumber="353" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="and_ln353_2_fu_428_p2" opType="and" coreId="1663056756" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="and" m_display="0" m_topoIndex="49" m_clusterGroupNumber="3">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>icmp</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="108" name="ret_V_2" lineNumber="353" originalName="ret.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="Ang_5n" opType="xor" coreId="574449505" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="50" m_clusterGroupNumber="3">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>and</dataInputObjs>
       <dataOutputObjs>write</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="109" name="Ang_5n_write_ln140" lineNumber="140" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1920213036" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="51" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="117" name="Ang_5n_write_ln140" lineNumber="140" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2316126266" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="52" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="140" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <dataInputObjs>xor</dataInputObjs>
+      <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>Ang_5n</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="110" name="A_7p_write_ln141" lineNumber="141" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2921699256" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="52" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="118" name="aux_A_7p_V_load" coreId="2347518181" bitwidth="1" opcode="load" m_display="0" m_topoIndex="53" m_clusterGroupNumber="-1">
+      <dataOutputObjs>select</dataOutputObjs>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="119" name="select_ln141" lineNumber="141" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="A_7p" coreName="Sel" implIndex="auto_sel" control="auto" opType="select" coreId="73" contextFuncName="config_source_x64" bitwidth="64" opcode="select" m_display="0" m_delay="0.75" m_topoIndex="54" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="141" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>load</dataInputObjs>
+      <dataOutputObjs>write</dataOutputObjs>
+      <constName>empty</constName>
+    </node_objs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="120" name="A_7p_write_ln141" lineNumber="141" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2385202200" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="55" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="141" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataInputObjs>select</dataInputObjs>
       <dataOutputObjs>A_7p</dataOutputObjs>
-      <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="111" name="p_Val2_3" lineNumber="249" originalName="__Val2__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" fileDirectory=".." coreId="539119430" contextFuncName="ap_uint_64_16_AP_TRN_AP_WRAP_0_s" bitwidth="50" opcode="load" m_display="0" m_topoIndex="53" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h" linenumber="249" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_uint&amp;lt;64, 16, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>bitselect</dataOutputObjs>
-      <dataOutputObjs>trunc</dataOutputObjs>
+    <node_objs xsi:type="cdfg:CdfgNode" id="121" name="aux_Ang_7p_V_load" lineNumber="142" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2320189560" contextFuncName="config_source_x64" bitwidth="50" opcode="load" m_display="0" m_topoIndex="56" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="142" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
+      <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="112" name="tmp_9" lineNumber="831" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="tmp_9_fu_445_p3" coreId="841887794" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="54" m_clusterGroupNumber="4">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="831" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
+    <node_objs xsi:type="cdfg:CdfgNode" id="122" name="sext_ln142" lineNumber="142" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." rtlName="Ang_7p" coreId="2302888816" contextFuncName="config_source_x64" bitwidth="64" opcode="sext" m_display="0" m_topoIndex="57" m_clusterGroupNumber="-1">
+      <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="142" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="113" name="p_Result_3" lineNumber="850" originalName="__Result__" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="p_Result_3_fu_453_p3" coreId="1814459502" contextFuncName="to_ap_int_base" bitwidth="1" opcode="bitselect" m_display="0" m_topoIndex="55" m_clusterGroupNumber="4">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="114" name="trunc_ln851_3" lineNumber="851" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln851_3_fu_461_p1" coreId="1885420403" contextFuncName="to_ap_int_base" bitwidth="48" opcode="trunc" m_display="0" m_topoIndex="56" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="851" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>load</dataInputObjs>
-      <dataOutputObjs>icmp</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="115" name="icmp_ln850_3" lineNumber="850" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="icmp_ln850_3_fu_465_p2" opType="icmp" coreId="1629498410" contextFuncName="to_ap_int_base" bitwidth="1" opcode="icmp" m_display="0" m_delay="2.3" m_topoIndex="57" m_clusterGroupNumber="-1">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="850" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="to_ap_int_base"/>
-      <dataInputObjs>trunc</dataInputObjs>
-      <dataOutputObjs>and</dataOutputObjs>
-      <constName>empty</constName>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="116" name="and_ln353_3" lineNumber="353" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="and_ln353_3_fu_471_p2" opType="and" coreId="997485606" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="and" m_display="0" m_topoIndex="58" m_clusterGroupNumber="4">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>icmp</dataInputObjs>
-      <dataOutputObjs>xor</dataOutputObjs>
-    </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="117" name="ret_V_3" lineNumber="353" originalName="ret.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="Ang_7p" opType="xor" coreId="1970238303" contextFuncName="ap_int_base_64_16_true_AP_TRN_AP_WRAP_0_s" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="59" m_clusterGroupNumber="4">
-      <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="353" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="ap_int_base&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
-      <dataInputObjs>bitselect</dataInputObjs>
-      <dataInputObjs>and</dataInputObjs>
       <dataOutputObjs>write</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="118" name="Ang_7p_write_ln142" lineNumber="142" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="673197109" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="60" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="123" name="Ang_7p_write_ln142" lineNumber="142" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2322090073" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="58" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="142" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
-      <dataInputObjs>xor</dataInputObjs>
+      <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>Ang_7p</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="119" name="A_7n_write_ln143" lineNumber="143" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1563505457" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="61" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="124" name="A_7n_write_ln143" lineNumber="143" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2324253630" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="59" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="143" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataOutputObjs>A_7n</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="120" name="Ang_7n_write_ln144" lineNumber="144" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="791555631" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="62" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="125" name="Ang_7n_write_ln144" lineNumber="144" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2326154143" contextFuncName="config_source_x64" opcode="write" m_display="0" m_topoIndex="60" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="144" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
       <dataOutputObjs>Ang_7n</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="121" name="_ln148" lineNumber="148" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="1953393013" contextFuncName="config_source_x64" opcode="ret" m_display="0" m_topoIndex="63" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="126" name="_ln148" lineNumber="148" fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" fileDirectory=".." coreId="2328316924" contextFuncName="config_source_x64" opcode="ret" m_display="0" m_topoIndex="61" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp" linenumber="148" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="config_source_x64"/>
     </node_objs>
     <fileValidLineNumbers fileName="../../C-Codes/Fixed_x64/config_source_x64.cpp">
@@ -527,281 +513,253 @@
       <validLinenumbers>144</validLinenumbers>
       <validLinenumbers>148</validLinenumbers>
     </fileValidLineNumbers>
-    <fileValidLineNumbers fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h">
-      <validLinenumbers>831</validLinenumbers>
-      <validLinenumbers>850</validLinenumbers>
-      <validLinenumbers>851</validLinenumbers>
-    </fileValidLineNumbers>
-    <fileValidLineNumbers fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int.h">
-      <validLinenumbers>249</validLinenumbers>
-    </fileValidLineNumbers>
-    <fileValidLineNumbers fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h">
-      <validLinenumbers>353</validLinenumbers>
-    </fileValidLineNumbers>
   </blocks>
   <ScheduleInfo time="0"/>
-  <expressionNodes realName="ret_V_2_fu_434">
-    <nodeIds>108</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="and_ln353_3_fu_471">
-    <nodeIds>116</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="trunc_ln851_1_fu_370">
-    <nodeIds>93</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="p_Result_2_fu_410">
-    <nodeIds>104</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="p_Result_3_fu_453">
-    <nodeIds>113</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="trunc_ln851_2_fu_418">
-    <nodeIds>105</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="tmp_5_fu_354">
-    <nodeIds>91</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="ret_V_3_fu_477">
-    <nodeIds>117</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="ret_V_fu_338">
-    <nodeIds>86</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="select_ln112_fu_288">
-    <nodeIds>74</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="tmp_1_fu_252">
-    <nodeIds>69</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="tmp_9_fu_445">
-    <nodeIds>112</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="icmp_ln850_1_fu_374">
-    <nodeIds>94</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="icmp_ln850_2_fu_422">
-    <nodeIds>106</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="p_Result_s_fu_314">
-    <nodeIds>82</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="tmp_7_fu_402">
-    <nodeIds>103</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="tmp_fu_218">
-    <nodeIds>64</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="icmp_ln850_fu_326">
-    <nodeIds>84</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="select_ln101_fu_260">
+  <expressionNodes realName="select_ln62_fu_229">
     <nodeIds>70</nodeIds>
   </expressionNodes>
-  <expressionNodes realName="and_ln353_1_fu_380">
-    <nodeIds>95</nodeIds>
+  <expressionNodes realName="tmp_fu_243">
+    <nodeIds>72</nodeIds>
   </expressionNodes>
-  <expressionNodes realName="tmp_3_fu_306">
-    <nodeIds>81</nodeIds>
+  <expressionNodes realName="tmp_2_fu_311">
+    <nodeIds>82</nodeIds>
   </expressionNodes>
-  <expressionNodes realName="p_Result_1_fu_362">
-    <nodeIds>92</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="xor_ln870_fu_206">
-    <nodeIds>60</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="select_ln71_fu_226">
-    <nodeIds>65</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="and_ln353_2_fu_428">
-    <nodeIds>107</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="icmp_ln850_3_fu_465">
-    <nodeIds>115</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="ret_V_1_fu_386">
-    <nodeIds>96</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="and_ln353_fu_332">
-    <nodeIds>85</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="tmp_2_fu_280">
-    <nodeIds>73</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="trunc_ln851_3_fu_461">
-    <nodeIds>114</nodeIds>
-  </expressionNodes>
-  <expressionNodes realName="trunc_ln851_fu_322">
+  <expressionNodes realName="select_ln112_fu_319">
     <nodeIds>83</nodeIds>
   </expressionNodes>
-  <ioNodes realName="p_Val2_s_load_fu_302">
-    <nodeIds>80</nodeIds>
-  </ioNodes>
-  <ioNodes realName="store_ln113_store_fu_296">
-    <nodeIds>75</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln138_write_fu_149">
-    <nodeIds>99</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln135_write_fu_127">
-    <nodeIds>89</nodeIds>
-  </ioNodes>
-  <ioNodes realName="store_ln51_store_fu_212">
-    <nodeIds>63</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln137_write_fu_141">
-    <nodeIds>98</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln144_write_fu_194">
-    <nodeIds>120</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln140_write_fu_164">
-    <nodeIds>109</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln133_write_fu_112">
-    <nodeIds>79</nodeIds>
-  </ioNodes>
-  <ioNodes realName="p_Val2_3_load_fu_441">
-    <nodeIds>111</nodeIds>
-  </ioNodes>
-  <ioNodes realName="store_ln819_store_fu_234">
+  <expressionNodes realName="xor_ln870_fu_217">
     <nodeIds>66</nodeIds>
-  </ioNodes>
-  <ioNodes realName="p_Val2_2_load_fu_398">
+  </expressionNodes>
+  <expressionNodes realName="tmp_1_fu_283">
+    <nodeIds>78</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln132_fu_361">
+    <nodeIds>96</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_Result_s_fu_333">
+    <nodeIds>85</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln135_fu_388">
+    <nodeIds>105</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="zext_ln133_fu_370">
+    <nodeIds>99</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln71_fu_251">
+    <nodeIds>73</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln134_fu_379">
     <nodeIds>102</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln136_fu_401">
+    <nodeIds>108</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln132_fu_357">
+    <nodeIds>95</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln101_fu_291">
+    <nodeIds>79</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln140_fu_423">
+    <nodeIds>116</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln139_fu_410">
+    <nodeIds>113</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="sext_ln142_fu_445">
+    <nodeIds>122</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="empty_fu_209">
+    <nodeIds>33</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="select_ln141_fu_432">
+    <nodeIds>119</nodeIds>
+  </expressionNodes>
+  <ioNodes realName="store_ln103_store_fu_305">
+    <nodeIds>81</nodeIds>
   </ioNodes>
-  <ioNodes realName="p_Val2_1_load_fu_350">
-    <nodeIds>90</nodeIds>
+  <ioNodes realName="aux_f_V_load_load_fu_353">
+    <nodeIds>94</nodeIds>
   </ioNodes>
-  <ioNodes realName="sinc_read_read_fu_98">
-    <nodeIds>27</nodeIds>
-  </ioNodes>
-  <ioNodes realName="aux_A_1n_V_load_load_fu_345">
-    <nodeIds>88</nodeIds>
-  </ioNodes>
-  <ioNodes realName="store_ln76_store_fu_240">
-    <nodeIds>67</nodeIds>
-  </ioNodes>
-  <ioNodes realName="aux_A_5n_V_load_load_fu_393">
-    <nodeIds>100</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln141_write_fu_171">
+  <ioNodes realName="write_ln137_write_fu_149">
     <nodeIds>110</nodeIds>
   </ioNodes>
-  <ioNodes realName="write_ln134_write_fu_120">
-    <nodeIds>87</nodeIds>
+  <ioNodes realName="store_ln125_store_fu_341">
+    <nodeIds>88</nodeIds>
   </ioNodes>
-  <ioNodes realName="write_ln143_write_fu_186">
-    <nodeIds>119</nodeIds>
+  <ioNodes realName="write_ln142_write_fu_186">
+    <nodeIds>123</nodeIds>
   </ioNodes>
-  <ioNodes realName="write_ln132_write_fu_104">
-    <nodeIds>78</nodeIds>
+  <ioNodes realName="write_ln136_write_fu_142">
+    <nodeIds>109</nodeIds>
   </ioNodes>
-  <ioNodes realName="write_ln136_write_fu_134">
+  <ioNodes realName="write_ln132_write_fu_114">
     <nodeIds>97</nodeIds>
   </ioNodes>
-  <ioNodes realName="write_ln142_write_fu_179">
-    <nodeIds>118</nodeIds>
+  <ioNodes realName="write_ln143_write_fu_193">
+    <nodeIds>124</nodeIds>
   </ioNodes>
-  <ioNodes realName="store_ln80_store_fu_246">
-    <nodeIds>68</nodeIds>
+  <ioNodes realName="store_ln122_store_fu_347">
+    <nodeIds>91</nodeIds>
   </ioNodes>
-  <ioNodes realName="store_ln103_store_fu_274">
-    <nodeIds>72</nodeIds>
-  </ioNodes>
-  <ioNodes realName="write_ln139_write_fu_157">
-    <nodeIds>101</nodeIds>
-  </ioNodes>
-  <ioNodes realName="store_ln819_store_fu_268">
+  <ioNodes realName="store_ln63_store_fu_237">
     <nodeIds>71</nodeIds>
   </ioNodes>
-  <ioNodes realName="aux_sinc_V_load_load_fu_202">
-    <nodeIds>59</nodeIds>
+  <ioNodes realName="aux_Ang_7p_V_load_load_fu_441">
+    <nodeIds>121</nodeIds>
   </ioNodes>
-  <ioNodes realName="Sel_read_read_fu_92">
-    <nodeIds>26</nodeIds>
+  <ioNodes realName="store_ln80_store_fu_277">
+    <nodeIds>77</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln139_write_fu_165">
+    <nodeIds>114</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_Ang_1n_V_load_load_fu_397">
+    <nodeIds>107</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_sinc_V_load_load_fu_213">
+    <nodeIds>65</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_Ang_1p_V_load_load_fu_375">
+    <nodeIds>101</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln819_store_fu_259">
+    <nodeIds>74</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln819_store_fu_299">
+    <nodeIds>80</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln819_store_fu_271">
+    <nodeIds>76</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_A_1n_V_load_load_fu_384">
+    <nodeIds>104</nodeIds>
+  </ioNodes>
+  <ioNodes realName="sinc_read_read_fu_108">
+    <nodeIds>32</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_A_1p_V_load_load_fu_366">
+    <nodeIds>98</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln76_store_fu_265">
+    <nodeIds>75</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln51_store_fu_223">
+    <nodeIds>69</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_A_7p_V_load_load_fu_428">
+    <nodeIds>118</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_Ang_5n_V_load_load_fu_419">
+    <nodeIds>115</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln135_write_fu_135">
+    <nodeIds>106</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln144_write_fu_201">
+    <nodeIds>125</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln133_write_fu_121">
+    <nodeIds>100</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln141_write_fu_179">
+    <nodeIds>120</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln140_write_fu_172">
+    <nodeIds>117</nodeIds>
+  </ioNodes>
+  <ioNodes realName="Sel_read_read_fu_102">
+    <nodeIds>31</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln134_write_fu_128">
+    <nodeIds>103</nodeIds>
+  </ioNodes>
+  <ioNodes realName="write_ln138_write_fu_157">
+    <nodeIds>111</nodeIds>
+  </ioNodes>
+  <ioNodes realName="aux_A_5n_V_load_load_fu_406">
+    <nodeIds>112</nodeIds>
+  </ioNodes>
+  <ioNodes realName="store_ln113_store_fu_327">
+    <nodeIds>84</nodeIds>
   </ioNodes>
   <ioPorts name="A_1n">
     <contents name="write">
-      <nodeIds>89</nodeIds>
+      <nodeIds>106</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="A_1p">
     <contents name="write">
-      <nodeIds>79</nodeIds>
+      <nodeIds>100</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="A_5n">
     <contents name="write">
-      <nodeIds>101</nodeIds>
+      <nodeIds>114</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="A_5p">
     <contents name="write">
-      <nodeIds>98</nodeIds>
+      <nodeIds>110</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="A_7n">
     <contents name="write">
-      <nodeIds>119</nodeIds>
+      <nodeIds>124</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="A_7p">
     <contents name="write">
-      <nodeIds>110</nodeIds>
+      <nodeIds>120</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Ang_1n">
     <contents name="write">
-      <nodeIds>97</nodeIds>
+      <nodeIds>109</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Ang_1p">
     <contents name="write">
-      <nodeIds>87</nodeIds>
+      <nodeIds>103</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Ang_5n">
     <contents name="write">
-      <nodeIds>109</nodeIds>
+      <nodeIds>117</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Ang_5p">
     <contents name="write">
-      <nodeIds>99</nodeIds>
+      <nodeIds>111</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Ang_7n">
     <contents name="write">
-      <nodeIds>120</nodeIds>
+      <nodeIds>125</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Ang_7p">
     <contents name="write">
-      <nodeIds>118</nodeIds>
+      <nodeIds>123</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="Sel">
     <contents name="read">
-      <nodeIds>26</nodeIds>
+      <nodeIds>31</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="f">
     <contents name="write">
-      <nodeIds>78</nodeIds>
+      <nodeIds>97</nodeIds>
     </contents>
   </ioPorts>
   <ioPorts name="sinc">
     <contents name="read">
-      <nodeIds>27</nodeIds>
+      <nodeIds>32</nodeIds>
     </contents>
   </ioPorts>
   <fsm>
     <states id="1">
-      <operations id="26" stage="1" latency="1"/>
-      <operations id="27" stage="1" latency="1"/>
-      <operations id="28" stage="1" latency="1"/>
-      <operations id="29" stage="1" latency="1"/>
-      <operations id="30" stage="1" latency="1"/>
       <operations id="31" stage="1" latency="1"/>
       <operations id="32" stage="1" latency="1"/>
       <operations id="33" stage="1" latency="1"/>
@@ -833,12 +791,12 @@
       <operations id="59" stage="1" latency="1"/>
       <operations id="60" stage="1" latency="1"/>
       <operations id="61" stage="1" latency="1"/>
+      <operations id="62" stage="1" latency="1"/>
       <operations id="63" stage="1" latency="1"/>
       <operations id="64" stage="1" latency="1"/>
       <operations id="65" stage="1" latency="1"/>
       <operations id="66" stage="1" latency="1"/>
       <operations id="67" stage="1" latency="1"/>
-      <operations id="68" stage="1" latency="1"/>
       <operations id="69" stage="1" latency="1"/>
       <operations id="70" stage="1" latency="1"/>
       <operations id="71" stage="1" latency="1"/>
@@ -847,6 +805,7 @@
       <operations id="74" stage="1" latency="1"/>
       <operations id="75" stage="1" latency="1"/>
       <operations id="76" stage="1" latency="1"/>
+      <operations id="77" stage="1" latency="1"/>
       <operations id="78" stage="1" latency="1"/>
       <operations id="79" stage="1" latency="1"/>
       <operations id="80" stage="1" latency="1"/>
@@ -856,13 +815,10 @@
       <operations id="84" stage="1" latency="1"/>
       <operations id="85" stage="1" latency="1"/>
       <operations id="86" stage="1" latency="1"/>
-      <operations id="87" stage="1" latency="1"/>
       <operations id="88" stage="1" latency="1"/>
       <operations id="89" stage="1" latency="1"/>
-      <operations id="90" stage="1" latency="1"/>
       <operations id="91" stage="1" latency="1"/>
       <operations id="92" stage="1" latency="1"/>
-      <operations id="93" stage="1" latency="1"/>
       <operations id="94" stage="1" latency="1"/>
       <operations id="95" stage="1" latency="1"/>
       <operations id="96" stage="1" latency="1"/>
@@ -891,13 +847,20 @@
       <operations id="119" stage="1" latency="1"/>
       <operations id="120" stage="1" latency="1"/>
       <operations id="121" stage="1" latency="1"/>
+      <operations id="122" stage="1" latency="1"/>
+      <operations id="123" stage="1" latency="1"/>
+      <operations id="124" stage="1" latency="1"/>
+      <operations id="125" stage="1" latency="1"/>
+      <operations id="126" stage="1" latency="1"/>
     </states>
   </fsm>
   <CFGRegionsRoot>
     <cfgRegions mId="1" mTag="config_source_x64" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1">
-      <basicBlocks>62</basicBlocks>
-      <basicBlocks>77</basicBlocks>
-      <basicBlocks>122</basicBlocks>
+      <basicBlocks>68</basicBlocks>
+      <basicBlocks>87</basicBlocks>
+      <basicBlocks>90</basicBlocks>
+      <basicBlocks>93</basicBlocks>
+      <basicBlocks>127</basicBlocks>
       <mDfPipe/>
     </cfgRegions>
   </CFGRegionsRoot>

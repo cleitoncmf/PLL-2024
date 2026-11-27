@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date         : Wed Nov 18 15:54:10 2026
+| Date         : Wed Nov 25 16:22:16 2026
 | Host         : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file design_3_pwmExport_PLL2026_x64_0_0_utilization_synth.rpt -pb design_3_pwmExport_PLL2026_x64_0_0_utilization_synth.pb
 | Design       : design_3_pwmExport_PLL2026_x64_0_0
@@ -30,11 +30,11 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             |  623 |     0 |    134600 |  0.46 |
-|   LUT as Logic          |  623 |     0 |    134600 |  0.46 |
+| Slice LUTs*             | 1974 |     0 |    134600 |  1.47 |
+|   LUT as Logic          | 1974 |     0 |    134600 |  1.47 |
 |   LUT as Memory         |    0 |     0 |     46200 |  0.00 |
-| Slice Registers         |  124 |     0 |    269200 |  0.05 |
-|   Register as Flip Flop |  124 |     0 |    269200 |  0.05 |
+| Slice Registers         | 1571 |     0 |    269200 |  0.58 |
+|   Register as Flip Flop | 1571 |     0 |    269200 |  0.58 |
 |   Register as Latch     |    0 |     0 |    269200 |  0.00 |
 | F7 Muxes                |    0 |     0 |     67300 |  0.00 |
 | F8 Muxes                |    0 |     0 |     33650 |  0.00 |
@@ -56,8 +56,8 @@ Table of Contents
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
-| 0     |          Yes |         Set |            - |
-| 124   |          Yes |       Reset |            - |
+| 1     |          Yes |         Set |            - |
+| 1570  |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -80,8 +80,8 @@ Table of Contents
 +----------------+------+-------+-----------+-------+
 |    Site Type   | Used | Fixed | Available | Util% |
 +----------------+------+-------+-----------+-------+
-| DSPs           |   30 |     0 |       740 |  4.05 |
-|   DSP48E1 only |   30 |       |           |       |
+| DSPs           |   96 |     0 |       740 | 12.97 |
+|   DSP48E1 only |   96 |       |           |       |
 +----------------+------+-------+-----------+-------+
 
 
@@ -150,15 +150,16 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT4     |  206 |                 LUT |
-| LUT6     |  183 |                 LUT |
-| LUT2     |  131 |                 LUT |
-| FDRE     |  124 |        Flop & Latch |
-| CARRY4   |  100 |          CarryLogic |
-| LUT3     |   81 |                 LUT |
-| LUT5     |   62 |                 LUT |
-| LUT1     |   47 |                 LUT |
-| DSP48E1  |   30 |    Block Arithmetic |
+| FDRE     | 1570 |        Flop & Latch |
+| LUT6     |  638 |                 LUT |
+| LUT1     |  536 |                 LUT |
+| LUT4     |  324 |                 LUT |
+| CARRY4   |  316 |          CarryLogic |
+| LUT2     |  275 |                 LUT |
+| LUT3     |  230 |                 LUT |
+| LUT5     |  166 |                 LUT |
+| DSP48E1  |   96 |    Block Arithmetic |
+| FDSE     |    1 |        Flop & Latch |
 +----------+------+---------------------+
 
 

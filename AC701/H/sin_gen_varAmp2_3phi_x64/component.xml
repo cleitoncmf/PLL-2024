@@ -58,7 +58,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>07c8fa46</spirit:value>
+            <spirit:value>62db8c7c</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -74,7 +74,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>07c8fa46</spirit:value>
+            <spirit:value>62db8c7c</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -623,11 +623,11 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/syn/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.vhd</spirit:name>
+        <spirit:name>solution1/syn/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.v</spirit:name>
+        <spirit:name>solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -655,7 +655,7 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/syn/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.v</spirit:name>
+        <spirit:name>solution1/syn/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -683,7 +683,7 @@
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/impl/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.vhd</spirit:name>
+        <spirit:name>solution1/impl/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -747,11 +747,11 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/syn/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.vhd</spirit:name>
+        <spirit:name>solution1/syn/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.v</spirit:name>
+        <spirit:name>solution1/impl/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -779,7 +779,7 @@
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/syn/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.v</spirit:name>
+        <spirit:name>solution1/syn/verilog/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -807,7 +807,7 @@
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>solution1/impl/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1.vhd</spirit:name>
+        <spirit:name>solution1/impl/vhdl/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -862,22 +862,22 @@
         <xilinx:xpmLibrary>XPM_CDC</xilinx:xpmLibrary>
       </xilinx:xpmLibraries>
       <xilinx:coreRevision>2</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-11-06T13:56:42Z</xilinx:coreCreationDateTime>
+      <xilinx:coreCreationDateTime>2026-11-27T13:52:39Z</xilinx:coreCreationDateTime>
       <xilinx:tags>
         <xilinx:tag xilinx:name="nopcore"/>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@3d03ce86_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@37a54166_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@14c0af40_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@1d3b9e35_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@3f9cb4d3_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@50f7e183_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@408705f3_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5cf7aa2d_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@197d580c_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@85fc27e_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@19d06f8c_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23f240ed_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7c094885_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7a0cce1b_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/sin_gen_varAmp2_3phi_x64</xilinx:tag>
       </xilinx:tags>
     </xilinx:coreExtensions>
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2020.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="8dbc1aa5"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="53b5fecc"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="b8b4e9a8"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="f7015aa0"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="e66f6ba7"/>
     </xilinx:packagingInfo>

@@ -48,7 +48,7 @@ end;
 architecture behav of sin_gen_varAmp2_3phi_x64 is 
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "sin_gen_varAmp2_3phi_x64_sin_gen_varAmp2_3phi_x64,hls_ip_2020_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7a200t-fbg676-2,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=7.300000,HLS_SYN_LAT=21,HLS_SYN_TPT=none,HLS_SYN_MEM=42,HLS_SYN_DSP=0,HLS_SYN_FF=13657,HLS_SYN_LUT=19527,HLS_VERSION=2020_2}";
+    "sin_gen_varAmp2_3phi_x64_sin_gen_varAmp2_3phi_x64,hls_ip_2020_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7a200t-fbg676-2,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=7.300000,HLS_SYN_LAT=21,HLS_SYN_TPT=none,HLS_SYN_MEM=42,HLS_SYN_DSP=0,HLS_SYN_FF=13653,HLS_SYN_LUT=19527,HLS_VERSION=2020_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_fsm_state1 : STD_LOGIC_VECTOR (19 downto 0) := "00000000000000000001";
@@ -86,9 +86,9 @@ architecture behav of sin_gen_varAmp2_3phi_x64 is
     constant ap_const_lv32_12 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000010010";
     constant ap_const_lv32_13 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000010011";
     constant ap_const_boolean_0 : BOOLEAN := false;
-    constant ap_const_lv98_20F126086 : STD_LOGIC_VECTOR (97 downto 0) := "00000000000000000000000000000000000000000000000000000000000000001000001111000100100110000010000110";
+    constant ap_const_lv96_D2D4269C : STD_LOGIC_VECTOR (95 downto 0) := "000000000000000000000000000000000000000000000000000000000000000011010010110101000010011010011100";
     constant ap_const_lv32_30 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000110000";
-    constant ap_const_lv32_61 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000001100001";
+    constant ap_const_lv32_5F : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000001011111";
     constant ap_const_lv64_6487ED5110B46 : STD_LOGIC_VECTOR (63 downto 0) := "0000000000000110010010000111111011010101000100010000101101000110";
     constant ap_const_lv112_5000000000000 : STD_LOGIC_VECTOR (111 downto 0) := "0000000000000000000000000000000000000000000000000000000000000101000000000000000000000000000000000000000000000000";
     constant ap_const_lv32_6F : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000001101111";
@@ -103,13 +103,13 @@ architecture behav of sin_gen_varAmp2_3phi_x64 is
     attribute fsm_encoding of ap_CS_fsm_state1 : signal is "none";
     signal aux_sinc_V : STD_LOGIC_VECTOR (0 downto 0) := "0";
     signal wt_V : STD_LOGIC_VECTOR (63 downto 0) := "0000000000000000000000000000000000000000000000000000000000000000";
-    signal dwt_V : STD_LOGIC_VECTOR (49 downto 0) := "00000000000000000000000000000000000000000000000000";
+    signal dwt_V : STD_LOGIC_VECTOR (47 downto 0) := "000000000000000000000000000000000000000000000000";
     signal va_V : STD_LOGIC_VECTOR (63 downto 0) := "0000000000000000000000000000000000000000000000000000000000000000";
     signal vb_V : STD_LOGIC_VECTOR (63 downto 0) := "0000000000000000000000000000000000000000000000000000000000000000";
     signal vc_V : STD_LOGIC_VECTOR (63 downto 0) := "0000000000000000000000000000000000000000000000000000000000000000";
     signal xor_ln870_fu_244_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal xor_ln870_reg_595 : STD_LOGIC_VECTOR (0 downto 0);
-    signal trunc_ln_reg_609 : STD_LOGIC_VECTOR (49 downto 0);
+    signal trunc_ln_reg_609 : STD_LOGIC_VECTOR (47 downto 0);
     signal ap_CS_fsm_state5 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state5 : signal is "none";
     signal r_V_1_fu_299_p3 : STD_LOGIC_VECTOR (63 downto 0);
@@ -231,8 +231,8 @@ architecture behav of sin_gen_varAmp2_3phi_x64 is
     signal ap_sig_allocacmp_va_V_load : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_sig_allocacmp_vb_V_load : STD_LOGIC_VECTOR (63 downto 0);
     signal ap_sig_allocacmp_vc_V_load : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_fu_264_p1 : STD_LOGIC_VECTOR (34 downto 0);
-    signal grp_fu_264_p2 : STD_LOGIC_VECTOR (97 downto 0);
+    signal grp_fu_264_p1 : STD_LOGIC_VECTOR (32 downto 0);
+    signal grp_fu_264_p2 : STD_LOGIC_VECTOR (95 downto 0);
     signal sext_ln708_fu_286_p1 : STD_LOGIC_VECTOR (63 downto 0);
     signal icmp_ln1495_fu_289_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal add_ln703_fu_294_p2 : STD_LOGIC_VECTOR (63 downto 0);
@@ -270,7 +270,7 @@ architecture behav of sin_gen_varAmp2_3phi_x64 is
     end component;
 
 
-    component sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1 IS
+    component sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1 IS
     generic (
         ID : INTEGER;
         NUM_STAGE : INTEGER;
@@ -281,9 +281,9 @@ architecture behav of sin_gen_varAmp2_3phi_x64 is
         clk : IN STD_LOGIC;
         reset : IN STD_LOGIC;
         din0 : IN STD_LOGIC_VECTOR (63 downto 0);
-        din1 : IN STD_LOGIC_VECTOR (34 downto 0);
+        din1 : IN STD_LOGIC_VECTOR (32 downto 0);
         ce : IN STD_LOGIC;
-        dout : OUT STD_LOGIC_VECTOR (97 downto 0) );
+        dout : OUT STD_LOGIC_VECTOR (95 downto 0) );
     end component;
 
 
@@ -400,13 +400,13 @@ begin
         theta_in => add_ln703_9_reg_676,
         ap_return => grp_sin_2000_fu_233_ap_return);
 
-    mul_64s_35ns_98_5_1_U5 : component sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1
+    mul_64s_33ns_96_5_1_U5 : component sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1
     generic map (
         ID => 1,
         NUM_STAGE => 5,
         din0_WIDTH => 64,
-        din1_WIDTH => 35,
-        dout_WIDTH => 98)
+        din1_WIDTH => 33,
+        dout_WIDTH => 96)
     port map (
         clk => ap_clk,
         reset => ap_rst,
@@ -739,8 +739,8 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state5)) then
-                dwt_V <= grp_fu_264_p2(97 downto 48);
-                trunc_ln_reg_609 <= grp_fu_264_p2(97 downto 48);
+                dwt_V <= grp_fu_264_p2(95 downto 48);
+                trunc_ln_reg_609 <= grp_fu_264_p2(95 downto 48);
             end if;
         end if;
     end process;
@@ -987,7 +987,7 @@ begin
         end if; 
     end process;
 
-    grp_fu_264_p1 <= ap_const_lv98_20F126086(35 - 1 downto 0);
+    grp_fu_264_p1 <= ap_const_lv96_D2D4269C(33 - 1 downto 0);
     grp_fu_316_p1 <= ap_const_lv112_5000000000000(52 - 1 downto 0);
     grp_fu_382_p1 <= sext_ln1115_1_fu_376_p1(64 - 1 downto 0);
     grp_fu_394_p1 <= sext_ln1115_2_fu_388_p1(64 - 1 downto 0);

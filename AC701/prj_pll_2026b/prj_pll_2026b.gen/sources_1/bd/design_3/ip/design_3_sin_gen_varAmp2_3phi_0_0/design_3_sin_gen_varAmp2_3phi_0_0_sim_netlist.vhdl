@@ -1,11 +1,11 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
--- Date        : Fri Nov  6 11:28:39 2026
+-- Date        : Fri Nov 27 10:54:06 2026
 -- Host        : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode funcsim -rename_top design_3_sin_gen_varAmp2_3phi_0_0 -prefix
---               design_3_sin_gen_varAmp2_3phi_0_0_ design_2_sin_gen_varAmp2_3phi_0_0_sim_netlist.vhdl
--- Design      : design_2_sin_gen_varAmp2_3phi_0_0
+-- Command     : write_vhdl -force -mode funcsim
+--               c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0_sim_netlist.vhdl
+-- Design      : design_3_sin_gen_varAmp2_3phi_0_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
 -- Device      : xc7a200tfbg676-2
@@ -59,6 +59,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff2_reg[111]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \buff2_reg[108]_0\ : in STD_LOGIC_VECTOR ( 75 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3 is
@@ -49899,7 +49901,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1 is
+entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1 is
   port (
     \buff1_reg__1_0\ : out STD_LOGIC_VECTOR ( 18 downto 0 );
     \buff1_reg[1]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -49917,7 +49919,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_4\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_5\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_6\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_7\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[15]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[4]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[5]_0\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -49929,16 +49930,17 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_3 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_4 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_5 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    buff1_reg_6 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    Q : out STD_LOGIC_VECTOR ( 49 downto 0 );
+    Q : out STD_LOGIC_VECTOR ( 47 downto 0 );
     ap_clk : in STD_LOGIC;
     f : in STD_LOGIC_VECTOR ( 63 downto 0 );
-    \buff2_reg[97]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
-    \buff2_reg[96]_0\ : in STD_LOGIC_VECTOR ( 48 downto 0 )
+    \buff2_reg[95]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
+    \buff2_reg[92]_0\ : in STD_LOGIC_VECTOR ( 44 downto 0 )
   );
-end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1";
+end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1;
 
-architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1 is
+architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1 is
   signal \buff0_reg__0_n_106\ : STD_LOGIC;
   signal \buff0_reg__0_n_107\ : STD_LOGIC;
   signal \buff0_reg__0_n_108\ : STD_LOGIC;
@@ -50041,6 +50043,36 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal \buff0_reg__1_n_151\ : STD_LOGIC;
   signal \buff0_reg__1_n_152\ : STD_LOGIC;
   signal \buff0_reg__1_n_153\ : STD_LOGIC;
+  signal \buff0_reg__1_n_24\ : STD_LOGIC;
+  signal \buff0_reg__1_n_25\ : STD_LOGIC;
+  signal \buff0_reg__1_n_26\ : STD_LOGIC;
+  signal \buff0_reg__1_n_27\ : STD_LOGIC;
+  signal \buff0_reg__1_n_28\ : STD_LOGIC;
+  signal \buff0_reg__1_n_29\ : STD_LOGIC;
+  signal \buff0_reg__1_n_30\ : STD_LOGIC;
+  signal \buff0_reg__1_n_31\ : STD_LOGIC;
+  signal \buff0_reg__1_n_32\ : STD_LOGIC;
+  signal \buff0_reg__1_n_33\ : STD_LOGIC;
+  signal \buff0_reg__1_n_34\ : STD_LOGIC;
+  signal \buff0_reg__1_n_35\ : STD_LOGIC;
+  signal \buff0_reg__1_n_36\ : STD_LOGIC;
+  signal \buff0_reg__1_n_37\ : STD_LOGIC;
+  signal \buff0_reg__1_n_38\ : STD_LOGIC;
+  signal \buff0_reg__1_n_39\ : STD_LOGIC;
+  signal \buff0_reg__1_n_40\ : STD_LOGIC;
+  signal \buff0_reg__1_n_41\ : STD_LOGIC;
+  signal \buff0_reg__1_n_42\ : STD_LOGIC;
+  signal \buff0_reg__1_n_43\ : STD_LOGIC;
+  signal \buff0_reg__1_n_44\ : STD_LOGIC;
+  signal \buff0_reg__1_n_45\ : STD_LOGIC;
+  signal \buff0_reg__1_n_46\ : STD_LOGIC;
+  signal \buff0_reg__1_n_47\ : STD_LOGIC;
+  signal \buff0_reg__1_n_48\ : STD_LOGIC;
+  signal \buff0_reg__1_n_49\ : STD_LOGIC;
+  signal \buff0_reg__1_n_50\ : STD_LOGIC;
+  signal \buff0_reg__1_n_51\ : STD_LOGIC;
+  signal \buff0_reg__1_n_52\ : STD_LOGIC;
+  signal \buff0_reg__1_n_53\ : STD_LOGIC;
   signal \buff0_reg__1_n_58\ : STD_LOGIC;
   signal \buff0_reg__1_n_59\ : STD_LOGIC;
   signal \buff0_reg__1_n_60\ : STD_LOGIC;
@@ -50277,7 +50309,7 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal \buff1_reg__1_n_97\ : STD_LOGIC;
   signal \buff1_reg__1_n_98\ : STD_LOGIC;
   signal \buff1_reg__1_n_99\ : STD_LOGIC;
-  signal \buff1_reg__2\ : STD_LOGIC_VECTOR ( 97 to 97 );
+  signal \buff1_reg__2\ : STD_LOGIC_VECTOR ( 95 downto 93 );
   signal \buff1_reg_n_0_[0]\ : STD_LOGIC;
   signal \buff1_reg_n_0_[10]\ : STD_LOGIC;
   signal \buff1_reg_n_0_[11]\ : STD_LOGIC;
@@ -50343,7 +50375,13 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal buff1_reg_n_97 : STD_LOGIC;
   signal buff1_reg_n_98 : STD_LOGIC;
   signal buff1_reg_n_99 : STD_LOGIC;
-  signal \buff2[97]_i_2_n_0\ : STD_LOGIC;
+  signal \buff2[95]_i_2_n_0\ : STD_LOGIC;
+  signal \buff2[95]_i_3_n_0\ : STD_LOGIC;
+  signal \buff2[95]_i_4_n_0\ : STD_LOGIC;
+  signal \buff2[95]_i_5_n_0\ : STD_LOGIC;
+  signal \buff2[95]_i_6_n_0\ : STD_LOGIC;
+  signal \buff2_reg[95]_i_1_n_2\ : STD_LOGIC;
+  signal \buff2_reg[95]_i_1_n_3\ : STD_LOGIC;
   signal \tmp_product__0_n_106\ : STD_LOGIC;
   signal \tmp_product__0_n_107\ : STD_LOGIC;
   signal \tmp_product__0_n_108\ : STD_LOGIC;
@@ -50446,6 +50484,36 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal tmp_product_n_151 : STD_LOGIC;
   signal tmp_product_n_152 : STD_LOGIC;
   signal tmp_product_n_153 : STD_LOGIC;
+  signal tmp_product_n_24 : STD_LOGIC;
+  signal tmp_product_n_25 : STD_LOGIC;
+  signal tmp_product_n_26 : STD_LOGIC;
+  signal tmp_product_n_27 : STD_LOGIC;
+  signal tmp_product_n_28 : STD_LOGIC;
+  signal tmp_product_n_29 : STD_LOGIC;
+  signal tmp_product_n_30 : STD_LOGIC;
+  signal tmp_product_n_31 : STD_LOGIC;
+  signal tmp_product_n_32 : STD_LOGIC;
+  signal tmp_product_n_33 : STD_LOGIC;
+  signal tmp_product_n_34 : STD_LOGIC;
+  signal tmp_product_n_35 : STD_LOGIC;
+  signal tmp_product_n_36 : STD_LOGIC;
+  signal tmp_product_n_37 : STD_LOGIC;
+  signal tmp_product_n_38 : STD_LOGIC;
+  signal tmp_product_n_39 : STD_LOGIC;
+  signal tmp_product_n_40 : STD_LOGIC;
+  signal tmp_product_n_41 : STD_LOGIC;
+  signal tmp_product_n_42 : STD_LOGIC;
+  signal tmp_product_n_43 : STD_LOGIC;
+  signal tmp_product_n_44 : STD_LOGIC;
+  signal tmp_product_n_45 : STD_LOGIC;
+  signal tmp_product_n_46 : STD_LOGIC;
+  signal tmp_product_n_47 : STD_LOGIC;
+  signal tmp_product_n_48 : STD_LOGIC;
+  signal tmp_product_n_49 : STD_LOGIC;
+  signal tmp_product_n_50 : STD_LOGIC;
+  signal tmp_product_n_51 : STD_LOGIC;
+  signal tmp_product_n_52 : STD_LOGIC;
+  signal tmp_product_n_53 : STD_LOGIC;
   signal tmp_product_n_58 : STD_LOGIC;
   signal tmp_product_n_59 : STD_LOGIC;
   signal tmp_product_n_60 : STD_LOGIC;
@@ -50513,7 +50581,6 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal \NLW_buff0_reg__1_PATTERNBDETECT_UNCONNECTED\ : STD_LOGIC;
   signal \NLW_buff0_reg__1_PATTERNDETECT_UNCONNECTED\ : STD_LOGIC;
   signal \NLW_buff0_reg__1_UNDERFLOW_UNCONNECTED\ : STD_LOGIC;
-  signal \NLW_buff0_reg__1_ACOUT_UNCONNECTED\ : STD_LOGIC_VECTOR ( 29 downto 0 );
   signal \NLW_buff0_reg__1_BCOUT_UNCONNECTED\ : STD_LOGIC_VECTOR ( 17 downto 0 );
   signal \NLW_buff0_reg__1_CARRYOUT_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal NLW_buff1_reg_CARRYCASCOUT_UNCONNECTED : STD_LOGIC;
@@ -50546,15 +50613,14 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal \NLW_buff1_reg__1_BCOUT_UNCONNECTED\ : STD_LOGIC_VECTOR ( 17 downto 0 );
   signal \NLW_buff1_reg__1_CARRYOUT_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_buff1_reg__1_PCOUT_UNCONNECTED\ : STD_LOGIC_VECTOR ( 47 downto 0 );
-  signal \NLW_buff2_reg[97]_i_1_CO_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
-  signal \NLW_buff2_reg[97]_i_1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 1 );
+  signal \NLW_buff2_reg[95]_i_1_CO_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 2 );
+  signal \NLW_buff2_reg[95]_i_1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 to 3 );
   signal NLW_tmp_product_CARRYCASCOUT_UNCONNECTED : STD_LOGIC;
   signal NLW_tmp_product_MULTSIGNOUT_UNCONNECTED : STD_LOGIC;
   signal NLW_tmp_product_OVERFLOW_UNCONNECTED : STD_LOGIC;
   signal NLW_tmp_product_PATTERNBDETECT_UNCONNECTED : STD_LOGIC;
   signal NLW_tmp_product_PATTERNDETECT_UNCONNECTED : STD_LOGIC;
   signal NLW_tmp_product_UNDERFLOW_UNCONNECTED : STD_LOGIC;
-  signal NLW_tmp_product_ACOUT_UNCONNECTED : STD_LOGIC_VECTOR ( 29 downto 0 );
   signal NLW_tmp_product_BCOUT_UNCONNECTED : STD_LOGIC_VECTOR ( 17 downto 0 );
   signal NLW_tmp_product_CARRYOUT_UNCONNECTED : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_tmp_product__0_CARRYCASCOUT_UNCONNECTED\ : STD_LOGIC;
@@ -50569,10 +50635,10 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal \NLW_tmp_product__0_P_UNCONNECTED\ : STD_LOGIC_VECTOR ( 47 downto 0 );
   attribute METHODOLOGY_DRC_VIOS : string;
   attribute METHODOLOGY_DRC_VIOS of buff0_reg : label is "{SYNTH-10 {cell *THIS*} {string 13x18 8}}";
-  attribute METHODOLOGY_DRC_VIOS of \buff0_reg__0\ : label is "{SYNTH-10 {cell *THIS*} {string 18x19 8}}";
+  attribute METHODOLOGY_DRC_VIOS of \buff0_reg__0\ : label is "{SYNTH-10 {cell *THIS*} {string 18x17 8}}";
   attribute METHODOLOGY_DRC_VIOS of \buff0_reg__1\ : label is "{SYNTH-10 {cell *THIS*} {string 18x18 8}}";
-  attribute METHODOLOGY_DRC_VIOS of buff1_reg : label is "{SYNTH-10 {cell *THIS*} {string 13x19 8}}";
-  attribute METHODOLOGY_DRC_VIOS of \buff1_reg__0\ : label is "{SYNTH-10 {cell *THIS*} {string 18x19 8}}";
+  attribute METHODOLOGY_DRC_VIOS of buff1_reg : label is "{SYNTH-10 {cell *THIS*} {string 13x17 8}}";
+  attribute METHODOLOGY_DRC_VIOS of \buff1_reg__0\ : label is "{SYNTH-10 {cell *THIS*} {string 18x17 8}}";
   attribute METHODOLOGY_DRC_VIOS of \buff1_reg__1\ : label is "{SYNTH-10 {cell *THIS*} {string 18x18 8}}";
   attribute HLUTNM : string;
   attribute HLUTNM of \buff2[52]_i_3\ : label is "lutpair176";
@@ -50598,9 +50664,9 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   attribute HLUTNM of \buff2[64]_i_8\ : label is "lutpair186";
   attribute HLUTNM of \buff2[64]_i_9\ : label is "lutpair185";
   attribute ADDER_THRESHOLD : integer;
-  attribute ADDER_THRESHOLD of \buff2_reg[97]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \buff2_reg[95]_i_1\ : label is 35;
   attribute METHODOLOGY_DRC_VIOS of tmp_product : label is "{SYNTH-10 {cell *THIS*} {string 18x18 8}}";
-  attribute METHODOLOGY_DRC_VIOS of \tmp_product__0\ : label is "{SYNTH-10 {cell *THIS*} {string 18x19 8}}";
+  attribute METHODOLOGY_DRC_VIOS of \tmp_product__0\ : label is "{SYNTH-10 {cell *THIS*} {string 18x17 8}}";
 begin
   \buff1_reg[4]_0\(3 downto 0) <= \^buff1_reg[4]_0\(3 downto 0);
   \buff1_reg[8]_0\(3 downto 0) <= \^buff1_reg[8]_0\(3 downto 0);
@@ -50635,7 +50701,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
       USE_SIMD => "ONE48"
     )
         port map (
-      A(29 downto 0) => B"000000000000000110000010000110",
+      A(29 downto 0) => B"000000000000000010011010011100",
       ACIN(29 downto 0) => B"000000000000000000000000000000",
       ACOUT(29 downto 0) => NLW_buff0_reg_ACOUT_UNCONNECTED(29 downto 0),
       ALUMODE(3 downto 0) => B"0000",
@@ -50786,14 +50852,14 @@ buff0_reg: unisim.vcomponents.DSP48E1
     );
 \buff0_reg__0\: unisim.vcomponents.DSP48E1
     generic map(
-      ACASCREG => 0,
+      ACASCREG => 1,
       ADREG => 1,
       ALUMODEREG => 0,
-      AREG => 0,
+      AREG => 1,
       AUTORESET_PATDET => "NO_RESET",
       A_INPUT => "DIRECT",
-      BCASCREG => 1,
-      BREG => 1,
+      BCASCREG => 0,
+      BREG => 0,
       B_INPUT => "DIRECT",
       CARRYINREG => 0,
       CARRYINSELREG => 0,
@@ -50813,12 +50879,12 @@ buff0_reg: unisim.vcomponents.DSP48E1
       USE_SIMD => "ONE48"
     )
         port map (
-      A(29 downto 0) => B"000000000000010000011110001001",
+      A(29 downto 17) => B"0000000000000",
+      A(16 downto 0) => f(33 downto 17),
       ACIN(29 downto 0) => B"000000000000000000000000000000",
       ACOUT(29 downto 0) => \NLW_buff0_reg__0_ACOUT_UNCONNECTED\(29 downto 0),
       ALUMODE(3 downto 0) => B"0000",
-      B(17) => '0',
-      B(16 downto 0) => f(33 downto 17),
+      B(17 downto 0) => B"000110100101101010",
       BCIN(17 downto 0) => B"000000000000000000",
       BCOUT(17 downto 0) => \NLW_buff0_reg__0_BCOUT_UNCONNECTED\(17 downto 0),
       C(47 downto 0) => B"111111111111111111111111111111111111111111111111",
@@ -50828,11 +50894,11 @@ buff0_reg: unisim.vcomponents.DSP48E1
       CARRYINSEL(2 downto 0) => B"000",
       CARRYOUT(3 downto 0) => \NLW_buff0_reg__0_CARRYOUT_UNCONNECTED\(3 downto 0),
       CEA1 => '0',
-      CEA2 => '0',
+      CEA2 => '1',
       CEAD => '0',
       CEALUMODE => '0',
       CEB1 => '0',
-      CEB2 => '1',
+      CEB2 => '0',
       CEC => '0',
       CECARRYIN => '0',
       CECTRL => '0',
@@ -50943,9 +51009,38 @@ buff0_reg: unisim.vcomponents.DSP48E1
       A(29 downto 17) => B"0000000000000",
       A(16 downto 0) => f(16 downto 0),
       ACIN(29 downto 0) => B"000000000000000000000000000000",
-      ACOUT(29 downto 0) => \NLW_buff0_reg__1_ACOUT_UNCONNECTED\(29 downto 0),
+      ACOUT(29) => \buff0_reg__1_n_24\,
+      ACOUT(28) => \buff0_reg__1_n_25\,
+      ACOUT(27) => \buff0_reg__1_n_26\,
+      ACOUT(26) => \buff0_reg__1_n_27\,
+      ACOUT(25) => \buff0_reg__1_n_28\,
+      ACOUT(24) => \buff0_reg__1_n_29\,
+      ACOUT(23) => \buff0_reg__1_n_30\,
+      ACOUT(22) => \buff0_reg__1_n_31\,
+      ACOUT(21) => \buff0_reg__1_n_32\,
+      ACOUT(20) => \buff0_reg__1_n_33\,
+      ACOUT(19) => \buff0_reg__1_n_34\,
+      ACOUT(18) => \buff0_reg__1_n_35\,
+      ACOUT(17) => \buff0_reg__1_n_36\,
+      ACOUT(16) => \buff0_reg__1_n_37\,
+      ACOUT(15) => \buff0_reg__1_n_38\,
+      ACOUT(14) => \buff0_reg__1_n_39\,
+      ACOUT(13) => \buff0_reg__1_n_40\,
+      ACOUT(12) => \buff0_reg__1_n_41\,
+      ACOUT(11) => \buff0_reg__1_n_42\,
+      ACOUT(10) => \buff0_reg__1_n_43\,
+      ACOUT(9) => \buff0_reg__1_n_44\,
+      ACOUT(8) => \buff0_reg__1_n_45\,
+      ACOUT(7) => \buff0_reg__1_n_46\,
+      ACOUT(6) => \buff0_reg__1_n_47\,
+      ACOUT(5) => \buff0_reg__1_n_48\,
+      ACOUT(4) => \buff0_reg__1_n_49\,
+      ACOUT(3) => \buff0_reg__1_n_50\,
+      ACOUT(2) => \buff0_reg__1_n_51\,
+      ACOUT(1) => \buff0_reg__1_n_52\,
+      ACOUT(0) => \buff0_reg__1_n_53\,
       ALUMODE(3 downto 0) => B"0000",
-      B(17 downto 0) => B"000110000010000110",
+      B(17 downto 0) => B"000010011010011100",
       BCIN(17 downto 0) => B"000000000000000000",
       BCOUT(17 downto 0) => \NLW_buff0_reg__1_BCOUT_UNCONNECTED\(17 downto 0),
       C(47 downto 0) => B"111111111111111111111111111111111111111111111111",
@@ -51114,7 +51209,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       USE_SIMD => "ONE48"
     )
         port map (
-      A(29 downto 0) => B"000000000000010000011110001001",
+      A(29 downto 0) => B"000000000000000110100101101010",
       ACIN(29 downto 0) => B"000000000000000000000000000000",
       ACOUT(29 downto 0) => NLW_buff1_reg_ACOUT_UNCONNECTED(29 downto 0),
       ALUMODE(3 downto 0) => B"0000",
@@ -51542,9 +51637,9 @@ buff1_reg: unisim.vcomponents.DSP48E1
       ALUMODEREG => 0,
       AREG => 0,
       AUTORESET_PATDET => "NO_RESET",
-      A_INPUT => "DIRECT",
-      BCASCREG => 1,
-      BREG => 1,
+      A_INPUT => "CASCADE",
+      BCASCREG => 0,
+      BREG => 0,
       B_INPUT => "DIRECT",
       CARRYINREG => 0,
       CARRYINSELREG => 0,
@@ -51564,12 +51659,40 @@ buff1_reg: unisim.vcomponents.DSP48E1
       USE_SIMD => "ONE48"
     )
         port map (
-      A(29 downto 0) => B"000000000000010000011110001001",
-      ACIN(29 downto 0) => B"000000000000000000000000000000",
+      A(29 downto 0) => B"000000000000000000000000000000",
+      ACIN(29) => tmp_product_n_24,
+      ACIN(28) => tmp_product_n_25,
+      ACIN(27) => tmp_product_n_26,
+      ACIN(26) => tmp_product_n_27,
+      ACIN(25) => tmp_product_n_28,
+      ACIN(24) => tmp_product_n_29,
+      ACIN(23) => tmp_product_n_30,
+      ACIN(22) => tmp_product_n_31,
+      ACIN(21) => tmp_product_n_32,
+      ACIN(20) => tmp_product_n_33,
+      ACIN(19) => tmp_product_n_34,
+      ACIN(18) => tmp_product_n_35,
+      ACIN(17) => tmp_product_n_36,
+      ACIN(16) => tmp_product_n_37,
+      ACIN(15) => tmp_product_n_38,
+      ACIN(14) => tmp_product_n_39,
+      ACIN(13) => tmp_product_n_40,
+      ACIN(12) => tmp_product_n_41,
+      ACIN(11) => tmp_product_n_42,
+      ACIN(10) => tmp_product_n_43,
+      ACIN(9) => tmp_product_n_44,
+      ACIN(8) => tmp_product_n_45,
+      ACIN(7) => tmp_product_n_46,
+      ACIN(6) => tmp_product_n_47,
+      ACIN(5) => tmp_product_n_48,
+      ACIN(4) => tmp_product_n_49,
+      ACIN(3) => tmp_product_n_50,
+      ACIN(2) => tmp_product_n_51,
+      ACIN(1) => tmp_product_n_52,
+      ACIN(0) => tmp_product_n_53,
       ACOUT(29 downto 0) => \NLW_buff1_reg__0_ACOUT_UNCONNECTED\(29 downto 0),
       ALUMODE(3 downto 0) => B"0000",
-      B(17) => '0',
-      B(16 downto 0) => f(50 downto 34),
+      B(17 downto 0) => B"000110100101101010",
       BCIN(17 downto 0) => B"000000000000000000",
       BCOUT(17 downto 0) => \NLW_buff1_reg__0_BCOUT_UNCONNECTED\(17 downto 0),
       C(47 downto 0) => B"111111111111111111111111111111111111111111111111",
@@ -51583,7 +51706,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       CEAD => '0',
       CEALUMODE => '0',
       CEB1 => '0',
-      CEB2 => '1',
+      CEB2 => '0',
       CEC => '0',
       CECARRYIN => '0',
       CECTRL => '0',
@@ -51743,7 +51866,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       ACIN(29 downto 0) => B"000000000000000000000000000000",
       ACOUT(29 downto 0) => \NLW_buff1_reg__1_ACOUT_UNCONNECTED\(29 downto 0),
       ALUMODE(3 downto 0) => B"0000",
-      B(17 downto 0) => B"000110000010000110",
+      B(17 downto 0) => B"000010011010011100",
       BCIN(17 downto 0) => B"000000000000000000",
       BCOUT(17 downto 0) => \NLW_buff1_reg__1_BCOUT_UNCONNECTED\(17 downto 0),
       C(47 downto 0) => B"111111111111111111111111111111111111111111111111",
@@ -52974,29 +53097,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I5 => buff1_reg_n_85,
       O => \buff1_reg__0_6\(0)
     );
-\buff2[96]_i_2__8\: unisim.vcomponents.LUT4
-    generic map(
-      INIT => X"E00E"
-    )
-        port map (
-      I0 => buff1_reg_n_79,
-      I1 => \buff1_reg__0_n_62\,
-      I2 => buff1_reg_n_78,
-      I3 => \buff1_reg__0_n_61\,
-      O => buff1_reg_6(3)
-    );
-\buff2[96]_i_3__8\: unisim.vcomponents.LUT4
-    generic map(
-      INIT => X"E00E"
-    )
-        port map (
-      I0 => buff1_reg_n_80,
-      I1 => \buff1_reg__0_n_63\,
-      I2 => buff1_reg_n_79,
-      I3 => \buff1_reg__0_n_62\,
-      O => buff1_reg_6(2)
-    );
-\buff2[96]_i_4__8\: unisim.vcomponents.LUT4
+\buff2[95]_i_2\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"E00E"
     )
@@ -53005,9 +53106,9 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I1 => \buff1_reg__0_n_64\,
       I2 => buff1_reg_n_80,
       I3 => \buff1_reg__0_n_63\,
-      O => buff1_reg_6(1)
+      O => \buff2[95]_i_2_n_0\
     );
-\buff2[96]_i_5__8\: unisim.vcomponents.LUT4
+\buff2[95]_i_3\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"E00E"
     )
@@ -53016,22 +53117,9 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I1 => \buff1_reg__0_n_65\,
       I2 => buff1_reg_n_81,
       I3 => \buff1_reg__0_n_64\,
-      O => buff1_reg_6(0)
+      O => \buff2[95]_i_3_n_0\
     );
-\buff2[96]_i_6\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"E11E0FF00FF01EE1"
-    )
-        port map (
-      I0 => \buff1_reg__0_n_62\,
-      I1 => buff1_reg_n_79,
-      I2 => \buff1_reg__0_n_60\,
-      I3 => buff1_reg_n_77,
-      I4 => \buff1_reg__0_n_61\,
-      I5 => buff1_reg_n_78,
-      O => \buff1_reg__0_7\(3)
-    );
-\buff2[96]_i_7\: unisim.vcomponents.LUT6
+\buff2[95]_i_4\: unisim.vcomponents.LUT6
     generic map(
       INIT => X"E11E0FF00FF01EE1"
     )
@@ -53042,9 +53130,9 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I3 => buff1_reg_n_78,
       I4 => \buff1_reg__0_n_62\,
       I5 => buff1_reg_n_79,
-      O => \buff1_reg__0_7\(2)
+      O => \buff2[95]_i_4_n_0\
     );
-\buff2[96]_i_8\: unisim.vcomponents.LUT6
+\buff2[95]_i_5\: unisim.vcomponents.LUT6
     generic map(
       INIT => X"E11E0FF00FF01EE1"
     )
@@ -53055,9 +53143,9 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I3 => buff1_reg_n_79,
       I4 => \buff1_reg__0_n_63\,
       I5 => buff1_reg_n_80,
-      O => \buff1_reg__0_7\(1)
+      O => \buff2[95]_i_5_n_0\
     );
-\buff2[96]_i_9\: unisim.vcomponents.LUT6
+\buff2[95]_i_6\: unisim.vcomponents.LUT6
     generic map(
       INIT => X"E11E0FF00FF01EE1"
     )
@@ -53068,26 +53156,13 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I3 => buff1_reg_n_80,
       I4 => \buff1_reg__0_n_64\,
       I5 => buff1_reg_n_81,
-      O => \buff1_reg__0_7\(0)
-    );
-\buff2[97]_i_2\: unisim.vcomponents.LUT6
-    generic map(
-      INIT => X"E11E0FF00FF01EE1"
-    )
-        port map (
-      I0 => \buff1_reg__0_n_61\,
-      I1 => buff1_reg_n_78,
-      I2 => \buff1_reg__0_n_59\,
-      I3 => buff1_reg_n_76,
-      I4 => \buff1_reg__0_n_60\,
-      I5 => buff1_reg_n_77,
-      O => \buff2[97]_i_2_n_0\
+      O => \buff2[95]_i_6_n_0\
     );
 \buff2_reg[48]\: unisim.vcomponents.FDRE
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(0),
+      D => \buff2_reg[92]_0\(0),
       Q => Q(0),
       R => '0'
     );
@@ -53095,7 +53170,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(1),
+      D => \buff2_reg[92]_0\(1),
       Q => Q(1),
       R => '0'
     );
@@ -53103,7 +53178,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(2),
+      D => \buff2_reg[92]_0\(2),
       Q => Q(2),
       R => '0'
     );
@@ -53111,7 +53186,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(3),
+      D => \buff2_reg[92]_0\(3),
       Q => Q(3),
       R => '0'
     );
@@ -53119,7 +53194,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(4),
+      D => \buff2_reg[92]_0\(4),
       Q => Q(4),
       R => '0'
     );
@@ -53127,7 +53202,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(5),
+      D => \buff2_reg[92]_0\(5),
       Q => Q(5),
       R => '0'
     );
@@ -53135,7 +53210,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(6),
+      D => \buff2_reg[92]_0\(6),
       Q => Q(6),
       R => '0'
     );
@@ -53143,7 +53218,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(7),
+      D => \buff2_reg[92]_0\(7),
       Q => Q(7),
       R => '0'
     );
@@ -53151,7 +53226,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(8),
+      D => \buff2_reg[92]_0\(8),
       Q => Q(8),
       R => '0'
     );
@@ -53159,7 +53234,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(9),
+      D => \buff2_reg[92]_0\(9),
       Q => Q(9),
       R => '0'
     );
@@ -53167,7 +53242,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(10),
+      D => \buff2_reg[92]_0\(10),
       Q => Q(10),
       R => '0'
     );
@@ -53175,7 +53250,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(11),
+      D => \buff2_reg[92]_0\(11),
       Q => Q(11),
       R => '0'
     );
@@ -53183,7 +53258,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(12),
+      D => \buff2_reg[92]_0\(12),
       Q => Q(12),
       R => '0'
     );
@@ -53191,7 +53266,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(13),
+      D => \buff2_reg[92]_0\(13),
       Q => Q(13),
       R => '0'
     );
@@ -53199,7 +53274,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(14),
+      D => \buff2_reg[92]_0\(14),
       Q => Q(14),
       R => '0'
     );
@@ -53207,7 +53282,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(15),
+      D => \buff2_reg[92]_0\(15),
       Q => Q(15),
       R => '0'
     );
@@ -53215,7 +53290,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(16),
+      D => \buff2_reg[92]_0\(16),
       Q => Q(16),
       R => '0'
     );
@@ -53223,7 +53298,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(17),
+      D => \buff2_reg[92]_0\(17),
       Q => Q(17),
       R => '0'
     );
@@ -53231,7 +53306,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(18),
+      D => \buff2_reg[92]_0\(18),
       Q => Q(18),
       R => '0'
     );
@@ -53239,7 +53314,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(19),
+      D => \buff2_reg[92]_0\(19),
       Q => Q(19),
       R => '0'
     );
@@ -53247,7 +53322,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(20),
+      D => \buff2_reg[92]_0\(20),
       Q => Q(20),
       R => '0'
     );
@@ -53255,7 +53330,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(21),
+      D => \buff2_reg[92]_0\(21),
       Q => Q(21),
       R => '0'
     );
@@ -53263,7 +53338,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(22),
+      D => \buff2_reg[92]_0\(22),
       Q => Q(22),
       R => '0'
     );
@@ -53271,7 +53346,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(23),
+      D => \buff2_reg[92]_0\(23),
       Q => Q(23),
       R => '0'
     );
@@ -53279,7 +53354,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(24),
+      D => \buff2_reg[92]_0\(24),
       Q => Q(24),
       R => '0'
     );
@@ -53287,7 +53362,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(25),
+      D => \buff2_reg[92]_0\(25),
       Q => Q(25),
       R => '0'
     );
@@ -53295,7 +53370,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(26),
+      D => \buff2_reg[92]_0\(26),
       Q => Q(26),
       R => '0'
     );
@@ -53303,7 +53378,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(27),
+      D => \buff2_reg[92]_0\(27),
       Q => Q(27),
       R => '0'
     );
@@ -53311,7 +53386,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(28),
+      D => \buff2_reg[92]_0\(28),
       Q => Q(28),
       R => '0'
     );
@@ -53319,7 +53394,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(29),
+      D => \buff2_reg[92]_0\(29),
       Q => Q(29),
       R => '0'
     );
@@ -53327,7 +53402,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(30),
+      D => \buff2_reg[92]_0\(30),
       Q => Q(30),
       R => '0'
     );
@@ -53335,7 +53410,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(31),
+      D => \buff2_reg[92]_0\(31),
       Q => Q(31),
       R => '0'
     );
@@ -53343,7 +53418,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(32),
+      D => \buff2_reg[92]_0\(32),
       Q => Q(32),
       R => '0'
     );
@@ -53351,7 +53426,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(33),
+      D => \buff2_reg[92]_0\(33),
       Q => Q(33),
       R => '0'
     );
@@ -53359,7 +53434,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(34),
+      D => \buff2_reg[92]_0\(34),
       Q => Q(34),
       R => '0'
     );
@@ -53367,7 +53442,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(35),
+      D => \buff2_reg[92]_0\(35),
       Q => Q(35),
       R => '0'
     );
@@ -53375,7 +53450,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(36),
+      D => \buff2_reg[92]_0\(36),
       Q => Q(36),
       R => '0'
     );
@@ -53383,7 +53458,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(37),
+      D => \buff2_reg[92]_0\(37),
       Q => Q(37),
       R => '0'
     );
@@ -53391,7 +53466,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(38),
+      D => \buff2_reg[92]_0\(38),
       Q => Q(38),
       R => '0'
     );
@@ -53399,7 +53474,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(39),
+      D => \buff2_reg[92]_0\(39),
       Q => Q(39),
       R => '0'
     );
@@ -53407,7 +53482,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(40),
+      D => \buff2_reg[92]_0\(40),
       Q => Q(40),
       R => '0'
     );
@@ -53415,7 +53490,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(41),
+      D => \buff2_reg[92]_0\(41),
       Q => Q(41),
       R => '0'
     );
@@ -53423,7 +53498,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(42),
+      D => \buff2_reg[92]_0\(42),
       Q => Q(42),
       R => '0'
     );
@@ -53431,7 +53506,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(43),
+      D => \buff2_reg[92]_0\(43),
       Q => Q(43),
       R => '0'
     );
@@ -53439,7 +53514,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(44),
+      D => \buff2_reg[92]_0\(44),
       Q => Q(44),
       R => '0'
     );
@@ -53447,7 +53522,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(45),
+      D => \buff1_reg__2\(93),
       Q => Q(45),
       R => '0'
     );
@@ -53455,7 +53530,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(46),
+      D => \buff1_reg__2\(94),
       Q => Q(46),
       R => '0'
     );
@@ -53463,36 +53538,26 @@ buff1_reg: unisim.vcomponents.DSP48E1
      port map (
       C => ap_clk,
       CE => '1',
-      D => \buff2_reg[96]_0\(47),
+      D => \buff1_reg__2\(95),
       Q => Q(47),
       R => '0'
     );
-\buff2_reg[96]\: unisim.vcomponents.FDRE
+\buff2_reg[95]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      C => ap_clk,
-      CE => '1',
-      D => \buff2_reg[96]_0\(48),
-      Q => Q(48),
-      R => '0'
-    );
-\buff2_reg[97]\: unisim.vcomponents.FDRE
-     port map (
-      C => ap_clk,
-      CE => '1',
-      D => \buff1_reg__2\(97),
-      Q => Q(49),
-      R => '0'
-    );
-\buff2_reg[97]_i_1\: unisim.vcomponents.CARRY4
-     port map (
-      CI => \buff2_reg[97]_0\(0),
-      CO(3 downto 0) => \NLW_buff2_reg[97]_i_1_CO_UNCONNECTED\(3 downto 0),
+      CI => \buff2_reg[95]_0\(0),
+      CO(3 downto 2) => \NLW_buff2_reg[95]_i_1_CO_UNCONNECTED\(3 downto 2),
+      CO(1) => \buff2_reg[95]_i_1_n_2\,
+      CO(0) => \buff2_reg[95]_i_1_n_3\,
       CYINIT => '0',
-      DI(3 downto 0) => B"0000",
-      O(3 downto 1) => \NLW_buff2_reg[97]_i_1_O_UNCONNECTED\(3 downto 1),
-      O(0) => \buff1_reg__2\(97),
-      S(3 downto 1) => B"000",
-      S(0) => \buff2[97]_i_2_n_0\
+      DI(3 downto 2) => B"00",
+      DI(1) => \buff2[95]_i_2_n_0\,
+      DI(0) => \buff2[95]_i_3_n_0\,
+      O(3) => \NLW_buff2_reg[95]_i_1_O_UNCONNECTED\(3),
+      O(2 downto 0) => \buff1_reg__2\(95 downto 93),
+      S(3) => '0',
+      S(2) => \buff2[95]_i_4_n_0\,
+      S(1) => \buff2[95]_i_5_n_0\,
+      S(0) => \buff2[95]_i_6_n_0\
     );
 tmp_product: unisim.vcomponents.DSP48E1
     generic map(
@@ -53526,9 +53591,38 @@ tmp_product: unisim.vcomponents.DSP48E1
       A(29 downto 17) => B"0000000000000",
       A(16 downto 0) => f(50 downto 34),
       ACIN(29 downto 0) => B"000000000000000000000000000000",
-      ACOUT(29 downto 0) => NLW_tmp_product_ACOUT_UNCONNECTED(29 downto 0),
+      ACOUT(29) => tmp_product_n_24,
+      ACOUT(28) => tmp_product_n_25,
+      ACOUT(27) => tmp_product_n_26,
+      ACOUT(26) => tmp_product_n_27,
+      ACOUT(25) => tmp_product_n_28,
+      ACOUT(24) => tmp_product_n_29,
+      ACOUT(23) => tmp_product_n_30,
+      ACOUT(22) => tmp_product_n_31,
+      ACOUT(21) => tmp_product_n_32,
+      ACOUT(20) => tmp_product_n_33,
+      ACOUT(19) => tmp_product_n_34,
+      ACOUT(18) => tmp_product_n_35,
+      ACOUT(17) => tmp_product_n_36,
+      ACOUT(16) => tmp_product_n_37,
+      ACOUT(15) => tmp_product_n_38,
+      ACOUT(14) => tmp_product_n_39,
+      ACOUT(13) => tmp_product_n_40,
+      ACOUT(12) => tmp_product_n_41,
+      ACOUT(11) => tmp_product_n_42,
+      ACOUT(10) => tmp_product_n_43,
+      ACOUT(9) => tmp_product_n_44,
+      ACOUT(8) => tmp_product_n_45,
+      ACOUT(7) => tmp_product_n_46,
+      ACOUT(6) => tmp_product_n_47,
+      ACOUT(5) => tmp_product_n_48,
+      ACOUT(4) => tmp_product_n_49,
+      ACOUT(3) => tmp_product_n_50,
+      ACOUT(2) => tmp_product_n_51,
+      ACOUT(1) => tmp_product_n_52,
+      ACOUT(0) => tmp_product_n_53,
       ALUMODE(3 downto 0) => B"0000",
-      B(17 downto 0) => B"000110000010000110",
+      B(17 downto 0) => B"000010011010011100",
       BCIN(17 downto 0) => B"000000000000000000",
       BCOUT(17 downto 0) => NLW_tmp_product_BCOUT_UNCONNECTED(17 downto 0),
       C(47 downto 0) => B"111111111111111111111111111111111111111111111111",
@@ -53722,9 +53816,9 @@ tmp_product: unisim.vcomponents.DSP48E1
       ALUMODEREG => 0,
       AREG => 0,
       AUTORESET_PATDET => "NO_RESET",
-      A_INPUT => "DIRECT",
-      BCASCREG => 1,
-      BREG => 1,
+      A_INPUT => "CASCADE",
+      BCASCREG => 0,
+      BREG => 0,
       B_INPUT => "DIRECT",
       CARRYINREG => 0,
       CARRYINSELREG => 0,
@@ -53744,12 +53838,40 @@ tmp_product: unisim.vcomponents.DSP48E1
       USE_SIMD => "ONE48"
     )
         port map (
-      A(29 downto 0) => B"000000000000010000011110001001",
-      ACIN(29 downto 0) => B"000000000000000000000000000000",
+      A(29 downto 0) => B"000000000000000000000000000000",
+      ACIN(29) => \buff0_reg__1_n_24\,
+      ACIN(28) => \buff0_reg__1_n_25\,
+      ACIN(27) => \buff0_reg__1_n_26\,
+      ACIN(26) => \buff0_reg__1_n_27\,
+      ACIN(25) => \buff0_reg__1_n_28\,
+      ACIN(24) => \buff0_reg__1_n_29\,
+      ACIN(23) => \buff0_reg__1_n_30\,
+      ACIN(22) => \buff0_reg__1_n_31\,
+      ACIN(21) => \buff0_reg__1_n_32\,
+      ACIN(20) => \buff0_reg__1_n_33\,
+      ACIN(19) => \buff0_reg__1_n_34\,
+      ACIN(18) => \buff0_reg__1_n_35\,
+      ACIN(17) => \buff0_reg__1_n_36\,
+      ACIN(16) => \buff0_reg__1_n_37\,
+      ACIN(15) => \buff0_reg__1_n_38\,
+      ACIN(14) => \buff0_reg__1_n_39\,
+      ACIN(13) => \buff0_reg__1_n_40\,
+      ACIN(12) => \buff0_reg__1_n_41\,
+      ACIN(11) => \buff0_reg__1_n_42\,
+      ACIN(10) => \buff0_reg__1_n_43\,
+      ACIN(9) => \buff0_reg__1_n_44\,
+      ACIN(8) => \buff0_reg__1_n_45\,
+      ACIN(7) => \buff0_reg__1_n_46\,
+      ACIN(6) => \buff0_reg__1_n_47\,
+      ACIN(5) => \buff0_reg__1_n_48\,
+      ACIN(4) => \buff0_reg__1_n_49\,
+      ACIN(3) => \buff0_reg__1_n_50\,
+      ACIN(2) => \buff0_reg__1_n_51\,
+      ACIN(1) => \buff0_reg__1_n_52\,
+      ACIN(0) => \buff0_reg__1_n_53\,
       ACOUT(29 downto 0) => \NLW_tmp_product__0_ACOUT_UNCONNECTED\(29 downto 0),
       ALUMODE(3 downto 0) => B"0000",
-      B(17) => '0',
-      B(16 downto 0) => f(16 downto 0),
+      B(17 downto 0) => B"000110100101101010",
       BCIN(17 downto 0) => B"000000000000000000",
       BCOUT(17 downto 0) => \NLW_tmp_product__0_BCOUT_UNCONNECTED\(17 downto 0),
       C(47 downto 0) => B"111111111111111111111111111111111111111111111111",
@@ -53763,7 +53885,7 @@ tmp_product: unisim.vcomponents.DSP48E1
       CEAD => '0',
       CEALUMODE => '0',
       CEB1 => '0',
-      CEB2 => '1',
+      CEB2 => '0',
       CEC => '0',
       CECARRYIN => '0',
       CECTRL => '0',
@@ -53936,9 +54058,11 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     ap_clk : in STD_LOGIC;
     \buff2_reg[111]_1\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     r_V_1_reg_614_reg : in STD_LOGIC_VECTOR ( 63 downto 0 );
-    \buff1_reg__0_11\ : in STD_LOGIC_VECTOR ( 49 downto 0 );
+    \buff1_reg__1_1\ : in STD_LOGIC_VECTOR ( 47 downto 0 );
     \buff2_reg[108]_0\ : in STD_LOGIC_VECTOR ( 60 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2 is
@@ -55489,7 +55613,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(31),
-      I1 => \buff1_reg__0_11\(31),
+      I1 => \buff1_reg__1_1\(31),
       O => \buff0_reg__0_i_22__6_n_0\
     );
 \buff0_reg__0_i_23__6\: unisim.vcomponents.LUT2
@@ -55498,7 +55622,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(30),
-      I1 => \buff1_reg__0_11\(30),
+      I1 => \buff1_reg__1_1\(30),
       O => \buff0_reg__0_i_23__6_n_0\
     );
 \buff0_reg__0_i_24__6\: unisim.vcomponents.LUT2
@@ -55507,7 +55631,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(29),
-      I1 => \buff1_reg__0_11\(29),
+      I1 => \buff1_reg__1_1\(29),
       O => \buff0_reg__0_i_24__6_n_0\
     );
 \buff0_reg__0_i_25__6\: unisim.vcomponents.LUT2
@@ -55516,7 +55640,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(28),
-      I1 => \buff1_reg__0_11\(28),
+      I1 => \buff1_reg__1_1\(28),
       O => \buff0_reg__0_i_25__6_n_0\
     );
 \buff0_reg__0_i_26__6\: unisim.vcomponents.LUT2
@@ -55525,7 +55649,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(27),
-      I1 => \buff1_reg__0_11\(27),
+      I1 => \buff1_reg__1_1\(27),
       O => \buff0_reg__0_i_26__6_n_0\
     );
 \buff0_reg__0_i_27__6\: unisim.vcomponents.LUT2
@@ -55534,7 +55658,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(26),
-      I1 => \buff1_reg__0_11\(26),
+      I1 => \buff1_reg__1_1\(26),
       O => \buff0_reg__0_i_27__6_n_0\
     );
 \buff0_reg__0_i_28__6\: unisim.vcomponents.LUT2
@@ -55543,7 +55667,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(25),
-      I1 => \buff1_reg__0_11\(25),
+      I1 => \buff1_reg__1_1\(25),
       O => \buff0_reg__0_i_28__6_n_0\
     );
 \buff0_reg__0_i_29__6\: unisim.vcomponents.LUT2
@@ -55552,7 +55676,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(24),
-      I1 => \buff1_reg__0_11\(24),
+      I1 => \buff1_reg__1_1\(24),
       O => \buff0_reg__0_i_29__6_n_0\
     );
 \buff0_reg__0_i_2__13\: unisim.vcomponents.LUT2
@@ -55570,7 +55694,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(23),
-      I1 => \buff1_reg__0_11\(23),
+      I1 => \buff1_reg__1_1\(23),
       O => \buff0_reg__0_i_30__6_n_0\
     );
 \buff0_reg__0_i_31__6\: unisim.vcomponents.LUT2
@@ -55579,7 +55703,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(22),
-      I1 => \buff1_reg__0_11\(22),
+      I1 => \buff1_reg__1_1\(22),
       O => \buff0_reg__0_i_31__6_n_0\
     );
 \buff0_reg__0_i_32__6\: unisim.vcomponents.LUT2
@@ -55588,7 +55712,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(21),
-      I1 => \buff1_reg__0_11\(21),
+      I1 => \buff1_reg__1_1\(21),
       O => \buff0_reg__0_i_32__6_n_0\
     );
 \buff0_reg__0_i_33__6\: unisim.vcomponents.LUT2
@@ -55597,7 +55721,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(20),
-      I1 => \buff1_reg__0_11\(20),
+      I1 => \buff1_reg__1_1\(20),
       O => \buff0_reg__0_i_33__6_n_0\
     );
 \buff0_reg__0_i_34__6\: unisim.vcomponents.LUT2
@@ -55606,7 +55730,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(19),
-      I1 => \buff1_reg__0_11\(19),
+      I1 => \buff1_reg__1_1\(19),
       O => \buff0_reg__0_i_34__6_n_0\
     );
 \buff0_reg__0_i_35__6\: unisim.vcomponents.LUT2
@@ -55615,7 +55739,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(18),
-      I1 => \buff1_reg__0_11\(18),
+      I1 => \buff1_reg__1_1\(18),
       O => \buff0_reg__0_i_35__6_n_0\
     );
 \buff0_reg__0_i_36__6\: unisim.vcomponents.LUT2
@@ -55624,7 +55748,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(17),
-      I1 => \buff1_reg__0_11\(17),
+      I1 => \buff1_reg__1_1\(17),
       O => \buff0_reg__0_i_36__6_n_0\
     );
 \buff0_reg__0_i_37__6\: unisim.vcomponents.LUT2
@@ -55633,7 +55757,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(16),
-      I1 => \buff1_reg__0_11\(16),
+      I1 => \buff1_reg__1_1\(16),
       O => \buff0_reg__0_i_37__6_n_0\
     );
 \buff0_reg__0_i_3__13\: unisim.vcomponents.LUT2
@@ -55973,7 +56097,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(15),
-      I1 => \buff1_reg__0_11\(15),
+      I1 => \buff1_reg__1_1\(15),
       O => \buff0_reg__1_i_22_n_0\
     );
 \buff0_reg__1_i_23\: unisim.vcomponents.LUT2
@@ -55982,7 +56106,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(14),
-      I1 => \buff1_reg__0_11\(14),
+      I1 => \buff1_reg__1_1\(14),
       O => \buff0_reg__1_i_23_n_0\
     );
 \buff0_reg__1_i_24\: unisim.vcomponents.LUT2
@@ -55991,7 +56115,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(13),
-      I1 => \buff1_reg__0_11\(13),
+      I1 => \buff1_reg__1_1\(13),
       O => \buff0_reg__1_i_24_n_0\
     );
 \buff0_reg__1_i_25\: unisim.vcomponents.LUT2
@@ -56000,7 +56124,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(12),
-      I1 => \buff1_reg__0_11\(12),
+      I1 => \buff1_reg__1_1\(12),
       O => \buff0_reg__1_i_25_n_0\
     );
 \buff0_reg__1_i_26\: unisim.vcomponents.LUT2
@@ -56009,7 +56133,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(11),
-      I1 => \buff1_reg__0_11\(11),
+      I1 => \buff1_reg__1_1\(11),
       O => \buff0_reg__1_i_26_n_0\
     );
 \buff0_reg__1_i_27\: unisim.vcomponents.LUT2
@@ -56018,7 +56142,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(10),
-      I1 => \buff1_reg__0_11\(10),
+      I1 => \buff1_reg__1_1\(10),
       O => \buff0_reg__1_i_27_n_0\
     );
 \buff0_reg__1_i_28\: unisim.vcomponents.LUT2
@@ -56027,7 +56151,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(9),
-      I1 => \buff1_reg__0_11\(9),
+      I1 => \buff1_reg__1_1\(9),
       O => \buff0_reg__1_i_28_n_0\
     );
 \buff0_reg__1_i_29\: unisim.vcomponents.LUT2
@@ -56036,7 +56160,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(8),
-      I1 => \buff1_reg__0_11\(8),
+      I1 => \buff1_reg__1_1\(8),
       O => \buff0_reg__1_i_29_n_0\
     );
 \buff0_reg__1_i_2__6\: unisim.vcomponents.LUT2
@@ -56054,7 +56178,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(7),
-      I1 => \buff1_reg__0_11\(7),
+      I1 => \buff1_reg__1_1\(7),
       O => \buff0_reg__1_i_30_n_0\
     );
 \buff0_reg__1_i_31\: unisim.vcomponents.LUT2
@@ -56063,7 +56187,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(6),
-      I1 => \buff1_reg__0_11\(6),
+      I1 => \buff1_reg__1_1\(6),
       O => \buff0_reg__1_i_31_n_0\
     );
 \buff0_reg__1_i_32\: unisim.vcomponents.LUT2
@@ -56072,7 +56196,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(5),
-      I1 => \buff1_reg__0_11\(5),
+      I1 => \buff1_reg__1_1\(5),
       O => \buff0_reg__1_i_32_n_0\
     );
 \buff0_reg__1_i_33\: unisim.vcomponents.LUT2
@@ -56081,7 +56205,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(4),
-      I1 => \buff1_reg__0_11\(4),
+      I1 => \buff1_reg__1_1\(4),
       O => \buff0_reg__1_i_33_n_0\
     );
 \buff0_reg__1_i_34\: unisim.vcomponents.LUT2
@@ -56090,7 +56214,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(3),
-      I1 => \buff1_reg__0_11\(3),
+      I1 => \buff1_reg__1_1\(3),
       O => \buff0_reg__1_i_34_n_0\
     );
 \buff0_reg__1_i_35\: unisim.vcomponents.LUT2
@@ -56099,7 +56223,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(2),
-      I1 => \buff1_reg__0_11\(2),
+      I1 => \buff1_reg__1_1\(2),
       O => \buff0_reg__1_i_35_n_0\
     );
 \buff0_reg__1_i_36\: unisim.vcomponents.LUT2
@@ -56108,7 +56232,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(1),
-      I1 => \buff1_reg__0_11\(1),
+      I1 => \buff1_reg__1_1\(1),
       O => \buff0_reg__1_i_36_n_0\
     );
 \buff0_reg__1_i_37\: unisim.vcomponents.LUT2
@@ -56117,7 +56241,7 @@ buff0_reg: unisim.vcomponents.DSP48E1
     )
         port map (
       I0 => r_V_1_reg_614_reg(0),
-      I1 => \buff1_reg__0_11\(0),
+      I1 => \buff1_reg__1_1\(0),
       O => \buff0_reg__1_i_37_n_0\
     );
 \buff0_reg__1_i_3__6\: unisim.vcomponents.LUT2
@@ -56497,10 +56621,8 @@ buff0_reg_i_19: unisim.vcomponents.CARRY4
       CO(1) => buff0_reg_i_19_n_2,
       CO(0) => buff0_reg_i_19_n_3,
       CYINIT => '0',
-      DI(3) => r_V_1_reg_614_reg(50),
-      DI(2) => \buff0_reg_i_29__6_n_0\,
-      DI(1) => \buff1_reg__0_11\(49),
-      DI(0) => r_V_1_reg_614_reg(48),
+      DI(3 downto 1) => r_V_1_reg_614_reg(50 downto 48),
+      DI(0) => \buff0_reg_i_29__6_n_0\,
       O(3 downto 0) => add_ln703_fu_294_p2(51 downto 48),
       S(3) => \buff0_reg_i_30__6_n_0\,
       S(2) => \buff0_reg_i_31__6_n_0\,
@@ -56524,7 +56646,8 @@ buff0_reg_i_20: unisim.vcomponents.CARRY4
       CO(1) => buff0_reg_i_20_n_2,
       CO(0) => buff0_reg_i_20_n_3,
       CYINIT => '0',
-      DI(3 downto 0) => r_V_1_reg_614_reg(47 downto 44),
+      DI(3) => \buff1_reg__1_1\(47),
+      DI(2 downto 0) => r_V_1_reg_614_reg(46 downto 44),
       O(3 downto 0) => add_ln703_fu_294_p2(47 downto 44),
       S(3) => \buff0_reg_i_34__6_n_0\,
       S(2) => \buff0_reg_i_35__6_n_0\,
@@ -56634,7 +56757,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
       INIT => X"1"
     )
         port map (
-      I0 => r_V_1_reg_614_reg(50),
+      I0 => r_V_1_reg_614_reg(48),
       O => \buff0_reg_i_29__6_n_0\
     );
 \buff0_reg_i_2__13\: unisim.vcomponents.LUT2
@@ -56657,19 +56780,19 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     );
 \buff0_reg_i_31__6\: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"6"
+      INIT => X"9"
     )
         port map (
-      I0 => \buff1_reg__0_11\(49),
+      I0 => r_V_1_reg_614_reg(49),
       I1 => r_V_1_reg_614_reg(50),
       O => \buff0_reg_i_31__6_n_0\
     );
 \buff0_reg_i_32__6\: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"6"
+      INIT => X"9"
     )
         port map (
-      I0 => \buff1_reg__0_11\(49),
+      I0 => r_V_1_reg_614_reg(48),
       I1 => r_V_1_reg_614_reg(49),
       O => \buff0_reg_i_32__6_n_0\
     );
@@ -56678,8 +56801,8 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
       INIT => X"6"
     )
         port map (
-      I0 => r_V_1_reg_614_reg(48),
-      I1 => \buff1_reg__0_11\(48),
+      I0 => \buff1_reg__1_1\(47),
+      I1 => r_V_1_reg_614_reg(48),
       O => \buff0_reg_i_33__6_n_0\
     );
 \buff0_reg_i_34__6\: unisim.vcomponents.LUT2
@@ -56687,8 +56810,8 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
       INIT => X"6"
     )
         port map (
-      I0 => r_V_1_reg_614_reg(47),
-      I1 => \buff1_reg__0_11\(47),
+      I0 => \buff1_reg__1_1\(47),
+      I1 => r_V_1_reg_614_reg(47),
       O => \buff0_reg_i_34__6_n_0\
     );
 \buff0_reg_i_35__6\: unisim.vcomponents.LUT2
@@ -56697,7 +56820,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(46),
-      I1 => \buff1_reg__0_11\(46),
+      I1 => \buff1_reg__1_1\(46),
       O => \buff0_reg_i_35__6_n_0\
     );
 \buff0_reg_i_36__6\: unisim.vcomponents.LUT2
@@ -56706,7 +56829,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(45),
-      I1 => \buff1_reg__0_11\(45),
+      I1 => \buff1_reg__1_1\(45),
       O => \buff0_reg_i_36__6_n_0\
     );
 \buff0_reg_i_37__6\: unisim.vcomponents.LUT2
@@ -56715,7 +56838,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(44),
-      I1 => \buff1_reg__0_11\(44),
+      I1 => \buff1_reg__1_1\(44),
       O => \buff0_reg_i_37__6_n_0\
     );
 \buff0_reg_i_38__6\: unisim.vcomponents.LUT2
@@ -56724,7 +56847,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(43),
-      I1 => \buff1_reg__0_11\(43),
+      I1 => \buff1_reg__1_1\(43),
       O => \buff0_reg_i_38__6_n_0\
     );
 \buff0_reg_i_39__6\: unisim.vcomponents.LUT2
@@ -56733,7 +56856,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(42),
-      I1 => \buff1_reg__0_11\(42),
+      I1 => \buff1_reg__1_1\(42),
       O => \buff0_reg_i_39__6_n_0\
     );
 \buff0_reg_i_3__13\: unisim.vcomponents.LUT2
@@ -56751,7 +56874,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(41),
-      I1 => \buff1_reg__0_11\(41),
+      I1 => \buff1_reg__1_1\(41),
       O => \buff0_reg_i_40__6_n_0\
     );
 \buff0_reg_i_41__6\: unisim.vcomponents.LUT2
@@ -56760,7 +56883,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(40),
-      I1 => \buff1_reg__0_11\(40),
+      I1 => \buff1_reg__1_1\(40),
       O => \buff0_reg_i_41__6_n_0\
     );
 \buff0_reg_i_42__6\: unisim.vcomponents.LUT2
@@ -56769,7 +56892,7 @@ buff0_reg_i_22: unisim.vcomponents.CARRY4
     )
         port map (
       I0 => r_V_1_reg_614_reg(39),
-      I1 => \buff1_reg__0_11\(39),
+      I1 => \buff1_reg__1_1\(39),
       O => \buff0_reg_i_42__6_n_0\
     );
 buff0_reg_i_43: unisim.vcomponents.LUT2
@@ -56778,7 +56901,7 @@ buff0_reg_i_43: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(38),
-      I1 => \buff1_reg__0_11\(38),
+      I1 => \buff1_reg__1_1\(38),
       O => buff0_reg_i_43_n_0
     );
 buff0_reg_i_44: unisim.vcomponents.LUT2
@@ -56787,7 +56910,7 @@ buff0_reg_i_44: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(37),
-      I1 => \buff1_reg__0_11\(37),
+      I1 => \buff1_reg__1_1\(37),
       O => buff0_reg_i_44_n_0
     );
 buff0_reg_i_45: unisim.vcomponents.LUT2
@@ -56796,7 +56919,7 @@ buff0_reg_i_45: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(36),
-      I1 => \buff1_reg__0_11\(36),
+      I1 => \buff1_reg__1_1\(36),
       O => buff0_reg_i_45_n_0
     );
 buff0_reg_i_46: unisim.vcomponents.LUT2
@@ -56805,7 +56928,7 @@ buff0_reg_i_46: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(35),
-      I1 => \buff1_reg__0_11\(35),
+      I1 => \buff1_reg__1_1\(35),
       O => buff0_reg_i_46_n_0
     );
 buff0_reg_i_47: unisim.vcomponents.LUT2
@@ -56814,7 +56937,7 @@ buff0_reg_i_47: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(34),
-      I1 => \buff1_reg__0_11\(34),
+      I1 => \buff1_reg__1_1\(34),
       O => buff0_reg_i_47_n_0
     );
 buff0_reg_i_48: unisim.vcomponents.LUT2
@@ -56823,7 +56946,7 @@ buff0_reg_i_48: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(33),
-      I1 => \buff1_reg__0_11\(33),
+      I1 => \buff1_reg__1_1\(33),
       O => buff0_reg_i_48_n_0
     );
 buff0_reg_i_49: unisim.vcomponents.LUT2
@@ -56832,7 +56955,7 @@ buff0_reg_i_49: unisim.vcomponents.LUT2
     )
         port map (
       I0 => r_V_1_reg_614_reg(32),
-      I1 => \buff1_reg__0_11\(32),
+      I1 => \buff1_reg__1_1\(32),
       O => buff0_reg_i_49_n_0
     );
 \buff0_reg_i_4__13\: unisim.vcomponents.LUT2
@@ -59566,7 +59689,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I5 => buff1_reg_n_102,
       O => \buff1_reg__0_4\(0)
     );
-\buff2[96]_i_2__9\: unisim.vcomponents.LUT4
+\buff2[96]_i_2__8\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"E00E"
     )
@@ -59577,7 +59700,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I3 => \buff1_reg__0_n_61\,
       O => buff1_reg_4(3)
     );
-\buff2[96]_i_3__9\: unisim.vcomponents.LUT4
+\buff2[96]_i_3__8\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"E00E"
     )
@@ -59588,7 +59711,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I3 => \buff1_reg__0_n_62\,
       O => buff1_reg_4(2)
     );
-\buff2[96]_i_4__9\: unisim.vcomponents.LUT4
+\buff2[96]_i_4__8\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"E00E"
     )
@@ -59599,7 +59722,7 @@ buff1_reg: unisim.vcomponents.DSP48E1
       I3 => \buff1_reg__0_n_63\,
       O => buff1_reg_4(1)
     );
-\buff2[96]_i_5__9\: unisim.vcomponents.LUT4
+\buff2[96]_i_5__8\: unisim.vcomponents.LUT4
     generic map(
       INIT => X"E00E"
     )
@@ -61328,6 +61451,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_14\ : in STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_15\ : in STD_LOGIC_VECTOR ( 2 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0 is
@@ -104927,6 +105052,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     q2_reg_1_0 : in STD_LOGIC_VECTOR ( 4 downto 0 );
     q1_reg_1_4 : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r_rom : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r_rom";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r_rom;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r_rom is
@@ -126063,6 +126190,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     CO : in STD_LOGIC_VECTOR ( 0 to 0 );
     D : in STD_LOGIC_VECTOR ( 75 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1 is
@@ -126925,7 +127054,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1 is
+entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1 is
   port (
     \buff1_reg__1\ : out STD_LOGIC_VECTOR ( 18 downto 0 );
     \buff1_reg[1]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -126943,7 +127072,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_3\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_4\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_5\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_6\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[15]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[4]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[5]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -126955,20 +127083,21 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_2 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_3 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_4 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    buff1_reg_5 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    Q : out STD_LOGIC_VECTOR ( 49 downto 0 );
+    Q : out STD_LOGIC_VECTOR ( 47 downto 0 );
     ap_clk : in STD_LOGIC;
     f : in STD_LOGIC_VECTOR ( 63 downto 0 );
-    \buff2_reg[97]\ : in STD_LOGIC_VECTOR ( 0 to 0 );
-    \buff2_reg[96]\ : in STD_LOGIC_VECTOR ( 48 downto 0 )
+    \buff2_reg[95]\ : in STD_LOGIC_VECTOR ( 0 to 0 );
+    \buff2_reg[92]\ : in STD_LOGIC_VECTOR ( 44 downto 0 )
   );
-end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1";
+end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1;
 
-architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1 is
+architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1 is
 begin
-sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1
+sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1
      port map (
-      Q(49 downto 0) => Q(49 downto 0),
+      Q(47 downto 0) => Q(47 downto 0),
       ap_clk => ap_clk,
       \buff1_reg[15]_0\(3 downto 0) => \buff1_reg[15]\(3 downto 0),
       \buff1_reg[1]_0\(3 downto 0) => \buff1_reg[1]\(3 downto 0),
@@ -126982,7 +127111,6 @@ sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U: entity work.design_
       buff1_reg_3(3 downto 0) => buff1_reg_2(3 downto 0),
       buff1_reg_4(3 downto 0) => buff1_reg_3(3 downto 0),
       buff1_reg_5(3 downto 0) => buff1_reg_4(3 downto 0),
-      buff1_reg_6(3 downto 0) => buff1_reg_5(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_0\(3 downto 0),
       \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_1\(3 downto 0),
@@ -126990,7 +127118,6 @@ sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U: entity work.design_
       \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_3\(3 downto 0),
       \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_4\(3 downto 0),
       \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_5\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_6\(3 downto 0),
       \buff1_reg__1_0\(18 downto 0) => \buff1_reg__1\(18 downto 0),
       \buff1_reg__1_1\(0) => \buff1_reg__1_0\(0),
       \buff1_reg__1_2\(2 downto 0) => \buff1_reg__1_1\(2 downto 0),
@@ -126999,8 +127126,8 @@ sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U: entity work.design_
       \buff1_reg__1_5\(3 downto 0) => \buff1_reg__1_4\(3 downto 0),
       \buff1_reg__1_6\(3 downto 0) => \buff1_reg__1_5\(3 downto 0),
       \buff1_reg__1_7\(3 downto 0) => \buff1_reg__1_6\(3 downto 0),
-      \buff2_reg[96]_0\(48 downto 0) => \buff2_reg[96]\(48 downto 0),
-      \buff2_reg[97]_0\(0) => \buff2_reg[97]\(0),
+      \buff2_reg[92]_0\(44 downto 0) => \buff2_reg[92]\(44 downto 0),
+      \buff2_reg[95]_0\(0) => \buff2_reg[95]\(0),
       f(63 downto 0) => f(63 downto 0)
     );
 end STRUCTURE;
@@ -127050,9 +127177,11 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     ap_clk : in STD_LOGIC;
     \buff2_reg[111]_0\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     r_V_1_reg_614_reg : in STD_LOGIC_VECTOR ( 63 downto 0 );
-    \buff1_reg__0_10\ : in STD_LOGIC_VECTOR ( 49 downto 0 );
+    \buff1_reg__1_0\ : in STD_LOGIC_VECTOR ( 47 downto 0 );
     \buff2_reg[108]\ : in STD_LOGIC_VECTOR ( 60 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1 is
@@ -127079,7 +127208,6 @@ sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U: entity work.design
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_0\(3 downto 0),
       \buff1_reg__0_10\(3 downto 0) => \buff1_reg__0_9\(3 downto 0),
-      \buff1_reg__0_11\(49 downto 0) => \buff1_reg__0_10\(49 downto 0),
       \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_1\(3 downto 0),
       \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_2\(3 downto 0),
       \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_3\(3 downto 0),
@@ -127089,6 +127217,7 @@ sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U: entity work.design
       \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_7\(3 downto 0),
       \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_8\(3 downto 0),
       \buff1_reg__1_0\(3 downto 0) => \buff1_reg__1\(3 downto 0),
+      \buff1_reg__1_1\(47 downto 0) => \buff1_reg__1_0\(47 downto 0),
       \buff1_reg__2_0\(18 downto 0) => \buff1_reg__2\(18 downto 0),
       \buff1_reg__2_1\(0) => \buff1_reg__2_0\(0),
       \buff1_reg__2_2\(2 downto 0) => \buff1_reg__2_1\(2 downto 0),
@@ -127170,6 +127299,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_13\ : in STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_14\ : in STD_LOGIC_VECTOR ( 2 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1 is
@@ -128104,6 +128235,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     q2_reg_1 : in STD_LOGIC_VECTOR ( 4 downto 0 );
     q1_reg_1_3 : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r is
@@ -128769,6 +128902,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     ap_rst : in STD_LOGIC;
     \buff2_reg[116]\ : in STD_LOGIC_VECTOR ( 83 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000 is
@@ -282349,14 +282484,14 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_110 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_111 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_112 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    buff1_reg_113 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_31\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_30\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[14]_15\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    buff1_reg_113 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_114 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_115 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    buff1_reg_116 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_31\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
+    buff1_reg_116 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_117 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_118 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_119 : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282377,9 +282512,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_134 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_135 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     buff1_reg_136 : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    buff1_reg_137 : out STD_LOGIC_VECTOR ( 3 downto 0 );
     ap_idle : out STD_LOGIC;
-    Q : out STD_LOGIC_VECTOR ( 49 downto 0 );
+    Q : out STD_LOGIC_VECTOR ( 47 downto 0 );
     vout_a : out STD_LOGIC_VECTOR ( 63 downto 0 );
     ap_done : out STD_LOGIC;
     vout_b : out STD_LOGIC_VECTOR ( 63 downto 0 );
@@ -282597,12 +282731,11 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_117\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_118\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_119\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_120\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[4]_8\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[5]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[8]_8\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[9]\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_121\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_120\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_86\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_16\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_87\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282616,6 +282749,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_8\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_8\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_8\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_121\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_122\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_123\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_124\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282624,7 +282758,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_127\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_128\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_129\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_130\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_92\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_17\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_93\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282638,6 +282771,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_9\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_9\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_9\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_130\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_131\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_132\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_133\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282646,7 +282780,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_136\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_137\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_138\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_139\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_98\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_18\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_99\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282660,6 +282793,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_10\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_10\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_10\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_139\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_140\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_141\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_142\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282668,7 +282802,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_145\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_146\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_147\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_148\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_104\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_19\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_105\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282682,6 +282815,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_11\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_11\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_11\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_148\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_149\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_150\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_151\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282690,7 +282824,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_154\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_155\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_156\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_157\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_110\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_20\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_111\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282704,6 +282837,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_12\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_12\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_12\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_157\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_158\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_159\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_160\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282712,7 +282846,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_163\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_164\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_165\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_166\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_116\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_21\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_117\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282726,6 +282859,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_13\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_13\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_13\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_166\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_167\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_168\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_169\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282734,7 +282868,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_172\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_173\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_174\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_175\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_122\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_22\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_123\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282748,6 +282881,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_14\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_14\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_14\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_175\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_176\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_177\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_178\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282756,7 +282890,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_181\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_182\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_183\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_184\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_128\ : out STD_LOGIC_VECTOR ( 0 to 0 );
     \buff1_reg__1_23\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__2_129\ : out STD_LOGIC_VECTOR ( 2 downto 0 );
@@ -282770,6 +282903,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_15\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[12]_15\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg[11]_15\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
+    \buff1_reg__0_184\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_185\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_186\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_187\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -282777,7 +282911,6 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg__0_189\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_190\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     \buff1_reg__0_191\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
-    \buff1_reg__0_192\ : out STD_LOGIC_VECTOR ( 3 downto 0 );
     ap_clk : in STD_LOGIC;
     A_1p : in STD_LOGIC_VECTOR ( 63 downto 0 );
     A_5n : in STD_LOGIC_VECTOR ( 63 downto 0 );
@@ -282804,8 +282937,8 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff2_reg[111]_5\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \buff2_reg[108]_6\ : in STD_LOGIC_VECTOR ( 75 downto 0 );
     \buff2_reg[111]_6\ : in STD_LOGIC_VECTOR ( 0 to 0 );
-    \buff2_reg[96]\ : in STD_LOGIC_VECTOR ( 48 downto 0 );
-    \buff2_reg[97]\ : in STD_LOGIC_VECTOR ( 0 to 0 );
+    \buff2_reg[92]\ : in STD_LOGIC_VECTOR ( 44 downto 0 );
+    \buff2_reg[95]\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \buff2_reg[108]_7\ : in STD_LOGIC_VECTOR ( 60 downto 0 );
     \buff2_reg[111]_7\ : in STD_LOGIC_VECTOR ( 0 to 0 );
     \buff2_reg[116]\ : in STD_LOGIC_VECTOR ( 83 downto 0 );
@@ -282826,10 +282959,12 @@ entity design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     Ang_1p : in STD_LOGIC_VECTOR ( 63 downto 0 );
     Ang_1n : in STD_LOGIC_VECTOR ( 63 downto 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64 : entity is "xil_defaultlib_sin_gen_varAmp2_3phi_x64";
 end design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64;
 
 architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64 is
-  signal \^q\ : STD_LOGIC_VECTOR ( 49 downto 0 );
+  signal \^q\ : STD_LOGIC_VECTOR ( 47 downto 0 );
   signal add_ln703_1_fu_332_p2 : STD_LOGIC_VECTOR ( 63 downto 0 );
   signal add_ln703_1_reg_632 : STD_LOGIC_VECTOR ( 63 downto 0 );
   signal \add_ln703_1_reg_632[11]_i_2_n_0\ : STD_LOGIC;
@@ -284955,7 +285090,7 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   signal out_sin_V_6_reg_656_3 : STD_LOGIC_VECTOR ( 0 to 0 );
   signal out_sin_V_6_reg_656_4 : STD_LOGIC_VECTOR ( 0 to 0 );
   signal out_sin_V_6_reg_656_5 : STD_LOGIC_VECTOR ( 0 to 0 );
-  signal p_0_in : STD_LOGIC_VECTOR ( 49 downto 0 );
+  signal p_0_in : STD_LOGIC_VECTOR ( 47 downto 0 );
   signal r_V_10_reg_827 : STD_LOGIC_VECTOR ( 111 downto 0 );
   signal r_V_11_reg_832 : STD_LOGIC_VECTOR ( 111 downto 0 );
   signal \r_V_1_reg_614[0]_i_2_n_0\ : STD_LOGIC;
@@ -287262,7 +287397,7 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_g
   attribute ORIG_CELL_NAME of \xor_ln870_reg_595_reg[0]_rep\ : label is "xor_ln870_reg_595_reg[0]";
   attribute ORIG_CELL_NAME of \xor_ln870_reg_595_reg[0]_rep__0\ : label is "xor_ln870_reg_595_reg[0]";
 begin
-  Q(49 downto 0) <= \^q\(49 downto 0);
+  Q(47 downto 0) <= \^q\(47 downto 0);
   ap_done <= \^ap_done\;
 \add_ln703_1_reg_632[11]_i_2\: unisim.vcomponents.LUT2
     generic map(
@@ -298255,28 +298390,6 @@ ap_idle_INST_0: unisim.vcomponents.LUT2
       Q => \^q\(47),
       R => '0'
     );
-\dwt_V_reg[48]\: unisim.vcomponents.FDRE
-    generic map(
-      INIT => '0'
-    )
-        port map (
-      C => ap_clk,
-      CE => ap_CS_fsm_state5,
-      D => p_0_in(48),
-      Q => \^q\(48),
-      R => '0'
-    );
-\dwt_V_reg[49]\: unisim.vcomponents.FDRE
-    generic map(
-      INIT => '0'
-    )
-        port map (
-      C => ap_clk,
-      CE => ap_CS_fsm_state5,
-      D => p_0_in(49),
-      Q => \^q\(49),
-      R => '0'
-    );
 \dwt_V_reg[4]\: unisim.vcomponents.FDRE
     generic map(
       INIT => '0'
@@ -298389,15 +298502,15 @@ grp_sin_2000_fu_191: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_5(3 downto 0) => buff1_reg_5(3 downto 0),
       buff1_reg_6(3 downto 0) => buff1_reg_6(3 downto 0),
       \buff1_reg__0\(2 downto 0) => \buff1_reg__0\(2 downto 0),
-      \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_130\(3 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_131\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_132\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_133\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_134\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_135\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_136\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_137\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_138\(3 downto 0),
+      \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_129\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_130\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_131\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_132\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_133\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_134\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_135\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_136\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_137\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_17\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2\(18 downto 0),
       \buff1_reg__2_0\(0) => \buff1_reg__2_92\(0),
@@ -298468,15 +298581,15 @@ grp_sin_2000_fu_198: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_7(3 downto 0) => buff1_reg_15(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_0\(3 downto 0),
       \buff1_reg__0_0\(2 downto 0) => \buff1_reg__0_1\(2 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_139\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_140\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_141\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_142\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_143\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_144\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_145\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_146\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_147\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_138\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_139\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_140\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_141\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_142\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_143\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_144\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_145\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_146\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_18\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_0\(18 downto 0),
       \buff1_reg__2_0\(3 downto 0) => \buff1_reg__2_1\(3 downto 0),
@@ -298548,15 +298661,15 @@ grp_sin_2000_fu_205: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_7(3 downto 0) => buff1_reg_24(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_2\(3 downto 0),
       \buff1_reg__0_0\(2 downto 0) => \buff1_reg__0_3\(2 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_148\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_149\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_150\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_151\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_152\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_153\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_154\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_155\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_156\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_147\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_148\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_149\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_150\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_151\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_152\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_153\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_154\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_155\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_19\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_2\(18 downto 0),
       \buff1_reg__2_0\(3 downto 0) => \buff1_reg__2_3\(3 downto 0),
@@ -298613,15 +298726,15 @@ grp_sin_2000_fu_212: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_7(3 downto 0) => buff1_reg_33(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_4\(3 downto 0),
       \buff1_reg__0_0\(2 downto 0) => \buff1_reg__0_5\(2 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_157\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_158\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_159\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_160\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_161\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_162\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_163\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_164\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_165\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_156\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_157\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_158\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_159\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_160\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_161\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_162\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_163\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_164\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_20\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_4\(18 downto 0),
       \buff1_reg__2_0\(3 downto 0) => \buff1_reg__2_5\(3 downto 0),
@@ -298674,15 +298787,15 @@ grp_sin_2000_fu_219: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_7(3 downto 0) => buff1_reg_42(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_6\(3 downto 0),
       \buff1_reg__0_0\(2 downto 0) => \buff1_reg__0_7\(2 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_166\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_167\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_168\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_169\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_170\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_171\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_172\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_173\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_174\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_165\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_166\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_167\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_168\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_169\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_170\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_171\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_172\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_173\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_21\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_6\(18 downto 0),
       \buff1_reg__2_0\(3 downto 0) => \buff1_reg__2_7\(3 downto 0),
@@ -298735,15 +298848,15 @@ grp_sin_2000_fu_226: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_7(3 downto 0) => buff1_reg_51(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_8\(3 downto 0),
       \buff1_reg__0_0\(2 downto 0) => \buff1_reg__0_9\(2 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_175\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_176\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_177\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_178\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_179\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_180\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_181\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_182\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_183\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_174\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_175\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_176\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_177\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_178\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_179\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_180\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_181\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_182\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_22\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_8\(18 downto 0),
       \buff1_reg__2_0\(3 downto 0) => \buff1_reg__2_9\(3 downto 0),
@@ -298798,15 +298911,15 @@ grp_sin_2000_fu_233: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultli
       buff1_reg_7(3 downto 0) => buff1_reg_60(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_10\(3 downto 0),
       \buff1_reg__0_0\(2 downto 0) => \buff1_reg__0_11\(2 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_184\(3 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_185\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_186\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_187\(3 downto 0),
-      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_188\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_189\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_190\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_191\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_192\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_183\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_184\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_185\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_186\(3 downto 0),
+      \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_187\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_188\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_189\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_190\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_191\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_23\(3 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_10\(18 downto 0),
       \buff1_reg__2_0\(3 downto 0) => \buff1_reg__2_11\(3 downto 0),
@@ -298963,8 +299076,8 @@ mul_50s_64s_112_5_1_U10: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       buff1_reg_1(3 downto 0) => buff1_reg_83(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_84(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_85(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_124(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_125(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_123(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_124(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_32\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_18\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_33\(3 downto 0),
@@ -299117,8 +299230,8 @@ mul_50s_64s_112_5_1_U11: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       buff1_reg_1(3 downto 0) => buff1_reg_91(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_92(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_93(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_128(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_129(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_127(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_128(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_41\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_22\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_42\(3 downto 0),
@@ -299273,8 +299386,8 @@ mul_50s_64s_112_5_1_U12: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       buff1_reg_1(3 downto 0) => buff1_reg_87(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_88(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_89(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_126(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_127(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_125(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_126(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_50\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_20\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_51\(3 downto 0),
@@ -299318,8 +299431,8 @@ mul_50s_64s_112_5_1_U13: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       buff1_reg_1(3 downto 0) => buff1_reg_95(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_96(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_97(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_130(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_131(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_129(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_130(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_59\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_24\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_60\(3 downto 0),
@@ -299474,8 +299587,8 @@ mul_50s_64s_112_5_1_U14: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       buff1_reg_1(3 downto 0) => buff1_reg_103(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_104(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_105(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_134(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_135(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_133(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_134(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_68\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_28\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_69\(3 downto 0),
@@ -299630,8 +299743,8 @@ mul_50s_64s_112_5_1_U15: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       buff1_reg_1(3 downto 0) => buff1_reg_99(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_100(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_101(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_132(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_133(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_131(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_132(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_77\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_26\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_78\(3 downto 0),
@@ -299786,8 +299899,8 @@ mul_50s_64s_112_5_1_U7: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       buff1_reg_1(3 downto 0) => buff1_reg_71(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_72(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_73(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_118(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_119(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_117(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_118(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_86\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_12\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_87\(3 downto 0),
@@ -299942,8 +300055,8 @@ mul_50s_64s_112_5_1_U8: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       buff1_reg_1(3 downto 0) => buff1_reg_79(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_80(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_81(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_122(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_123(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_121(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_122(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_95\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_16\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_96\(3 downto 0),
@@ -300209,8 +300322,8 @@ mul_50s_64s_112_5_1_U9: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       buff1_reg_1(3 downto 0) => buff1_reg_75(3 downto 0),
       buff1_reg_2(3 downto 0) => buff1_reg_76(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_77(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_120(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_121(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_119(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_120(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_104\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_14\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_105\(3 downto 0),
@@ -300236,9 +300349,9 @@ mul_50s_64s_112_5_1_U9: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       \buff2_reg[111]\(0) => \buff2_reg[111]_6\(0),
       grp_sin_2000_fu_191_ap_return(48 downto 0) => grp_sin_2000_fu_191_ap_return(49 downto 1)
     );
-mul_64s_35ns_98_5_1_U5: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1
+mul_64s_33ns_96_5_1_U5: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1
      port map (
-      Q(49 downto 0) => p_0_in(49 downto 0),
+      Q(47 downto 0) => p_0_in(47 downto 0),
       ap_clk => ap_clk,
       buff1_reg(3 downto 0) => buff1_reg_107(3 downto 0),
       \buff1_reg[15]\(3 downto 0) => \buff1_reg[15]\(3 downto 0),
@@ -300252,7 +300365,6 @@ mul_64s_35ns_98_5_1_U5: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       buff1_reg_2(3 downto 0) => buff1_reg_110(3 downto 0),
       buff1_reg_3(3 downto 0) => buff1_reg_111(3 downto 0),
       buff1_reg_4(3 downto 0) => buff1_reg_112(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_113(3 downto 0),
       \buff1_reg__0\(3 downto 0) => \buff1_reg__0_113\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_114\(3 downto 0),
       \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_115\(3 downto 0),
@@ -300260,7 +300372,6 @@ mul_64s_35ns_98_5_1_U5: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_117\(3 downto 0),
       \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_118\(3 downto 0),
       \buff1_reg__0_5\(3 downto 0) => \buff1_reg__0_119\(3 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_120\(3 downto 0),
       \buff1_reg__1\(18 downto 0) => \buff1_reg__1\(18 downto 0),
       \buff1_reg__1_0\(0) => \buff1_reg__1_10\(0),
       \buff1_reg__1_1\(2 downto 0) => \buff1_reg__1_11\(2 downto 0),
@@ -300269,8 +300380,8 @@ mul_64s_35ns_98_5_1_U5: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaul
       \buff1_reg__1_4\(3 downto 0) => \buff1_reg__1_14\(3 downto 0),
       \buff1_reg__1_5\(3 downto 0) => \buff1_reg__1_0\(3 downto 0),
       \buff1_reg__1_6\(3 downto 0) => \buff1_reg__1_15\(3 downto 0),
-      \buff2_reg[96]\(48 downto 0) => \buff2_reg[96]\(48 downto 0),
-      \buff2_reg[97]\(0) => \buff2_reg[97]\(0),
+      \buff2_reg[92]\(44 downto 0) => \buff2_reg[92]\(44 downto 0),
+      \buff2_reg[95]\(0) => \buff2_reg[95]\(0),
       f(63 downto 0) => f(63 downto 0)
     );
 mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1
@@ -300286,25 +300397,25 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       \buff1_reg[4]\(3 downto 0) => \buff1_reg[4]_9\(3 downto 0),
       \buff1_reg[7]\(3 downto 0) => \buff1_reg[7]_8\(3 downto 0),
       \buff1_reg[8]\(3 downto 0) => \buff1_reg[8]_9\(3 downto 0),
-      buff1_reg_0(3 downto 0) => buff1_reg_117(3 downto 0),
-      buff1_reg_1(3 downto 0) => buff1_reg_114(3 downto 0),
-      buff1_reg_2(3 downto 0) => buff1_reg_115(3 downto 0),
-      buff1_reg_3(3 downto 0) => buff1_reg_116(3 downto 0),
-      buff1_reg_4(3 downto 0) => buff1_reg_136(3 downto 0),
-      buff1_reg_5(3 downto 0) => buff1_reg_137(3 downto 0),
-      \buff1_reg__0\(3 downto 0) => \buff1_reg__0_121\(3 downto 0),
+      buff1_reg_0(3 downto 0) => buff1_reg_116(3 downto 0),
+      buff1_reg_1(3 downto 0) => buff1_reg_113(3 downto 0),
+      buff1_reg_2(3 downto 0) => buff1_reg_114(3 downto 0),
+      buff1_reg_3(3 downto 0) => buff1_reg_115(3 downto 0),
+      buff1_reg_4(3 downto 0) => buff1_reg_135(3 downto 0),
+      buff1_reg_5(3 downto 0) => buff1_reg_136(3 downto 0),
+      \buff1_reg__0\(3 downto 0) => \buff1_reg__0_120\(3 downto 0),
       \buff1_reg__0_0\(3 downto 0) => \buff1_reg__0_30\(3 downto 0),
-      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_122\(3 downto 0),
-      \buff1_reg__0_10\(49 downto 0) => \^q\(49 downto 0),
-      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_123\(3 downto 0),
-      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_124\(3 downto 0),
-      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_125\(3 downto 0),
+      \buff1_reg__0_1\(3 downto 0) => \buff1_reg__0_121\(3 downto 0),
+      \buff1_reg__0_2\(3 downto 0) => \buff1_reg__0_122\(3 downto 0),
+      \buff1_reg__0_3\(3 downto 0) => \buff1_reg__0_123\(3 downto 0),
+      \buff1_reg__0_4\(3 downto 0) => \buff1_reg__0_124\(3 downto 0),
       \buff1_reg__0_5\(2 downto 0) => \buff1_reg__0_31\(2 downto 0),
-      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_126\(3 downto 0),
-      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_127\(3 downto 0),
-      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_128\(3 downto 0),
-      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_129\(3 downto 0),
+      \buff1_reg__0_6\(3 downto 0) => \buff1_reg__0_125\(3 downto 0),
+      \buff1_reg__0_7\(3 downto 0) => \buff1_reg__0_126\(3 downto 0),
+      \buff1_reg__0_8\(3 downto 0) => \buff1_reg__0_127\(3 downto 0),
+      \buff1_reg__0_9\(3 downto 0) => \buff1_reg__0_128\(3 downto 0),
       \buff1_reg__1\(3 downto 0) => \buff1_reg__1_16\(3 downto 0),
+      \buff1_reg__1_0\(47 downto 0) => \^q\(47 downto 0),
       \buff1_reg__2\(18 downto 0) => \buff1_reg__2_21\(18 downto 0),
       \buff1_reg__2_0\(0) => \buff1_reg__2_86\(0),
       \buff1_reg__2_1\(2 downto 0) => \buff1_reg__2_87\(2 downto 0),
@@ -302939,7 +303050,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[48]_i_2_n_0\
     );
 \r_V_1_reg_614[48]_i_3\: unisim.vcomponents.LUT2
@@ -302948,7 +303059,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[48]_i_3_n_0\
     );
 \r_V_1_reg_614[48]_i_4\: unisim.vcomponents.LUT2
@@ -302957,7 +303068,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[48]_i_4_n_0\
     );
 \r_V_1_reg_614[48]_i_5\: unisim.vcomponents.LUT2
@@ -302966,7 +303077,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(48),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[48]_i_5_n_0\
     );
 \r_V_1_reg_614[48]_i_6\: unisim.vcomponents.LUT3
@@ -302974,7 +303085,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(51),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[48]_i_6_n_0\
@@ -302984,7 +303095,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(50),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[48]_i_7_n_0\
@@ -302994,7 +303105,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(49),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[48]_i_8_n_0\
@@ -303004,7 +303115,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(48),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(48),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[48]_i_9_n_0\
@@ -303091,7 +303202,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[52]_i_2_n_0\
     );
 \r_V_1_reg_614[52]_i_3\: unisim.vcomponents.LUT2
@@ -303100,7 +303211,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[52]_i_3_n_0\
     );
 \r_V_1_reg_614[52]_i_4\: unisim.vcomponents.LUT2
@@ -303109,7 +303220,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[52]_i_4_n_0\
     );
 \r_V_1_reg_614[52]_i_5\: unisim.vcomponents.LUT2
@@ -303118,7 +303229,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[52]_i_5_n_0\
     );
 \r_V_1_reg_614[52]_i_6\: unisim.vcomponents.LUT3
@@ -303126,7 +303237,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(55),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[52]_i_6_n_0\
@@ -303136,7 +303247,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(54),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[52]_i_7_n_0\
@@ -303146,7 +303257,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(53),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[52]_i_8_n_0\
@@ -303156,7 +303267,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(52),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[52]_i_9_n_0\
@@ -303167,7 +303278,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[56]_i_2_n_0\
     );
 \r_V_1_reg_614[56]_i_3\: unisim.vcomponents.LUT2
@@ -303176,7 +303287,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[56]_i_3_n_0\
     );
 \r_V_1_reg_614[56]_i_4\: unisim.vcomponents.LUT2
@@ -303185,7 +303296,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[56]_i_4_n_0\
     );
 \r_V_1_reg_614[56]_i_5\: unisim.vcomponents.LUT2
@@ -303194,7 +303305,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[56]_i_5_n_0\
     );
 \r_V_1_reg_614[56]_i_6\: unisim.vcomponents.LUT3
@@ -303202,7 +303313,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(59),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[56]_i_6_n_0\
@@ -303212,7 +303323,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(58),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[56]_i_7_n_0\
@@ -303222,7 +303333,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(57),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[56]_i_8_n_0\
@@ -303232,7 +303343,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(56),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[56]_i_9_n_0\
@@ -303243,7 +303354,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[60]_i_2_n_0\
     );
 \r_V_1_reg_614[60]_i_3\: unisim.vcomponents.LUT2
@@ -303252,7 +303363,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[60]_i_3_n_0\
     );
 \r_V_1_reg_614[60]_i_4\: unisim.vcomponents.LUT2
@@ -303261,7 +303372,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
     )
         port map (
       I0 => mul_64s_52ns_112_5_1_U6_n_151,
-      I1 => \^q\(49),
+      I1 => \^q\(47),
       O => \r_V_1_reg_614[60]_i_4_n_0\
     );
 \r_V_1_reg_614[60]_i_5\: unisim.vcomponents.LUT3
@@ -303269,7 +303380,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(63),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[60]_i_5_n_0\
@@ -303279,7 +303390,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(62),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[60]_i_6_n_0\
@@ -303289,7 +303400,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(61),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[60]_i_7_n_0\
@@ -303299,7 +303410,7 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"60"
     )
         port map (
-      I0 => \^q\(49),
+      I0 => \^q\(47),
       I1 => r_V_1_reg_614_reg(60),
       I2 => mul_64s_52ns_112_5_1_U6_n_151,
       O => \r_V_1_reg_614[60]_i_8_n_0\
@@ -320765,9 +320876,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"E8"
     )
         port map (
-      I0 => r_V_11_reg_832(65),
-      I1 => r_V_10_reg_827(65),
-      I2 => r_V_9_reg_822(65),
+      I0 => r_V_10_reg_827(65),
+      I1 => r_V_9_reg_822(65),
+      I2 => r_V_11_reg_832(65),
       O => \vout_c[19]_INST_0_i_3_n_0\
     );
 \vout_c[19]_INST_0_i_4\: unisim.vcomponents.LUT3
@@ -320775,9 +320886,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"E8"
     )
         port map (
-      I0 => r_V_10_reg_827(64),
-      I1 => r_V_9_reg_822(64),
-      I2 => r_V_11_reg_832(64),
+      I0 => r_V_11_reg_832(64),
+      I1 => r_V_10_reg_827(64),
+      I2 => r_V_9_reg_822(64),
       O => \vout_c[19]_INST_0_i_4_n_0\
     );
 \vout_c[19]_INST_0_i_5\: unisim.vcomponents.LUT3
@@ -320817,9 +320928,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"6996"
     )
         port map (
-      I0 => r_V_11_reg_832(65),
-      I1 => r_V_10_reg_827(65),
-      I2 => r_V_9_reg_822(65),
+      I0 => r_V_10_reg_827(65),
+      I1 => r_V_9_reg_822(65),
+      I2 => r_V_11_reg_832(65),
       I3 => \vout_c[19]_INST_0_i_4_n_0\,
       O => \vout_c[19]_INST_0_i_8_n_0\
     );
@@ -320828,9 +320939,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"6996"
     )
         port map (
-      I0 => r_V_10_reg_827(64),
-      I1 => r_V_9_reg_822(64),
-      I2 => r_V_11_reg_832(64),
+      I0 => r_V_11_reg_832(64),
+      I1 => r_V_10_reg_827(64),
+      I2 => r_V_9_reg_822(64),
       I3 => \vout_c[19]_INST_0_i_5_n_0\,
       O => \vout_c[19]_INST_0_i_9_n_0\
     );
@@ -320952,9 +321063,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"6996"
     )
         port map (
-      I0 => r_V_10_reg_827(71),
-      I1 => r_V_9_reg_822(71),
-      I2 => r_V_11_reg_832(71),
+      I0 => r_V_11_reg_832(71),
+      I1 => r_V_10_reg_827(71),
+      I2 => r_V_9_reg_822(71),
       I3 => \vout_c[23]_INST_0_i_2_n_0\,
       O => \vout_c[23]_INST_0_i_6_n_0\
     );
@@ -321078,9 +321189,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"E8"
     )
         port map (
-      I0 => r_V_11_reg_832(72),
-      I1 => r_V_10_reg_827(72),
-      I2 => r_V_9_reg_822(72),
+      I0 => r_V_10_reg_827(72),
+      I1 => r_V_9_reg_822(72),
+      I2 => r_V_11_reg_832(72),
       O => \vout_c[27]_INST_0_i_4_n_0\
     );
 \vout_c[27]_INST_0_i_5\: unisim.vcomponents.LUT3
@@ -321088,9 +321199,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"E8"
     )
         port map (
-      I0 => r_V_10_reg_827(71),
-      I1 => r_V_9_reg_822(71),
-      I2 => r_V_11_reg_832(71),
+      I0 => r_V_11_reg_832(71),
+      I1 => r_V_10_reg_827(71),
+      I2 => r_V_9_reg_822(71),
       O => \vout_c[27]_INST_0_i_5_n_0\
     );
 \vout_c[27]_INST_0_i_6\: unisim.vcomponents.LUT4
@@ -321131,9 +321242,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"6996"
     )
         port map (
-      I0 => r_V_11_reg_832(72),
-      I1 => r_V_10_reg_827(72),
-      I2 => r_V_9_reg_822(72),
+      I0 => r_V_10_reg_827(72),
+      I1 => r_V_9_reg_822(72),
+      I2 => r_V_11_reg_832(72),
       I3 => \vout_c[27]_INST_0_i_5_n_0\,
       O => \vout_c[27]_INST_0_i_9_n_0\
     );
@@ -323125,9 +323236,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"E8"
     )
         port map (
-      I0 => r_V_10_reg_827(94),
-      I1 => r_V_9_reg_822(94),
-      I2 => r_V_11_reg_832(94),
+      I0 => r_V_11_reg_832(94),
+      I1 => r_V_10_reg_827(94),
+      I2 => r_V_9_reg_822(94),
       O => \vout_c[47]_INST_0_i_2_n_0\
     );
 \vout_c[47]_INST_0_i_3\: unisim.vcomponents.LUT3
@@ -323176,9 +323287,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"6996"
     )
         port map (
-      I0 => r_V_10_reg_827(94),
-      I1 => r_V_9_reg_822(94),
-      I2 => r_V_11_reg_832(94),
+      I0 => r_V_11_reg_832(94),
+      I1 => r_V_10_reg_827(94),
+      I2 => r_V_9_reg_822(94),
       I3 => \vout_c[47]_INST_0_i_3_n_0\,
       O => \vout_c[47]_INST_0_i_7_n_0\
     );
@@ -323302,9 +323413,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"E8"
     )
         port map (
-      I0 => r_V_11_reg_832(96),
-      I1 => r_V_10_reg_827(96),
-      I2 => r_V_9_reg_822(96),
+      I0 => r_V_10_reg_827(96),
+      I1 => r_V_9_reg_822(96),
+      I2 => r_V_11_reg_832(96),
       O => \vout_c[51]_INST_0_i_4_n_0\
     );
 \vout_c[51]_INST_0_i_5\: unisim.vcomponents.LUT3
@@ -323355,9 +323466,9 @@ mul_64s_52ns_112_5_1_U6: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defau
       INIT => X"6996"
     )
         port map (
-      I0 => r_V_11_reg_832(96),
-      I1 => r_V_10_reg_827(96),
-      I2 => r_V_9_reg_822(96),
+      I0 => r_V_10_reg_827(96),
+      I1 => r_V_9_reg_822(96),
+      I2 => r_V_11_reg_832(96),
       I3 => \vout_c[51]_INST_0_i_5_n_0\,
       O => \vout_c[51]_INST_0_i_9_n_0\
     );
@@ -325276,7 +325387,7 @@ entity design_3_sin_gen_varAmp2_3phi_0_0 is
   attribute NotValidForBitStream : boolean;
   attribute NotValidForBitStream of design_3_sin_gen_varAmp2_3phi_0_0 : entity is true;
   attribute CHECK_LICENSE_TYPE : string;
-  attribute CHECK_LICENSE_TYPE of design_3_sin_gen_varAmp2_3phi_0_0 : entity is "design_2_sin_gen_varAmp2_3phi_0_0,sin_gen_varAmp2_3phi_x64,{}";
+  attribute CHECK_LICENSE_TYPE of design_3_sin_gen_varAmp2_3phi_0_0 : entity is "design_3_sin_gen_varAmp2_3phi_0_0,sin_gen_varAmp2_3phi_x64,{}";
   attribute downgradeipidentifiedwarnings : string;
   attribute downgradeipidentifiedwarnings of design_3_sin_gen_varAmp2_3phi_0_0 : entity is "yes";
   attribute ip_definition_source : string;
@@ -325625,10 +325736,6 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   signal U0_n_130 : STD_LOGIC;
   signal U0_n_1300 : STD_LOGIC;
   signal U0_n_1301 : STD_LOGIC;
-  signal U0_n_1302 : STD_LOGIC;
-  signal U0_n_1303 : STD_LOGIC;
-  signal U0_n_1304 : STD_LOGIC;
-  signal U0_n_1305 : STD_LOGIC;
   signal U0_n_131 : STD_LOGIC;
   signal U0_n_132 : STD_LOGIC;
   signal U0_n_133 : STD_LOGIC;
@@ -325662,7 +325769,13 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   signal U0_n_159 : STD_LOGIC;
   signal U0_n_16 : STD_LOGIC;
   signal U0_n_160 : STD_LOGIC;
+  signal U0_n_1608 : STD_LOGIC;
+  signal U0_n_1609 : STD_LOGIC;
   signal U0_n_161 : STD_LOGIC;
+  signal U0_n_1610 : STD_LOGIC;
+  signal U0_n_1611 : STD_LOGIC;
+  signal U0_n_1612 : STD_LOGIC;
+  signal U0_n_1613 : STD_LOGIC;
   signal U0_n_1614 : STD_LOGIC;
   signal U0_n_1615 : STD_LOGIC;
   signal U0_n_1616 : STD_LOGIC;
@@ -327319,17 +327432,7 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   signal U0_n_3101 : STD_LOGIC;
   signal U0_n_3102 : STD_LOGIC;
   signal U0_n_3103 : STD_LOGIC;
-  signal U0_n_3104 : STD_LOGIC;
-  signal U0_n_3105 : STD_LOGIC;
-  signal U0_n_3106 : STD_LOGIC;
-  signal U0_n_3107 : STD_LOGIC;
-  signal U0_n_3108 : STD_LOGIC;
-  signal U0_n_3109 : STD_LOGIC;
   signal U0_n_311 : STD_LOGIC;
-  signal U0_n_3110 : STD_LOGIC;
-  signal U0_n_3111 : STD_LOGIC;
-  signal U0_n_3112 : STD_LOGIC;
-  signal U0_n_3113 : STD_LOGIC;
   signal U0_n_312 : STD_LOGIC;
   signal U0_n_313 : STD_LOGIC;
   signal U0_n_314 : STD_LOGIC;
@@ -328794,71 +328897,67 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   signal \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_1\ : STD_LOGIC;
   signal \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_2\ : STD_LOGIC;
   signal \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\ : STD_LOGIC_VECTOR ( 96 downto 48 );
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_0\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_1\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_2\ : STD_LOGIC;
-  signal \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\ : STD_LOGIC_VECTOR ( 92 downto 48 );
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2\ : STD_LOGIC;
+  signal \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3\ : STD_LOGIC;
   signal \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\ : STD_LOGIC_VECTOR ( 108 downto 48 );
   signal \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_0\ : STD_LOGIC;
   signal \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_1\ : STD_LOGIC;
@@ -329524,10 +329623,10 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   signal \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1_n_1\ : STD_LOGIC;
   signal \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1_n_2\ : STD_LOGIC;
   signal \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1_n_3\ : STD_LOGIC;
-  signal \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 2 downto 0 );
-  signal \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
-  signal \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
-  signal \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
+  signal \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 2 downto 0 );
+  signal \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
+  signal \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
+  signal \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 2 downto 0 );
   signal \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
@@ -329704,22 +329803,21 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   attribute ADDER_THRESHOLD of \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\ : label is 35;
   attribute ADDER_THRESHOLD of \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\ : label is 35;
   attribute ADDER_THRESHOLD of \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1\ : label is 35;
-  attribute ADDER_THRESHOLD of \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1\ : label is 35;
   attribute ADDER_THRESHOLD of \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1\ : label is 35;
   attribute ADDER_THRESHOLD of \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[104]_i_1\ : label is 35;
   attribute ADDER_THRESHOLD of \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[108]_i_1\ : label is 35;
@@ -329889,7 +329987,7 @@ architecture STRUCTURE of design_3_sin_gen_varAmp2_3phi_0_0 is
   attribute x_interface_info : string;
   attribute x_interface_info of ap_clk : signal is "xilinx.com:signal:clock:1.0 ap_clk CLK";
   attribute x_interface_parameter : string;
-  attribute x_interface_parameter of ap_clk : signal is "XIL_INTERFACENAME ap_clk, ASSOCIATED_RESET ap_rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_2_clk_wiz_0_0_clk_out1, INSERT_VIP 0";
+  attribute x_interface_parameter of ap_clk : signal is "XIL_INTERFACENAME ap_clk, ASSOCIATED_RESET ap_rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_3_clk_wiz_0_0_clk_out1, INSERT_VIP 0";
   attribute x_interface_info of ap_rst : signal is "xilinx.com:signal:reset:1.0 ap_rst RST";
   attribute x_interface_parameter of ap_rst : signal is "XIL_INTERFACENAME ap_rst, POLARITY ACTIVE_LOW, INSERT_VIP 0";
 begin
@@ -329910,7 +330008,9 @@ begin
   dwtout(51) <= \^dwtout\(63);
   dwtout(50) <= \^dwtout\(63);
   dwtout(49) <= \^dwtout\(63);
-  dwtout(48 downto 0) <= \^dwtout\(48 downto 0);
+  dwtout(48) <= \^dwtout\(63);
+  dwtout(47) <= \^dwtout\(63);
+  dwtout(46 downto 0) <= \^dwtout\(46 downto 0);
   dwtout_ap_vld <= \^ap_done\;
   vout_a_ap_vld <= \^ap_done\;
   vout_b_ap_vld <= \^ap_done\;
@@ -329947,8 +330047,8 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       P(2) => U0_n_14,
       P(1) => U0_n_15,
       P(0) => U0_n_16,
-      Q(49) => \^dwtout\(63),
-      Q(48 downto 0) => \^dwtout\(48 downto 0),
+      Q(47) => \^dwtout\(63),
+      Q(46 downto 0) => \^dwtout\(46 downto 0),
       S(3) => U0_n_36,
       S(2) => U0_n_37,
       S(1) => U0_n_38,
@@ -329962,142 +330062,142 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       buff1_reg(2) => U0_n_49,
       buff1_reg(1) => U0_n_50,
       buff1_reg(0) => U0_n_51,
-      \buff1_reg[11]\(3) => U0_n_1662,
-      \buff1_reg[11]\(2) => U0_n_1663,
-      \buff1_reg[11]\(1) => U0_n_1664,
-      \buff1_reg[11]\(0) => U0_n_1665,
-      \buff1_reg[11]_0\(3) => U0_n_1746,
-      \buff1_reg[11]_0\(2) => U0_n_1747,
-      \buff1_reg[11]_0\(1) => U0_n_1748,
-      \buff1_reg[11]_0\(0) => U0_n_1749,
-      \buff1_reg[11]_1\(3) => U0_n_1830,
-      \buff1_reg[11]_1\(2) => U0_n_1831,
-      \buff1_reg[11]_1\(1) => U0_n_1832,
-      \buff1_reg[11]_1\(0) => U0_n_1833,
-      \buff1_reg[11]_10\(3) => U0_n_2658,
-      \buff1_reg[11]_10\(2) => U0_n_2659,
-      \buff1_reg[11]_10\(1) => U0_n_2660,
-      \buff1_reg[11]_10\(0) => U0_n_2661,
-      \buff1_reg[11]_11\(3) => U0_n_2742,
-      \buff1_reg[11]_11\(2) => U0_n_2743,
-      \buff1_reg[11]_11\(1) => U0_n_2744,
-      \buff1_reg[11]_11\(0) => U0_n_2745,
-      \buff1_reg[11]_12\(3) => U0_n_2826,
-      \buff1_reg[11]_12\(2) => U0_n_2827,
-      \buff1_reg[11]_12\(1) => U0_n_2828,
-      \buff1_reg[11]_12\(0) => U0_n_2829,
-      \buff1_reg[11]_13\(3) => U0_n_2910,
-      \buff1_reg[11]_13\(2) => U0_n_2911,
-      \buff1_reg[11]_13\(1) => U0_n_2912,
-      \buff1_reg[11]_13\(0) => U0_n_2913,
-      \buff1_reg[11]_14\(3) => U0_n_2994,
-      \buff1_reg[11]_14\(2) => U0_n_2995,
-      \buff1_reg[11]_14\(1) => U0_n_2996,
-      \buff1_reg[11]_14\(0) => U0_n_2997,
-      \buff1_reg[11]_15\(3) => U0_n_3078,
-      \buff1_reg[11]_15\(2) => U0_n_3079,
-      \buff1_reg[11]_15\(1) => U0_n_3080,
-      \buff1_reg[11]_15\(0) => U0_n_3081,
-      \buff1_reg[11]_2\(3) => U0_n_1914,
-      \buff1_reg[11]_2\(2) => U0_n_1915,
-      \buff1_reg[11]_2\(1) => U0_n_1916,
-      \buff1_reg[11]_2\(0) => U0_n_1917,
-      \buff1_reg[11]_3\(3) => U0_n_1998,
-      \buff1_reg[11]_3\(2) => U0_n_1999,
-      \buff1_reg[11]_3\(1) => U0_n_2000,
-      \buff1_reg[11]_3\(0) => U0_n_2001,
-      \buff1_reg[11]_4\(3) => U0_n_2082,
-      \buff1_reg[11]_4\(2) => U0_n_2083,
-      \buff1_reg[11]_4\(1) => U0_n_2084,
-      \buff1_reg[11]_4\(0) => U0_n_2085,
-      \buff1_reg[11]_5\(3) => U0_n_2166,
-      \buff1_reg[11]_5\(2) => U0_n_2167,
-      \buff1_reg[11]_5\(1) => U0_n_2168,
-      \buff1_reg[11]_5\(0) => U0_n_2169,
-      \buff1_reg[11]_6\(3) => U0_n_2250,
-      \buff1_reg[11]_6\(2) => U0_n_2251,
-      \buff1_reg[11]_6\(1) => U0_n_2252,
-      \buff1_reg[11]_6\(0) => U0_n_2253,
-      \buff1_reg[11]_7\(3) => U0_n_2334,
-      \buff1_reg[11]_7\(2) => U0_n_2335,
-      \buff1_reg[11]_7\(1) => U0_n_2336,
-      \buff1_reg[11]_7\(0) => U0_n_2337,
-      \buff1_reg[11]_8\(3) => U0_n_2490,
-      \buff1_reg[11]_8\(2) => U0_n_2491,
-      \buff1_reg[11]_8\(1) => U0_n_2492,
-      \buff1_reg[11]_8\(0) => U0_n_2493,
-      \buff1_reg[11]_9\(3) => U0_n_2574,
-      \buff1_reg[11]_9\(2) => U0_n_2575,
-      \buff1_reg[11]_9\(1) => U0_n_2576,
-      \buff1_reg[11]_9\(0) => U0_n_2577,
-      \buff1_reg[12]\(3) => U0_n_1658,
-      \buff1_reg[12]\(2) => U0_n_1659,
-      \buff1_reg[12]\(1) => U0_n_1660,
-      \buff1_reg[12]\(0) => U0_n_1661,
-      \buff1_reg[12]_0\(3) => U0_n_1742,
-      \buff1_reg[12]_0\(2) => U0_n_1743,
-      \buff1_reg[12]_0\(1) => U0_n_1744,
-      \buff1_reg[12]_0\(0) => U0_n_1745,
-      \buff1_reg[12]_1\(3) => U0_n_1826,
-      \buff1_reg[12]_1\(2) => U0_n_1827,
-      \buff1_reg[12]_1\(1) => U0_n_1828,
-      \buff1_reg[12]_1\(0) => U0_n_1829,
-      \buff1_reg[12]_10\(3) => U0_n_2654,
-      \buff1_reg[12]_10\(2) => U0_n_2655,
-      \buff1_reg[12]_10\(1) => U0_n_2656,
-      \buff1_reg[12]_10\(0) => U0_n_2657,
-      \buff1_reg[12]_11\(3) => U0_n_2738,
-      \buff1_reg[12]_11\(2) => U0_n_2739,
-      \buff1_reg[12]_11\(1) => U0_n_2740,
-      \buff1_reg[12]_11\(0) => U0_n_2741,
-      \buff1_reg[12]_12\(3) => U0_n_2822,
-      \buff1_reg[12]_12\(2) => U0_n_2823,
-      \buff1_reg[12]_12\(1) => U0_n_2824,
-      \buff1_reg[12]_12\(0) => U0_n_2825,
-      \buff1_reg[12]_13\(3) => U0_n_2906,
-      \buff1_reg[12]_13\(2) => U0_n_2907,
-      \buff1_reg[12]_13\(1) => U0_n_2908,
-      \buff1_reg[12]_13\(0) => U0_n_2909,
-      \buff1_reg[12]_14\(3) => U0_n_2990,
-      \buff1_reg[12]_14\(2) => U0_n_2991,
-      \buff1_reg[12]_14\(1) => U0_n_2992,
-      \buff1_reg[12]_14\(0) => U0_n_2993,
-      \buff1_reg[12]_15\(3) => U0_n_3074,
-      \buff1_reg[12]_15\(2) => U0_n_3075,
-      \buff1_reg[12]_15\(1) => U0_n_3076,
-      \buff1_reg[12]_15\(0) => U0_n_3077,
-      \buff1_reg[12]_2\(3) => U0_n_1910,
-      \buff1_reg[12]_2\(2) => U0_n_1911,
-      \buff1_reg[12]_2\(1) => U0_n_1912,
-      \buff1_reg[12]_2\(0) => U0_n_1913,
-      \buff1_reg[12]_3\(3) => U0_n_1994,
-      \buff1_reg[12]_3\(2) => U0_n_1995,
-      \buff1_reg[12]_3\(1) => U0_n_1996,
-      \buff1_reg[12]_3\(0) => U0_n_1997,
-      \buff1_reg[12]_4\(3) => U0_n_2078,
-      \buff1_reg[12]_4\(2) => U0_n_2079,
-      \buff1_reg[12]_4\(1) => U0_n_2080,
-      \buff1_reg[12]_4\(0) => U0_n_2081,
-      \buff1_reg[12]_5\(3) => U0_n_2162,
-      \buff1_reg[12]_5\(2) => U0_n_2163,
-      \buff1_reg[12]_5\(1) => U0_n_2164,
-      \buff1_reg[12]_5\(0) => U0_n_2165,
-      \buff1_reg[12]_6\(3) => U0_n_2246,
-      \buff1_reg[12]_6\(2) => U0_n_2247,
-      \buff1_reg[12]_6\(1) => U0_n_2248,
-      \buff1_reg[12]_6\(0) => U0_n_2249,
-      \buff1_reg[12]_7\(3) => U0_n_2330,
-      \buff1_reg[12]_7\(2) => U0_n_2331,
-      \buff1_reg[12]_7\(1) => U0_n_2332,
-      \buff1_reg[12]_7\(0) => U0_n_2333,
-      \buff1_reg[12]_8\(3) => U0_n_2486,
-      \buff1_reg[12]_8\(2) => U0_n_2487,
-      \buff1_reg[12]_8\(1) => U0_n_2488,
-      \buff1_reg[12]_8\(0) => U0_n_2489,
-      \buff1_reg[12]_9\(3) => U0_n_2570,
-      \buff1_reg[12]_9\(2) => U0_n_2571,
-      \buff1_reg[12]_9\(1) => U0_n_2572,
-      \buff1_reg[12]_9\(0) => U0_n_2573,
+      \buff1_reg[11]\(3) => U0_n_1656,
+      \buff1_reg[11]\(2) => U0_n_1657,
+      \buff1_reg[11]\(1) => U0_n_1658,
+      \buff1_reg[11]\(0) => U0_n_1659,
+      \buff1_reg[11]_0\(3) => U0_n_1740,
+      \buff1_reg[11]_0\(2) => U0_n_1741,
+      \buff1_reg[11]_0\(1) => U0_n_1742,
+      \buff1_reg[11]_0\(0) => U0_n_1743,
+      \buff1_reg[11]_1\(3) => U0_n_1824,
+      \buff1_reg[11]_1\(2) => U0_n_1825,
+      \buff1_reg[11]_1\(1) => U0_n_1826,
+      \buff1_reg[11]_1\(0) => U0_n_1827,
+      \buff1_reg[11]_10\(3) => U0_n_2648,
+      \buff1_reg[11]_10\(2) => U0_n_2649,
+      \buff1_reg[11]_10\(1) => U0_n_2650,
+      \buff1_reg[11]_10\(0) => U0_n_2651,
+      \buff1_reg[11]_11\(3) => U0_n_2732,
+      \buff1_reg[11]_11\(2) => U0_n_2733,
+      \buff1_reg[11]_11\(1) => U0_n_2734,
+      \buff1_reg[11]_11\(0) => U0_n_2735,
+      \buff1_reg[11]_12\(3) => U0_n_2816,
+      \buff1_reg[11]_12\(2) => U0_n_2817,
+      \buff1_reg[11]_12\(1) => U0_n_2818,
+      \buff1_reg[11]_12\(0) => U0_n_2819,
+      \buff1_reg[11]_13\(3) => U0_n_2900,
+      \buff1_reg[11]_13\(2) => U0_n_2901,
+      \buff1_reg[11]_13\(1) => U0_n_2902,
+      \buff1_reg[11]_13\(0) => U0_n_2903,
+      \buff1_reg[11]_14\(3) => U0_n_2984,
+      \buff1_reg[11]_14\(2) => U0_n_2985,
+      \buff1_reg[11]_14\(1) => U0_n_2986,
+      \buff1_reg[11]_14\(0) => U0_n_2987,
+      \buff1_reg[11]_15\(3) => U0_n_3068,
+      \buff1_reg[11]_15\(2) => U0_n_3069,
+      \buff1_reg[11]_15\(1) => U0_n_3070,
+      \buff1_reg[11]_15\(0) => U0_n_3071,
+      \buff1_reg[11]_2\(3) => U0_n_1908,
+      \buff1_reg[11]_2\(2) => U0_n_1909,
+      \buff1_reg[11]_2\(1) => U0_n_1910,
+      \buff1_reg[11]_2\(0) => U0_n_1911,
+      \buff1_reg[11]_3\(3) => U0_n_1992,
+      \buff1_reg[11]_3\(2) => U0_n_1993,
+      \buff1_reg[11]_3\(1) => U0_n_1994,
+      \buff1_reg[11]_3\(0) => U0_n_1995,
+      \buff1_reg[11]_4\(3) => U0_n_2076,
+      \buff1_reg[11]_4\(2) => U0_n_2077,
+      \buff1_reg[11]_4\(1) => U0_n_2078,
+      \buff1_reg[11]_4\(0) => U0_n_2079,
+      \buff1_reg[11]_5\(3) => U0_n_2160,
+      \buff1_reg[11]_5\(2) => U0_n_2161,
+      \buff1_reg[11]_5\(1) => U0_n_2162,
+      \buff1_reg[11]_5\(0) => U0_n_2163,
+      \buff1_reg[11]_6\(3) => U0_n_2244,
+      \buff1_reg[11]_6\(2) => U0_n_2245,
+      \buff1_reg[11]_6\(1) => U0_n_2246,
+      \buff1_reg[11]_6\(0) => U0_n_2247,
+      \buff1_reg[11]_7\(3) => U0_n_2328,
+      \buff1_reg[11]_7\(2) => U0_n_2329,
+      \buff1_reg[11]_7\(1) => U0_n_2330,
+      \buff1_reg[11]_7\(0) => U0_n_2331,
+      \buff1_reg[11]_8\(3) => U0_n_2480,
+      \buff1_reg[11]_8\(2) => U0_n_2481,
+      \buff1_reg[11]_8\(1) => U0_n_2482,
+      \buff1_reg[11]_8\(0) => U0_n_2483,
+      \buff1_reg[11]_9\(3) => U0_n_2564,
+      \buff1_reg[11]_9\(2) => U0_n_2565,
+      \buff1_reg[11]_9\(1) => U0_n_2566,
+      \buff1_reg[11]_9\(0) => U0_n_2567,
+      \buff1_reg[12]\(3) => U0_n_1652,
+      \buff1_reg[12]\(2) => U0_n_1653,
+      \buff1_reg[12]\(1) => U0_n_1654,
+      \buff1_reg[12]\(0) => U0_n_1655,
+      \buff1_reg[12]_0\(3) => U0_n_1736,
+      \buff1_reg[12]_0\(2) => U0_n_1737,
+      \buff1_reg[12]_0\(1) => U0_n_1738,
+      \buff1_reg[12]_0\(0) => U0_n_1739,
+      \buff1_reg[12]_1\(3) => U0_n_1820,
+      \buff1_reg[12]_1\(2) => U0_n_1821,
+      \buff1_reg[12]_1\(1) => U0_n_1822,
+      \buff1_reg[12]_1\(0) => U0_n_1823,
+      \buff1_reg[12]_10\(3) => U0_n_2644,
+      \buff1_reg[12]_10\(2) => U0_n_2645,
+      \buff1_reg[12]_10\(1) => U0_n_2646,
+      \buff1_reg[12]_10\(0) => U0_n_2647,
+      \buff1_reg[12]_11\(3) => U0_n_2728,
+      \buff1_reg[12]_11\(2) => U0_n_2729,
+      \buff1_reg[12]_11\(1) => U0_n_2730,
+      \buff1_reg[12]_11\(0) => U0_n_2731,
+      \buff1_reg[12]_12\(3) => U0_n_2812,
+      \buff1_reg[12]_12\(2) => U0_n_2813,
+      \buff1_reg[12]_12\(1) => U0_n_2814,
+      \buff1_reg[12]_12\(0) => U0_n_2815,
+      \buff1_reg[12]_13\(3) => U0_n_2896,
+      \buff1_reg[12]_13\(2) => U0_n_2897,
+      \buff1_reg[12]_13\(1) => U0_n_2898,
+      \buff1_reg[12]_13\(0) => U0_n_2899,
+      \buff1_reg[12]_14\(3) => U0_n_2980,
+      \buff1_reg[12]_14\(2) => U0_n_2981,
+      \buff1_reg[12]_14\(1) => U0_n_2982,
+      \buff1_reg[12]_14\(0) => U0_n_2983,
+      \buff1_reg[12]_15\(3) => U0_n_3064,
+      \buff1_reg[12]_15\(2) => U0_n_3065,
+      \buff1_reg[12]_15\(1) => U0_n_3066,
+      \buff1_reg[12]_15\(0) => U0_n_3067,
+      \buff1_reg[12]_2\(3) => U0_n_1904,
+      \buff1_reg[12]_2\(2) => U0_n_1905,
+      \buff1_reg[12]_2\(1) => U0_n_1906,
+      \buff1_reg[12]_2\(0) => U0_n_1907,
+      \buff1_reg[12]_3\(3) => U0_n_1988,
+      \buff1_reg[12]_3\(2) => U0_n_1989,
+      \buff1_reg[12]_3\(1) => U0_n_1990,
+      \buff1_reg[12]_3\(0) => U0_n_1991,
+      \buff1_reg[12]_4\(3) => U0_n_2072,
+      \buff1_reg[12]_4\(2) => U0_n_2073,
+      \buff1_reg[12]_4\(1) => U0_n_2074,
+      \buff1_reg[12]_4\(0) => U0_n_2075,
+      \buff1_reg[12]_5\(3) => U0_n_2156,
+      \buff1_reg[12]_5\(2) => U0_n_2157,
+      \buff1_reg[12]_5\(1) => U0_n_2158,
+      \buff1_reg[12]_5\(0) => U0_n_2159,
+      \buff1_reg[12]_6\(3) => U0_n_2240,
+      \buff1_reg[12]_6\(2) => U0_n_2241,
+      \buff1_reg[12]_6\(1) => U0_n_2242,
+      \buff1_reg[12]_6\(0) => U0_n_2243,
+      \buff1_reg[12]_7\(3) => U0_n_2324,
+      \buff1_reg[12]_7\(2) => U0_n_2325,
+      \buff1_reg[12]_7\(1) => U0_n_2326,
+      \buff1_reg[12]_7\(0) => U0_n_2327,
+      \buff1_reg[12]_8\(3) => U0_n_2476,
+      \buff1_reg[12]_8\(2) => U0_n_2477,
+      \buff1_reg[12]_8\(1) => U0_n_2478,
+      \buff1_reg[12]_8\(0) => U0_n_2479,
+      \buff1_reg[12]_9\(3) => U0_n_2560,
+      \buff1_reg[12]_9\(2) => U0_n_2561,
+      \buff1_reg[12]_9\(1) => U0_n_2562,
+      \buff1_reg[12]_9\(0) => U0_n_2563,
       \buff1_reg[14]\(3) => U0_n_44,
       \buff1_reg[14]\(2) => U0_n_45,
       \buff1_reg[14]\(1) => U0_n_46,
@@ -330130,10 +330230,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg[14]_14\(2) => U0_n_1137,
       \buff1_reg[14]_14\(1) => U0_n_1138,
       \buff1_reg[14]_14\(0) => U0_n_1139,
-      \buff1_reg[14]_15\(3) => U0_n_1203,
-      \buff1_reg[14]_15\(2) => U0_n_1204,
-      \buff1_reg[14]_15\(1) => U0_n_1205,
-      \buff1_reg[14]_15\(0) => U0_n_1206,
+      \buff1_reg[14]_15\(3) => U0_n_1199,
+      \buff1_reg[14]_15\(2) => U0_n_1200,
+      \buff1_reg[14]_15\(1) => U0_n_1201,
+      \buff1_reg[14]_15\(0) => U0_n_1202,
       \buff1_reg[14]_2\(3) => U0_n_293,
       \buff1_reg[14]_2\(2) => U0_n_294,
       \buff1_reg[14]_2\(1) => U0_n_295,
@@ -330170,298 +330270,298 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg[15]\(2) => U0_n_1164,
       \buff1_reg[15]\(1) => U0_n_1165,
       \buff1_reg[15]\(0) => U0_n_1166,
-      \buff1_reg[1]\(3) => U0_n_2370,
-      \buff1_reg[1]\(2) => U0_n_2371,
-      \buff1_reg[1]\(1) => U0_n_2372,
-      \buff1_reg[1]\(0) => U0_n_2373,
-      \buff1_reg[3]\(3) => U0_n_1646,
-      \buff1_reg[3]\(2) => U0_n_1647,
-      \buff1_reg[3]\(1) => U0_n_1648,
-      \buff1_reg[3]\(0) => U0_n_1649,
-      \buff1_reg[3]_0\(3) => U0_n_1730,
-      \buff1_reg[3]_0\(2) => U0_n_1731,
-      \buff1_reg[3]_0\(1) => U0_n_1732,
-      \buff1_reg[3]_0\(0) => U0_n_1733,
-      \buff1_reg[3]_1\(3) => U0_n_1814,
-      \buff1_reg[3]_1\(2) => U0_n_1815,
-      \buff1_reg[3]_1\(1) => U0_n_1816,
-      \buff1_reg[3]_1\(0) => U0_n_1817,
-      \buff1_reg[3]_10\(3) => U0_n_2642,
-      \buff1_reg[3]_10\(2) => U0_n_2643,
-      \buff1_reg[3]_10\(1) => U0_n_2644,
-      \buff1_reg[3]_10\(0) => U0_n_2645,
-      \buff1_reg[3]_11\(3) => U0_n_2726,
-      \buff1_reg[3]_11\(2) => U0_n_2727,
-      \buff1_reg[3]_11\(1) => U0_n_2728,
-      \buff1_reg[3]_11\(0) => U0_n_2729,
-      \buff1_reg[3]_12\(3) => U0_n_2810,
-      \buff1_reg[3]_12\(2) => U0_n_2811,
-      \buff1_reg[3]_12\(1) => U0_n_2812,
-      \buff1_reg[3]_12\(0) => U0_n_2813,
-      \buff1_reg[3]_13\(3) => U0_n_2894,
-      \buff1_reg[3]_13\(2) => U0_n_2895,
-      \buff1_reg[3]_13\(1) => U0_n_2896,
-      \buff1_reg[3]_13\(0) => U0_n_2897,
-      \buff1_reg[3]_14\(3) => U0_n_2978,
-      \buff1_reg[3]_14\(2) => U0_n_2979,
-      \buff1_reg[3]_14\(1) => U0_n_2980,
-      \buff1_reg[3]_14\(0) => U0_n_2981,
-      \buff1_reg[3]_15\(3) => U0_n_3062,
-      \buff1_reg[3]_15\(2) => U0_n_3063,
-      \buff1_reg[3]_15\(1) => U0_n_3064,
-      \buff1_reg[3]_15\(0) => U0_n_3065,
-      \buff1_reg[3]_2\(3) => U0_n_1898,
-      \buff1_reg[3]_2\(2) => U0_n_1899,
-      \buff1_reg[3]_2\(1) => U0_n_1900,
-      \buff1_reg[3]_2\(0) => U0_n_1901,
-      \buff1_reg[3]_3\(3) => U0_n_1982,
-      \buff1_reg[3]_3\(2) => U0_n_1983,
-      \buff1_reg[3]_3\(1) => U0_n_1984,
-      \buff1_reg[3]_3\(0) => U0_n_1985,
-      \buff1_reg[3]_4\(3) => U0_n_2066,
-      \buff1_reg[3]_4\(2) => U0_n_2067,
-      \buff1_reg[3]_4\(1) => U0_n_2068,
-      \buff1_reg[3]_4\(0) => U0_n_2069,
-      \buff1_reg[3]_5\(3) => U0_n_2150,
-      \buff1_reg[3]_5\(2) => U0_n_2151,
-      \buff1_reg[3]_5\(1) => U0_n_2152,
-      \buff1_reg[3]_5\(0) => U0_n_2153,
-      \buff1_reg[3]_6\(3) => U0_n_2234,
-      \buff1_reg[3]_6\(2) => U0_n_2235,
-      \buff1_reg[3]_6\(1) => U0_n_2236,
-      \buff1_reg[3]_6\(0) => U0_n_2237,
-      \buff1_reg[3]_7\(3) => U0_n_2318,
-      \buff1_reg[3]_7\(2) => U0_n_2319,
-      \buff1_reg[3]_7\(1) => U0_n_2320,
-      \buff1_reg[3]_7\(0) => U0_n_2321,
-      \buff1_reg[3]_8\(3) => U0_n_2474,
-      \buff1_reg[3]_8\(2) => U0_n_2475,
-      \buff1_reg[3]_8\(1) => U0_n_2476,
-      \buff1_reg[3]_8\(0) => U0_n_2477,
-      \buff1_reg[3]_9\(3) => U0_n_2558,
-      \buff1_reg[3]_9\(2) => U0_n_2559,
-      \buff1_reg[3]_9\(1) => U0_n_2560,
-      \buff1_reg[3]_9\(0) => U0_n_2561,
-      \buff1_reg[4]\(3) => U0_n_1642,
-      \buff1_reg[4]\(2) => U0_n_1643,
-      \buff1_reg[4]\(1) => U0_n_1644,
-      \buff1_reg[4]\(0) => U0_n_1645,
-      \buff1_reg[4]_0\(3) => U0_n_1726,
-      \buff1_reg[4]_0\(2) => U0_n_1727,
-      \buff1_reg[4]_0\(1) => U0_n_1728,
-      \buff1_reg[4]_0\(0) => U0_n_1729,
-      \buff1_reg[4]_1\(3) => U0_n_1810,
-      \buff1_reg[4]_1\(2) => U0_n_1811,
-      \buff1_reg[4]_1\(1) => U0_n_1812,
-      \buff1_reg[4]_1\(0) => U0_n_1813,
-      \buff1_reg[4]_10\(3) => U0_n_2554,
-      \buff1_reg[4]_10\(2) => U0_n_2555,
-      \buff1_reg[4]_10\(1) => U0_n_2556,
-      \buff1_reg[4]_10\(0) => U0_n_2557,
-      \buff1_reg[4]_11\(3) => U0_n_2638,
-      \buff1_reg[4]_11\(2) => U0_n_2639,
-      \buff1_reg[4]_11\(1) => U0_n_2640,
-      \buff1_reg[4]_11\(0) => U0_n_2641,
-      \buff1_reg[4]_12\(3) => U0_n_2722,
-      \buff1_reg[4]_12\(2) => U0_n_2723,
-      \buff1_reg[4]_12\(1) => U0_n_2724,
-      \buff1_reg[4]_12\(0) => U0_n_2725,
-      \buff1_reg[4]_13\(3) => U0_n_2806,
-      \buff1_reg[4]_13\(2) => U0_n_2807,
-      \buff1_reg[4]_13\(1) => U0_n_2808,
-      \buff1_reg[4]_13\(0) => U0_n_2809,
-      \buff1_reg[4]_14\(3) => U0_n_2890,
-      \buff1_reg[4]_14\(2) => U0_n_2891,
-      \buff1_reg[4]_14\(1) => U0_n_2892,
-      \buff1_reg[4]_14\(0) => U0_n_2893,
-      \buff1_reg[4]_15\(3) => U0_n_2974,
-      \buff1_reg[4]_15\(2) => U0_n_2975,
-      \buff1_reg[4]_15\(1) => U0_n_2976,
-      \buff1_reg[4]_15\(0) => U0_n_2977,
-      \buff1_reg[4]_16\(3) => U0_n_3058,
-      \buff1_reg[4]_16\(2) => U0_n_3059,
-      \buff1_reg[4]_16\(1) => U0_n_3060,
-      \buff1_reg[4]_16\(0) => U0_n_3061,
-      \buff1_reg[4]_2\(3) => U0_n_1894,
-      \buff1_reg[4]_2\(2) => U0_n_1895,
-      \buff1_reg[4]_2\(1) => U0_n_1896,
-      \buff1_reg[4]_2\(0) => U0_n_1897,
-      \buff1_reg[4]_3\(3) => U0_n_1978,
-      \buff1_reg[4]_3\(2) => U0_n_1979,
-      \buff1_reg[4]_3\(1) => U0_n_1980,
-      \buff1_reg[4]_3\(0) => U0_n_1981,
-      \buff1_reg[4]_4\(3) => U0_n_2062,
-      \buff1_reg[4]_4\(2) => U0_n_2063,
-      \buff1_reg[4]_4\(1) => U0_n_2064,
-      \buff1_reg[4]_4\(0) => U0_n_2065,
-      \buff1_reg[4]_5\(3) => U0_n_2146,
-      \buff1_reg[4]_5\(2) => U0_n_2147,
-      \buff1_reg[4]_5\(1) => U0_n_2148,
-      \buff1_reg[4]_5\(0) => U0_n_2149,
-      \buff1_reg[4]_6\(3) => U0_n_2230,
-      \buff1_reg[4]_6\(2) => U0_n_2231,
-      \buff1_reg[4]_6\(1) => U0_n_2232,
-      \buff1_reg[4]_6\(0) => U0_n_2233,
-      \buff1_reg[4]_7\(3) => U0_n_2314,
-      \buff1_reg[4]_7\(2) => U0_n_2315,
-      \buff1_reg[4]_7\(1) => U0_n_2316,
-      \buff1_reg[4]_7\(0) => U0_n_2317,
-      \buff1_reg[4]_8\(3) => U0_n_2426,
-      \buff1_reg[4]_8\(2) => U0_n_2427,
-      \buff1_reg[4]_8\(1) => U0_n_2428,
-      \buff1_reg[4]_8\(0) => U0_n_2429,
-      \buff1_reg[4]_9\(3) => U0_n_2470,
-      \buff1_reg[4]_9\(2) => U0_n_2471,
-      \buff1_reg[4]_9\(1) => U0_n_2472,
-      \buff1_reg[4]_9\(0) => U0_n_2473,
-      \buff1_reg[5]\(3) => U0_n_2430,
-      \buff1_reg[5]\(2) => U0_n_2431,
-      \buff1_reg[5]\(1) => U0_n_2432,
-      \buff1_reg[5]\(0) => U0_n_2433,
-      \buff1_reg[7]\(3) => U0_n_1654,
-      \buff1_reg[7]\(2) => U0_n_1655,
-      \buff1_reg[7]\(1) => U0_n_1656,
-      \buff1_reg[7]\(0) => U0_n_1657,
-      \buff1_reg[7]_0\(3) => U0_n_1738,
-      \buff1_reg[7]_0\(2) => U0_n_1739,
-      \buff1_reg[7]_0\(1) => U0_n_1740,
-      \buff1_reg[7]_0\(0) => U0_n_1741,
-      \buff1_reg[7]_1\(3) => U0_n_1822,
-      \buff1_reg[7]_1\(2) => U0_n_1823,
-      \buff1_reg[7]_1\(1) => U0_n_1824,
-      \buff1_reg[7]_1\(0) => U0_n_1825,
-      \buff1_reg[7]_10\(3) => U0_n_2650,
-      \buff1_reg[7]_10\(2) => U0_n_2651,
-      \buff1_reg[7]_10\(1) => U0_n_2652,
-      \buff1_reg[7]_10\(0) => U0_n_2653,
-      \buff1_reg[7]_11\(3) => U0_n_2734,
-      \buff1_reg[7]_11\(2) => U0_n_2735,
-      \buff1_reg[7]_11\(1) => U0_n_2736,
-      \buff1_reg[7]_11\(0) => U0_n_2737,
-      \buff1_reg[7]_12\(3) => U0_n_2818,
-      \buff1_reg[7]_12\(2) => U0_n_2819,
-      \buff1_reg[7]_12\(1) => U0_n_2820,
-      \buff1_reg[7]_12\(0) => U0_n_2821,
-      \buff1_reg[7]_13\(3) => U0_n_2902,
-      \buff1_reg[7]_13\(2) => U0_n_2903,
-      \buff1_reg[7]_13\(1) => U0_n_2904,
-      \buff1_reg[7]_13\(0) => U0_n_2905,
-      \buff1_reg[7]_14\(3) => U0_n_2986,
-      \buff1_reg[7]_14\(2) => U0_n_2987,
-      \buff1_reg[7]_14\(1) => U0_n_2988,
-      \buff1_reg[7]_14\(0) => U0_n_2989,
-      \buff1_reg[7]_15\(3) => U0_n_3070,
-      \buff1_reg[7]_15\(2) => U0_n_3071,
-      \buff1_reg[7]_15\(1) => U0_n_3072,
-      \buff1_reg[7]_15\(0) => U0_n_3073,
-      \buff1_reg[7]_2\(3) => U0_n_1906,
-      \buff1_reg[7]_2\(2) => U0_n_1907,
-      \buff1_reg[7]_2\(1) => U0_n_1908,
-      \buff1_reg[7]_2\(0) => U0_n_1909,
-      \buff1_reg[7]_3\(3) => U0_n_1990,
-      \buff1_reg[7]_3\(2) => U0_n_1991,
-      \buff1_reg[7]_3\(1) => U0_n_1992,
-      \buff1_reg[7]_3\(0) => U0_n_1993,
-      \buff1_reg[7]_4\(3) => U0_n_2074,
-      \buff1_reg[7]_4\(2) => U0_n_2075,
-      \buff1_reg[7]_4\(1) => U0_n_2076,
-      \buff1_reg[7]_4\(0) => U0_n_2077,
-      \buff1_reg[7]_5\(3) => U0_n_2158,
-      \buff1_reg[7]_5\(2) => U0_n_2159,
-      \buff1_reg[7]_5\(1) => U0_n_2160,
-      \buff1_reg[7]_5\(0) => U0_n_2161,
-      \buff1_reg[7]_6\(3) => U0_n_2242,
-      \buff1_reg[7]_6\(2) => U0_n_2243,
-      \buff1_reg[7]_6\(1) => U0_n_2244,
-      \buff1_reg[7]_6\(0) => U0_n_2245,
-      \buff1_reg[7]_7\(3) => U0_n_2326,
-      \buff1_reg[7]_7\(2) => U0_n_2327,
-      \buff1_reg[7]_7\(1) => U0_n_2328,
-      \buff1_reg[7]_7\(0) => U0_n_2329,
-      \buff1_reg[7]_8\(3) => U0_n_2482,
-      \buff1_reg[7]_8\(2) => U0_n_2483,
-      \buff1_reg[7]_8\(1) => U0_n_2484,
-      \buff1_reg[7]_8\(0) => U0_n_2485,
-      \buff1_reg[7]_9\(3) => U0_n_2566,
-      \buff1_reg[7]_9\(2) => U0_n_2567,
-      \buff1_reg[7]_9\(1) => U0_n_2568,
-      \buff1_reg[7]_9\(0) => U0_n_2569,
-      \buff1_reg[8]\(3) => U0_n_1650,
-      \buff1_reg[8]\(2) => U0_n_1651,
-      \buff1_reg[8]\(1) => U0_n_1652,
-      \buff1_reg[8]\(0) => U0_n_1653,
-      \buff1_reg[8]_0\(3) => U0_n_1734,
-      \buff1_reg[8]_0\(2) => U0_n_1735,
-      \buff1_reg[8]_0\(1) => U0_n_1736,
-      \buff1_reg[8]_0\(0) => U0_n_1737,
-      \buff1_reg[8]_1\(3) => U0_n_1818,
-      \buff1_reg[8]_1\(2) => U0_n_1819,
-      \buff1_reg[8]_1\(1) => U0_n_1820,
-      \buff1_reg[8]_1\(0) => U0_n_1821,
-      \buff1_reg[8]_10\(3) => U0_n_2562,
-      \buff1_reg[8]_10\(2) => U0_n_2563,
-      \buff1_reg[8]_10\(1) => U0_n_2564,
-      \buff1_reg[8]_10\(0) => U0_n_2565,
-      \buff1_reg[8]_11\(3) => U0_n_2646,
-      \buff1_reg[8]_11\(2) => U0_n_2647,
-      \buff1_reg[8]_11\(1) => U0_n_2648,
-      \buff1_reg[8]_11\(0) => U0_n_2649,
-      \buff1_reg[8]_12\(3) => U0_n_2730,
-      \buff1_reg[8]_12\(2) => U0_n_2731,
-      \buff1_reg[8]_12\(1) => U0_n_2732,
-      \buff1_reg[8]_12\(0) => U0_n_2733,
-      \buff1_reg[8]_13\(3) => U0_n_2814,
-      \buff1_reg[8]_13\(2) => U0_n_2815,
-      \buff1_reg[8]_13\(1) => U0_n_2816,
-      \buff1_reg[8]_13\(0) => U0_n_2817,
-      \buff1_reg[8]_14\(3) => U0_n_2898,
-      \buff1_reg[8]_14\(2) => U0_n_2899,
-      \buff1_reg[8]_14\(1) => U0_n_2900,
-      \buff1_reg[8]_14\(0) => U0_n_2901,
-      \buff1_reg[8]_15\(3) => U0_n_2982,
-      \buff1_reg[8]_15\(2) => U0_n_2983,
-      \buff1_reg[8]_15\(1) => U0_n_2984,
-      \buff1_reg[8]_15\(0) => U0_n_2985,
-      \buff1_reg[8]_16\(3) => U0_n_3066,
-      \buff1_reg[8]_16\(2) => U0_n_3067,
-      \buff1_reg[8]_16\(1) => U0_n_3068,
-      \buff1_reg[8]_16\(0) => U0_n_3069,
-      \buff1_reg[8]_2\(3) => U0_n_1902,
-      \buff1_reg[8]_2\(2) => U0_n_1903,
-      \buff1_reg[8]_2\(1) => U0_n_1904,
-      \buff1_reg[8]_2\(0) => U0_n_1905,
-      \buff1_reg[8]_3\(3) => U0_n_1986,
-      \buff1_reg[8]_3\(2) => U0_n_1987,
-      \buff1_reg[8]_3\(1) => U0_n_1988,
-      \buff1_reg[8]_3\(0) => U0_n_1989,
-      \buff1_reg[8]_4\(3) => U0_n_2070,
-      \buff1_reg[8]_4\(2) => U0_n_2071,
-      \buff1_reg[8]_4\(1) => U0_n_2072,
-      \buff1_reg[8]_4\(0) => U0_n_2073,
-      \buff1_reg[8]_5\(3) => U0_n_2154,
-      \buff1_reg[8]_5\(2) => U0_n_2155,
-      \buff1_reg[8]_5\(1) => U0_n_2156,
-      \buff1_reg[8]_5\(0) => U0_n_2157,
-      \buff1_reg[8]_6\(3) => U0_n_2238,
-      \buff1_reg[8]_6\(2) => U0_n_2239,
-      \buff1_reg[8]_6\(1) => U0_n_2240,
-      \buff1_reg[8]_6\(0) => U0_n_2241,
-      \buff1_reg[8]_7\(3) => U0_n_2322,
-      \buff1_reg[8]_7\(2) => U0_n_2323,
-      \buff1_reg[8]_7\(1) => U0_n_2324,
-      \buff1_reg[8]_7\(0) => U0_n_2325,
-      \buff1_reg[8]_8\(3) => U0_n_2434,
-      \buff1_reg[8]_8\(2) => U0_n_2435,
-      \buff1_reg[8]_8\(1) => U0_n_2436,
-      \buff1_reg[8]_8\(0) => U0_n_2437,
-      \buff1_reg[8]_9\(3) => U0_n_2478,
-      \buff1_reg[8]_9\(2) => U0_n_2479,
-      \buff1_reg[8]_9\(1) => U0_n_2480,
-      \buff1_reg[8]_9\(0) => U0_n_2481,
-      \buff1_reg[9]\(3) => U0_n_2438,
-      \buff1_reg[9]\(2) => U0_n_2439,
-      \buff1_reg[9]\(1) => U0_n_2440,
-      \buff1_reg[9]\(0) => U0_n_2441,
+      \buff1_reg[1]\(3) => U0_n_2364,
+      \buff1_reg[1]\(2) => U0_n_2365,
+      \buff1_reg[1]\(1) => U0_n_2366,
+      \buff1_reg[1]\(0) => U0_n_2367,
+      \buff1_reg[3]\(3) => U0_n_1640,
+      \buff1_reg[3]\(2) => U0_n_1641,
+      \buff1_reg[3]\(1) => U0_n_1642,
+      \buff1_reg[3]\(0) => U0_n_1643,
+      \buff1_reg[3]_0\(3) => U0_n_1724,
+      \buff1_reg[3]_0\(2) => U0_n_1725,
+      \buff1_reg[3]_0\(1) => U0_n_1726,
+      \buff1_reg[3]_0\(0) => U0_n_1727,
+      \buff1_reg[3]_1\(3) => U0_n_1808,
+      \buff1_reg[3]_1\(2) => U0_n_1809,
+      \buff1_reg[3]_1\(1) => U0_n_1810,
+      \buff1_reg[3]_1\(0) => U0_n_1811,
+      \buff1_reg[3]_10\(3) => U0_n_2632,
+      \buff1_reg[3]_10\(2) => U0_n_2633,
+      \buff1_reg[3]_10\(1) => U0_n_2634,
+      \buff1_reg[3]_10\(0) => U0_n_2635,
+      \buff1_reg[3]_11\(3) => U0_n_2716,
+      \buff1_reg[3]_11\(2) => U0_n_2717,
+      \buff1_reg[3]_11\(1) => U0_n_2718,
+      \buff1_reg[3]_11\(0) => U0_n_2719,
+      \buff1_reg[3]_12\(3) => U0_n_2800,
+      \buff1_reg[3]_12\(2) => U0_n_2801,
+      \buff1_reg[3]_12\(1) => U0_n_2802,
+      \buff1_reg[3]_12\(0) => U0_n_2803,
+      \buff1_reg[3]_13\(3) => U0_n_2884,
+      \buff1_reg[3]_13\(2) => U0_n_2885,
+      \buff1_reg[3]_13\(1) => U0_n_2886,
+      \buff1_reg[3]_13\(0) => U0_n_2887,
+      \buff1_reg[3]_14\(3) => U0_n_2968,
+      \buff1_reg[3]_14\(2) => U0_n_2969,
+      \buff1_reg[3]_14\(1) => U0_n_2970,
+      \buff1_reg[3]_14\(0) => U0_n_2971,
+      \buff1_reg[3]_15\(3) => U0_n_3052,
+      \buff1_reg[3]_15\(2) => U0_n_3053,
+      \buff1_reg[3]_15\(1) => U0_n_3054,
+      \buff1_reg[3]_15\(0) => U0_n_3055,
+      \buff1_reg[3]_2\(3) => U0_n_1892,
+      \buff1_reg[3]_2\(2) => U0_n_1893,
+      \buff1_reg[3]_2\(1) => U0_n_1894,
+      \buff1_reg[3]_2\(0) => U0_n_1895,
+      \buff1_reg[3]_3\(3) => U0_n_1976,
+      \buff1_reg[3]_3\(2) => U0_n_1977,
+      \buff1_reg[3]_3\(1) => U0_n_1978,
+      \buff1_reg[3]_3\(0) => U0_n_1979,
+      \buff1_reg[3]_4\(3) => U0_n_2060,
+      \buff1_reg[3]_4\(2) => U0_n_2061,
+      \buff1_reg[3]_4\(1) => U0_n_2062,
+      \buff1_reg[3]_4\(0) => U0_n_2063,
+      \buff1_reg[3]_5\(3) => U0_n_2144,
+      \buff1_reg[3]_5\(2) => U0_n_2145,
+      \buff1_reg[3]_5\(1) => U0_n_2146,
+      \buff1_reg[3]_5\(0) => U0_n_2147,
+      \buff1_reg[3]_6\(3) => U0_n_2228,
+      \buff1_reg[3]_6\(2) => U0_n_2229,
+      \buff1_reg[3]_6\(1) => U0_n_2230,
+      \buff1_reg[3]_6\(0) => U0_n_2231,
+      \buff1_reg[3]_7\(3) => U0_n_2312,
+      \buff1_reg[3]_7\(2) => U0_n_2313,
+      \buff1_reg[3]_7\(1) => U0_n_2314,
+      \buff1_reg[3]_7\(0) => U0_n_2315,
+      \buff1_reg[3]_8\(3) => U0_n_2464,
+      \buff1_reg[3]_8\(2) => U0_n_2465,
+      \buff1_reg[3]_8\(1) => U0_n_2466,
+      \buff1_reg[3]_8\(0) => U0_n_2467,
+      \buff1_reg[3]_9\(3) => U0_n_2548,
+      \buff1_reg[3]_9\(2) => U0_n_2549,
+      \buff1_reg[3]_9\(1) => U0_n_2550,
+      \buff1_reg[3]_9\(0) => U0_n_2551,
+      \buff1_reg[4]\(3) => U0_n_1636,
+      \buff1_reg[4]\(2) => U0_n_1637,
+      \buff1_reg[4]\(1) => U0_n_1638,
+      \buff1_reg[4]\(0) => U0_n_1639,
+      \buff1_reg[4]_0\(3) => U0_n_1720,
+      \buff1_reg[4]_0\(2) => U0_n_1721,
+      \buff1_reg[4]_0\(1) => U0_n_1722,
+      \buff1_reg[4]_0\(0) => U0_n_1723,
+      \buff1_reg[4]_1\(3) => U0_n_1804,
+      \buff1_reg[4]_1\(2) => U0_n_1805,
+      \buff1_reg[4]_1\(1) => U0_n_1806,
+      \buff1_reg[4]_1\(0) => U0_n_1807,
+      \buff1_reg[4]_10\(3) => U0_n_2544,
+      \buff1_reg[4]_10\(2) => U0_n_2545,
+      \buff1_reg[4]_10\(1) => U0_n_2546,
+      \buff1_reg[4]_10\(0) => U0_n_2547,
+      \buff1_reg[4]_11\(3) => U0_n_2628,
+      \buff1_reg[4]_11\(2) => U0_n_2629,
+      \buff1_reg[4]_11\(1) => U0_n_2630,
+      \buff1_reg[4]_11\(0) => U0_n_2631,
+      \buff1_reg[4]_12\(3) => U0_n_2712,
+      \buff1_reg[4]_12\(2) => U0_n_2713,
+      \buff1_reg[4]_12\(1) => U0_n_2714,
+      \buff1_reg[4]_12\(0) => U0_n_2715,
+      \buff1_reg[4]_13\(3) => U0_n_2796,
+      \buff1_reg[4]_13\(2) => U0_n_2797,
+      \buff1_reg[4]_13\(1) => U0_n_2798,
+      \buff1_reg[4]_13\(0) => U0_n_2799,
+      \buff1_reg[4]_14\(3) => U0_n_2880,
+      \buff1_reg[4]_14\(2) => U0_n_2881,
+      \buff1_reg[4]_14\(1) => U0_n_2882,
+      \buff1_reg[4]_14\(0) => U0_n_2883,
+      \buff1_reg[4]_15\(3) => U0_n_2964,
+      \buff1_reg[4]_15\(2) => U0_n_2965,
+      \buff1_reg[4]_15\(1) => U0_n_2966,
+      \buff1_reg[4]_15\(0) => U0_n_2967,
+      \buff1_reg[4]_16\(3) => U0_n_3048,
+      \buff1_reg[4]_16\(2) => U0_n_3049,
+      \buff1_reg[4]_16\(1) => U0_n_3050,
+      \buff1_reg[4]_16\(0) => U0_n_3051,
+      \buff1_reg[4]_2\(3) => U0_n_1888,
+      \buff1_reg[4]_2\(2) => U0_n_1889,
+      \buff1_reg[4]_2\(1) => U0_n_1890,
+      \buff1_reg[4]_2\(0) => U0_n_1891,
+      \buff1_reg[4]_3\(3) => U0_n_1972,
+      \buff1_reg[4]_3\(2) => U0_n_1973,
+      \buff1_reg[4]_3\(1) => U0_n_1974,
+      \buff1_reg[4]_3\(0) => U0_n_1975,
+      \buff1_reg[4]_4\(3) => U0_n_2056,
+      \buff1_reg[4]_4\(2) => U0_n_2057,
+      \buff1_reg[4]_4\(1) => U0_n_2058,
+      \buff1_reg[4]_4\(0) => U0_n_2059,
+      \buff1_reg[4]_5\(3) => U0_n_2140,
+      \buff1_reg[4]_5\(2) => U0_n_2141,
+      \buff1_reg[4]_5\(1) => U0_n_2142,
+      \buff1_reg[4]_5\(0) => U0_n_2143,
+      \buff1_reg[4]_6\(3) => U0_n_2224,
+      \buff1_reg[4]_6\(2) => U0_n_2225,
+      \buff1_reg[4]_6\(1) => U0_n_2226,
+      \buff1_reg[4]_6\(0) => U0_n_2227,
+      \buff1_reg[4]_7\(3) => U0_n_2308,
+      \buff1_reg[4]_7\(2) => U0_n_2309,
+      \buff1_reg[4]_7\(1) => U0_n_2310,
+      \buff1_reg[4]_7\(0) => U0_n_2311,
+      \buff1_reg[4]_8\(3) => U0_n_2416,
+      \buff1_reg[4]_8\(2) => U0_n_2417,
+      \buff1_reg[4]_8\(1) => U0_n_2418,
+      \buff1_reg[4]_8\(0) => U0_n_2419,
+      \buff1_reg[4]_9\(3) => U0_n_2460,
+      \buff1_reg[4]_9\(2) => U0_n_2461,
+      \buff1_reg[4]_9\(1) => U0_n_2462,
+      \buff1_reg[4]_9\(0) => U0_n_2463,
+      \buff1_reg[5]\(3) => U0_n_2420,
+      \buff1_reg[5]\(2) => U0_n_2421,
+      \buff1_reg[5]\(1) => U0_n_2422,
+      \buff1_reg[5]\(0) => U0_n_2423,
+      \buff1_reg[7]\(3) => U0_n_1648,
+      \buff1_reg[7]\(2) => U0_n_1649,
+      \buff1_reg[7]\(1) => U0_n_1650,
+      \buff1_reg[7]\(0) => U0_n_1651,
+      \buff1_reg[7]_0\(3) => U0_n_1732,
+      \buff1_reg[7]_0\(2) => U0_n_1733,
+      \buff1_reg[7]_0\(1) => U0_n_1734,
+      \buff1_reg[7]_0\(0) => U0_n_1735,
+      \buff1_reg[7]_1\(3) => U0_n_1816,
+      \buff1_reg[7]_1\(2) => U0_n_1817,
+      \buff1_reg[7]_1\(1) => U0_n_1818,
+      \buff1_reg[7]_1\(0) => U0_n_1819,
+      \buff1_reg[7]_10\(3) => U0_n_2640,
+      \buff1_reg[7]_10\(2) => U0_n_2641,
+      \buff1_reg[7]_10\(1) => U0_n_2642,
+      \buff1_reg[7]_10\(0) => U0_n_2643,
+      \buff1_reg[7]_11\(3) => U0_n_2724,
+      \buff1_reg[7]_11\(2) => U0_n_2725,
+      \buff1_reg[7]_11\(1) => U0_n_2726,
+      \buff1_reg[7]_11\(0) => U0_n_2727,
+      \buff1_reg[7]_12\(3) => U0_n_2808,
+      \buff1_reg[7]_12\(2) => U0_n_2809,
+      \buff1_reg[7]_12\(1) => U0_n_2810,
+      \buff1_reg[7]_12\(0) => U0_n_2811,
+      \buff1_reg[7]_13\(3) => U0_n_2892,
+      \buff1_reg[7]_13\(2) => U0_n_2893,
+      \buff1_reg[7]_13\(1) => U0_n_2894,
+      \buff1_reg[7]_13\(0) => U0_n_2895,
+      \buff1_reg[7]_14\(3) => U0_n_2976,
+      \buff1_reg[7]_14\(2) => U0_n_2977,
+      \buff1_reg[7]_14\(1) => U0_n_2978,
+      \buff1_reg[7]_14\(0) => U0_n_2979,
+      \buff1_reg[7]_15\(3) => U0_n_3060,
+      \buff1_reg[7]_15\(2) => U0_n_3061,
+      \buff1_reg[7]_15\(1) => U0_n_3062,
+      \buff1_reg[7]_15\(0) => U0_n_3063,
+      \buff1_reg[7]_2\(3) => U0_n_1900,
+      \buff1_reg[7]_2\(2) => U0_n_1901,
+      \buff1_reg[7]_2\(1) => U0_n_1902,
+      \buff1_reg[7]_2\(0) => U0_n_1903,
+      \buff1_reg[7]_3\(3) => U0_n_1984,
+      \buff1_reg[7]_3\(2) => U0_n_1985,
+      \buff1_reg[7]_3\(1) => U0_n_1986,
+      \buff1_reg[7]_3\(0) => U0_n_1987,
+      \buff1_reg[7]_4\(3) => U0_n_2068,
+      \buff1_reg[7]_4\(2) => U0_n_2069,
+      \buff1_reg[7]_4\(1) => U0_n_2070,
+      \buff1_reg[7]_4\(0) => U0_n_2071,
+      \buff1_reg[7]_5\(3) => U0_n_2152,
+      \buff1_reg[7]_5\(2) => U0_n_2153,
+      \buff1_reg[7]_5\(1) => U0_n_2154,
+      \buff1_reg[7]_5\(0) => U0_n_2155,
+      \buff1_reg[7]_6\(3) => U0_n_2236,
+      \buff1_reg[7]_6\(2) => U0_n_2237,
+      \buff1_reg[7]_6\(1) => U0_n_2238,
+      \buff1_reg[7]_6\(0) => U0_n_2239,
+      \buff1_reg[7]_7\(3) => U0_n_2320,
+      \buff1_reg[7]_7\(2) => U0_n_2321,
+      \buff1_reg[7]_7\(1) => U0_n_2322,
+      \buff1_reg[7]_7\(0) => U0_n_2323,
+      \buff1_reg[7]_8\(3) => U0_n_2472,
+      \buff1_reg[7]_8\(2) => U0_n_2473,
+      \buff1_reg[7]_8\(1) => U0_n_2474,
+      \buff1_reg[7]_8\(0) => U0_n_2475,
+      \buff1_reg[7]_9\(3) => U0_n_2556,
+      \buff1_reg[7]_9\(2) => U0_n_2557,
+      \buff1_reg[7]_9\(1) => U0_n_2558,
+      \buff1_reg[7]_9\(0) => U0_n_2559,
+      \buff1_reg[8]\(3) => U0_n_1644,
+      \buff1_reg[8]\(2) => U0_n_1645,
+      \buff1_reg[8]\(1) => U0_n_1646,
+      \buff1_reg[8]\(0) => U0_n_1647,
+      \buff1_reg[8]_0\(3) => U0_n_1728,
+      \buff1_reg[8]_0\(2) => U0_n_1729,
+      \buff1_reg[8]_0\(1) => U0_n_1730,
+      \buff1_reg[8]_0\(0) => U0_n_1731,
+      \buff1_reg[8]_1\(3) => U0_n_1812,
+      \buff1_reg[8]_1\(2) => U0_n_1813,
+      \buff1_reg[8]_1\(1) => U0_n_1814,
+      \buff1_reg[8]_1\(0) => U0_n_1815,
+      \buff1_reg[8]_10\(3) => U0_n_2552,
+      \buff1_reg[8]_10\(2) => U0_n_2553,
+      \buff1_reg[8]_10\(1) => U0_n_2554,
+      \buff1_reg[8]_10\(0) => U0_n_2555,
+      \buff1_reg[8]_11\(3) => U0_n_2636,
+      \buff1_reg[8]_11\(2) => U0_n_2637,
+      \buff1_reg[8]_11\(1) => U0_n_2638,
+      \buff1_reg[8]_11\(0) => U0_n_2639,
+      \buff1_reg[8]_12\(3) => U0_n_2720,
+      \buff1_reg[8]_12\(2) => U0_n_2721,
+      \buff1_reg[8]_12\(1) => U0_n_2722,
+      \buff1_reg[8]_12\(0) => U0_n_2723,
+      \buff1_reg[8]_13\(3) => U0_n_2804,
+      \buff1_reg[8]_13\(2) => U0_n_2805,
+      \buff1_reg[8]_13\(1) => U0_n_2806,
+      \buff1_reg[8]_13\(0) => U0_n_2807,
+      \buff1_reg[8]_14\(3) => U0_n_2888,
+      \buff1_reg[8]_14\(2) => U0_n_2889,
+      \buff1_reg[8]_14\(1) => U0_n_2890,
+      \buff1_reg[8]_14\(0) => U0_n_2891,
+      \buff1_reg[8]_15\(3) => U0_n_2972,
+      \buff1_reg[8]_15\(2) => U0_n_2973,
+      \buff1_reg[8]_15\(1) => U0_n_2974,
+      \buff1_reg[8]_15\(0) => U0_n_2975,
+      \buff1_reg[8]_16\(3) => U0_n_3056,
+      \buff1_reg[8]_16\(2) => U0_n_3057,
+      \buff1_reg[8]_16\(1) => U0_n_3058,
+      \buff1_reg[8]_16\(0) => U0_n_3059,
+      \buff1_reg[8]_2\(3) => U0_n_1896,
+      \buff1_reg[8]_2\(2) => U0_n_1897,
+      \buff1_reg[8]_2\(1) => U0_n_1898,
+      \buff1_reg[8]_2\(0) => U0_n_1899,
+      \buff1_reg[8]_3\(3) => U0_n_1980,
+      \buff1_reg[8]_3\(2) => U0_n_1981,
+      \buff1_reg[8]_3\(1) => U0_n_1982,
+      \buff1_reg[8]_3\(0) => U0_n_1983,
+      \buff1_reg[8]_4\(3) => U0_n_2064,
+      \buff1_reg[8]_4\(2) => U0_n_2065,
+      \buff1_reg[8]_4\(1) => U0_n_2066,
+      \buff1_reg[8]_4\(0) => U0_n_2067,
+      \buff1_reg[8]_5\(3) => U0_n_2148,
+      \buff1_reg[8]_5\(2) => U0_n_2149,
+      \buff1_reg[8]_5\(1) => U0_n_2150,
+      \buff1_reg[8]_5\(0) => U0_n_2151,
+      \buff1_reg[8]_6\(3) => U0_n_2232,
+      \buff1_reg[8]_6\(2) => U0_n_2233,
+      \buff1_reg[8]_6\(1) => U0_n_2234,
+      \buff1_reg[8]_6\(0) => U0_n_2235,
+      \buff1_reg[8]_7\(3) => U0_n_2316,
+      \buff1_reg[8]_7\(2) => U0_n_2317,
+      \buff1_reg[8]_7\(1) => U0_n_2318,
+      \buff1_reg[8]_7\(0) => U0_n_2319,
+      \buff1_reg[8]_8\(3) => U0_n_2424,
+      \buff1_reg[8]_8\(2) => U0_n_2425,
+      \buff1_reg[8]_8\(1) => U0_n_2426,
+      \buff1_reg[8]_8\(0) => U0_n_2427,
+      \buff1_reg[8]_9\(3) => U0_n_2468,
+      \buff1_reg[8]_9\(2) => U0_n_2469,
+      \buff1_reg[8]_9\(1) => U0_n_2470,
+      \buff1_reg[8]_9\(0) => U0_n_2471,
+      \buff1_reg[9]\(3) => U0_n_2428,
+      \buff1_reg[9]\(2) => U0_n_2429,
+      \buff1_reg[9]\(1) => U0_n_2430,
+      \buff1_reg[9]\(0) => U0_n_2431,
       buff1_reg_0(3) => U0_n_52,
       buff1_reg_0(2) => U0_n_53,
       buff1_reg_0(1) => U0_n_54,
@@ -330530,10 +330630,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       buff1_reg_112(2) => U0_n_1188,
       buff1_reg_112(1) => U0_n_1189,
       buff1_reg_112(0) => U0_n_1190,
-      buff1_reg_113(3) => U0_n_1191,
-      buff1_reg_113(2) => U0_n_1192,
-      buff1_reg_113(1) => U0_n_1193,
-      buff1_reg_113(0) => U0_n_1194,
+      buff1_reg_113(3) => U0_n_1203,
+      buff1_reg_113(2) => U0_n_1204,
+      buff1_reg_113(1) => U0_n_1205,
+      buff1_reg_113(0) => U0_n_1206,
       buff1_reg_114(3) => U0_n_1207,
       buff1_reg_114(2) => U0_n_1208,
       buff1_reg_114(1) => U0_n_1209,
@@ -330542,10 +330642,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       buff1_reg_115(2) => U0_n_1212,
       buff1_reg_115(1) => U0_n_1213,
       buff1_reg_115(0) => U0_n_1214,
-      buff1_reg_116(3) => U0_n_1215,
-      buff1_reg_116(2) => U0_n_1216,
-      buff1_reg_116(1) => U0_n_1217,
-      buff1_reg_116(0) => U0_n_1218,
+      buff1_reg_116(3) => U0_n_1218,
+      buff1_reg_116(2) => U0_n_1219,
+      buff1_reg_116(1) => U0_n_1220,
+      buff1_reg_116(0) => U0_n_1221,
       buff1_reg_117(3) => U0_n_1222,
       buff1_reg_117(2) => U0_n_1223,
       buff1_reg_117(1) => U0_n_1224,
@@ -330634,10 +330734,6 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       buff1_reg_136(2) => U0_n_1299,
       buff1_reg_136(1) => U0_n_1300,
       buff1_reg_136(0) => U0_n_1301,
-      buff1_reg_137(3) => U0_n_1302,
-      buff1_reg_137(2) => U0_n_1303,
-      buff1_reg_137(1) => U0_n_1304,
-      buff1_reg_137(0) => U0_n_1305,
       buff1_reg_14(3) => U0_n_158,
       buff1_reg_14(2) => U0_n_159,
       buff1_reg_14(1) => U0_n_160,
@@ -331156,409 +331252,405 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__0_10\(2) => U0_n_539,
       \buff1_reg__0_10\(1) => U0_n_540,
       \buff1_reg__0_10\(0) => U0_n_541,
-      \buff1_reg__0_100\(3) => U0_n_2270,
-      \buff1_reg__0_100\(2) => U0_n_2271,
-      \buff1_reg__0_100\(1) => U0_n_2272,
-      \buff1_reg__0_100\(0) => U0_n_2273,
-      \buff1_reg__0_101\(3) => U0_n_2274,
-      \buff1_reg__0_101\(2) => U0_n_2275,
-      \buff1_reg__0_101\(1) => U0_n_2276,
-      \buff1_reg__0_101\(0) => U0_n_2277,
-      \buff1_reg__0_102\(3) => U0_n_2278,
-      \buff1_reg__0_102\(2) => U0_n_2279,
-      \buff1_reg__0_102\(1) => U0_n_2280,
-      \buff1_reg__0_102\(0) => U0_n_2281,
-      \buff1_reg__0_103\(3) => U0_n_2282,
-      \buff1_reg__0_103\(2) => U0_n_2283,
-      \buff1_reg__0_103\(1) => U0_n_2284,
-      \buff1_reg__0_103\(0) => U0_n_2285,
-      \buff1_reg__0_104\(3) => U0_n_2286,
-      \buff1_reg__0_104\(2) => U0_n_2287,
-      \buff1_reg__0_104\(1) => U0_n_2288,
-      \buff1_reg__0_104\(0) => U0_n_2289,
-      \buff1_reg__0_105\(3) => U0_n_2338,
-      \buff1_reg__0_105\(2) => U0_n_2339,
-      \buff1_reg__0_105\(1) => U0_n_2340,
-      \buff1_reg__0_105\(0) => U0_n_2341,
-      \buff1_reg__0_106\(3) => U0_n_2342,
-      \buff1_reg__0_106\(2) => U0_n_2343,
-      \buff1_reg__0_106\(1) => U0_n_2344,
-      \buff1_reg__0_106\(0) => U0_n_2345,
-      \buff1_reg__0_107\(3) => U0_n_2346,
-      \buff1_reg__0_107\(2) => U0_n_2347,
-      \buff1_reg__0_107\(1) => U0_n_2348,
-      \buff1_reg__0_107\(0) => U0_n_2349,
-      \buff1_reg__0_108\(3) => U0_n_2350,
-      \buff1_reg__0_108\(2) => U0_n_2351,
-      \buff1_reg__0_108\(1) => U0_n_2352,
-      \buff1_reg__0_108\(0) => U0_n_2353,
-      \buff1_reg__0_109\(3) => U0_n_2354,
-      \buff1_reg__0_109\(2) => U0_n_2355,
-      \buff1_reg__0_109\(1) => U0_n_2356,
-      \buff1_reg__0_109\(0) => U0_n_2357,
+      \buff1_reg__0_100\(3) => U0_n_2264,
+      \buff1_reg__0_100\(2) => U0_n_2265,
+      \buff1_reg__0_100\(1) => U0_n_2266,
+      \buff1_reg__0_100\(0) => U0_n_2267,
+      \buff1_reg__0_101\(3) => U0_n_2268,
+      \buff1_reg__0_101\(2) => U0_n_2269,
+      \buff1_reg__0_101\(1) => U0_n_2270,
+      \buff1_reg__0_101\(0) => U0_n_2271,
+      \buff1_reg__0_102\(3) => U0_n_2272,
+      \buff1_reg__0_102\(2) => U0_n_2273,
+      \buff1_reg__0_102\(1) => U0_n_2274,
+      \buff1_reg__0_102\(0) => U0_n_2275,
+      \buff1_reg__0_103\(3) => U0_n_2276,
+      \buff1_reg__0_103\(2) => U0_n_2277,
+      \buff1_reg__0_103\(1) => U0_n_2278,
+      \buff1_reg__0_103\(0) => U0_n_2279,
+      \buff1_reg__0_104\(3) => U0_n_2280,
+      \buff1_reg__0_104\(2) => U0_n_2281,
+      \buff1_reg__0_104\(1) => U0_n_2282,
+      \buff1_reg__0_104\(0) => U0_n_2283,
+      \buff1_reg__0_105\(3) => U0_n_2332,
+      \buff1_reg__0_105\(2) => U0_n_2333,
+      \buff1_reg__0_105\(1) => U0_n_2334,
+      \buff1_reg__0_105\(0) => U0_n_2335,
+      \buff1_reg__0_106\(3) => U0_n_2336,
+      \buff1_reg__0_106\(2) => U0_n_2337,
+      \buff1_reg__0_106\(1) => U0_n_2338,
+      \buff1_reg__0_106\(0) => U0_n_2339,
+      \buff1_reg__0_107\(3) => U0_n_2340,
+      \buff1_reg__0_107\(2) => U0_n_2341,
+      \buff1_reg__0_107\(1) => U0_n_2342,
+      \buff1_reg__0_107\(0) => U0_n_2343,
+      \buff1_reg__0_108\(3) => U0_n_2344,
+      \buff1_reg__0_108\(2) => U0_n_2345,
+      \buff1_reg__0_108\(1) => U0_n_2346,
+      \buff1_reg__0_108\(0) => U0_n_2347,
+      \buff1_reg__0_109\(3) => U0_n_2348,
+      \buff1_reg__0_109\(2) => U0_n_2349,
+      \buff1_reg__0_109\(1) => U0_n_2350,
+      \buff1_reg__0_109\(0) => U0_n_2351,
       \buff1_reg__0_11\(2) => U0_n_558,
       \buff1_reg__0_11\(1) => U0_n_559,
       \buff1_reg__0_11\(0) => U0_n_560,
-      \buff1_reg__0_110\(3) => U0_n_2358,
-      \buff1_reg__0_110\(2) => U0_n_2359,
-      \buff1_reg__0_110\(1) => U0_n_2360,
-      \buff1_reg__0_110\(0) => U0_n_2361,
-      \buff1_reg__0_111\(3) => U0_n_2362,
-      \buff1_reg__0_111\(2) => U0_n_2363,
-      \buff1_reg__0_111\(1) => U0_n_2364,
-      \buff1_reg__0_111\(0) => U0_n_2365,
-      \buff1_reg__0_112\(3) => U0_n_2366,
-      \buff1_reg__0_112\(2) => U0_n_2367,
-      \buff1_reg__0_112\(1) => U0_n_2368,
-      \buff1_reg__0_112\(0) => U0_n_2369,
-      \buff1_reg__0_113\(3) => U0_n_2394,
-      \buff1_reg__0_113\(2) => U0_n_2395,
-      \buff1_reg__0_113\(1) => U0_n_2396,
-      \buff1_reg__0_113\(0) => U0_n_2397,
-      \buff1_reg__0_114\(3) => U0_n_2398,
-      \buff1_reg__0_114\(2) => U0_n_2399,
-      \buff1_reg__0_114\(1) => U0_n_2400,
-      \buff1_reg__0_114\(0) => U0_n_2401,
-      \buff1_reg__0_115\(3) => U0_n_2402,
-      \buff1_reg__0_115\(2) => U0_n_2403,
-      \buff1_reg__0_115\(1) => U0_n_2404,
-      \buff1_reg__0_115\(0) => U0_n_2405,
-      \buff1_reg__0_116\(3) => U0_n_2406,
-      \buff1_reg__0_116\(2) => U0_n_2407,
-      \buff1_reg__0_116\(1) => U0_n_2408,
-      \buff1_reg__0_116\(0) => U0_n_2409,
-      \buff1_reg__0_117\(3) => U0_n_2410,
-      \buff1_reg__0_117\(2) => U0_n_2411,
-      \buff1_reg__0_117\(1) => U0_n_2412,
-      \buff1_reg__0_117\(0) => U0_n_2413,
-      \buff1_reg__0_118\(3) => U0_n_2414,
-      \buff1_reg__0_118\(2) => U0_n_2415,
-      \buff1_reg__0_118\(1) => U0_n_2416,
-      \buff1_reg__0_118\(0) => U0_n_2417,
-      \buff1_reg__0_119\(3) => U0_n_2418,
-      \buff1_reg__0_119\(2) => U0_n_2419,
-      \buff1_reg__0_119\(1) => U0_n_2420,
-      \buff1_reg__0_119\(0) => U0_n_2421,
+      \buff1_reg__0_110\(3) => U0_n_2352,
+      \buff1_reg__0_110\(2) => U0_n_2353,
+      \buff1_reg__0_110\(1) => U0_n_2354,
+      \buff1_reg__0_110\(0) => U0_n_2355,
+      \buff1_reg__0_111\(3) => U0_n_2356,
+      \buff1_reg__0_111\(2) => U0_n_2357,
+      \buff1_reg__0_111\(1) => U0_n_2358,
+      \buff1_reg__0_111\(0) => U0_n_2359,
+      \buff1_reg__0_112\(3) => U0_n_2360,
+      \buff1_reg__0_112\(2) => U0_n_2361,
+      \buff1_reg__0_112\(1) => U0_n_2362,
+      \buff1_reg__0_112\(0) => U0_n_2363,
+      \buff1_reg__0_113\(3) => U0_n_2388,
+      \buff1_reg__0_113\(2) => U0_n_2389,
+      \buff1_reg__0_113\(1) => U0_n_2390,
+      \buff1_reg__0_113\(0) => U0_n_2391,
+      \buff1_reg__0_114\(3) => U0_n_2392,
+      \buff1_reg__0_114\(2) => U0_n_2393,
+      \buff1_reg__0_114\(1) => U0_n_2394,
+      \buff1_reg__0_114\(0) => U0_n_2395,
+      \buff1_reg__0_115\(3) => U0_n_2396,
+      \buff1_reg__0_115\(2) => U0_n_2397,
+      \buff1_reg__0_115\(1) => U0_n_2398,
+      \buff1_reg__0_115\(0) => U0_n_2399,
+      \buff1_reg__0_116\(3) => U0_n_2400,
+      \buff1_reg__0_116\(2) => U0_n_2401,
+      \buff1_reg__0_116\(1) => U0_n_2402,
+      \buff1_reg__0_116\(0) => U0_n_2403,
+      \buff1_reg__0_117\(3) => U0_n_2404,
+      \buff1_reg__0_117\(2) => U0_n_2405,
+      \buff1_reg__0_117\(1) => U0_n_2406,
+      \buff1_reg__0_117\(0) => U0_n_2407,
+      \buff1_reg__0_118\(3) => U0_n_2408,
+      \buff1_reg__0_118\(2) => U0_n_2409,
+      \buff1_reg__0_118\(1) => U0_n_2410,
+      \buff1_reg__0_118\(0) => U0_n_2411,
+      \buff1_reg__0_119\(3) => U0_n_2412,
+      \buff1_reg__0_119\(2) => U0_n_2413,
+      \buff1_reg__0_119\(1) => U0_n_2414,
+      \buff1_reg__0_119\(0) => U0_n_2415,
       \buff1_reg__0_12\(3) => U0_n_884,
       \buff1_reg__0_12\(2) => U0_n_885,
       \buff1_reg__0_12\(1) => U0_n_886,
       \buff1_reg__0_12\(0) => U0_n_887,
-      \buff1_reg__0_120\(3) => U0_n_2422,
-      \buff1_reg__0_120\(2) => U0_n_2423,
-      \buff1_reg__0_120\(1) => U0_n_2424,
-      \buff1_reg__0_120\(0) => U0_n_2425,
-      \buff1_reg__0_121\(3) => U0_n_2442,
-      \buff1_reg__0_121\(2) => U0_n_2443,
-      \buff1_reg__0_121\(1) => U0_n_2444,
-      \buff1_reg__0_121\(0) => U0_n_2445,
-      \buff1_reg__0_122\(3) => U0_n_2494,
-      \buff1_reg__0_122\(2) => U0_n_2495,
-      \buff1_reg__0_122\(1) => U0_n_2496,
-      \buff1_reg__0_122\(0) => U0_n_2497,
-      \buff1_reg__0_123\(3) => U0_n_2498,
-      \buff1_reg__0_123\(2) => U0_n_2499,
-      \buff1_reg__0_123\(1) => U0_n_2500,
-      \buff1_reg__0_123\(0) => U0_n_2501,
-      \buff1_reg__0_124\(3) => U0_n_2502,
-      \buff1_reg__0_124\(2) => U0_n_2503,
-      \buff1_reg__0_124\(1) => U0_n_2504,
-      \buff1_reg__0_124\(0) => U0_n_2505,
-      \buff1_reg__0_125\(3) => U0_n_2506,
-      \buff1_reg__0_125\(2) => U0_n_2507,
-      \buff1_reg__0_125\(1) => U0_n_2508,
-      \buff1_reg__0_125\(0) => U0_n_2509,
-      \buff1_reg__0_126\(3) => U0_n_2510,
-      \buff1_reg__0_126\(2) => U0_n_2511,
-      \buff1_reg__0_126\(1) => U0_n_2512,
-      \buff1_reg__0_126\(0) => U0_n_2513,
-      \buff1_reg__0_127\(3) => U0_n_2514,
-      \buff1_reg__0_127\(2) => U0_n_2515,
-      \buff1_reg__0_127\(1) => U0_n_2516,
-      \buff1_reg__0_127\(0) => U0_n_2517,
-      \buff1_reg__0_128\(3) => U0_n_2518,
-      \buff1_reg__0_128\(2) => U0_n_2519,
-      \buff1_reg__0_128\(1) => U0_n_2520,
-      \buff1_reg__0_128\(0) => U0_n_2521,
-      \buff1_reg__0_129\(3) => U0_n_2522,
-      \buff1_reg__0_129\(2) => U0_n_2523,
-      \buff1_reg__0_129\(1) => U0_n_2524,
-      \buff1_reg__0_129\(0) => U0_n_2525,
+      \buff1_reg__0_120\(3) => U0_n_2432,
+      \buff1_reg__0_120\(2) => U0_n_2433,
+      \buff1_reg__0_120\(1) => U0_n_2434,
+      \buff1_reg__0_120\(0) => U0_n_2435,
+      \buff1_reg__0_121\(3) => U0_n_2484,
+      \buff1_reg__0_121\(2) => U0_n_2485,
+      \buff1_reg__0_121\(1) => U0_n_2486,
+      \buff1_reg__0_121\(0) => U0_n_2487,
+      \buff1_reg__0_122\(3) => U0_n_2488,
+      \buff1_reg__0_122\(2) => U0_n_2489,
+      \buff1_reg__0_122\(1) => U0_n_2490,
+      \buff1_reg__0_122\(0) => U0_n_2491,
+      \buff1_reg__0_123\(3) => U0_n_2492,
+      \buff1_reg__0_123\(2) => U0_n_2493,
+      \buff1_reg__0_123\(1) => U0_n_2494,
+      \buff1_reg__0_123\(0) => U0_n_2495,
+      \buff1_reg__0_124\(3) => U0_n_2496,
+      \buff1_reg__0_124\(2) => U0_n_2497,
+      \buff1_reg__0_124\(1) => U0_n_2498,
+      \buff1_reg__0_124\(0) => U0_n_2499,
+      \buff1_reg__0_125\(3) => U0_n_2500,
+      \buff1_reg__0_125\(2) => U0_n_2501,
+      \buff1_reg__0_125\(1) => U0_n_2502,
+      \buff1_reg__0_125\(0) => U0_n_2503,
+      \buff1_reg__0_126\(3) => U0_n_2504,
+      \buff1_reg__0_126\(2) => U0_n_2505,
+      \buff1_reg__0_126\(1) => U0_n_2506,
+      \buff1_reg__0_126\(0) => U0_n_2507,
+      \buff1_reg__0_127\(3) => U0_n_2508,
+      \buff1_reg__0_127\(2) => U0_n_2509,
+      \buff1_reg__0_127\(1) => U0_n_2510,
+      \buff1_reg__0_127\(0) => U0_n_2511,
+      \buff1_reg__0_128\(3) => U0_n_2512,
+      \buff1_reg__0_128\(2) => U0_n_2513,
+      \buff1_reg__0_128\(1) => U0_n_2514,
+      \buff1_reg__0_128\(0) => U0_n_2515,
+      \buff1_reg__0_129\(3) => U0_n_2516,
+      \buff1_reg__0_129\(2) => U0_n_2517,
+      \buff1_reg__0_129\(1) => U0_n_2518,
+      \buff1_reg__0_129\(0) => U0_n_2519,
       \buff1_reg__0_13\(2) => U0_n_904,
       \buff1_reg__0_13\(1) => U0_n_905,
       \buff1_reg__0_13\(0) => U0_n_906,
-      \buff1_reg__0_130\(3) => U0_n_2526,
-      \buff1_reg__0_130\(2) => U0_n_2527,
-      \buff1_reg__0_130\(1) => U0_n_2528,
-      \buff1_reg__0_130\(0) => U0_n_2529,
-      \buff1_reg__0_131\(3) => U0_n_2578,
-      \buff1_reg__0_131\(2) => U0_n_2579,
-      \buff1_reg__0_131\(1) => U0_n_2580,
-      \buff1_reg__0_131\(0) => U0_n_2581,
-      \buff1_reg__0_132\(3) => U0_n_2582,
-      \buff1_reg__0_132\(2) => U0_n_2583,
-      \buff1_reg__0_132\(1) => U0_n_2584,
-      \buff1_reg__0_132\(0) => U0_n_2585,
-      \buff1_reg__0_133\(3) => U0_n_2586,
-      \buff1_reg__0_133\(2) => U0_n_2587,
-      \buff1_reg__0_133\(1) => U0_n_2588,
-      \buff1_reg__0_133\(0) => U0_n_2589,
-      \buff1_reg__0_134\(3) => U0_n_2590,
-      \buff1_reg__0_134\(2) => U0_n_2591,
-      \buff1_reg__0_134\(1) => U0_n_2592,
-      \buff1_reg__0_134\(0) => U0_n_2593,
-      \buff1_reg__0_135\(3) => U0_n_2594,
-      \buff1_reg__0_135\(2) => U0_n_2595,
-      \buff1_reg__0_135\(1) => U0_n_2596,
-      \buff1_reg__0_135\(0) => U0_n_2597,
-      \buff1_reg__0_136\(3) => U0_n_2598,
-      \buff1_reg__0_136\(2) => U0_n_2599,
-      \buff1_reg__0_136\(1) => U0_n_2600,
-      \buff1_reg__0_136\(0) => U0_n_2601,
-      \buff1_reg__0_137\(3) => U0_n_2602,
-      \buff1_reg__0_137\(2) => U0_n_2603,
-      \buff1_reg__0_137\(1) => U0_n_2604,
-      \buff1_reg__0_137\(0) => U0_n_2605,
-      \buff1_reg__0_138\(3) => U0_n_2606,
-      \buff1_reg__0_138\(2) => U0_n_2607,
-      \buff1_reg__0_138\(1) => U0_n_2608,
-      \buff1_reg__0_138\(0) => U0_n_2609,
-      \buff1_reg__0_139\(3) => U0_n_2610,
-      \buff1_reg__0_139\(2) => U0_n_2611,
-      \buff1_reg__0_139\(1) => U0_n_2612,
-      \buff1_reg__0_139\(0) => U0_n_2613,
+      \buff1_reg__0_130\(3) => U0_n_2568,
+      \buff1_reg__0_130\(2) => U0_n_2569,
+      \buff1_reg__0_130\(1) => U0_n_2570,
+      \buff1_reg__0_130\(0) => U0_n_2571,
+      \buff1_reg__0_131\(3) => U0_n_2572,
+      \buff1_reg__0_131\(2) => U0_n_2573,
+      \buff1_reg__0_131\(1) => U0_n_2574,
+      \buff1_reg__0_131\(0) => U0_n_2575,
+      \buff1_reg__0_132\(3) => U0_n_2576,
+      \buff1_reg__0_132\(2) => U0_n_2577,
+      \buff1_reg__0_132\(1) => U0_n_2578,
+      \buff1_reg__0_132\(0) => U0_n_2579,
+      \buff1_reg__0_133\(3) => U0_n_2580,
+      \buff1_reg__0_133\(2) => U0_n_2581,
+      \buff1_reg__0_133\(1) => U0_n_2582,
+      \buff1_reg__0_133\(0) => U0_n_2583,
+      \buff1_reg__0_134\(3) => U0_n_2584,
+      \buff1_reg__0_134\(2) => U0_n_2585,
+      \buff1_reg__0_134\(1) => U0_n_2586,
+      \buff1_reg__0_134\(0) => U0_n_2587,
+      \buff1_reg__0_135\(3) => U0_n_2588,
+      \buff1_reg__0_135\(2) => U0_n_2589,
+      \buff1_reg__0_135\(1) => U0_n_2590,
+      \buff1_reg__0_135\(0) => U0_n_2591,
+      \buff1_reg__0_136\(3) => U0_n_2592,
+      \buff1_reg__0_136\(2) => U0_n_2593,
+      \buff1_reg__0_136\(1) => U0_n_2594,
+      \buff1_reg__0_136\(0) => U0_n_2595,
+      \buff1_reg__0_137\(3) => U0_n_2596,
+      \buff1_reg__0_137\(2) => U0_n_2597,
+      \buff1_reg__0_137\(1) => U0_n_2598,
+      \buff1_reg__0_137\(0) => U0_n_2599,
+      \buff1_reg__0_138\(3) => U0_n_2600,
+      \buff1_reg__0_138\(2) => U0_n_2601,
+      \buff1_reg__0_138\(1) => U0_n_2602,
+      \buff1_reg__0_138\(0) => U0_n_2603,
+      \buff1_reg__0_139\(3) => U0_n_2652,
+      \buff1_reg__0_139\(2) => U0_n_2653,
+      \buff1_reg__0_139\(1) => U0_n_2654,
+      \buff1_reg__0_139\(0) => U0_n_2655,
       \buff1_reg__0_14\(3) => U0_n_915,
       \buff1_reg__0_14\(2) => U0_n_916,
       \buff1_reg__0_14\(1) => U0_n_917,
       \buff1_reg__0_14\(0) => U0_n_918,
-      \buff1_reg__0_140\(3) => U0_n_2662,
-      \buff1_reg__0_140\(2) => U0_n_2663,
-      \buff1_reg__0_140\(1) => U0_n_2664,
-      \buff1_reg__0_140\(0) => U0_n_2665,
-      \buff1_reg__0_141\(3) => U0_n_2666,
-      \buff1_reg__0_141\(2) => U0_n_2667,
-      \buff1_reg__0_141\(1) => U0_n_2668,
-      \buff1_reg__0_141\(0) => U0_n_2669,
-      \buff1_reg__0_142\(3) => U0_n_2670,
-      \buff1_reg__0_142\(2) => U0_n_2671,
-      \buff1_reg__0_142\(1) => U0_n_2672,
-      \buff1_reg__0_142\(0) => U0_n_2673,
-      \buff1_reg__0_143\(3) => U0_n_2674,
-      \buff1_reg__0_143\(2) => U0_n_2675,
-      \buff1_reg__0_143\(1) => U0_n_2676,
-      \buff1_reg__0_143\(0) => U0_n_2677,
-      \buff1_reg__0_144\(3) => U0_n_2678,
-      \buff1_reg__0_144\(2) => U0_n_2679,
-      \buff1_reg__0_144\(1) => U0_n_2680,
-      \buff1_reg__0_144\(0) => U0_n_2681,
-      \buff1_reg__0_145\(3) => U0_n_2682,
-      \buff1_reg__0_145\(2) => U0_n_2683,
-      \buff1_reg__0_145\(1) => U0_n_2684,
-      \buff1_reg__0_145\(0) => U0_n_2685,
-      \buff1_reg__0_146\(3) => U0_n_2686,
-      \buff1_reg__0_146\(2) => U0_n_2687,
-      \buff1_reg__0_146\(1) => U0_n_2688,
-      \buff1_reg__0_146\(0) => U0_n_2689,
-      \buff1_reg__0_147\(3) => U0_n_2690,
-      \buff1_reg__0_147\(2) => U0_n_2691,
-      \buff1_reg__0_147\(1) => U0_n_2692,
-      \buff1_reg__0_147\(0) => U0_n_2693,
-      \buff1_reg__0_148\(3) => U0_n_2694,
-      \buff1_reg__0_148\(2) => U0_n_2695,
-      \buff1_reg__0_148\(1) => U0_n_2696,
-      \buff1_reg__0_148\(0) => U0_n_2697,
-      \buff1_reg__0_149\(3) => U0_n_2746,
-      \buff1_reg__0_149\(2) => U0_n_2747,
-      \buff1_reg__0_149\(1) => U0_n_2748,
-      \buff1_reg__0_149\(0) => U0_n_2749,
+      \buff1_reg__0_140\(3) => U0_n_2656,
+      \buff1_reg__0_140\(2) => U0_n_2657,
+      \buff1_reg__0_140\(1) => U0_n_2658,
+      \buff1_reg__0_140\(0) => U0_n_2659,
+      \buff1_reg__0_141\(3) => U0_n_2660,
+      \buff1_reg__0_141\(2) => U0_n_2661,
+      \buff1_reg__0_141\(1) => U0_n_2662,
+      \buff1_reg__0_141\(0) => U0_n_2663,
+      \buff1_reg__0_142\(3) => U0_n_2664,
+      \buff1_reg__0_142\(2) => U0_n_2665,
+      \buff1_reg__0_142\(1) => U0_n_2666,
+      \buff1_reg__0_142\(0) => U0_n_2667,
+      \buff1_reg__0_143\(3) => U0_n_2668,
+      \buff1_reg__0_143\(2) => U0_n_2669,
+      \buff1_reg__0_143\(1) => U0_n_2670,
+      \buff1_reg__0_143\(0) => U0_n_2671,
+      \buff1_reg__0_144\(3) => U0_n_2672,
+      \buff1_reg__0_144\(2) => U0_n_2673,
+      \buff1_reg__0_144\(1) => U0_n_2674,
+      \buff1_reg__0_144\(0) => U0_n_2675,
+      \buff1_reg__0_145\(3) => U0_n_2676,
+      \buff1_reg__0_145\(2) => U0_n_2677,
+      \buff1_reg__0_145\(1) => U0_n_2678,
+      \buff1_reg__0_145\(0) => U0_n_2679,
+      \buff1_reg__0_146\(3) => U0_n_2680,
+      \buff1_reg__0_146\(2) => U0_n_2681,
+      \buff1_reg__0_146\(1) => U0_n_2682,
+      \buff1_reg__0_146\(0) => U0_n_2683,
+      \buff1_reg__0_147\(3) => U0_n_2684,
+      \buff1_reg__0_147\(2) => U0_n_2685,
+      \buff1_reg__0_147\(1) => U0_n_2686,
+      \buff1_reg__0_147\(0) => U0_n_2687,
+      \buff1_reg__0_148\(3) => U0_n_2736,
+      \buff1_reg__0_148\(2) => U0_n_2737,
+      \buff1_reg__0_148\(1) => U0_n_2738,
+      \buff1_reg__0_148\(0) => U0_n_2739,
+      \buff1_reg__0_149\(3) => U0_n_2740,
+      \buff1_reg__0_149\(2) => U0_n_2741,
+      \buff1_reg__0_149\(1) => U0_n_2742,
+      \buff1_reg__0_149\(0) => U0_n_2743,
       \buff1_reg__0_15\(2) => U0_n_935,
       \buff1_reg__0_15\(1) => U0_n_936,
       \buff1_reg__0_15\(0) => U0_n_937,
-      \buff1_reg__0_150\(3) => U0_n_2750,
-      \buff1_reg__0_150\(2) => U0_n_2751,
-      \buff1_reg__0_150\(1) => U0_n_2752,
-      \buff1_reg__0_150\(0) => U0_n_2753,
-      \buff1_reg__0_151\(3) => U0_n_2754,
-      \buff1_reg__0_151\(2) => U0_n_2755,
-      \buff1_reg__0_151\(1) => U0_n_2756,
-      \buff1_reg__0_151\(0) => U0_n_2757,
-      \buff1_reg__0_152\(3) => U0_n_2758,
-      \buff1_reg__0_152\(2) => U0_n_2759,
-      \buff1_reg__0_152\(1) => U0_n_2760,
-      \buff1_reg__0_152\(0) => U0_n_2761,
-      \buff1_reg__0_153\(3) => U0_n_2762,
-      \buff1_reg__0_153\(2) => U0_n_2763,
-      \buff1_reg__0_153\(1) => U0_n_2764,
-      \buff1_reg__0_153\(0) => U0_n_2765,
-      \buff1_reg__0_154\(3) => U0_n_2766,
-      \buff1_reg__0_154\(2) => U0_n_2767,
-      \buff1_reg__0_154\(1) => U0_n_2768,
-      \buff1_reg__0_154\(0) => U0_n_2769,
-      \buff1_reg__0_155\(3) => U0_n_2770,
-      \buff1_reg__0_155\(2) => U0_n_2771,
-      \buff1_reg__0_155\(1) => U0_n_2772,
-      \buff1_reg__0_155\(0) => U0_n_2773,
-      \buff1_reg__0_156\(3) => U0_n_2774,
-      \buff1_reg__0_156\(2) => U0_n_2775,
-      \buff1_reg__0_156\(1) => U0_n_2776,
-      \buff1_reg__0_156\(0) => U0_n_2777,
-      \buff1_reg__0_157\(3) => U0_n_2778,
-      \buff1_reg__0_157\(2) => U0_n_2779,
-      \buff1_reg__0_157\(1) => U0_n_2780,
-      \buff1_reg__0_157\(0) => U0_n_2781,
-      \buff1_reg__0_158\(3) => U0_n_2830,
-      \buff1_reg__0_158\(2) => U0_n_2831,
-      \buff1_reg__0_158\(1) => U0_n_2832,
-      \buff1_reg__0_158\(0) => U0_n_2833,
-      \buff1_reg__0_159\(3) => U0_n_2834,
-      \buff1_reg__0_159\(2) => U0_n_2835,
-      \buff1_reg__0_159\(1) => U0_n_2836,
-      \buff1_reg__0_159\(0) => U0_n_2837,
+      \buff1_reg__0_150\(3) => U0_n_2744,
+      \buff1_reg__0_150\(2) => U0_n_2745,
+      \buff1_reg__0_150\(1) => U0_n_2746,
+      \buff1_reg__0_150\(0) => U0_n_2747,
+      \buff1_reg__0_151\(3) => U0_n_2748,
+      \buff1_reg__0_151\(2) => U0_n_2749,
+      \buff1_reg__0_151\(1) => U0_n_2750,
+      \buff1_reg__0_151\(0) => U0_n_2751,
+      \buff1_reg__0_152\(3) => U0_n_2752,
+      \buff1_reg__0_152\(2) => U0_n_2753,
+      \buff1_reg__0_152\(1) => U0_n_2754,
+      \buff1_reg__0_152\(0) => U0_n_2755,
+      \buff1_reg__0_153\(3) => U0_n_2756,
+      \buff1_reg__0_153\(2) => U0_n_2757,
+      \buff1_reg__0_153\(1) => U0_n_2758,
+      \buff1_reg__0_153\(0) => U0_n_2759,
+      \buff1_reg__0_154\(3) => U0_n_2760,
+      \buff1_reg__0_154\(2) => U0_n_2761,
+      \buff1_reg__0_154\(1) => U0_n_2762,
+      \buff1_reg__0_154\(0) => U0_n_2763,
+      \buff1_reg__0_155\(3) => U0_n_2764,
+      \buff1_reg__0_155\(2) => U0_n_2765,
+      \buff1_reg__0_155\(1) => U0_n_2766,
+      \buff1_reg__0_155\(0) => U0_n_2767,
+      \buff1_reg__0_156\(3) => U0_n_2768,
+      \buff1_reg__0_156\(2) => U0_n_2769,
+      \buff1_reg__0_156\(1) => U0_n_2770,
+      \buff1_reg__0_156\(0) => U0_n_2771,
+      \buff1_reg__0_157\(3) => U0_n_2820,
+      \buff1_reg__0_157\(2) => U0_n_2821,
+      \buff1_reg__0_157\(1) => U0_n_2822,
+      \buff1_reg__0_157\(0) => U0_n_2823,
+      \buff1_reg__0_158\(3) => U0_n_2824,
+      \buff1_reg__0_158\(2) => U0_n_2825,
+      \buff1_reg__0_158\(1) => U0_n_2826,
+      \buff1_reg__0_158\(0) => U0_n_2827,
+      \buff1_reg__0_159\(3) => U0_n_2828,
+      \buff1_reg__0_159\(2) => U0_n_2829,
+      \buff1_reg__0_159\(1) => U0_n_2830,
+      \buff1_reg__0_159\(0) => U0_n_2831,
       \buff1_reg__0_16\(3) => U0_n_946,
       \buff1_reg__0_16\(2) => U0_n_947,
       \buff1_reg__0_16\(1) => U0_n_948,
       \buff1_reg__0_16\(0) => U0_n_949,
-      \buff1_reg__0_160\(3) => U0_n_2838,
-      \buff1_reg__0_160\(2) => U0_n_2839,
-      \buff1_reg__0_160\(1) => U0_n_2840,
-      \buff1_reg__0_160\(0) => U0_n_2841,
-      \buff1_reg__0_161\(3) => U0_n_2842,
-      \buff1_reg__0_161\(2) => U0_n_2843,
-      \buff1_reg__0_161\(1) => U0_n_2844,
-      \buff1_reg__0_161\(0) => U0_n_2845,
-      \buff1_reg__0_162\(3) => U0_n_2846,
-      \buff1_reg__0_162\(2) => U0_n_2847,
-      \buff1_reg__0_162\(1) => U0_n_2848,
-      \buff1_reg__0_162\(0) => U0_n_2849,
-      \buff1_reg__0_163\(3) => U0_n_2850,
-      \buff1_reg__0_163\(2) => U0_n_2851,
-      \buff1_reg__0_163\(1) => U0_n_2852,
-      \buff1_reg__0_163\(0) => U0_n_2853,
-      \buff1_reg__0_164\(3) => U0_n_2854,
-      \buff1_reg__0_164\(2) => U0_n_2855,
-      \buff1_reg__0_164\(1) => U0_n_2856,
-      \buff1_reg__0_164\(0) => U0_n_2857,
-      \buff1_reg__0_165\(3) => U0_n_2858,
-      \buff1_reg__0_165\(2) => U0_n_2859,
-      \buff1_reg__0_165\(1) => U0_n_2860,
-      \buff1_reg__0_165\(0) => U0_n_2861,
-      \buff1_reg__0_166\(3) => U0_n_2862,
-      \buff1_reg__0_166\(2) => U0_n_2863,
-      \buff1_reg__0_166\(1) => U0_n_2864,
-      \buff1_reg__0_166\(0) => U0_n_2865,
-      \buff1_reg__0_167\(3) => U0_n_2914,
-      \buff1_reg__0_167\(2) => U0_n_2915,
-      \buff1_reg__0_167\(1) => U0_n_2916,
-      \buff1_reg__0_167\(0) => U0_n_2917,
-      \buff1_reg__0_168\(3) => U0_n_2918,
-      \buff1_reg__0_168\(2) => U0_n_2919,
-      \buff1_reg__0_168\(1) => U0_n_2920,
-      \buff1_reg__0_168\(0) => U0_n_2921,
-      \buff1_reg__0_169\(3) => U0_n_2922,
-      \buff1_reg__0_169\(2) => U0_n_2923,
-      \buff1_reg__0_169\(1) => U0_n_2924,
-      \buff1_reg__0_169\(0) => U0_n_2925,
+      \buff1_reg__0_160\(3) => U0_n_2832,
+      \buff1_reg__0_160\(2) => U0_n_2833,
+      \buff1_reg__0_160\(1) => U0_n_2834,
+      \buff1_reg__0_160\(0) => U0_n_2835,
+      \buff1_reg__0_161\(3) => U0_n_2836,
+      \buff1_reg__0_161\(2) => U0_n_2837,
+      \buff1_reg__0_161\(1) => U0_n_2838,
+      \buff1_reg__0_161\(0) => U0_n_2839,
+      \buff1_reg__0_162\(3) => U0_n_2840,
+      \buff1_reg__0_162\(2) => U0_n_2841,
+      \buff1_reg__0_162\(1) => U0_n_2842,
+      \buff1_reg__0_162\(0) => U0_n_2843,
+      \buff1_reg__0_163\(3) => U0_n_2844,
+      \buff1_reg__0_163\(2) => U0_n_2845,
+      \buff1_reg__0_163\(1) => U0_n_2846,
+      \buff1_reg__0_163\(0) => U0_n_2847,
+      \buff1_reg__0_164\(3) => U0_n_2848,
+      \buff1_reg__0_164\(2) => U0_n_2849,
+      \buff1_reg__0_164\(1) => U0_n_2850,
+      \buff1_reg__0_164\(0) => U0_n_2851,
+      \buff1_reg__0_165\(3) => U0_n_2852,
+      \buff1_reg__0_165\(2) => U0_n_2853,
+      \buff1_reg__0_165\(1) => U0_n_2854,
+      \buff1_reg__0_165\(0) => U0_n_2855,
+      \buff1_reg__0_166\(3) => U0_n_2904,
+      \buff1_reg__0_166\(2) => U0_n_2905,
+      \buff1_reg__0_166\(1) => U0_n_2906,
+      \buff1_reg__0_166\(0) => U0_n_2907,
+      \buff1_reg__0_167\(3) => U0_n_2908,
+      \buff1_reg__0_167\(2) => U0_n_2909,
+      \buff1_reg__0_167\(1) => U0_n_2910,
+      \buff1_reg__0_167\(0) => U0_n_2911,
+      \buff1_reg__0_168\(3) => U0_n_2912,
+      \buff1_reg__0_168\(2) => U0_n_2913,
+      \buff1_reg__0_168\(1) => U0_n_2914,
+      \buff1_reg__0_168\(0) => U0_n_2915,
+      \buff1_reg__0_169\(3) => U0_n_2916,
+      \buff1_reg__0_169\(2) => U0_n_2917,
+      \buff1_reg__0_169\(1) => U0_n_2918,
+      \buff1_reg__0_169\(0) => U0_n_2919,
       \buff1_reg__0_17\(2) => U0_n_966,
       \buff1_reg__0_17\(1) => U0_n_967,
       \buff1_reg__0_17\(0) => U0_n_968,
-      \buff1_reg__0_170\(3) => U0_n_2926,
-      \buff1_reg__0_170\(2) => U0_n_2927,
-      \buff1_reg__0_170\(1) => U0_n_2928,
-      \buff1_reg__0_170\(0) => U0_n_2929,
-      \buff1_reg__0_171\(3) => U0_n_2930,
-      \buff1_reg__0_171\(2) => U0_n_2931,
-      \buff1_reg__0_171\(1) => U0_n_2932,
-      \buff1_reg__0_171\(0) => U0_n_2933,
-      \buff1_reg__0_172\(3) => U0_n_2934,
-      \buff1_reg__0_172\(2) => U0_n_2935,
-      \buff1_reg__0_172\(1) => U0_n_2936,
-      \buff1_reg__0_172\(0) => U0_n_2937,
-      \buff1_reg__0_173\(3) => U0_n_2938,
-      \buff1_reg__0_173\(2) => U0_n_2939,
-      \buff1_reg__0_173\(1) => U0_n_2940,
-      \buff1_reg__0_173\(0) => U0_n_2941,
-      \buff1_reg__0_174\(3) => U0_n_2942,
-      \buff1_reg__0_174\(2) => U0_n_2943,
-      \buff1_reg__0_174\(1) => U0_n_2944,
-      \buff1_reg__0_174\(0) => U0_n_2945,
-      \buff1_reg__0_175\(3) => U0_n_2946,
-      \buff1_reg__0_175\(2) => U0_n_2947,
-      \buff1_reg__0_175\(1) => U0_n_2948,
-      \buff1_reg__0_175\(0) => U0_n_2949,
-      \buff1_reg__0_176\(3) => U0_n_2998,
-      \buff1_reg__0_176\(2) => U0_n_2999,
-      \buff1_reg__0_176\(1) => U0_n_3000,
-      \buff1_reg__0_176\(0) => U0_n_3001,
-      \buff1_reg__0_177\(3) => U0_n_3002,
-      \buff1_reg__0_177\(2) => U0_n_3003,
-      \buff1_reg__0_177\(1) => U0_n_3004,
-      \buff1_reg__0_177\(0) => U0_n_3005,
-      \buff1_reg__0_178\(3) => U0_n_3006,
-      \buff1_reg__0_178\(2) => U0_n_3007,
-      \buff1_reg__0_178\(1) => U0_n_3008,
-      \buff1_reg__0_178\(0) => U0_n_3009,
-      \buff1_reg__0_179\(3) => U0_n_3010,
-      \buff1_reg__0_179\(2) => U0_n_3011,
-      \buff1_reg__0_179\(1) => U0_n_3012,
-      \buff1_reg__0_179\(0) => U0_n_3013,
+      \buff1_reg__0_170\(3) => U0_n_2920,
+      \buff1_reg__0_170\(2) => U0_n_2921,
+      \buff1_reg__0_170\(1) => U0_n_2922,
+      \buff1_reg__0_170\(0) => U0_n_2923,
+      \buff1_reg__0_171\(3) => U0_n_2924,
+      \buff1_reg__0_171\(2) => U0_n_2925,
+      \buff1_reg__0_171\(1) => U0_n_2926,
+      \buff1_reg__0_171\(0) => U0_n_2927,
+      \buff1_reg__0_172\(3) => U0_n_2928,
+      \buff1_reg__0_172\(2) => U0_n_2929,
+      \buff1_reg__0_172\(1) => U0_n_2930,
+      \buff1_reg__0_172\(0) => U0_n_2931,
+      \buff1_reg__0_173\(3) => U0_n_2932,
+      \buff1_reg__0_173\(2) => U0_n_2933,
+      \buff1_reg__0_173\(1) => U0_n_2934,
+      \buff1_reg__0_173\(0) => U0_n_2935,
+      \buff1_reg__0_174\(3) => U0_n_2936,
+      \buff1_reg__0_174\(2) => U0_n_2937,
+      \buff1_reg__0_174\(1) => U0_n_2938,
+      \buff1_reg__0_174\(0) => U0_n_2939,
+      \buff1_reg__0_175\(3) => U0_n_2988,
+      \buff1_reg__0_175\(2) => U0_n_2989,
+      \buff1_reg__0_175\(1) => U0_n_2990,
+      \buff1_reg__0_175\(0) => U0_n_2991,
+      \buff1_reg__0_176\(3) => U0_n_2992,
+      \buff1_reg__0_176\(2) => U0_n_2993,
+      \buff1_reg__0_176\(1) => U0_n_2994,
+      \buff1_reg__0_176\(0) => U0_n_2995,
+      \buff1_reg__0_177\(3) => U0_n_2996,
+      \buff1_reg__0_177\(2) => U0_n_2997,
+      \buff1_reg__0_177\(1) => U0_n_2998,
+      \buff1_reg__0_177\(0) => U0_n_2999,
+      \buff1_reg__0_178\(3) => U0_n_3000,
+      \buff1_reg__0_178\(2) => U0_n_3001,
+      \buff1_reg__0_178\(1) => U0_n_3002,
+      \buff1_reg__0_178\(0) => U0_n_3003,
+      \buff1_reg__0_179\(3) => U0_n_3004,
+      \buff1_reg__0_179\(2) => U0_n_3005,
+      \buff1_reg__0_179\(1) => U0_n_3006,
+      \buff1_reg__0_179\(0) => U0_n_3007,
       \buff1_reg__0_18\(3) => U0_n_977,
       \buff1_reg__0_18\(2) => U0_n_978,
       \buff1_reg__0_18\(1) => U0_n_979,
       \buff1_reg__0_18\(0) => U0_n_980,
-      \buff1_reg__0_180\(3) => U0_n_3014,
-      \buff1_reg__0_180\(2) => U0_n_3015,
-      \buff1_reg__0_180\(1) => U0_n_3016,
-      \buff1_reg__0_180\(0) => U0_n_3017,
-      \buff1_reg__0_181\(3) => U0_n_3018,
-      \buff1_reg__0_181\(2) => U0_n_3019,
-      \buff1_reg__0_181\(1) => U0_n_3020,
-      \buff1_reg__0_181\(0) => U0_n_3021,
-      \buff1_reg__0_182\(3) => U0_n_3022,
-      \buff1_reg__0_182\(2) => U0_n_3023,
-      \buff1_reg__0_182\(1) => U0_n_3024,
-      \buff1_reg__0_182\(0) => U0_n_3025,
-      \buff1_reg__0_183\(3) => U0_n_3026,
-      \buff1_reg__0_183\(2) => U0_n_3027,
-      \buff1_reg__0_183\(1) => U0_n_3028,
-      \buff1_reg__0_183\(0) => U0_n_3029,
-      \buff1_reg__0_184\(3) => U0_n_3030,
-      \buff1_reg__0_184\(2) => U0_n_3031,
-      \buff1_reg__0_184\(1) => U0_n_3032,
-      \buff1_reg__0_184\(0) => U0_n_3033,
-      \buff1_reg__0_185\(3) => U0_n_3082,
-      \buff1_reg__0_185\(2) => U0_n_3083,
-      \buff1_reg__0_185\(1) => U0_n_3084,
-      \buff1_reg__0_185\(0) => U0_n_3085,
-      \buff1_reg__0_186\(3) => U0_n_3086,
-      \buff1_reg__0_186\(2) => U0_n_3087,
-      \buff1_reg__0_186\(1) => U0_n_3088,
-      \buff1_reg__0_186\(0) => U0_n_3089,
-      \buff1_reg__0_187\(3) => U0_n_3090,
-      \buff1_reg__0_187\(2) => U0_n_3091,
-      \buff1_reg__0_187\(1) => U0_n_3092,
-      \buff1_reg__0_187\(0) => U0_n_3093,
-      \buff1_reg__0_188\(3) => U0_n_3094,
-      \buff1_reg__0_188\(2) => U0_n_3095,
-      \buff1_reg__0_188\(1) => U0_n_3096,
-      \buff1_reg__0_188\(0) => U0_n_3097,
-      \buff1_reg__0_189\(3) => U0_n_3098,
-      \buff1_reg__0_189\(2) => U0_n_3099,
-      \buff1_reg__0_189\(1) => U0_n_3100,
-      \buff1_reg__0_189\(0) => U0_n_3101,
+      \buff1_reg__0_180\(3) => U0_n_3008,
+      \buff1_reg__0_180\(2) => U0_n_3009,
+      \buff1_reg__0_180\(1) => U0_n_3010,
+      \buff1_reg__0_180\(0) => U0_n_3011,
+      \buff1_reg__0_181\(3) => U0_n_3012,
+      \buff1_reg__0_181\(2) => U0_n_3013,
+      \buff1_reg__0_181\(1) => U0_n_3014,
+      \buff1_reg__0_181\(0) => U0_n_3015,
+      \buff1_reg__0_182\(3) => U0_n_3016,
+      \buff1_reg__0_182\(2) => U0_n_3017,
+      \buff1_reg__0_182\(1) => U0_n_3018,
+      \buff1_reg__0_182\(0) => U0_n_3019,
+      \buff1_reg__0_183\(3) => U0_n_3020,
+      \buff1_reg__0_183\(2) => U0_n_3021,
+      \buff1_reg__0_183\(1) => U0_n_3022,
+      \buff1_reg__0_183\(0) => U0_n_3023,
+      \buff1_reg__0_184\(3) => U0_n_3072,
+      \buff1_reg__0_184\(2) => U0_n_3073,
+      \buff1_reg__0_184\(1) => U0_n_3074,
+      \buff1_reg__0_184\(0) => U0_n_3075,
+      \buff1_reg__0_185\(3) => U0_n_3076,
+      \buff1_reg__0_185\(2) => U0_n_3077,
+      \buff1_reg__0_185\(1) => U0_n_3078,
+      \buff1_reg__0_185\(0) => U0_n_3079,
+      \buff1_reg__0_186\(3) => U0_n_3080,
+      \buff1_reg__0_186\(2) => U0_n_3081,
+      \buff1_reg__0_186\(1) => U0_n_3082,
+      \buff1_reg__0_186\(0) => U0_n_3083,
+      \buff1_reg__0_187\(3) => U0_n_3084,
+      \buff1_reg__0_187\(2) => U0_n_3085,
+      \buff1_reg__0_187\(1) => U0_n_3086,
+      \buff1_reg__0_187\(0) => U0_n_3087,
+      \buff1_reg__0_188\(3) => U0_n_3088,
+      \buff1_reg__0_188\(2) => U0_n_3089,
+      \buff1_reg__0_188\(1) => U0_n_3090,
+      \buff1_reg__0_188\(0) => U0_n_3091,
+      \buff1_reg__0_189\(3) => U0_n_3092,
+      \buff1_reg__0_189\(2) => U0_n_3093,
+      \buff1_reg__0_189\(1) => U0_n_3094,
+      \buff1_reg__0_189\(0) => U0_n_3095,
       \buff1_reg__0_19\(2) => U0_n_997,
       \buff1_reg__0_19\(1) => U0_n_998,
       \buff1_reg__0_19\(0) => U0_n_999,
-      \buff1_reg__0_190\(3) => U0_n_3102,
-      \buff1_reg__0_190\(2) => U0_n_3103,
-      \buff1_reg__0_190\(1) => U0_n_3104,
-      \buff1_reg__0_190\(0) => U0_n_3105,
-      \buff1_reg__0_191\(3) => U0_n_3106,
-      \buff1_reg__0_191\(2) => U0_n_3107,
-      \buff1_reg__0_191\(1) => U0_n_3108,
-      \buff1_reg__0_191\(0) => U0_n_3109,
-      \buff1_reg__0_192\(3) => U0_n_3110,
-      \buff1_reg__0_192\(2) => U0_n_3111,
-      \buff1_reg__0_192\(1) => U0_n_3112,
-      \buff1_reg__0_192\(0) => U0_n_3113,
+      \buff1_reg__0_190\(3) => U0_n_3096,
+      \buff1_reg__0_190\(2) => U0_n_3097,
+      \buff1_reg__0_190\(1) => U0_n_3098,
+      \buff1_reg__0_190\(0) => U0_n_3099,
+      \buff1_reg__0_191\(3) => U0_n_3100,
+      \buff1_reg__0_191\(2) => U0_n_3101,
+      \buff1_reg__0_191\(1) => U0_n_3102,
+      \buff1_reg__0_191\(0) => U0_n_3103,
       \buff1_reg__0_2\(3) => U0_n_206,
       \buff1_reg__0_2\(2) => U0_n_207,
       \buff1_reg__0_2\(1) => U0_n_208,
@@ -331601,306 +331693,306 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__0_3\(2) => U0_n_226,
       \buff1_reg__0_3\(1) => U0_n_227,
       \buff1_reg__0_3\(0) => U0_n_228,
-      \buff1_reg__0_30\(3) => U0_n_1199,
-      \buff1_reg__0_30\(2) => U0_n_1200,
-      \buff1_reg__0_30\(1) => U0_n_1201,
-      \buff1_reg__0_30\(0) => U0_n_1202,
-      \buff1_reg__0_31\(2) => U0_n_1219,
-      \buff1_reg__0_31\(1) => U0_n_1220,
-      \buff1_reg__0_31\(0) => U0_n_1221,
-      \buff1_reg__0_32\(3) => U0_n_1614,
-      \buff1_reg__0_32\(2) => U0_n_1615,
-      \buff1_reg__0_32\(1) => U0_n_1616,
-      \buff1_reg__0_32\(0) => U0_n_1617,
-      \buff1_reg__0_33\(3) => U0_n_1666,
-      \buff1_reg__0_33\(2) => U0_n_1667,
-      \buff1_reg__0_33\(1) => U0_n_1668,
-      \buff1_reg__0_33\(0) => U0_n_1669,
-      \buff1_reg__0_34\(3) => U0_n_1670,
-      \buff1_reg__0_34\(2) => U0_n_1671,
-      \buff1_reg__0_34\(1) => U0_n_1672,
-      \buff1_reg__0_34\(0) => U0_n_1673,
-      \buff1_reg__0_35\(3) => U0_n_1674,
-      \buff1_reg__0_35\(2) => U0_n_1675,
-      \buff1_reg__0_35\(1) => U0_n_1676,
-      \buff1_reg__0_35\(0) => U0_n_1677,
-      \buff1_reg__0_36\(3) => U0_n_1678,
-      \buff1_reg__0_36\(2) => U0_n_1679,
-      \buff1_reg__0_36\(1) => U0_n_1680,
-      \buff1_reg__0_36\(0) => U0_n_1681,
-      \buff1_reg__0_37\(3) => U0_n_1682,
-      \buff1_reg__0_37\(2) => U0_n_1683,
-      \buff1_reg__0_37\(1) => U0_n_1684,
-      \buff1_reg__0_37\(0) => U0_n_1685,
-      \buff1_reg__0_38\(3) => U0_n_1686,
-      \buff1_reg__0_38\(2) => U0_n_1687,
-      \buff1_reg__0_38\(1) => U0_n_1688,
-      \buff1_reg__0_38\(0) => U0_n_1689,
-      \buff1_reg__0_39\(3) => U0_n_1690,
-      \buff1_reg__0_39\(2) => U0_n_1691,
-      \buff1_reg__0_39\(1) => U0_n_1692,
-      \buff1_reg__0_39\(0) => U0_n_1693,
+      \buff1_reg__0_30\(3) => U0_n_1195,
+      \buff1_reg__0_30\(2) => U0_n_1196,
+      \buff1_reg__0_30\(1) => U0_n_1197,
+      \buff1_reg__0_30\(0) => U0_n_1198,
+      \buff1_reg__0_31\(2) => U0_n_1215,
+      \buff1_reg__0_31\(1) => U0_n_1216,
+      \buff1_reg__0_31\(0) => U0_n_1217,
+      \buff1_reg__0_32\(3) => U0_n_1608,
+      \buff1_reg__0_32\(2) => U0_n_1609,
+      \buff1_reg__0_32\(1) => U0_n_1610,
+      \buff1_reg__0_32\(0) => U0_n_1611,
+      \buff1_reg__0_33\(3) => U0_n_1660,
+      \buff1_reg__0_33\(2) => U0_n_1661,
+      \buff1_reg__0_33\(1) => U0_n_1662,
+      \buff1_reg__0_33\(0) => U0_n_1663,
+      \buff1_reg__0_34\(3) => U0_n_1664,
+      \buff1_reg__0_34\(2) => U0_n_1665,
+      \buff1_reg__0_34\(1) => U0_n_1666,
+      \buff1_reg__0_34\(0) => U0_n_1667,
+      \buff1_reg__0_35\(3) => U0_n_1668,
+      \buff1_reg__0_35\(2) => U0_n_1669,
+      \buff1_reg__0_35\(1) => U0_n_1670,
+      \buff1_reg__0_35\(0) => U0_n_1671,
+      \buff1_reg__0_36\(3) => U0_n_1672,
+      \buff1_reg__0_36\(2) => U0_n_1673,
+      \buff1_reg__0_36\(1) => U0_n_1674,
+      \buff1_reg__0_36\(0) => U0_n_1675,
+      \buff1_reg__0_37\(3) => U0_n_1676,
+      \buff1_reg__0_37\(2) => U0_n_1677,
+      \buff1_reg__0_37\(1) => U0_n_1678,
+      \buff1_reg__0_37\(0) => U0_n_1679,
+      \buff1_reg__0_38\(3) => U0_n_1680,
+      \buff1_reg__0_38\(2) => U0_n_1681,
+      \buff1_reg__0_38\(1) => U0_n_1682,
+      \buff1_reg__0_38\(0) => U0_n_1683,
+      \buff1_reg__0_39\(3) => U0_n_1684,
+      \buff1_reg__0_39\(2) => U0_n_1685,
+      \buff1_reg__0_39\(1) => U0_n_1686,
+      \buff1_reg__0_39\(0) => U0_n_1687,
       \buff1_reg__0_4\(3) => U0_n_289,
       \buff1_reg__0_4\(2) => U0_n_290,
       \buff1_reg__0_4\(1) => U0_n_291,
       \buff1_reg__0_4\(0) => U0_n_292,
-      \buff1_reg__0_40\(3) => U0_n_1694,
-      \buff1_reg__0_40\(2) => U0_n_1695,
-      \buff1_reg__0_40\(1) => U0_n_1696,
-      \buff1_reg__0_40\(0) => U0_n_1697,
-      \buff1_reg__0_41\(3) => U0_n_1698,
-      \buff1_reg__0_41\(2) => U0_n_1699,
-      \buff1_reg__0_41\(1) => U0_n_1700,
-      \buff1_reg__0_41\(0) => U0_n_1701,
-      \buff1_reg__0_42\(3) => U0_n_1750,
-      \buff1_reg__0_42\(2) => U0_n_1751,
-      \buff1_reg__0_42\(1) => U0_n_1752,
-      \buff1_reg__0_42\(0) => U0_n_1753,
-      \buff1_reg__0_43\(3) => U0_n_1754,
-      \buff1_reg__0_43\(2) => U0_n_1755,
-      \buff1_reg__0_43\(1) => U0_n_1756,
-      \buff1_reg__0_43\(0) => U0_n_1757,
-      \buff1_reg__0_44\(3) => U0_n_1758,
-      \buff1_reg__0_44\(2) => U0_n_1759,
-      \buff1_reg__0_44\(1) => U0_n_1760,
-      \buff1_reg__0_44\(0) => U0_n_1761,
-      \buff1_reg__0_45\(3) => U0_n_1762,
-      \buff1_reg__0_45\(2) => U0_n_1763,
-      \buff1_reg__0_45\(1) => U0_n_1764,
-      \buff1_reg__0_45\(0) => U0_n_1765,
-      \buff1_reg__0_46\(3) => U0_n_1766,
-      \buff1_reg__0_46\(2) => U0_n_1767,
-      \buff1_reg__0_46\(1) => U0_n_1768,
-      \buff1_reg__0_46\(0) => U0_n_1769,
-      \buff1_reg__0_47\(3) => U0_n_1770,
-      \buff1_reg__0_47\(2) => U0_n_1771,
-      \buff1_reg__0_47\(1) => U0_n_1772,
-      \buff1_reg__0_47\(0) => U0_n_1773,
-      \buff1_reg__0_48\(3) => U0_n_1774,
-      \buff1_reg__0_48\(2) => U0_n_1775,
-      \buff1_reg__0_48\(1) => U0_n_1776,
-      \buff1_reg__0_48\(0) => U0_n_1777,
-      \buff1_reg__0_49\(3) => U0_n_1778,
-      \buff1_reg__0_49\(2) => U0_n_1779,
-      \buff1_reg__0_49\(1) => U0_n_1780,
-      \buff1_reg__0_49\(0) => U0_n_1781,
+      \buff1_reg__0_40\(3) => U0_n_1688,
+      \buff1_reg__0_40\(2) => U0_n_1689,
+      \buff1_reg__0_40\(1) => U0_n_1690,
+      \buff1_reg__0_40\(0) => U0_n_1691,
+      \buff1_reg__0_41\(3) => U0_n_1692,
+      \buff1_reg__0_41\(2) => U0_n_1693,
+      \buff1_reg__0_41\(1) => U0_n_1694,
+      \buff1_reg__0_41\(0) => U0_n_1695,
+      \buff1_reg__0_42\(3) => U0_n_1744,
+      \buff1_reg__0_42\(2) => U0_n_1745,
+      \buff1_reg__0_42\(1) => U0_n_1746,
+      \buff1_reg__0_42\(0) => U0_n_1747,
+      \buff1_reg__0_43\(3) => U0_n_1748,
+      \buff1_reg__0_43\(2) => U0_n_1749,
+      \buff1_reg__0_43\(1) => U0_n_1750,
+      \buff1_reg__0_43\(0) => U0_n_1751,
+      \buff1_reg__0_44\(3) => U0_n_1752,
+      \buff1_reg__0_44\(2) => U0_n_1753,
+      \buff1_reg__0_44\(1) => U0_n_1754,
+      \buff1_reg__0_44\(0) => U0_n_1755,
+      \buff1_reg__0_45\(3) => U0_n_1756,
+      \buff1_reg__0_45\(2) => U0_n_1757,
+      \buff1_reg__0_45\(1) => U0_n_1758,
+      \buff1_reg__0_45\(0) => U0_n_1759,
+      \buff1_reg__0_46\(3) => U0_n_1760,
+      \buff1_reg__0_46\(2) => U0_n_1761,
+      \buff1_reg__0_46\(1) => U0_n_1762,
+      \buff1_reg__0_46\(0) => U0_n_1763,
+      \buff1_reg__0_47\(3) => U0_n_1764,
+      \buff1_reg__0_47\(2) => U0_n_1765,
+      \buff1_reg__0_47\(1) => U0_n_1766,
+      \buff1_reg__0_47\(0) => U0_n_1767,
+      \buff1_reg__0_48\(3) => U0_n_1768,
+      \buff1_reg__0_48\(2) => U0_n_1769,
+      \buff1_reg__0_48\(1) => U0_n_1770,
+      \buff1_reg__0_48\(0) => U0_n_1771,
+      \buff1_reg__0_49\(3) => U0_n_1772,
+      \buff1_reg__0_49\(2) => U0_n_1773,
+      \buff1_reg__0_49\(1) => U0_n_1774,
+      \buff1_reg__0_49\(0) => U0_n_1775,
       \buff1_reg__0_5\(2) => U0_n_309,
       \buff1_reg__0_5\(1) => U0_n_310,
       \buff1_reg__0_5\(0) => U0_n_311,
-      \buff1_reg__0_50\(3) => U0_n_1782,
-      \buff1_reg__0_50\(2) => U0_n_1783,
-      \buff1_reg__0_50\(1) => U0_n_1784,
-      \buff1_reg__0_50\(0) => U0_n_1785,
-      \buff1_reg__0_51\(3) => U0_n_1834,
-      \buff1_reg__0_51\(2) => U0_n_1835,
-      \buff1_reg__0_51\(1) => U0_n_1836,
-      \buff1_reg__0_51\(0) => U0_n_1837,
-      \buff1_reg__0_52\(3) => U0_n_1838,
-      \buff1_reg__0_52\(2) => U0_n_1839,
-      \buff1_reg__0_52\(1) => U0_n_1840,
-      \buff1_reg__0_52\(0) => U0_n_1841,
-      \buff1_reg__0_53\(3) => U0_n_1842,
-      \buff1_reg__0_53\(2) => U0_n_1843,
-      \buff1_reg__0_53\(1) => U0_n_1844,
-      \buff1_reg__0_53\(0) => U0_n_1845,
-      \buff1_reg__0_54\(3) => U0_n_1846,
-      \buff1_reg__0_54\(2) => U0_n_1847,
-      \buff1_reg__0_54\(1) => U0_n_1848,
-      \buff1_reg__0_54\(0) => U0_n_1849,
-      \buff1_reg__0_55\(3) => U0_n_1850,
-      \buff1_reg__0_55\(2) => U0_n_1851,
-      \buff1_reg__0_55\(1) => U0_n_1852,
-      \buff1_reg__0_55\(0) => U0_n_1853,
-      \buff1_reg__0_56\(3) => U0_n_1854,
-      \buff1_reg__0_56\(2) => U0_n_1855,
-      \buff1_reg__0_56\(1) => U0_n_1856,
-      \buff1_reg__0_56\(0) => U0_n_1857,
-      \buff1_reg__0_57\(3) => U0_n_1858,
-      \buff1_reg__0_57\(2) => U0_n_1859,
-      \buff1_reg__0_57\(1) => U0_n_1860,
-      \buff1_reg__0_57\(0) => U0_n_1861,
-      \buff1_reg__0_58\(3) => U0_n_1862,
-      \buff1_reg__0_58\(2) => U0_n_1863,
-      \buff1_reg__0_58\(1) => U0_n_1864,
-      \buff1_reg__0_58\(0) => U0_n_1865,
-      \buff1_reg__0_59\(3) => U0_n_1866,
-      \buff1_reg__0_59\(2) => U0_n_1867,
-      \buff1_reg__0_59\(1) => U0_n_1868,
-      \buff1_reg__0_59\(0) => U0_n_1869,
+      \buff1_reg__0_50\(3) => U0_n_1776,
+      \buff1_reg__0_50\(2) => U0_n_1777,
+      \buff1_reg__0_50\(1) => U0_n_1778,
+      \buff1_reg__0_50\(0) => U0_n_1779,
+      \buff1_reg__0_51\(3) => U0_n_1828,
+      \buff1_reg__0_51\(2) => U0_n_1829,
+      \buff1_reg__0_51\(1) => U0_n_1830,
+      \buff1_reg__0_51\(0) => U0_n_1831,
+      \buff1_reg__0_52\(3) => U0_n_1832,
+      \buff1_reg__0_52\(2) => U0_n_1833,
+      \buff1_reg__0_52\(1) => U0_n_1834,
+      \buff1_reg__0_52\(0) => U0_n_1835,
+      \buff1_reg__0_53\(3) => U0_n_1836,
+      \buff1_reg__0_53\(2) => U0_n_1837,
+      \buff1_reg__0_53\(1) => U0_n_1838,
+      \buff1_reg__0_53\(0) => U0_n_1839,
+      \buff1_reg__0_54\(3) => U0_n_1840,
+      \buff1_reg__0_54\(2) => U0_n_1841,
+      \buff1_reg__0_54\(1) => U0_n_1842,
+      \buff1_reg__0_54\(0) => U0_n_1843,
+      \buff1_reg__0_55\(3) => U0_n_1844,
+      \buff1_reg__0_55\(2) => U0_n_1845,
+      \buff1_reg__0_55\(1) => U0_n_1846,
+      \buff1_reg__0_55\(0) => U0_n_1847,
+      \buff1_reg__0_56\(3) => U0_n_1848,
+      \buff1_reg__0_56\(2) => U0_n_1849,
+      \buff1_reg__0_56\(1) => U0_n_1850,
+      \buff1_reg__0_56\(0) => U0_n_1851,
+      \buff1_reg__0_57\(3) => U0_n_1852,
+      \buff1_reg__0_57\(2) => U0_n_1853,
+      \buff1_reg__0_57\(1) => U0_n_1854,
+      \buff1_reg__0_57\(0) => U0_n_1855,
+      \buff1_reg__0_58\(3) => U0_n_1856,
+      \buff1_reg__0_58\(2) => U0_n_1857,
+      \buff1_reg__0_58\(1) => U0_n_1858,
+      \buff1_reg__0_58\(0) => U0_n_1859,
+      \buff1_reg__0_59\(3) => U0_n_1860,
+      \buff1_reg__0_59\(2) => U0_n_1861,
+      \buff1_reg__0_59\(1) => U0_n_1862,
+      \buff1_reg__0_59\(0) => U0_n_1863,
       \buff1_reg__0_6\(3) => U0_n_372,
       \buff1_reg__0_6\(2) => U0_n_373,
       \buff1_reg__0_6\(1) => U0_n_374,
       \buff1_reg__0_6\(0) => U0_n_375,
-      \buff1_reg__0_60\(3) => U0_n_1918,
-      \buff1_reg__0_60\(2) => U0_n_1919,
-      \buff1_reg__0_60\(1) => U0_n_1920,
-      \buff1_reg__0_60\(0) => U0_n_1921,
-      \buff1_reg__0_61\(3) => U0_n_1922,
-      \buff1_reg__0_61\(2) => U0_n_1923,
-      \buff1_reg__0_61\(1) => U0_n_1924,
-      \buff1_reg__0_61\(0) => U0_n_1925,
-      \buff1_reg__0_62\(3) => U0_n_1926,
-      \buff1_reg__0_62\(2) => U0_n_1927,
-      \buff1_reg__0_62\(1) => U0_n_1928,
-      \buff1_reg__0_62\(0) => U0_n_1929,
-      \buff1_reg__0_63\(3) => U0_n_1930,
-      \buff1_reg__0_63\(2) => U0_n_1931,
-      \buff1_reg__0_63\(1) => U0_n_1932,
-      \buff1_reg__0_63\(0) => U0_n_1933,
-      \buff1_reg__0_64\(3) => U0_n_1934,
-      \buff1_reg__0_64\(2) => U0_n_1935,
-      \buff1_reg__0_64\(1) => U0_n_1936,
-      \buff1_reg__0_64\(0) => U0_n_1937,
-      \buff1_reg__0_65\(3) => U0_n_1938,
-      \buff1_reg__0_65\(2) => U0_n_1939,
-      \buff1_reg__0_65\(1) => U0_n_1940,
-      \buff1_reg__0_65\(0) => U0_n_1941,
-      \buff1_reg__0_66\(3) => U0_n_1942,
-      \buff1_reg__0_66\(2) => U0_n_1943,
-      \buff1_reg__0_66\(1) => U0_n_1944,
-      \buff1_reg__0_66\(0) => U0_n_1945,
-      \buff1_reg__0_67\(3) => U0_n_1946,
-      \buff1_reg__0_67\(2) => U0_n_1947,
-      \buff1_reg__0_67\(1) => U0_n_1948,
-      \buff1_reg__0_67\(0) => U0_n_1949,
-      \buff1_reg__0_68\(3) => U0_n_1950,
-      \buff1_reg__0_68\(2) => U0_n_1951,
-      \buff1_reg__0_68\(1) => U0_n_1952,
-      \buff1_reg__0_68\(0) => U0_n_1953,
-      \buff1_reg__0_69\(3) => U0_n_2002,
-      \buff1_reg__0_69\(2) => U0_n_2003,
-      \buff1_reg__0_69\(1) => U0_n_2004,
-      \buff1_reg__0_69\(0) => U0_n_2005,
+      \buff1_reg__0_60\(3) => U0_n_1912,
+      \buff1_reg__0_60\(2) => U0_n_1913,
+      \buff1_reg__0_60\(1) => U0_n_1914,
+      \buff1_reg__0_60\(0) => U0_n_1915,
+      \buff1_reg__0_61\(3) => U0_n_1916,
+      \buff1_reg__0_61\(2) => U0_n_1917,
+      \buff1_reg__0_61\(1) => U0_n_1918,
+      \buff1_reg__0_61\(0) => U0_n_1919,
+      \buff1_reg__0_62\(3) => U0_n_1920,
+      \buff1_reg__0_62\(2) => U0_n_1921,
+      \buff1_reg__0_62\(1) => U0_n_1922,
+      \buff1_reg__0_62\(0) => U0_n_1923,
+      \buff1_reg__0_63\(3) => U0_n_1924,
+      \buff1_reg__0_63\(2) => U0_n_1925,
+      \buff1_reg__0_63\(1) => U0_n_1926,
+      \buff1_reg__0_63\(0) => U0_n_1927,
+      \buff1_reg__0_64\(3) => U0_n_1928,
+      \buff1_reg__0_64\(2) => U0_n_1929,
+      \buff1_reg__0_64\(1) => U0_n_1930,
+      \buff1_reg__0_64\(0) => U0_n_1931,
+      \buff1_reg__0_65\(3) => U0_n_1932,
+      \buff1_reg__0_65\(2) => U0_n_1933,
+      \buff1_reg__0_65\(1) => U0_n_1934,
+      \buff1_reg__0_65\(0) => U0_n_1935,
+      \buff1_reg__0_66\(3) => U0_n_1936,
+      \buff1_reg__0_66\(2) => U0_n_1937,
+      \buff1_reg__0_66\(1) => U0_n_1938,
+      \buff1_reg__0_66\(0) => U0_n_1939,
+      \buff1_reg__0_67\(3) => U0_n_1940,
+      \buff1_reg__0_67\(2) => U0_n_1941,
+      \buff1_reg__0_67\(1) => U0_n_1942,
+      \buff1_reg__0_67\(0) => U0_n_1943,
+      \buff1_reg__0_68\(3) => U0_n_1944,
+      \buff1_reg__0_68\(2) => U0_n_1945,
+      \buff1_reg__0_68\(1) => U0_n_1946,
+      \buff1_reg__0_68\(0) => U0_n_1947,
+      \buff1_reg__0_69\(3) => U0_n_1996,
+      \buff1_reg__0_69\(2) => U0_n_1997,
+      \buff1_reg__0_69\(1) => U0_n_1998,
+      \buff1_reg__0_69\(0) => U0_n_1999,
       \buff1_reg__0_7\(2) => U0_n_392,
       \buff1_reg__0_7\(1) => U0_n_393,
       \buff1_reg__0_7\(0) => U0_n_394,
-      \buff1_reg__0_70\(3) => U0_n_2006,
-      \buff1_reg__0_70\(2) => U0_n_2007,
-      \buff1_reg__0_70\(1) => U0_n_2008,
-      \buff1_reg__0_70\(0) => U0_n_2009,
-      \buff1_reg__0_71\(3) => U0_n_2010,
-      \buff1_reg__0_71\(2) => U0_n_2011,
-      \buff1_reg__0_71\(1) => U0_n_2012,
-      \buff1_reg__0_71\(0) => U0_n_2013,
-      \buff1_reg__0_72\(3) => U0_n_2014,
-      \buff1_reg__0_72\(2) => U0_n_2015,
-      \buff1_reg__0_72\(1) => U0_n_2016,
-      \buff1_reg__0_72\(0) => U0_n_2017,
-      \buff1_reg__0_73\(3) => U0_n_2018,
-      \buff1_reg__0_73\(2) => U0_n_2019,
-      \buff1_reg__0_73\(1) => U0_n_2020,
-      \buff1_reg__0_73\(0) => U0_n_2021,
-      \buff1_reg__0_74\(3) => U0_n_2022,
-      \buff1_reg__0_74\(2) => U0_n_2023,
-      \buff1_reg__0_74\(1) => U0_n_2024,
-      \buff1_reg__0_74\(0) => U0_n_2025,
-      \buff1_reg__0_75\(3) => U0_n_2026,
-      \buff1_reg__0_75\(2) => U0_n_2027,
-      \buff1_reg__0_75\(1) => U0_n_2028,
-      \buff1_reg__0_75\(0) => U0_n_2029,
-      \buff1_reg__0_76\(3) => U0_n_2030,
-      \buff1_reg__0_76\(2) => U0_n_2031,
-      \buff1_reg__0_76\(1) => U0_n_2032,
-      \buff1_reg__0_76\(0) => U0_n_2033,
-      \buff1_reg__0_77\(3) => U0_n_2034,
-      \buff1_reg__0_77\(2) => U0_n_2035,
-      \buff1_reg__0_77\(1) => U0_n_2036,
-      \buff1_reg__0_77\(0) => U0_n_2037,
-      \buff1_reg__0_78\(3) => U0_n_2086,
-      \buff1_reg__0_78\(2) => U0_n_2087,
-      \buff1_reg__0_78\(1) => U0_n_2088,
-      \buff1_reg__0_78\(0) => U0_n_2089,
-      \buff1_reg__0_79\(3) => U0_n_2090,
-      \buff1_reg__0_79\(2) => U0_n_2091,
-      \buff1_reg__0_79\(1) => U0_n_2092,
-      \buff1_reg__0_79\(0) => U0_n_2093,
+      \buff1_reg__0_70\(3) => U0_n_2000,
+      \buff1_reg__0_70\(2) => U0_n_2001,
+      \buff1_reg__0_70\(1) => U0_n_2002,
+      \buff1_reg__0_70\(0) => U0_n_2003,
+      \buff1_reg__0_71\(3) => U0_n_2004,
+      \buff1_reg__0_71\(2) => U0_n_2005,
+      \buff1_reg__0_71\(1) => U0_n_2006,
+      \buff1_reg__0_71\(0) => U0_n_2007,
+      \buff1_reg__0_72\(3) => U0_n_2008,
+      \buff1_reg__0_72\(2) => U0_n_2009,
+      \buff1_reg__0_72\(1) => U0_n_2010,
+      \buff1_reg__0_72\(0) => U0_n_2011,
+      \buff1_reg__0_73\(3) => U0_n_2012,
+      \buff1_reg__0_73\(2) => U0_n_2013,
+      \buff1_reg__0_73\(1) => U0_n_2014,
+      \buff1_reg__0_73\(0) => U0_n_2015,
+      \buff1_reg__0_74\(3) => U0_n_2016,
+      \buff1_reg__0_74\(2) => U0_n_2017,
+      \buff1_reg__0_74\(1) => U0_n_2018,
+      \buff1_reg__0_74\(0) => U0_n_2019,
+      \buff1_reg__0_75\(3) => U0_n_2020,
+      \buff1_reg__0_75\(2) => U0_n_2021,
+      \buff1_reg__0_75\(1) => U0_n_2022,
+      \buff1_reg__0_75\(0) => U0_n_2023,
+      \buff1_reg__0_76\(3) => U0_n_2024,
+      \buff1_reg__0_76\(2) => U0_n_2025,
+      \buff1_reg__0_76\(1) => U0_n_2026,
+      \buff1_reg__0_76\(0) => U0_n_2027,
+      \buff1_reg__0_77\(3) => U0_n_2028,
+      \buff1_reg__0_77\(2) => U0_n_2029,
+      \buff1_reg__0_77\(1) => U0_n_2030,
+      \buff1_reg__0_77\(0) => U0_n_2031,
+      \buff1_reg__0_78\(3) => U0_n_2080,
+      \buff1_reg__0_78\(2) => U0_n_2081,
+      \buff1_reg__0_78\(1) => U0_n_2082,
+      \buff1_reg__0_78\(0) => U0_n_2083,
+      \buff1_reg__0_79\(3) => U0_n_2084,
+      \buff1_reg__0_79\(2) => U0_n_2085,
+      \buff1_reg__0_79\(1) => U0_n_2086,
+      \buff1_reg__0_79\(0) => U0_n_2087,
       \buff1_reg__0_8\(3) => U0_n_455,
       \buff1_reg__0_8\(2) => U0_n_456,
       \buff1_reg__0_8\(1) => U0_n_457,
       \buff1_reg__0_8\(0) => U0_n_458,
-      \buff1_reg__0_80\(3) => U0_n_2094,
-      \buff1_reg__0_80\(2) => U0_n_2095,
-      \buff1_reg__0_80\(1) => U0_n_2096,
-      \buff1_reg__0_80\(0) => U0_n_2097,
-      \buff1_reg__0_81\(3) => U0_n_2098,
-      \buff1_reg__0_81\(2) => U0_n_2099,
-      \buff1_reg__0_81\(1) => U0_n_2100,
-      \buff1_reg__0_81\(0) => U0_n_2101,
-      \buff1_reg__0_82\(3) => U0_n_2102,
-      \buff1_reg__0_82\(2) => U0_n_2103,
-      \buff1_reg__0_82\(1) => U0_n_2104,
-      \buff1_reg__0_82\(0) => U0_n_2105,
-      \buff1_reg__0_83\(3) => U0_n_2106,
-      \buff1_reg__0_83\(2) => U0_n_2107,
-      \buff1_reg__0_83\(1) => U0_n_2108,
-      \buff1_reg__0_83\(0) => U0_n_2109,
-      \buff1_reg__0_84\(3) => U0_n_2110,
-      \buff1_reg__0_84\(2) => U0_n_2111,
-      \buff1_reg__0_84\(1) => U0_n_2112,
-      \buff1_reg__0_84\(0) => U0_n_2113,
-      \buff1_reg__0_85\(3) => U0_n_2114,
-      \buff1_reg__0_85\(2) => U0_n_2115,
-      \buff1_reg__0_85\(1) => U0_n_2116,
-      \buff1_reg__0_85\(0) => U0_n_2117,
-      \buff1_reg__0_86\(3) => U0_n_2118,
-      \buff1_reg__0_86\(2) => U0_n_2119,
-      \buff1_reg__0_86\(1) => U0_n_2120,
-      \buff1_reg__0_86\(0) => U0_n_2121,
-      \buff1_reg__0_87\(3) => U0_n_2170,
-      \buff1_reg__0_87\(2) => U0_n_2171,
-      \buff1_reg__0_87\(1) => U0_n_2172,
-      \buff1_reg__0_87\(0) => U0_n_2173,
-      \buff1_reg__0_88\(3) => U0_n_2174,
-      \buff1_reg__0_88\(2) => U0_n_2175,
-      \buff1_reg__0_88\(1) => U0_n_2176,
-      \buff1_reg__0_88\(0) => U0_n_2177,
-      \buff1_reg__0_89\(3) => U0_n_2178,
-      \buff1_reg__0_89\(2) => U0_n_2179,
-      \buff1_reg__0_89\(1) => U0_n_2180,
-      \buff1_reg__0_89\(0) => U0_n_2181,
+      \buff1_reg__0_80\(3) => U0_n_2088,
+      \buff1_reg__0_80\(2) => U0_n_2089,
+      \buff1_reg__0_80\(1) => U0_n_2090,
+      \buff1_reg__0_80\(0) => U0_n_2091,
+      \buff1_reg__0_81\(3) => U0_n_2092,
+      \buff1_reg__0_81\(2) => U0_n_2093,
+      \buff1_reg__0_81\(1) => U0_n_2094,
+      \buff1_reg__0_81\(0) => U0_n_2095,
+      \buff1_reg__0_82\(3) => U0_n_2096,
+      \buff1_reg__0_82\(2) => U0_n_2097,
+      \buff1_reg__0_82\(1) => U0_n_2098,
+      \buff1_reg__0_82\(0) => U0_n_2099,
+      \buff1_reg__0_83\(3) => U0_n_2100,
+      \buff1_reg__0_83\(2) => U0_n_2101,
+      \buff1_reg__0_83\(1) => U0_n_2102,
+      \buff1_reg__0_83\(0) => U0_n_2103,
+      \buff1_reg__0_84\(3) => U0_n_2104,
+      \buff1_reg__0_84\(2) => U0_n_2105,
+      \buff1_reg__0_84\(1) => U0_n_2106,
+      \buff1_reg__0_84\(0) => U0_n_2107,
+      \buff1_reg__0_85\(3) => U0_n_2108,
+      \buff1_reg__0_85\(2) => U0_n_2109,
+      \buff1_reg__0_85\(1) => U0_n_2110,
+      \buff1_reg__0_85\(0) => U0_n_2111,
+      \buff1_reg__0_86\(3) => U0_n_2112,
+      \buff1_reg__0_86\(2) => U0_n_2113,
+      \buff1_reg__0_86\(1) => U0_n_2114,
+      \buff1_reg__0_86\(0) => U0_n_2115,
+      \buff1_reg__0_87\(3) => U0_n_2164,
+      \buff1_reg__0_87\(2) => U0_n_2165,
+      \buff1_reg__0_87\(1) => U0_n_2166,
+      \buff1_reg__0_87\(0) => U0_n_2167,
+      \buff1_reg__0_88\(3) => U0_n_2168,
+      \buff1_reg__0_88\(2) => U0_n_2169,
+      \buff1_reg__0_88\(1) => U0_n_2170,
+      \buff1_reg__0_88\(0) => U0_n_2171,
+      \buff1_reg__0_89\(3) => U0_n_2172,
+      \buff1_reg__0_89\(2) => U0_n_2173,
+      \buff1_reg__0_89\(1) => U0_n_2174,
+      \buff1_reg__0_89\(0) => U0_n_2175,
       \buff1_reg__0_9\(2) => U0_n_475,
       \buff1_reg__0_9\(1) => U0_n_476,
       \buff1_reg__0_9\(0) => U0_n_477,
-      \buff1_reg__0_90\(3) => U0_n_2182,
-      \buff1_reg__0_90\(2) => U0_n_2183,
-      \buff1_reg__0_90\(1) => U0_n_2184,
-      \buff1_reg__0_90\(0) => U0_n_2185,
-      \buff1_reg__0_91\(3) => U0_n_2186,
-      \buff1_reg__0_91\(2) => U0_n_2187,
-      \buff1_reg__0_91\(1) => U0_n_2188,
-      \buff1_reg__0_91\(0) => U0_n_2189,
-      \buff1_reg__0_92\(3) => U0_n_2190,
-      \buff1_reg__0_92\(2) => U0_n_2191,
-      \buff1_reg__0_92\(1) => U0_n_2192,
-      \buff1_reg__0_92\(0) => U0_n_2193,
-      \buff1_reg__0_93\(3) => U0_n_2194,
-      \buff1_reg__0_93\(2) => U0_n_2195,
-      \buff1_reg__0_93\(1) => U0_n_2196,
-      \buff1_reg__0_93\(0) => U0_n_2197,
-      \buff1_reg__0_94\(3) => U0_n_2198,
-      \buff1_reg__0_94\(2) => U0_n_2199,
-      \buff1_reg__0_94\(1) => U0_n_2200,
-      \buff1_reg__0_94\(0) => U0_n_2201,
-      \buff1_reg__0_95\(3) => U0_n_2202,
-      \buff1_reg__0_95\(2) => U0_n_2203,
-      \buff1_reg__0_95\(1) => U0_n_2204,
-      \buff1_reg__0_95\(0) => U0_n_2205,
-      \buff1_reg__0_96\(3) => U0_n_2254,
-      \buff1_reg__0_96\(2) => U0_n_2255,
-      \buff1_reg__0_96\(1) => U0_n_2256,
-      \buff1_reg__0_96\(0) => U0_n_2257,
-      \buff1_reg__0_97\(3) => U0_n_2258,
-      \buff1_reg__0_97\(2) => U0_n_2259,
-      \buff1_reg__0_97\(1) => U0_n_2260,
-      \buff1_reg__0_97\(0) => U0_n_2261,
-      \buff1_reg__0_98\(3) => U0_n_2262,
-      \buff1_reg__0_98\(2) => U0_n_2263,
-      \buff1_reg__0_98\(1) => U0_n_2264,
-      \buff1_reg__0_98\(0) => U0_n_2265,
-      \buff1_reg__0_99\(3) => U0_n_2266,
-      \buff1_reg__0_99\(2) => U0_n_2267,
-      \buff1_reg__0_99\(1) => U0_n_2268,
-      \buff1_reg__0_99\(0) => U0_n_2269,
+      \buff1_reg__0_90\(3) => U0_n_2176,
+      \buff1_reg__0_90\(2) => U0_n_2177,
+      \buff1_reg__0_90\(1) => U0_n_2178,
+      \buff1_reg__0_90\(0) => U0_n_2179,
+      \buff1_reg__0_91\(3) => U0_n_2180,
+      \buff1_reg__0_91\(2) => U0_n_2181,
+      \buff1_reg__0_91\(1) => U0_n_2182,
+      \buff1_reg__0_91\(0) => U0_n_2183,
+      \buff1_reg__0_92\(3) => U0_n_2184,
+      \buff1_reg__0_92\(2) => U0_n_2185,
+      \buff1_reg__0_92\(1) => U0_n_2186,
+      \buff1_reg__0_92\(0) => U0_n_2187,
+      \buff1_reg__0_93\(3) => U0_n_2188,
+      \buff1_reg__0_93\(2) => U0_n_2189,
+      \buff1_reg__0_93\(1) => U0_n_2190,
+      \buff1_reg__0_93\(0) => U0_n_2191,
+      \buff1_reg__0_94\(3) => U0_n_2192,
+      \buff1_reg__0_94\(2) => U0_n_2193,
+      \buff1_reg__0_94\(1) => U0_n_2194,
+      \buff1_reg__0_94\(0) => U0_n_2195,
+      \buff1_reg__0_95\(3) => U0_n_2196,
+      \buff1_reg__0_95\(2) => U0_n_2197,
+      \buff1_reg__0_95\(1) => U0_n_2198,
+      \buff1_reg__0_95\(0) => U0_n_2199,
+      \buff1_reg__0_96\(3) => U0_n_2248,
+      \buff1_reg__0_96\(2) => U0_n_2249,
+      \buff1_reg__0_96\(1) => U0_n_2250,
+      \buff1_reg__0_96\(0) => U0_n_2251,
+      \buff1_reg__0_97\(3) => U0_n_2252,
+      \buff1_reg__0_97\(2) => U0_n_2253,
+      \buff1_reg__0_97\(1) => U0_n_2254,
+      \buff1_reg__0_97\(0) => U0_n_2255,
+      \buff1_reg__0_98\(3) => U0_n_2256,
+      \buff1_reg__0_98\(2) => U0_n_2257,
+      \buff1_reg__0_98\(1) => U0_n_2258,
+      \buff1_reg__0_98\(0) => U0_n_2259,
+      \buff1_reg__0_99\(3) => U0_n_2260,
+      \buff1_reg__0_99\(2) => U0_n_2261,
+      \buff1_reg__0_99\(1) => U0_n_2262,
+      \buff1_reg__0_99\(0) => U0_n_2263,
       \buff1_reg__1\(18) => U0_n_833,
       \buff1_reg__1\(17) => U0_n_834,
       \buff1_reg__1\(16) => U0_n_835,
@@ -331924,94 +332016,94 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__1_0\(2) => U0_n_1160,
       \buff1_reg__1_0\(1) => U0_n_1161,
       \buff1_reg__1_0\(0) => U0_n_1162,
-      \buff1_reg__1_1\(3) => U0_n_1619,
-      \buff1_reg__1_1\(2) => U0_n_1620,
-      \buff1_reg__1_1\(1) => U0_n_1621,
-      \buff1_reg__1_1\(0) => U0_n_1622,
-      \buff1_reg__1_10\(0) => U0_n_2374,
-      \buff1_reg__1_11\(2) => U0_n_2375,
-      \buff1_reg__1_11\(1) => U0_n_2376,
-      \buff1_reg__1_11\(0) => U0_n_2377,
-      \buff1_reg__1_12\(3) => U0_n_2378,
-      \buff1_reg__1_12\(2) => U0_n_2379,
-      \buff1_reg__1_12\(1) => U0_n_2380,
-      \buff1_reg__1_12\(0) => U0_n_2381,
-      \buff1_reg__1_13\(3) => U0_n_2382,
-      \buff1_reg__1_13\(2) => U0_n_2383,
-      \buff1_reg__1_13\(1) => U0_n_2384,
-      \buff1_reg__1_13\(0) => U0_n_2385,
-      \buff1_reg__1_14\(3) => U0_n_2386,
-      \buff1_reg__1_14\(2) => U0_n_2387,
-      \buff1_reg__1_14\(1) => U0_n_2388,
-      \buff1_reg__1_14\(0) => U0_n_2389,
-      \buff1_reg__1_15\(3) => U0_n_2390,
-      \buff1_reg__1_15\(2) => U0_n_2391,
-      \buff1_reg__1_15\(1) => U0_n_2392,
-      \buff1_reg__1_15\(0) => U0_n_2393,
-      \buff1_reg__1_16\(3) => U0_n_2447,
-      \buff1_reg__1_16\(2) => U0_n_2448,
-      \buff1_reg__1_16\(1) => U0_n_2449,
-      \buff1_reg__1_16\(0) => U0_n_2450,
-      \buff1_reg__1_17\(3) => U0_n_2531,
-      \buff1_reg__1_17\(2) => U0_n_2532,
-      \buff1_reg__1_17\(1) => U0_n_2533,
-      \buff1_reg__1_17\(0) => U0_n_2534,
-      \buff1_reg__1_18\(3) => U0_n_2615,
-      \buff1_reg__1_18\(2) => U0_n_2616,
-      \buff1_reg__1_18\(1) => U0_n_2617,
-      \buff1_reg__1_18\(0) => U0_n_2618,
-      \buff1_reg__1_19\(3) => U0_n_2699,
-      \buff1_reg__1_19\(2) => U0_n_2700,
-      \buff1_reg__1_19\(1) => U0_n_2701,
-      \buff1_reg__1_19\(0) => U0_n_2702,
-      \buff1_reg__1_2\(3) => U0_n_1703,
-      \buff1_reg__1_2\(2) => U0_n_1704,
-      \buff1_reg__1_2\(1) => U0_n_1705,
-      \buff1_reg__1_2\(0) => U0_n_1706,
-      \buff1_reg__1_20\(3) => U0_n_2783,
-      \buff1_reg__1_20\(2) => U0_n_2784,
-      \buff1_reg__1_20\(1) => U0_n_2785,
-      \buff1_reg__1_20\(0) => U0_n_2786,
-      \buff1_reg__1_21\(3) => U0_n_2867,
-      \buff1_reg__1_21\(2) => U0_n_2868,
-      \buff1_reg__1_21\(1) => U0_n_2869,
-      \buff1_reg__1_21\(0) => U0_n_2870,
-      \buff1_reg__1_22\(3) => U0_n_2951,
-      \buff1_reg__1_22\(2) => U0_n_2952,
-      \buff1_reg__1_22\(1) => U0_n_2953,
-      \buff1_reg__1_22\(0) => U0_n_2954,
-      \buff1_reg__1_23\(3) => U0_n_3035,
-      \buff1_reg__1_23\(2) => U0_n_3036,
-      \buff1_reg__1_23\(1) => U0_n_3037,
-      \buff1_reg__1_23\(0) => U0_n_3038,
-      \buff1_reg__1_3\(3) => U0_n_1787,
-      \buff1_reg__1_3\(2) => U0_n_1788,
-      \buff1_reg__1_3\(1) => U0_n_1789,
-      \buff1_reg__1_3\(0) => U0_n_1790,
-      \buff1_reg__1_4\(3) => U0_n_1871,
-      \buff1_reg__1_4\(2) => U0_n_1872,
-      \buff1_reg__1_4\(1) => U0_n_1873,
-      \buff1_reg__1_4\(0) => U0_n_1874,
-      \buff1_reg__1_5\(3) => U0_n_1955,
-      \buff1_reg__1_5\(2) => U0_n_1956,
-      \buff1_reg__1_5\(1) => U0_n_1957,
-      \buff1_reg__1_5\(0) => U0_n_1958,
-      \buff1_reg__1_6\(3) => U0_n_2039,
-      \buff1_reg__1_6\(2) => U0_n_2040,
-      \buff1_reg__1_6\(1) => U0_n_2041,
-      \buff1_reg__1_6\(0) => U0_n_2042,
-      \buff1_reg__1_7\(3) => U0_n_2123,
-      \buff1_reg__1_7\(2) => U0_n_2124,
-      \buff1_reg__1_7\(1) => U0_n_2125,
-      \buff1_reg__1_7\(0) => U0_n_2126,
-      \buff1_reg__1_8\(3) => U0_n_2207,
-      \buff1_reg__1_8\(2) => U0_n_2208,
-      \buff1_reg__1_8\(1) => U0_n_2209,
-      \buff1_reg__1_8\(0) => U0_n_2210,
-      \buff1_reg__1_9\(3) => U0_n_2291,
-      \buff1_reg__1_9\(2) => U0_n_2292,
-      \buff1_reg__1_9\(1) => U0_n_2293,
-      \buff1_reg__1_9\(0) => U0_n_2294,
+      \buff1_reg__1_1\(3) => U0_n_1613,
+      \buff1_reg__1_1\(2) => U0_n_1614,
+      \buff1_reg__1_1\(1) => U0_n_1615,
+      \buff1_reg__1_1\(0) => U0_n_1616,
+      \buff1_reg__1_10\(0) => U0_n_2368,
+      \buff1_reg__1_11\(2) => U0_n_2369,
+      \buff1_reg__1_11\(1) => U0_n_2370,
+      \buff1_reg__1_11\(0) => U0_n_2371,
+      \buff1_reg__1_12\(3) => U0_n_2372,
+      \buff1_reg__1_12\(2) => U0_n_2373,
+      \buff1_reg__1_12\(1) => U0_n_2374,
+      \buff1_reg__1_12\(0) => U0_n_2375,
+      \buff1_reg__1_13\(3) => U0_n_2376,
+      \buff1_reg__1_13\(2) => U0_n_2377,
+      \buff1_reg__1_13\(1) => U0_n_2378,
+      \buff1_reg__1_13\(0) => U0_n_2379,
+      \buff1_reg__1_14\(3) => U0_n_2380,
+      \buff1_reg__1_14\(2) => U0_n_2381,
+      \buff1_reg__1_14\(1) => U0_n_2382,
+      \buff1_reg__1_14\(0) => U0_n_2383,
+      \buff1_reg__1_15\(3) => U0_n_2384,
+      \buff1_reg__1_15\(2) => U0_n_2385,
+      \buff1_reg__1_15\(1) => U0_n_2386,
+      \buff1_reg__1_15\(0) => U0_n_2387,
+      \buff1_reg__1_16\(3) => U0_n_2437,
+      \buff1_reg__1_16\(2) => U0_n_2438,
+      \buff1_reg__1_16\(1) => U0_n_2439,
+      \buff1_reg__1_16\(0) => U0_n_2440,
+      \buff1_reg__1_17\(3) => U0_n_2521,
+      \buff1_reg__1_17\(2) => U0_n_2522,
+      \buff1_reg__1_17\(1) => U0_n_2523,
+      \buff1_reg__1_17\(0) => U0_n_2524,
+      \buff1_reg__1_18\(3) => U0_n_2605,
+      \buff1_reg__1_18\(2) => U0_n_2606,
+      \buff1_reg__1_18\(1) => U0_n_2607,
+      \buff1_reg__1_18\(0) => U0_n_2608,
+      \buff1_reg__1_19\(3) => U0_n_2689,
+      \buff1_reg__1_19\(2) => U0_n_2690,
+      \buff1_reg__1_19\(1) => U0_n_2691,
+      \buff1_reg__1_19\(0) => U0_n_2692,
+      \buff1_reg__1_2\(3) => U0_n_1697,
+      \buff1_reg__1_2\(2) => U0_n_1698,
+      \buff1_reg__1_2\(1) => U0_n_1699,
+      \buff1_reg__1_2\(0) => U0_n_1700,
+      \buff1_reg__1_20\(3) => U0_n_2773,
+      \buff1_reg__1_20\(2) => U0_n_2774,
+      \buff1_reg__1_20\(1) => U0_n_2775,
+      \buff1_reg__1_20\(0) => U0_n_2776,
+      \buff1_reg__1_21\(3) => U0_n_2857,
+      \buff1_reg__1_21\(2) => U0_n_2858,
+      \buff1_reg__1_21\(1) => U0_n_2859,
+      \buff1_reg__1_21\(0) => U0_n_2860,
+      \buff1_reg__1_22\(3) => U0_n_2941,
+      \buff1_reg__1_22\(2) => U0_n_2942,
+      \buff1_reg__1_22\(1) => U0_n_2943,
+      \buff1_reg__1_22\(0) => U0_n_2944,
+      \buff1_reg__1_23\(3) => U0_n_3025,
+      \buff1_reg__1_23\(2) => U0_n_3026,
+      \buff1_reg__1_23\(1) => U0_n_3027,
+      \buff1_reg__1_23\(0) => U0_n_3028,
+      \buff1_reg__1_3\(3) => U0_n_1781,
+      \buff1_reg__1_3\(2) => U0_n_1782,
+      \buff1_reg__1_3\(1) => U0_n_1783,
+      \buff1_reg__1_3\(0) => U0_n_1784,
+      \buff1_reg__1_4\(3) => U0_n_1865,
+      \buff1_reg__1_4\(2) => U0_n_1866,
+      \buff1_reg__1_4\(1) => U0_n_1867,
+      \buff1_reg__1_4\(0) => U0_n_1868,
+      \buff1_reg__1_5\(3) => U0_n_1949,
+      \buff1_reg__1_5\(2) => U0_n_1950,
+      \buff1_reg__1_5\(1) => U0_n_1951,
+      \buff1_reg__1_5\(0) => U0_n_1952,
+      \buff1_reg__1_6\(3) => U0_n_2033,
+      \buff1_reg__1_6\(2) => U0_n_2034,
+      \buff1_reg__1_6\(1) => U0_n_2035,
+      \buff1_reg__1_6\(0) => U0_n_2036,
+      \buff1_reg__1_7\(3) => U0_n_2117,
+      \buff1_reg__1_7\(2) => U0_n_2118,
+      \buff1_reg__1_7\(1) => U0_n_2119,
+      \buff1_reg__1_7\(0) => U0_n_2120,
+      \buff1_reg__1_8\(3) => U0_n_2201,
+      \buff1_reg__1_8\(2) => U0_n_2202,
+      \buff1_reg__1_8\(1) => U0_n_2203,
+      \buff1_reg__1_8\(0) => U0_n_2204,
+      \buff1_reg__1_9\(3) => U0_n_2285,
+      \buff1_reg__1_9\(2) => U0_n_2286,
+      \buff1_reg__1_9\(1) => U0_n_2287,
+      \buff1_reg__1_9\(0) => U0_n_2288,
       \buff1_reg__2\(18) => U0_n_17,
       \buff1_reg__2\(17) => U0_n_18,
       \buff1_reg__2\(16) => U0_n_19,
@@ -332073,78 +332165,78 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_10\(2) => U0_n_531,
       \buff1_reg__2_10\(1) => U0_n_532,
       \buff1_reg__2_10\(0) => U0_n_533,
-      \buff1_reg__2_100\(3) => U0_n_2622,
-      \buff1_reg__2_100\(2) => U0_n_2623,
-      \buff1_reg__2_100\(1) => U0_n_2624,
-      \buff1_reg__2_100\(0) => U0_n_2625,
-      \buff1_reg__2_101\(3) => U0_n_2626,
-      \buff1_reg__2_101\(2) => U0_n_2627,
-      \buff1_reg__2_101\(1) => U0_n_2628,
-      \buff1_reg__2_101\(0) => U0_n_2629,
-      \buff1_reg__2_102\(3) => U0_n_2630,
-      \buff1_reg__2_102\(2) => U0_n_2631,
-      \buff1_reg__2_102\(1) => U0_n_2632,
-      \buff1_reg__2_102\(0) => U0_n_2633,
-      \buff1_reg__2_103\(3) => U0_n_2634,
-      \buff1_reg__2_103\(2) => U0_n_2635,
-      \buff1_reg__2_103\(1) => U0_n_2636,
-      \buff1_reg__2_103\(0) => U0_n_2637,
-      \buff1_reg__2_104\(0) => U0_n_2698,
-      \buff1_reg__2_105\(2) => U0_n_2703,
-      \buff1_reg__2_105\(1) => U0_n_2704,
-      \buff1_reg__2_105\(0) => U0_n_2705,
-      \buff1_reg__2_106\(3) => U0_n_2706,
-      \buff1_reg__2_106\(2) => U0_n_2707,
-      \buff1_reg__2_106\(1) => U0_n_2708,
-      \buff1_reg__2_106\(0) => U0_n_2709,
-      \buff1_reg__2_107\(3) => U0_n_2710,
-      \buff1_reg__2_107\(2) => U0_n_2711,
-      \buff1_reg__2_107\(1) => U0_n_2712,
-      \buff1_reg__2_107\(0) => U0_n_2713,
-      \buff1_reg__2_108\(3) => U0_n_2714,
-      \buff1_reg__2_108\(2) => U0_n_2715,
-      \buff1_reg__2_108\(1) => U0_n_2716,
-      \buff1_reg__2_108\(0) => U0_n_2717,
-      \buff1_reg__2_109\(3) => U0_n_2718,
-      \buff1_reg__2_109\(2) => U0_n_2719,
-      \buff1_reg__2_109\(1) => U0_n_2720,
-      \buff1_reg__2_109\(0) => U0_n_2721,
+      \buff1_reg__2_100\(3) => U0_n_2612,
+      \buff1_reg__2_100\(2) => U0_n_2613,
+      \buff1_reg__2_100\(1) => U0_n_2614,
+      \buff1_reg__2_100\(0) => U0_n_2615,
+      \buff1_reg__2_101\(3) => U0_n_2616,
+      \buff1_reg__2_101\(2) => U0_n_2617,
+      \buff1_reg__2_101\(1) => U0_n_2618,
+      \buff1_reg__2_101\(0) => U0_n_2619,
+      \buff1_reg__2_102\(3) => U0_n_2620,
+      \buff1_reg__2_102\(2) => U0_n_2621,
+      \buff1_reg__2_102\(1) => U0_n_2622,
+      \buff1_reg__2_102\(0) => U0_n_2623,
+      \buff1_reg__2_103\(3) => U0_n_2624,
+      \buff1_reg__2_103\(2) => U0_n_2625,
+      \buff1_reg__2_103\(1) => U0_n_2626,
+      \buff1_reg__2_103\(0) => U0_n_2627,
+      \buff1_reg__2_104\(0) => U0_n_2688,
+      \buff1_reg__2_105\(2) => U0_n_2693,
+      \buff1_reg__2_105\(1) => U0_n_2694,
+      \buff1_reg__2_105\(0) => U0_n_2695,
+      \buff1_reg__2_106\(3) => U0_n_2696,
+      \buff1_reg__2_106\(2) => U0_n_2697,
+      \buff1_reg__2_106\(1) => U0_n_2698,
+      \buff1_reg__2_106\(0) => U0_n_2699,
+      \buff1_reg__2_107\(3) => U0_n_2700,
+      \buff1_reg__2_107\(2) => U0_n_2701,
+      \buff1_reg__2_107\(1) => U0_n_2702,
+      \buff1_reg__2_107\(0) => U0_n_2703,
+      \buff1_reg__2_108\(3) => U0_n_2704,
+      \buff1_reg__2_108\(2) => U0_n_2705,
+      \buff1_reg__2_108\(1) => U0_n_2706,
+      \buff1_reg__2_108\(0) => U0_n_2707,
+      \buff1_reg__2_109\(3) => U0_n_2708,
+      \buff1_reg__2_109\(2) => U0_n_2709,
+      \buff1_reg__2_109\(1) => U0_n_2710,
+      \buff1_reg__2_109\(0) => U0_n_2711,
       \buff1_reg__2_11\(3) => U0_n_534,
       \buff1_reg__2_11\(2) => U0_n_535,
       \buff1_reg__2_11\(1) => U0_n_536,
       \buff1_reg__2_11\(0) => U0_n_537,
-      \buff1_reg__2_110\(0) => U0_n_2782,
-      \buff1_reg__2_111\(2) => U0_n_2787,
-      \buff1_reg__2_111\(1) => U0_n_2788,
-      \buff1_reg__2_111\(0) => U0_n_2789,
-      \buff1_reg__2_112\(3) => U0_n_2790,
-      \buff1_reg__2_112\(2) => U0_n_2791,
-      \buff1_reg__2_112\(1) => U0_n_2792,
-      \buff1_reg__2_112\(0) => U0_n_2793,
-      \buff1_reg__2_113\(3) => U0_n_2794,
-      \buff1_reg__2_113\(2) => U0_n_2795,
-      \buff1_reg__2_113\(1) => U0_n_2796,
-      \buff1_reg__2_113\(0) => U0_n_2797,
-      \buff1_reg__2_114\(3) => U0_n_2798,
-      \buff1_reg__2_114\(2) => U0_n_2799,
-      \buff1_reg__2_114\(1) => U0_n_2800,
-      \buff1_reg__2_114\(0) => U0_n_2801,
-      \buff1_reg__2_115\(3) => U0_n_2802,
-      \buff1_reg__2_115\(2) => U0_n_2803,
-      \buff1_reg__2_115\(1) => U0_n_2804,
-      \buff1_reg__2_115\(0) => U0_n_2805,
-      \buff1_reg__2_116\(0) => U0_n_2866,
-      \buff1_reg__2_117\(2) => U0_n_2871,
-      \buff1_reg__2_117\(1) => U0_n_2872,
-      \buff1_reg__2_117\(0) => U0_n_2873,
-      \buff1_reg__2_118\(3) => U0_n_2874,
-      \buff1_reg__2_118\(2) => U0_n_2875,
-      \buff1_reg__2_118\(1) => U0_n_2876,
-      \buff1_reg__2_118\(0) => U0_n_2877,
-      \buff1_reg__2_119\(3) => U0_n_2878,
-      \buff1_reg__2_119\(2) => U0_n_2879,
-      \buff1_reg__2_119\(1) => U0_n_2880,
-      \buff1_reg__2_119\(0) => U0_n_2881,
+      \buff1_reg__2_110\(0) => U0_n_2772,
+      \buff1_reg__2_111\(2) => U0_n_2777,
+      \buff1_reg__2_111\(1) => U0_n_2778,
+      \buff1_reg__2_111\(0) => U0_n_2779,
+      \buff1_reg__2_112\(3) => U0_n_2780,
+      \buff1_reg__2_112\(2) => U0_n_2781,
+      \buff1_reg__2_112\(1) => U0_n_2782,
+      \buff1_reg__2_112\(0) => U0_n_2783,
+      \buff1_reg__2_113\(3) => U0_n_2784,
+      \buff1_reg__2_113\(2) => U0_n_2785,
+      \buff1_reg__2_113\(1) => U0_n_2786,
+      \buff1_reg__2_113\(0) => U0_n_2787,
+      \buff1_reg__2_114\(3) => U0_n_2788,
+      \buff1_reg__2_114\(2) => U0_n_2789,
+      \buff1_reg__2_114\(1) => U0_n_2790,
+      \buff1_reg__2_114\(0) => U0_n_2791,
+      \buff1_reg__2_115\(3) => U0_n_2792,
+      \buff1_reg__2_115\(2) => U0_n_2793,
+      \buff1_reg__2_115\(1) => U0_n_2794,
+      \buff1_reg__2_115\(0) => U0_n_2795,
+      \buff1_reg__2_116\(0) => U0_n_2856,
+      \buff1_reg__2_117\(2) => U0_n_2861,
+      \buff1_reg__2_117\(1) => U0_n_2862,
+      \buff1_reg__2_117\(0) => U0_n_2863,
+      \buff1_reg__2_118\(3) => U0_n_2864,
+      \buff1_reg__2_118\(2) => U0_n_2865,
+      \buff1_reg__2_118\(1) => U0_n_2866,
+      \buff1_reg__2_118\(0) => U0_n_2867,
+      \buff1_reg__2_119\(3) => U0_n_2868,
+      \buff1_reg__2_119\(2) => U0_n_2869,
+      \buff1_reg__2_119\(1) => U0_n_2870,
+      \buff1_reg__2_119\(0) => U0_n_2871,
       \buff1_reg__2_12\(18) => U0_n_590,
       \buff1_reg__2_12\(17) => U0_n_591,
       \buff1_reg__2_12\(16) => U0_n_592,
@@ -332164,38 +332256,38 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_12\(2) => U0_n_606,
       \buff1_reg__2_12\(1) => U0_n_607,
       \buff1_reg__2_12\(0) => U0_n_608,
-      \buff1_reg__2_120\(3) => U0_n_2882,
-      \buff1_reg__2_120\(2) => U0_n_2883,
-      \buff1_reg__2_120\(1) => U0_n_2884,
-      \buff1_reg__2_120\(0) => U0_n_2885,
-      \buff1_reg__2_121\(3) => U0_n_2886,
-      \buff1_reg__2_121\(2) => U0_n_2887,
-      \buff1_reg__2_121\(1) => U0_n_2888,
-      \buff1_reg__2_121\(0) => U0_n_2889,
-      \buff1_reg__2_122\(0) => U0_n_2950,
-      \buff1_reg__2_123\(2) => U0_n_2955,
-      \buff1_reg__2_123\(1) => U0_n_2956,
-      \buff1_reg__2_123\(0) => U0_n_2957,
-      \buff1_reg__2_124\(3) => U0_n_2958,
-      \buff1_reg__2_124\(2) => U0_n_2959,
-      \buff1_reg__2_124\(1) => U0_n_2960,
-      \buff1_reg__2_124\(0) => U0_n_2961,
-      \buff1_reg__2_125\(3) => U0_n_2962,
-      \buff1_reg__2_125\(2) => U0_n_2963,
-      \buff1_reg__2_125\(1) => U0_n_2964,
-      \buff1_reg__2_125\(0) => U0_n_2965,
-      \buff1_reg__2_126\(3) => U0_n_2966,
-      \buff1_reg__2_126\(2) => U0_n_2967,
-      \buff1_reg__2_126\(1) => U0_n_2968,
-      \buff1_reg__2_126\(0) => U0_n_2969,
-      \buff1_reg__2_127\(3) => U0_n_2970,
-      \buff1_reg__2_127\(2) => U0_n_2971,
-      \buff1_reg__2_127\(1) => U0_n_2972,
-      \buff1_reg__2_127\(0) => U0_n_2973,
-      \buff1_reg__2_128\(0) => U0_n_3034,
-      \buff1_reg__2_129\(2) => U0_n_3039,
-      \buff1_reg__2_129\(1) => U0_n_3040,
-      \buff1_reg__2_129\(0) => U0_n_3041,
+      \buff1_reg__2_120\(3) => U0_n_2872,
+      \buff1_reg__2_120\(2) => U0_n_2873,
+      \buff1_reg__2_120\(1) => U0_n_2874,
+      \buff1_reg__2_120\(0) => U0_n_2875,
+      \buff1_reg__2_121\(3) => U0_n_2876,
+      \buff1_reg__2_121\(2) => U0_n_2877,
+      \buff1_reg__2_121\(1) => U0_n_2878,
+      \buff1_reg__2_121\(0) => U0_n_2879,
+      \buff1_reg__2_122\(0) => U0_n_2940,
+      \buff1_reg__2_123\(2) => U0_n_2945,
+      \buff1_reg__2_123\(1) => U0_n_2946,
+      \buff1_reg__2_123\(0) => U0_n_2947,
+      \buff1_reg__2_124\(3) => U0_n_2948,
+      \buff1_reg__2_124\(2) => U0_n_2949,
+      \buff1_reg__2_124\(1) => U0_n_2950,
+      \buff1_reg__2_124\(0) => U0_n_2951,
+      \buff1_reg__2_125\(3) => U0_n_2952,
+      \buff1_reg__2_125\(2) => U0_n_2953,
+      \buff1_reg__2_125\(1) => U0_n_2954,
+      \buff1_reg__2_125\(0) => U0_n_2955,
+      \buff1_reg__2_126\(3) => U0_n_2956,
+      \buff1_reg__2_126\(2) => U0_n_2957,
+      \buff1_reg__2_126\(1) => U0_n_2958,
+      \buff1_reg__2_126\(0) => U0_n_2959,
+      \buff1_reg__2_127\(3) => U0_n_2960,
+      \buff1_reg__2_127\(2) => U0_n_2961,
+      \buff1_reg__2_127\(1) => U0_n_2962,
+      \buff1_reg__2_127\(0) => U0_n_2963,
+      \buff1_reg__2_128\(0) => U0_n_3024,
+      \buff1_reg__2_129\(2) => U0_n_3029,
+      \buff1_reg__2_129\(1) => U0_n_3030,
+      \buff1_reg__2_129\(0) => U0_n_3031,
       \buff1_reg__2_13\(18) => U0_n_618,
       \buff1_reg__2_13\(17) => U0_n_619,
       \buff1_reg__2_13\(16) => U0_n_620,
@@ -332215,22 +332307,22 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_13\(2) => U0_n_634,
       \buff1_reg__2_13\(1) => U0_n_635,
       \buff1_reg__2_13\(0) => U0_n_636,
-      \buff1_reg__2_130\(3) => U0_n_3042,
-      \buff1_reg__2_130\(2) => U0_n_3043,
-      \buff1_reg__2_130\(1) => U0_n_3044,
-      \buff1_reg__2_130\(0) => U0_n_3045,
-      \buff1_reg__2_131\(3) => U0_n_3046,
-      \buff1_reg__2_131\(2) => U0_n_3047,
-      \buff1_reg__2_131\(1) => U0_n_3048,
-      \buff1_reg__2_131\(0) => U0_n_3049,
-      \buff1_reg__2_132\(3) => U0_n_3050,
-      \buff1_reg__2_132\(2) => U0_n_3051,
-      \buff1_reg__2_132\(1) => U0_n_3052,
-      \buff1_reg__2_132\(0) => U0_n_3053,
-      \buff1_reg__2_133\(3) => U0_n_3054,
-      \buff1_reg__2_133\(2) => U0_n_3055,
-      \buff1_reg__2_133\(1) => U0_n_3056,
-      \buff1_reg__2_133\(0) => U0_n_3057,
+      \buff1_reg__2_130\(3) => U0_n_3032,
+      \buff1_reg__2_130\(2) => U0_n_3033,
+      \buff1_reg__2_130\(1) => U0_n_3034,
+      \buff1_reg__2_130\(0) => U0_n_3035,
+      \buff1_reg__2_131\(3) => U0_n_3036,
+      \buff1_reg__2_131\(2) => U0_n_3037,
+      \buff1_reg__2_131\(1) => U0_n_3038,
+      \buff1_reg__2_131\(0) => U0_n_3039,
+      \buff1_reg__2_132\(3) => U0_n_3040,
+      \buff1_reg__2_132\(2) => U0_n_3041,
+      \buff1_reg__2_132\(1) => U0_n_3042,
+      \buff1_reg__2_132\(0) => U0_n_3043,
+      \buff1_reg__2_133\(3) => U0_n_3044,
+      \buff1_reg__2_133\(2) => U0_n_3045,
+      \buff1_reg__2_133\(1) => U0_n_3046,
+      \buff1_reg__2_133\(0) => U0_n_3047,
       \buff1_reg__2_14\(18) => U0_n_646,
       \buff1_reg__2_14\(17) => U0_n_647,
       \buff1_reg__2_14\(16) => U0_n_648,
@@ -332442,34 +332534,34 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_30\(2) => U0_n_1129,
       \buff1_reg__2_30\(1) => U0_n_1130,
       \buff1_reg__2_30\(0) => U0_n_1131,
-      \buff1_reg__2_31\(3) => U0_n_1195,
-      \buff1_reg__2_31\(2) => U0_n_1196,
-      \buff1_reg__2_31\(1) => U0_n_1197,
-      \buff1_reg__2_31\(0) => U0_n_1198,
-      \buff1_reg__2_32\(0) => U0_n_1618,
-      \buff1_reg__2_33\(2) => U0_n_1623,
-      \buff1_reg__2_33\(1) => U0_n_1624,
-      \buff1_reg__2_33\(0) => U0_n_1625,
-      \buff1_reg__2_34\(3) => U0_n_1626,
-      \buff1_reg__2_34\(2) => U0_n_1627,
-      \buff1_reg__2_34\(1) => U0_n_1628,
-      \buff1_reg__2_34\(0) => U0_n_1629,
-      \buff1_reg__2_35\(3) => U0_n_1630,
-      \buff1_reg__2_35\(2) => U0_n_1631,
-      \buff1_reg__2_35\(1) => U0_n_1632,
-      \buff1_reg__2_35\(0) => U0_n_1633,
-      \buff1_reg__2_36\(3) => U0_n_1634,
-      \buff1_reg__2_36\(2) => U0_n_1635,
-      \buff1_reg__2_36\(1) => U0_n_1636,
-      \buff1_reg__2_36\(0) => U0_n_1637,
-      \buff1_reg__2_37\(3) => U0_n_1638,
-      \buff1_reg__2_37\(2) => U0_n_1639,
-      \buff1_reg__2_37\(1) => U0_n_1640,
-      \buff1_reg__2_37\(0) => U0_n_1641,
-      \buff1_reg__2_38\(0) => U0_n_1702,
-      \buff1_reg__2_39\(2) => U0_n_1707,
-      \buff1_reg__2_39\(1) => U0_n_1708,
-      \buff1_reg__2_39\(0) => U0_n_1709,
+      \buff1_reg__2_31\(3) => U0_n_1191,
+      \buff1_reg__2_31\(2) => U0_n_1192,
+      \buff1_reg__2_31\(1) => U0_n_1193,
+      \buff1_reg__2_31\(0) => U0_n_1194,
+      \buff1_reg__2_32\(0) => U0_n_1612,
+      \buff1_reg__2_33\(2) => U0_n_1617,
+      \buff1_reg__2_33\(1) => U0_n_1618,
+      \buff1_reg__2_33\(0) => U0_n_1619,
+      \buff1_reg__2_34\(3) => U0_n_1620,
+      \buff1_reg__2_34\(2) => U0_n_1621,
+      \buff1_reg__2_34\(1) => U0_n_1622,
+      \buff1_reg__2_34\(0) => U0_n_1623,
+      \buff1_reg__2_35\(3) => U0_n_1624,
+      \buff1_reg__2_35\(2) => U0_n_1625,
+      \buff1_reg__2_35\(1) => U0_n_1626,
+      \buff1_reg__2_35\(0) => U0_n_1627,
+      \buff1_reg__2_36\(3) => U0_n_1628,
+      \buff1_reg__2_36\(2) => U0_n_1629,
+      \buff1_reg__2_36\(1) => U0_n_1630,
+      \buff1_reg__2_36\(0) => U0_n_1631,
+      \buff1_reg__2_37\(3) => U0_n_1632,
+      \buff1_reg__2_37\(2) => U0_n_1633,
+      \buff1_reg__2_37\(1) => U0_n_1634,
+      \buff1_reg__2_37\(0) => U0_n_1635,
+      \buff1_reg__2_38\(0) => U0_n_1696,
+      \buff1_reg__2_39\(2) => U0_n_1701,
+      \buff1_reg__2_39\(1) => U0_n_1702,
+      \buff1_reg__2_39\(0) => U0_n_1703,
       \buff1_reg__2_4\(18) => U0_n_266,
       \buff1_reg__2_4\(17) => U0_n_267,
       \buff1_reg__2_4\(16) => U0_n_268,
@@ -332489,78 +332581,78 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_4\(2) => U0_n_282,
       \buff1_reg__2_4\(1) => U0_n_283,
       \buff1_reg__2_4\(0) => U0_n_284,
-      \buff1_reg__2_40\(3) => U0_n_1710,
-      \buff1_reg__2_40\(2) => U0_n_1711,
-      \buff1_reg__2_40\(1) => U0_n_1712,
-      \buff1_reg__2_40\(0) => U0_n_1713,
-      \buff1_reg__2_41\(3) => U0_n_1714,
-      \buff1_reg__2_41\(2) => U0_n_1715,
-      \buff1_reg__2_41\(1) => U0_n_1716,
-      \buff1_reg__2_41\(0) => U0_n_1717,
-      \buff1_reg__2_42\(3) => U0_n_1718,
-      \buff1_reg__2_42\(2) => U0_n_1719,
-      \buff1_reg__2_42\(1) => U0_n_1720,
-      \buff1_reg__2_42\(0) => U0_n_1721,
-      \buff1_reg__2_43\(3) => U0_n_1722,
-      \buff1_reg__2_43\(2) => U0_n_1723,
-      \buff1_reg__2_43\(1) => U0_n_1724,
-      \buff1_reg__2_43\(0) => U0_n_1725,
-      \buff1_reg__2_44\(0) => U0_n_1786,
-      \buff1_reg__2_45\(2) => U0_n_1791,
-      \buff1_reg__2_45\(1) => U0_n_1792,
-      \buff1_reg__2_45\(0) => U0_n_1793,
-      \buff1_reg__2_46\(3) => U0_n_1794,
-      \buff1_reg__2_46\(2) => U0_n_1795,
-      \buff1_reg__2_46\(1) => U0_n_1796,
-      \buff1_reg__2_46\(0) => U0_n_1797,
-      \buff1_reg__2_47\(3) => U0_n_1798,
-      \buff1_reg__2_47\(2) => U0_n_1799,
-      \buff1_reg__2_47\(1) => U0_n_1800,
-      \buff1_reg__2_47\(0) => U0_n_1801,
-      \buff1_reg__2_48\(3) => U0_n_1802,
-      \buff1_reg__2_48\(2) => U0_n_1803,
-      \buff1_reg__2_48\(1) => U0_n_1804,
-      \buff1_reg__2_48\(0) => U0_n_1805,
-      \buff1_reg__2_49\(3) => U0_n_1806,
-      \buff1_reg__2_49\(2) => U0_n_1807,
-      \buff1_reg__2_49\(1) => U0_n_1808,
-      \buff1_reg__2_49\(0) => U0_n_1809,
+      \buff1_reg__2_40\(3) => U0_n_1704,
+      \buff1_reg__2_40\(2) => U0_n_1705,
+      \buff1_reg__2_40\(1) => U0_n_1706,
+      \buff1_reg__2_40\(0) => U0_n_1707,
+      \buff1_reg__2_41\(3) => U0_n_1708,
+      \buff1_reg__2_41\(2) => U0_n_1709,
+      \buff1_reg__2_41\(1) => U0_n_1710,
+      \buff1_reg__2_41\(0) => U0_n_1711,
+      \buff1_reg__2_42\(3) => U0_n_1712,
+      \buff1_reg__2_42\(2) => U0_n_1713,
+      \buff1_reg__2_42\(1) => U0_n_1714,
+      \buff1_reg__2_42\(0) => U0_n_1715,
+      \buff1_reg__2_43\(3) => U0_n_1716,
+      \buff1_reg__2_43\(2) => U0_n_1717,
+      \buff1_reg__2_43\(1) => U0_n_1718,
+      \buff1_reg__2_43\(0) => U0_n_1719,
+      \buff1_reg__2_44\(0) => U0_n_1780,
+      \buff1_reg__2_45\(2) => U0_n_1785,
+      \buff1_reg__2_45\(1) => U0_n_1786,
+      \buff1_reg__2_45\(0) => U0_n_1787,
+      \buff1_reg__2_46\(3) => U0_n_1788,
+      \buff1_reg__2_46\(2) => U0_n_1789,
+      \buff1_reg__2_46\(1) => U0_n_1790,
+      \buff1_reg__2_46\(0) => U0_n_1791,
+      \buff1_reg__2_47\(3) => U0_n_1792,
+      \buff1_reg__2_47\(2) => U0_n_1793,
+      \buff1_reg__2_47\(1) => U0_n_1794,
+      \buff1_reg__2_47\(0) => U0_n_1795,
+      \buff1_reg__2_48\(3) => U0_n_1796,
+      \buff1_reg__2_48\(2) => U0_n_1797,
+      \buff1_reg__2_48\(1) => U0_n_1798,
+      \buff1_reg__2_48\(0) => U0_n_1799,
+      \buff1_reg__2_49\(3) => U0_n_1800,
+      \buff1_reg__2_49\(2) => U0_n_1801,
+      \buff1_reg__2_49\(1) => U0_n_1802,
+      \buff1_reg__2_49\(0) => U0_n_1803,
       \buff1_reg__2_5\(3) => U0_n_285,
       \buff1_reg__2_5\(2) => U0_n_286,
       \buff1_reg__2_5\(1) => U0_n_287,
       \buff1_reg__2_5\(0) => U0_n_288,
-      \buff1_reg__2_50\(0) => U0_n_1870,
-      \buff1_reg__2_51\(2) => U0_n_1875,
-      \buff1_reg__2_51\(1) => U0_n_1876,
-      \buff1_reg__2_51\(0) => U0_n_1877,
-      \buff1_reg__2_52\(3) => U0_n_1878,
-      \buff1_reg__2_52\(2) => U0_n_1879,
-      \buff1_reg__2_52\(1) => U0_n_1880,
-      \buff1_reg__2_52\(0) => U0_n_1881,
-      \buff1_reg__2_53\(3) => U0_n_1882,
-      \buff1_reg__2_53\(2) => U0_n_1883,
-      \buff1_reg__2_53\(1) => U0_n_1884,
-      \buff1_reg__2_53\(0) => U0_n_1885,
-      \buff1_reg__2_54\(3) => U0_n_1886,
-      \buff1_reg__2_54\(2) => U0_n_1887,
-      \buff1_reg__2_54\(1) => U0_n_1888,
-      \buff1_reg__2_54\(0) => U0_n_1889,
-      \buff1_reg__2_55\(3) => U0_n_1890,
-      \buff1_reg__2_55\(2) => U0_n_1891,
-      \buff1_reg__2_55\(1) => U0_n_1892,
-      \buff1_reg__2_55\(0) => U0_n_1893,
-      \buff1_reg__2_56\(0) => U0_n_1954,
-      \buff1_reg__2_57\(2) => U0_n_1959,
-      \buff1_reg__2_57\(1) => U0_n_1960,
-      \buff1_reg__2_57\(0) => U0_n_1961,
-      \buff1_reg__2_58\(3) => U0_n_1962,
-      \buff1_reg__2_58\(2) => U0_n_1963,
-      \buff1_reg__2_58\(1) => U0_n_1964,
-      \buff1_reg__2_58\(0) => U0_n_1965,
-      \buff1_reg__2_59\(3) => U0_n_1966,
-      \buff1_reg__2_59\(2) => U0_n_1967,
-      \buff1_reg__2_59\(1) => U0_n_1968,
-      \buff1_reg__2_59\(0) => U0_n_1969,
+      \buff1_reg__2_50\(0) => U0_n_1864,
+      \buff1_reg__2_51\(2) => U0_n_1869,
+      \buff1_reg__2_51\(1) => U0_n_1870,
+      \buff1_reg__2_51\(0) => U0_n_1871,
+      \buff1_reg__2_52\(3) => U0_n_1872,
+      \buff1_reg__2_52\(2) => U0_n_1873,
+      \buff1_reg__2_52\(1) => U0_n_1874,
+      \buff1_reg__2_52\(0) => U0_n_1875,
+      \buff1_reg__2_53\(3) => U0_n_1876,
+      \buff1_reg__2_53\(2) => U0_n_1877,
+      \buff1_reg__2_53\(1) => U0_n_1878,
+      \buff1_reg__2_53\(0) => U0_n_1879,
+      \buff1_reg__2_54\(3) => U0_n_1880,
+      \buff1_reg__2_54\(2) => U0_n_1881,
+      \buff1_reg__2_54\(1) => U0_n_1882,
+      \buff1_reg__2_54\(0) => U0_n_1883,
+      \buff1_reg__2_55\(3) => U0_n_1884,
+      \buff1_reg__2_55\(2) => U0_n_1885,
+      \buff1_reg__2_55\(1) => U0_n_1886,
+      \buff1_reg__2_55\(0) => U0_n_1887,
+      \buff1_reg__2_56\(0) => U0_n_1948,
+      \buff1_reg__2_57\(2) => U0_n_1953,
+      \buff1_reg__2_57\(1) => U0_n_1954,
+      \buff1_reg__2_57\(0) => U0_n_1955,
+      \buff1_reg__2_58\(3) => U0_n_1956,
+      \buff1_reg__2_58\(2) => U0_n_1957,
+      \buff1_reg__2_58\(1) => U0_n_1958,
+      \buff1_reg__2_58\(0) => U0_n_1959,
+      \buff1_reg__2_59\(3) => U0_n_1960,
+      \buff1_reg__2_59\(2) => U0_n_1961,
+      \buff1_reg__2_59\(1) => U0_n_1962,
+      \buff1_reg__2_59\(0) => U0_n_1963,
       \buff1_reg__2_6\(18) => U0_n_349,
       \buff1_reg__2_6\(17) => U0_n_350,
       \buff1_reg__2_6\(16) => U0_n_351,
@@ -332580,78 +332672,78 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_6\(2) => U0_n_365,
       \buff1_reg__2_6\(1) => U0_n_366,
       \buff1_reg__2_6\(0) => U0_n_367,
-      \buff1_reg__2_60\(3) => U0_n_1970,
-      \buff1_reg__2_60\(2) => U0_n_1971,
-      \buff1_reg__2_60\(1) => U0_n_1972,
-      \buff1_reg__2_60\(0) => U0_n_1973,
-      \buff1_reg__2_61\(3) => U0_n_1974,
-      \buff1_reg__2_61\(2) => U0_n_1975,
-      \buff1_reg__2_61\(1) => U0_n_1976,
-      \buff1_reg__2_61\(0) => U0_n_1977,
-      \buff1_reg__2_62\(0) => U0_n_2038,
-      \buff1_reg__2_63\(2) => U0_n_2043,
-      \buff1_reg__2_63\(1) => U0_n_2044,
-      \buff1_reg__2_63\(0) => U0_n_2045,
-      \buff1_reg__2_64\(3) => U0_n_2046,
-      \buff1_reg__2_64\(2) => U0_n_2047,
-      \buff1_reg__2_64\(1) => U0_n_2048,
-      \buff1_reg__2_64\(0) => U0_n_2049,
-      \buff1_reg__2_65\(3) => U0_n_2050,
-      \buff1_reg__2_65\(2) => U0_n_2051,
-      \buff1_reg__2_65\(1) => U0_n_2052,
-      \buff1_reg__2_65\(0) => U0_n_2053,
-      \buff1_reg__2_66\(3) => U0_n_2054,
-      \buff1_reg__2_66\(2) => U0_n_2055,
-      \buff1_reg__2_66\(1) => U0_n_2056,
-      \buff1_reg__2_66\(0) => U0_n_2057,
-      \buff1_reg__2_67\(3) => U0_n_2058,
-      \buff1_reg__2_67\(2) => U0_n_2059,
-      \buff1_reg__2_67\(1) => U0_n_2060,
-      \buff1_reg__2_67\(0) => U0_n_2061,
-      \buff1_reg__2_68\(0) => U0_n_2122,
-      \buff1_reg__2_69\(2) => U0_n_2127,
-      \buff1_reg__2_69\(1) => U0_n_2128,
-      \buff1_reg__2_69\(0) => U0_n_2129,
+      \buff1_reg__2_60\(3) => U0_n_1964,
+      \buff1_reg__2_60\(2) => U0_n_1965,
+      \buff1_reg__2_60\(1) => U0_n_1966,
+      \buff1_reg__2_60\(0) => U0_n_1967,
+      \buff1_reg__2_61\(3) => U0_n_1968,
+      \buff1_reg__2_61\(2) => U0_n_1969,
+      \buff1_reg__2_61\(1) => U0_n_1970,
+      \buff1_reg__2_61\(0) => U0_n_1971,
+      \buff1_reg__2_62\(0) => U0_n_2032,
+      \buff1_reg__2_63\(2) => U0_n_2037,
+      \buff1_reg__2_63\(1) => U0_n_2038,
+      \buff1_reg__2_63\(0) => U0_n_2039,
+      \buff1_reg__2_64\(3) => U0_n_2040,
+      \buff1_reg__2_64\(2) => U0_n_2041,
+      \buff1_reg__2_64\(1) => U0_n_2042,
+      \buff1_reg__2_64\(0) => U0_n_2043,
+      \buff1_reg__2_65\(3) => U0_n_2044,
+      \buff1_reg__2_65\(2) => U0_n_2045,
+      \buff1_reg__2_65\(1) => U0_n_2046,
+      \buff1_reg__2_65\(0) => U0_n_2047,
+      \buff1_reg__2_66\(3) => U0_n_2048,
+      \buff1_reg__2_66\(2) => U0_n_2049,
+      \buff1_reg__2_66\(1) => U0_n_2050,
+      \buff1_reg__2_66\(0) => U0_n_2051,
+      \buff1_reg__2_67\(3) => U0_n_2052,
+      \buff1_reg__2_67\(2) => U0_n_2053,
+      \buff1_reg__2_67\(1) => U0_n_2054,
+      \buff1_reg__2_67\(0) => U0_n_2055,
+      \buff1_reg__2_68\(0) => U0_n_2116,
+      \buff1_reg__2_69\(2) => U0_n_2121,
+      \buff1_reg__2_69\(1) => U0_n_2122,
+      \buff1_reg__2_69\(0) => U0_n_2123,
       \buff1_reg__2_7\(3) => U0_n_368,
       \buff1_reg__2_7\(2) => U0_n_369,
       \buff1_reg__2_7\(1) => U0_n_370,
       \buff1_reg__2_7\(0) => U0_n_371,
-      \buff1_reg__2_70\(3) => U0_n_2130,
-      \buff1_reg__2_70\(2) => U0_n_2131,
-      \buff1_reg__2_70\(1) => U0_n_2132,
-      \buff1_reg__2_70\(0) => U0_n_2133,
-      \buff1_reg__2_71\(3) => U0_n_2134,
-      \buff1_reg__2_71\(2) => U0_n_2135,
-      \buff1_reg__2_71\(1) => U0_n_2136,
-      \buff1_reg__2_71\(0) => U0_n_2137,
-      \buff1_reg__2_72\(3) => U0_n_2138,
-      \buff1_reg__2_72\(2) => U0_n_2139,
-      \buff1_reg__2_72\(1) => U0_n_2140,
-      \buff1_reg__2_72\(0) => U0_n_2141,
-      \buff1_reg__2_73\(3) => U0_n_2142,
-      \buff1_reg__2_73\(2) => U0_n_2143,
-      \buff1_reg__2_73\(1) => U0_n_2144,
-      \buff1_reg__2_73\(0) => U0_n_2145,
-      \buff1_reg__2_74\(0) => U0_n_2206,
-      \buff1_reg__2_75\(2) => U0_n_2211,
-      \buff1_reg__2_75\(1) => U0_n_2212,
-      \buff1_reg__2_75\(0) => U0_n_2213,
-      \buff1_reg__2_76\(3) => U0_n_2214,
-      \buff1_reg__2_76\(2) => U0_n_2215,
-      \buff1_reg__2_76\(1) => U0_n_2216,
-      \buff1_reg__2_76\(0) => U0_n_2217,
-      \buff1_reg__2_77\(3) => U0_n_2218,
-      \buff1_reg__2_77\(2) => U0_n_2219,
-      \buff1_reg__2_77\(1) => U0_n_2220,
-      \buff1_reg__2_77\(0) => U0_n_2221,
-      \buff1_reg__2_78\(3) => U0_n_2222,
-      \buff1_reg__2_78\(2) => U0_n_2223,
-      \buff1_reg__2_78\(1) => U0_n_2224,
-      \buff1_reg__2_78\(0) => U0_n_2225,
-      \buff1_reg__2_79\(3) => U0_n_2226,
-      \buff1_reg__2_79\(2) => U0_n_2227,
-      \buff1_reg__2_79\(1) => U0_n_2228,
-      \buff1_reg__2_79\(0) => U0_n_2229,
+      \buff1_reg__2_70\(3) => U0_n_2124,
+      \buff1_reg__2_70\(2) => U0_n_2125,
+      \buff1_reg__2_70\(1) => U0_n_2126,
+      \buff1_reg__2_70\(0) => U0_n_2127,
+      \buff1_reg__2_71\(3) => U0_n_2128,
+      \buff1_reg__2_71\(2) => U0_n_2129,
+      \buff1_reg__2_71\(1) => U0_n_2130,
+      \buff1_reg__2_71\(0) => U0_n_2131,
+      \buff1_reg__2_72\(3) => U0_n_2132,
+      \buff1_reg__2_72\(2) => U0_n_2133,
+      \buff1_reg__2_72\(1) => U0_n_2134,
+      \buff1_reg__2_72\(0) => U0_n_2135,
+      \buff1_reg__2_73\(3) => U0_n_2136,
+      \buff1_reg__2_73\(2) => U0_n_2137,
+      \buff1_reg__2_73\(1) => U0_n_2138,
+      \buff1_reg__2_73\(0) => U0_n_2139,
+      \buff1_reg__2_74\(0) => U0_n_2200,
+      \buff1_reg__2_75\(2) => U0_n_2205,
+      \buff1_reg__2_75\(1) => U0_n_2206,
+      \buff1_reg__2_75\(0) => U0_n_2207,
+      \buff1_reg__2_76\(3) => U0_n_2208,
+      \buff1_reg__2_76\(2) => U0_n_2209,
+      \buff1_reg__2_76\(1) => U0_n_2210,
+      \buff1_reg__2_76\(0) => U0_n_2211,
+      \buff1_reg__2_77\(3) => U0_n_2212,
+      \buff1_reg__2_77\(2) => U0_n_2213,
+      \buff1_reg__2_77\(1) => U0_n_2214,
+      \buff1_reg__2_77\(0) => U0_n_2215,
+      \buff1_reg__2_78\(3) => U0_n_2216,
+      \buff1_reg__2_78\(2) => U0_n_2217,
+      \buff1_reg__2_78\(1) => U0_n_2218,
+      \buff1_reg__2_78\(0) => U0_n_2219,
+      \buff1_reg__2_79\(3) => U0_n_2220,
+      \buff1_reg__2_79\(2) => U0_n_2221,
+      \buff1_reg__2_79\(1) => U0_n_2222,
+      \buff1_reg__2_79\(0) => U0_n_2223,
       \buff1_reg__2_8\(18) => U0_n_432,
       \buff1_reg__2_8\(17) => U0_n_433,
       \buff1_reg__2_8\(16) => U0_n_434,
@@ -332671,74 +332763,74 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff1_reg__2_8\(2) => U0_n_448,
       \buff1_reg__2_8\(1) => U0_n_449,
       \buff1_reg__2_8\(0) => U0_n_450,
-      \buff1_reg__2_80\(0) => U0_n_2290,
-      \buff1_reg__2_81\(2) => U0_n_2295,
-      \buff1_reg__2_81\(1) => U0_n_2296,
-      \buff1_reg__2_81\(0) => U0_n_2297,
-      \buff1_reg__2_82\(3) => U0_n_2298,
-      \buff1_reg__2_82\(2) => U0_n_2299,
-      \buff1_reg__2_82\(1) => U0_n_2300,
-      \buff1_reg__2_82\(0) => U0_n_2301,
-      \buff1_reg__2_83\(3) => U0_n_2302,
-      \buff1_reg__2_83\(2) => U0_n_2303,
-      \buff1_reg__2_83\(1) => U0_n_2304,
-      \buff1_reg__2_83\(0) => U0_n_2305,
-      \buff1_reg__2_84\(3) => U0_n_2306,
-      \buff1_reg__2_84\(2) => U0_n_2307,
-      \buff1_reg__2_84\(1) => U0_n_2308,
-      \buff1_reg__2_84\(0) => U0_n_2309,
-      \buff1_reg__2_85\(3) => U0_n_2310,
-      \buff1_reg__2_85\(2) => U0_n_2311,
-      \buff1_reg__2_85\(1) => U0_n_2312,
-      \buff1_reg__2_85\(0) => U0_n_2313,
-      \buff1_reg__2_86\(0) => U0_n_2446,
-      \buff1_reg__2_87\(2) => U0_n_2451,
-      \buff1_reg__2_87\(1) => U0_n_2452,
-      \buff1_reg__2_87\(0) => U0_n_2453,
-      \buff1_reg__2_88\(3) => U0_n_2454,
-      \buff1_reg__2_88\(2) => U0_n_2455,
-      \buff1_reg__2_88\(1) => U0_n_2456,
-      \buff1_reg__2_88\(0) => U0_n_2457,
-      \buff1_reg__2_89\(3) => U0_n_2458,
-      \buff1_reg__2_89\(2) => U0_n_2459,
-      \buff1_reg__2_89\(1) => U0_n_2460,
-      \buff1_reg__2_89\(0) => U0_n_2461,
+      \buff1_reg__2_80\(0) => U0_n_2284,
+      \buff1_reg__2_81\(2) => U0_n_2289,
+      \buff1_reg__2_81\(1) => U0_n_2290,
+      \buff1_reg__2_81\(0) => U0_n_2291,
+      \buff1_reg__2_82\(3) => U0_n_2292,
+      \buff1_reg__2_82\(2) => U0_n_2293,
+      \buff1_reg__2_82\(1) => U0_n_2294,
+      \buff1_reg__2_82\(0) => U0_n_2295,
+      \buff1_reg__2_83\(3) => U0_n_2296,
+      \buff1_reg__2_83\(2) => U0_n_2297,
+      \buff1_reg__2_83\(1) => U0_n_2298,
+      \buff1_reg__2_83\(0) => U0_n_2299,
+      \buff1_reg__2_84\(3) => U0_n_2300,
+      \buff1_reg__2_84\(2) => U0_n_2301,
+      \buff1_reg__2_84\(1) => U0_n_2302,
+      \buff1_reg__2_84\(0) => U0_n_2303,
+      \buff1_reg__2_85\(3) => U0_n_2304,
+      \buff1_reg__2_85\(2) => U0_n_2305,
+      \buff1_reg__2_85\(1) => U0_n_2306,
+      \buff1_reg__2_85\(0) => U0_n_2307,
+      \buff1_reg__2_86\(0) => U0_n_2436,
+      \buff1_reg__2_87\(2) => U0_n_2441,
+      \buff1_reg__2_87\(1) => U0_n_2442,
+      \buff1_reg__2_87\(0) => U0_n_2443,
+      \buff1_reg__2_88\(3) => U0_n_2444,
+      \buff1_reg__2_88\(2) => U0_n_2445,
+      \buff1_reg__2_88\(1) => U0_n_2446,
+      \buff1_reg__2_88\(0) => U0_n_2447,
+      \buff1_reg__2_89\(3) => U0_n_2448,
+      \buff1_reg__2_89\(2) => U0_n_2449,
+      \buff1_reg__2_89\(1) => U0_n_2450,
+      \buff1_reg__2_89\(0) => U0_n_2451,
       \buff1_reg__2_9\(3) => U0_n_451,
       \buff1_reg__2_9\(2) => U0_n_452,
       \buff1_reg__2_9\(1) => U0_n_453,
       \buff1_reg__2_9\(0) => U0_n_454,
-      \buff1_reg__2_90\(3) => U0_n_2462,
-      \buff1_reg__2_90\(2) => U0_n_2463,
-      \buff1_reg__2_90\(1) => U0_n_2464,
-      \buff1_reg__2_90\(0) => U0_n_2465,
-      \buff1_reg__2_91\(3) => U0_n_2466,
-      \buff1_reg__2_91\(2) => U0_n_2467,
-      \buff1_reg__2_91\(1) => U0_n_2468,
-      \buff1_reg__2_91\(0) => U0_n_2469,
-      \buff1_reg__2_92\(0) => U0_n_2530,
-      \buff1_reg__2_93\(2) => U0_n_2535,
-      \buff1_reg__2_93\(1) => U0_n_2536,
-      \buff1_reg__2_93\(0) => U0_n_2537,
-      \buff1_reg__2_94\(3) => U0_n_2538,
-      \buff1_reg__2_94\(2) => U0_n_2539,
-      \buff1_reg__2_94\(1) => U0_n_2540,
-      \buff1_reg__2_94\(0) => U0_n_2541,
-      \buff1_reg__2_95\(3) => U0_n_2542,
-      \buff1_reg__2_95\(2) => U0_n_2543,
-      \buff1_reg__2_95\(1) => U0_n_2544,
-      \buff1_reg__2_95\(0) => U0_n_2545,
-      \buff1_reg__2_96\(3) => U0_n_2546,
-      \buff1_reg__2_96\(2) => U0_n_2547,
-      \buff1_reg__2_96\(1) => U0_n_2548,
-      \buff1_reg__2_96\(0) => U0_n_2549,
-      \buff1_reg__2_97\(3) => U0_n_2550,
-      \buff1_reg__2_97\(2) => U0_n_2551,
-      \buff1_reg__2_97\(1) => U0_n_2552,
-      \buff1_reg__2_97\(0) => U0_n_2553,
-      \buff1_reg__2_98\(0) => U0_n_2614,
-      \buff1_reg__2_99\(2) => U0_n_2619,
-      \buff1_reg__2_99\(1) => U0_n_2620,
-      \buff1_reg__2_99\(0) => U0_n_2621,
+      \buff1_reg__2_90\(3) => U0_n_2452,
+      \buff1_reg__2_90\(2) => U0_n_2453,
+      \buff1_reg__2_90\(1) => U0_n_2454,
+      \buff1_reg__2_90\(0) => U0_n_2455,
+      \buff1_reg__2_91\(3) => U0_n_2456,
+      \buff1_reg__2_91\(2) => U0_n_2457,
+      \buff1_reg__2_91\(1) => U0_n_2458,
+      \buff1_reg__2_91\(0) => U0_n_2459,
+      \buff1_reg__2_92\(0) => U0_n_2520,
+      \buff1_reg__2_93\(2) => U0_n_2525,
+      \buff1_reg__2_93\(1) => U0_n_2526,
+      \buff1_reg__2_93\(0) => U0_n_2527,
+      \buff1_reg__2_94\(3) => U0_n_2528,
+      \buff1_reg__2_94\(2) => U0_n_2529,
+      \buff1_reg__2_94\(1) => U0_n_2530,
+      \buff1_reg__2_94\(0) => U0_n_2531,
+      \buff1_reg__2_95\(3) => U0_n_2532,
+      \buff1_reg__2_95\(2) => U0_n_2533,
+      \buff1_reg__2_95\(1) => U0_n_2534,
+      \buff1_reg__2_95\(0) => U0_n_2535,
+      \buff1_reg__2_96\(3) => U0_n_2536,
+      \buff1_reg__2_96\(2) => U0_n_2537,
+      \buff1_reg__2_96\(1) => U0_n_2538,
+      \buff1_reg__2_96\(0) => U0_n_2539,
+      \buff1_reg__2_97\(3) => U0_n_2540,
+      \buff1_reg__2_97\(2) => U0_n_2541,
+      \buff1_reg__2_97\(1) => U0_n_2542,
+      \buff1_reg__2_97\(0) => U0_n_2543,
+      \buff1_reg__2_98\(0) => U0_n_2604,
+      \buff1_reg__2_99\(2) => U0_n_2609,
+      \buff1_reg__2_99\(1) => U0_n_2610,
+      \buff1_reg__2_99\(0) => U0_n_2611,
       \buff2_reg[108]\(75 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 33),
       \buff2_reg[108]_0\(75 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 33),
       \buff2_reg[108]_1\(75 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 33),
@@ -332771,8 +332863,8 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       \buff2_reg[120]_3\(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[116]_i_1__3_n_0\,
       \buff2_reg[120]_4\(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[116]_i_1__4_n_0\,
       \buff2_reg[120]_5\(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[116]_i_1__5_n_0\,
-      \buff2_reg[96]\(48 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(96 downto 48),
-      \buff2_reg[97]\(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_0\,
+      \buff2_reg[92]\(44 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(92 downto 48),
+      \buff2_reg[95]\(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0\,
       f(63 downto 0) => f(63 downto 0),
       sinc(0) => sinc(0),
       vout_a(63 downto 0) => vout_a(63 downto 0),
@@ -332811,10 +332903,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_671,
       DI(0) => U0_n_672,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1250,
-      S(2) => U0_n_1251,
-      S(1) => U0_n_1252,
-      S(0) => U0_n_1253
+      S(3) => U0_n_1246,
+      S(2) => U0_n_1247,
+      S(1) => U0_n_1248,
+      S(0) => U0_n_1249
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332829,10 +332921,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_667,
       DI(0) => U0_n_668,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1254,
-      S(2) => U0_n_1255,
-      S(1) => U0_n_1256,
-      S(0) => U0_n_1257
+      S(3) => U0_n_1250,
+      S(2) => U0_n_1251,
+      S(1) => U0_n_1252,
+      S(0) => U0_n_1253
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332847,9 +332939,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_691,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_1623,
-      S(2) => U0_n_1624,
-      S(1) => U0_n_1625,
+      S(3) => U0_n_1617,
+      S(2) => U0_n_1618,
+      S(1) => U0_n_1619,
       S(0) => U0_n_692
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -332865,10 +332957,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_687,
       DI(0) => U0_n_688,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_1626,
-      S(2) => U0_n_1627,
-      S(1) => U0_n_1628,
-      S(0) => U0_n_1629
+      S(3) => U0_n_1620,
+      S(2) => U0_n_1621,
+      S(1) => U0_n_1622,
+      S(0) => U0_n_1623
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332883,10 +332975,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_683,
       DI(0) => U0_n_684,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_1630,
-      S(2) => U0_n_1631,
-      S(1) => U0_n_1632,
-      S(0) => U0_n_1633
+      S(3) => U0_n_1624,
+      S(2) => U0_n_1625,
+      S(1) => U0_n_1626,
+      S(0) => U0_n_1627
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332901,10 +332993,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_679,
       DI(0) => U0_n_680,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_1634,
-      S(2) => U0_n_1635,
-      S(1) => U0_n_1636,
-      S(0) => U0_n_1637
+      S(3) => U0_n_1628,
+      S(2) => U0_n_1629,
+      S(1) => U0_n_1630,
+      S(0) => U0_n_1631
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332914,15 +333006,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1618,
+      DI(3) => U0_n_1612,
       DI(2) => U0_n_674,
       DI(1) => U0_n_675,
       DI(0) => U0_n_676,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_1614,
-      S(2) => U0_n_1615,
-      S(1) => U0_n_1616,
-      S(0) => U0_n_1617
+      S(3) => U0_n_1608,
+      S(2) => U0_n_1609,
+      S(1) => U0_n_1610,
+      S(0) => U0_n_1611
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332932,15 +333024,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1682,
-      DI(2) => U0_n_1683,
-      DI(1) => U0_n_1684,
-      DI(0) => U0_n_1685,
+      DI(3) => U0_n_1676,
+      DI(2) => U0_n_1677,
+      DI(1) => U0_n_1678,
+      DI(0) => U0_n_1679,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_1686,
-      S(2) => U0_n_1687,
-      S(1) => U0_n_1688,
-      S(0) => U0_n_1689
+      S(3) => U0_n_1680,
+      S(2) => U0_n_1681,
+      S(1) => U0_n_1682,
+      S(0) => U0_n_1683
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332950,15 +333042,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1690,
-      DI(2) => U0_n_1691,
-      DI(1) => U0_n_1692,
-      DI(0) => U0_n_1693,
+      DI(3) => U0_n_1684,
+      DI(2) => U0_n_1685,
+      DI(1) => U0_n_1686,
+      DI(0) => U0_n_1687,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_1694,
-      S(2) => U0_n_1695,
-      S(1) => U0_n_1696,
-      S(0) => U0_n_1697
+      S(3) => U0_n_1688,
+      S(2) => U0_n_1689,
+      S(1) => U0_n_1690,
+      S(0) => U0_n_1691
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -332968,10 +333060,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1638,
-      DI(2) => U0_n_1639,
-      DI(1) => U0_n_1640,
-      DI(0) => U0_n_1641,
+      DI(3) => U0_n_1632,
+      DI(2) => U0_n_1633,
+      DI(1) => U0_n_1634,
+      DI(0) => U0_n_1635,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_973,
       S(2) => U0_n_974,
@@ -332991,10 +333083,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_979,
       DI(0) => U0_n_980,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_1619,
-      S(2) => U0_n_1620,
-      S(1) => U0_n_1621,
-      S(0) => U0_n_1622
+      S(3) => U0_n_1613,
+      S(2) => U0_n_1614,
+      S(1) => U0_n_1615,
+      S(0) => U0_n_1616
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333004,15 +333096,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1646,
-      DI(2) => U0_n_1647,
-      DI(1) => U0_n_1648,
-      DI(0) => U0_n_1649,
+      DI(3) => U0_n_1640,
+      DI(2) => U0_n_1641,
+      DI(1) => U0_n_1642,
+      DI(0) => U0_n_1643,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_1642,
-      S(2) => U0_n_1643,
-      S(1) => U0_n_1644,
-      S(0) => U0_n_1645
+      S(3) => U0_n_1636,
+      S(2) => U0_n_1637,
+      S(1) => U0_n_1638,
+      S(0) => U0_n_1639
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333022,15 +333114,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1654,
-      DI(2) => U0_n_1655,
-      DI(1) => U0_n_1656,
-      DI(0) => U0_n_1657,
+      DI(3) => U0_n_1648,
+      DI(2) => U0_n_1649,
+      DI(1) => U0_n_1650,
+      DI(0) => U0_n_1651,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_1650,
-      S(2) => U0_n_1651,
-      S(1) => U0_n_1652,
-      S(0) => U0_n_1653
+      S(3) => U0_n_1644,
+      S(2) => U0_n_1645,
+      S(1) => U0_n_1646,
+      S(0) => U0_n_1647
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333040,15 +333132,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1662,
-      DI(2) => U0_n_1663,
-      DI(1) => U0_n_1664,
-      DI(0) => U0_n_1665,
+      DI(3) => U0_n_1656,
+      DI(2) => U0_n_1657,
+      DI(1) => U0_n_1658,
+      DI(0) => U0_n_1659,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_1658,
-      S(2) => U0_n_1659,
-      S(1) => U0_n_1660,
-      S(0) => U0_n_1661
+      S(3) => U0_n_1652,
+      S(2) => U0_n_1653,
+      S(1) => U0_n_1654,
+      S(0) => U0_n_1655
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333063,10 +333155,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_983,
       DI(0) => U0_n_984,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_1666,
-      S(2) => U0_n_1667,
-      S(1) => U0_n_1668,
-      S(0) => U0_n_1669
+      S(3) => U0_n_1660,
+      S(2) => U0_n_1661,
+      S(1) => U0_n_1662,
+      S(0) => U0_n_1663
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333081,10 +333173,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_987,
       DI(0) => U0_n_988,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_1670,
-      S(2) => U0_n_1671,
-      S(1) => U0_n_1672,
-      S(0) => U0_n_1673
+      S(3) => U0_n_1664,
+      S(2) => U0_n_1665,
+      S(1) => U0_n_1666,
+      S(0) => U0_n_1667
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333099,10 +333191,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_991,
       DI(0) => U0_n_992,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_1674,
-      S(2) => U0_n_1675,
-      S(1) => U0_n_1676,
-      S(0) => U0_n_1677
+      S(3) => U0_n_1668,
+      S(2) => U0_n_1669,
+      S(1) => U0_n_1670,
+      S(0) => U0_n_1671
     );
 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333117,10 +333209,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_995,
       DI(0) => U0_n_996,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_1678,
-      S(2) => U0_n_1679,
-      S(1) => U0_n_1680,
-      S(0) => U0_n_1681
+      S(3) => U0_n_1672,
+      S(2) => U0_n_1673,
+      S(1) => U0_n_1674,
+      S(0) => U0_n_1675
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333153,10 +333245,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_727,
       DI(0) => U0_n_728,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1266,
-      S(2) => U0_n_1267,
-      S(1) => U0_n_1268,
-      S(0) => U0_n_1269
+      S(3) => U0_n_1262,
+      S(2) => U0_n_1263,
+      S(1) => U0_n_1264,
+      S(0) => U0_n_1265
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333171,10 +333263,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_723,
       DI(0) => U0_n_724,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1270,
-      S(2) => U0_n_1271,
-      S(1) => U0_n_1272,
-      S(0) => U0_n_1273
+      S(3) => U0_n_1266,
+      S(2) => U0_n_1267,
+      S(1) => U0_n_1268,
+      S(0) => U0_n_1269
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333189,9 +333281,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_747,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_1707,
-      S(2) => U0_n_1708,
-      S(1) => U0_n_1709,
+      S(3) => U0_n_1701,
+      S(2) => U0_n_1702,
+      S(1) => U0_n_1703,
       S(0) => U0_n_748
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -333207,10 +333299,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_743,
       DI(0) => U0_n_744,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_1710,
-      S(2) => U0_n_1711,
-      S(1) => U0_n_1712,
-      S(0) => U0_n_1713
+      S(3) => U0_n_1704,
+      S(2) => U0_n_1705,
+      S(1) => U0_n_1706,
+      S(0) => U0_n_1707
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333225,10 +333317,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_739,
       DI(0) => U0_n_740,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_1714,
-      S(2) => U0_n_1715,
-      S(1) => U0_n_1716,
-      S(0) => U0_n_1717
+      S(3) => U0_n_1708,
+      S(2) => U0_n_1709,
+      S(1) => U0_n_1710,
+      S(0) => U0_n_1711
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333243,10 +333335,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_735,
       DI(0) => U0_n_736,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_1718,
-      S(2) => U0_n_1719,
-      S(1) => U0_n_1720,
-      S(0) => U0_n_1721
+      S(3) => U0_n_1712,
+      S(2) => U0_n_1713,
+      S(1) => U0_n_1714,
+      S(0) => U0_n_1715
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333256,15 +333348,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1702,
+      DI(3) => U0_n_1696,
       DI(2) => U0_n_730,
       DI(1) => U0_n_731,
       DI(0) => U0_n_732,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_1698,
-      S(2) => U0_n_1699,
-      S(1) => U0_n_1700,
-      S(0) => U0_n_1701
+      S(3) => U0_n_1692,
+      S(2) => U0_n_1693,
+      S(1) => U0_n_1694,
+      S(0) => U0_n_1695
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333274,15 +333366,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1766,
-      DI(2) => U0_n_1767,
-      DI(1) => U0_n_1768,
-      DI(0) => U0_n_1769,
+      DI(3) => U0_n_1760,
+      DI(2) => U0_n_1761,
+      DI(1) => U0_n_1762,
+      DI(0) => U0_n_1763,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_1770,
-      S(2) => U0_n_1771,
-      S(1) => U0_n_1772,
-      S(0) => U0_n_1773
+      S(3) => U0_n_1764,
+      S(2) => U0_n_1765,
+      S(1) => U0_n_1766,
+      S(0) => U0_n_1767
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333292,15 +333384,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1774,
-      DI(2) => U0_n_1775,
-      DI(1) => U0_n_1776,
-      DI(0) => U0_n_1777,
+      DI(3) => U0_n_1768,
+      DI(2) => U0_n_1769,
+      DI(1) => U0_n_1770,
+      DI(0) => U0_n_1771,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_1778,
-      S(2) => U0_n_1779,
-      S(1) => U0_n_1780,
-      S(0) => U0_n_1781
+      S(3) => U0_n_1772,
+      S(2) => U0_n_1773,
+      S(1) => U0_n_1774,
+      S(0) => U0_n_1775
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333310,10 +333402,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1722,
-      DI(2) => U0_n_1723,
-      DI(1) => U0_n_1724,
-      DI(0) => U0_n_1725,
+      DI(3) => U0_n_1716,
+      DI(2) => U0_n_1717,
+      DI(1) => U0_n_1718,
+      DI(0) => U0_n_1719,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_1035,
       S(2) => U0_n_1036,
@@ -333333,10 +333425,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1041,
       DI(0) => U0_n_1042,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_1703,
-      S(2) => U0_n_1704,
-      S(1) => U0_n_1705,
-      S(0) => U0_n_1706
+      S(3) => U0_n_1697,
+      S(2) => U0_n_1698,
+      S(1) => U0_n_1699,
+      S(0) => U0_n_1700
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333346,15 +333438,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1730,
-      DI(2) => U0_n_1731,
-      DI(1) => U0_n_1732,
-      DI(0) => U0_n_1733,
+      DI(3) => U0_n_1724,
+      DI(2) => U0_n_1725,
+      DI(1) => U0_n_1726,
+      DI(0) => U0_n_1727,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_1726,
-      S(2) => U0_n_1727,
-      S(1) => U0_n_1728,
-      S(0) => U0_n_1729
+      S(3) => U0_n_1720,
+      S(2) => U0_n_1721,
+      S(1) => U0_n_1722,
+      S(0) => U0_n_1723
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333364,15 +333456,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1738,
-      DI(2) => U0_n_1739,
-      DI(1) => U0_n_1740,
-      DI(0) => U0_n_1741,
+      DI(3) => U0_n_1732,
+      DI(2) => U0_n_1733,
+      DI(1) => U0_n_1734,
+      DI(0) => U0_n_1735,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_1734,
-      S(2) => U0_n_1735,
-      S(1) => U0_n_1736,
-      S(0) => U0_n_1737
+      S(3) => U0_n_1728,
+      S(2) => U0_n_1729,
+      S(1) => U0_n_1730,
+      S(0) => U0_n_1731
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333382,15 +333474,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1746,
-      DI(2) => U0_n_1747,
-      DI(1) => U0_n_1748,
-      DI(0) => U0_n_1749,
+      DI(3) => U0_n_1740,
+      DI(2) => U0_n_1741,
+      DI(1) => U0_n_1742,
+      DI(0) => U0_n_1743,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_1742,
-      S(2) => U0_n_1743,
-      S(1) => U0_n_1744,
-      S(0) => U0_n_1745
+      S(3) => U0_n_1736,
+      S(2) => U0_n_1737,
+      S(1) => U0_n_1738,
+      S(0) => U0_n_1739
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333405,10 +333497,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1045,
       DI(0) => U0_n_1046,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_1750,
-      S(2) => U0_n_1751,
-      S(1) => U0_n_1752,
-      S(0) => U0_n_1753
+      S(3) => U0_n_1744,
+      S(2) => U0_n_1745,
+      S(1) => U0_n_1746,
+      S(0) => U0_n_1747
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333423,10 +333515,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1049,
       DI(0) => U0_n_1050,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_1754,
-      S(2) => U0_n_1755,
-      S(1) => U0_n_1756,
-      S(0) => U0_n_1757
+      S(3) => U0_n_1748,
+      S(2) => U0_n_1749,
+      S(1) => U0_n_1750,
+      S(0) => U0_n_1751
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333441,10 +333533,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1053,
       DI(0) => U0_n_1054,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_1758,
-      S(2) => U0_n_1759,
-      S(1) => U0_n_1760,
-      S(0) => U0_n_1761
+      S(3) => U0_n_1752,
+      S(2) => U0_n_1753,
+      S(1) => U0_n_1754,
+      S(0) => U0_n_1755
     );
 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333459,10 +333551,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1057,
       DI(0) => U0_n_1058,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_1762,
-      S(2) => U0_n_1763,
-      S(1) => U0_n_1764,
-      S(0) => U0_n_1765
+      S(3) => U0_n_1756,
+      S(2) => U0_n_1757,
+      S(1) => U0_n_1758,
+      S(0) => U0_n_1759
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333495,10 +333587,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_699,
       DI(0) => U0_n_700,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1258,
-      S(2) => U0_n_1259,
-      S(1) => U0_n_1260,
-      S(0) => U0_n_1261
+      S(3) => U0_n_1254,
+      S(2) => U0_n_1255,
+      S(1) => U0_n_1256,
+      S(0) => U0_n_1257
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333513,10 +333605,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_695,
       DI(0) => U0_n_696,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1262,
-      S(2) => U0_n_1263,
-      S(1) => U0_n_1264,
-      S(0) => U0_n_1265
+      S(3) => U0_n_1258,
+      S(2) => U0_n_1259,
+      S(1) => U0_n_1260,
+      S(0) => U0_n_1261
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333531,9 +333623,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_719,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_1791,
-      S(2) => U0_n_1792,
-      S(1) => U0_n_1793,
+      S(3) => U0_n_1785,
+      S(2) => U0_n_1786,
+      S(1) => U0_n_1787,
       S(0) => U0_n_720
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -333549,10 +333641,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_715,
       DI(0) => U0_n_716,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_1794,
-      S(2) => U0_n_1795,
-      S(1) => U0_n_1796,
-      S(0) => U0_n_1797
+      S(3) => U0_n_1788,
+      S(2) => U0_n_1789,
+      S(1) => U0_n_1790,
+      S(0) => U0_n_1791
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333567,10 +333659,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_711,
       DI(0) => U0_n_712,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_1798,
-      S(2) => U0_n_1799,
-      S(1) => U0_n_1800,
-      S(0) => U0_n_1801
+      S(3) => U0_n_1792,
+      S(2) => U0_n_1793,
+      S(1) => U0_n_1794,
+      S(0) => U0_n_1795
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333585,10 +333677,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_707,
       DI(0) => U0_n_708,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_1802,
-      S(2) => U0_n_1803,
-      S(1) => U0_n_1804,
-      S(0) => U0_n_1805
+      S(3) => U0_n_1796,
+      S(2) => U0_n_1797,
+      S(1) => U0_n_1798,
+      S(0) => U0_n_1799
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333598,15 +333690,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1786,
+      DI(3) => U0_n_1780,
       DI(2) => U0_n_702,
       DI(1) => U0_n_703,
       DI(0) => U0_n_704,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_1782,
-      S(2) => U0_n_1783,
-      S(1) => U0_n_1784,
-      S(0) => U0_n_1785
+      S(3) => U0_n_1776,
+      S(2) => U0_n_1777,
+      S(1) => U0_n_1778,
+      S(0) => U0_n_1779
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333616,15 +333708,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1850,
-      DI(2) => U0_n_1851,
-      DI(1) => U0_n_1852,
-      DI(0) => U0_n_1853,
+      DI(3) => U0_n_1844,
+      DI(2) => U0_n_1845,
+      DI(1) => U0_n_1846,
+      DI(0) => U0_n_1847,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_1854,
-      S(2) => U0_n_1855,
-      S(1) => U0_n_1856,
-      S(0) => U0_n_1857
+      S(3) => U0_n_1848,
+      S(2) => U0_n_1849,
+      S(1) => U0_n_1850,
+      S(0) => U0_n_1851
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333634,15 +333726,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1858,
-      DI(2) => U0_n_1859,
-      DI(1) => U0_n_1860,
-      DI(0) => U0_n_1861,
+      DI(3) => U0_n_1852,
+      DI(2) => U0_n_1853,
+      DI(1) => U0_n_1854,
+      DI(0) => U0_n_1855,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_1862,
-      S(2) => U0_n_1863,
-      S(1) => U0_n_1864,
-      S(0) => U0_n_1865
+      S(3) => U0_n_1856,
+      S(2) => U0_n_1857,
+      S(1) => U0_n_1858,
+      S(0) => U0_n_1859
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333652,10 +333744,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1806,
-      DI(2) => U0_n_1807,
-      DI(1) => U0_n_1808,
-      DI(0) => U0_n_1809,
+      DI(3) => U0_n_1800,
+      DI(2) => U0_n_1801,
+      DI(1) => U0_n_1802,
+      DI(0) => U0_n_1803,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_1004,
       S(2) => U0_n_1005,
@@ -333675,10 +333767,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1010,
       DI(0) => U0_n_1011,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_1787,
-      S(2) => U0_n_1788,
-      S(1) => U0_n_1789,
-      S(0) => U0_n_1790
+      S(3) => U0_n_1781,
+      S(2) => U0_n_1782,
+      S(1) => U0_n_1783,
+      S(0) => U0_n_1784
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333688,15 +333780,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1814,
-      DI(2) => U0_n_1815,
-      DI(1) => U0_n_1816,
-      DI(0) => U0_n_1817,
+      DI(3) => U0_n_1808,
+      DI(2) => U0_n_1809,
+      DI(1) => U0_n_1810,
+      DI(0) => U0_n_1811,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_1810,
-      S(2) => U0_n_1811,
-      S(1) => U0_n_1812,
-      S(0) => U0_n_1813
+      S(3) => U0_n_1804,
+      S(2) => U0_n_1805,
+      S(1) => U0_n_1806,
+      S(0) => U0_n_1807
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333706,15 +333798,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1822,
-      DI(2) => U0_n_1823,
-      DI(1) => U0_n_1824,
-      DI(0) => U0_n_1825,
+      DI(3) => U0_n_1816,
+      DI(2) => U0_n_1817,
+      DI(1) => U0_n_1818,
+      DI(0) => U0_n_1819,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_1818,
-      S(2) => U0_n_1819,
-      S(1) => U0_n_1820,
-      S(0) => U0_n_1821
+      S(3) => U0_n_1812,
+      S(2) => U0_n_1813,
+      S(1) => U0_n_1814,
+      S(0) => U0_n_1815
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333724,15 +333816,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1830,
-      DI(2) => U0_n_1831,
-      DI(1) => U0_n_1832,
-      DI(0) => U0_n_1833,
+      DI(3) => U0_n_1824,
+      DI(2) => U0_n_1825,
+      DI(1) => U0_n_1826,
+      DI(0) => U0_n_1827,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_1826,
-      S(2) => U0_n_1827,
-      S(1) => U0_n_1828,
-      S(0) => U0_n_1829
+      S(3) => U0_n_1820,
+      S(2) => U0_n_1821,
+      S(1) => U0_n_1822,
+      S(0) => U0_n_1823
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333747,10 +333839,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1014,
       DI(0) => U0_n_1015,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_1834,
-      S(2) => U0_n_1835,
-      S(1) => U0_n_1836,
-      S(0) => U0_n_1837
+      S(3) => U0_n_1828,
+      S(2) => U0_n_1829,
+      S(1) => U0_n_1830,
+      S(0) => U0_n_1831
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333765,10 +333857,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1018,
       DI(0) => U0_n_1019,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_1838,
-      S(2) => U0_n_1839,
-      S(1) => U0_n_1840,
-      S(0) => U0_n_1841
+      S(3) => U0_n_1832,
+      S(2) => U0_n_1833,
+      S(1) => U0_n_1834,
+      S(0) => U0_n_1835
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333783,10 +333875,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1022,
       DI(0) => U0_n_1023,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_1842,
-      S(2) => U0_n_1843,
-      S(1) => U0_n_1844,
-      S(0) => U0_n_1845
+      S(3) => U0_n_1836,
+      S(2) => U0_n_1837,
+      S(1) => U0_n_1838,
+      S(0) => U0_n_1839
     );
 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333801,10 +333893,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1026,
       DI(0) => U0_n_1027,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_1846,
-      S(2) => U0_n_1847,
-      S(1) => U0_n_1848,
-      S(0) => U0_n_1849
+      S(3) => U0_n_1840,
+      S(2) => U0_n_1841,
+      S(1) => U0_n_1842,
+      S(0) => U0_n_1843
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333837,10 +333929,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_755,
       DI(0) => U0_n_756,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1274,
-      S(2) => U0_n_1275,
-      S(1) => U0_n_1276,
-      S(0) => U0_n_1277
+      S(3) => U0_n_1270,
+      S(2) => U0_n_1271,
+      S(1) => U0_n_1272,
+      S(0) => U0_n_1273
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333855,10 +333947,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_751,
       DI(0) => U0_n_752,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1278,
-      S(2) => U0_n_1279,
-      S(1) => U0_n_1280,
-      S(0) => U0_n_1281
+      S(3) => U0_n_1274,
+      S(2) => U0_n_1275,
+      S(1) => U0_n_1276,
+      S(0) => U0_n_1277
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333873,9 +333965,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_775,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_1875,
-      S(2) => U0_n_1876,
-      S(1) => U0_n_1877,
+      S(3) => U0_n_1869,
+      S(2) => U0_n_1870,
+      S(1) => U0_n_1871,
       S(0) => U0_n_776
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -333891,10 +333983,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_771,
       DI(0) => U0_n_772,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_1878,
-      S(2) => U0_n_1879,
-      S(1) => U0_n_1880,
-      S(0) => U0_n_1881
+      S(3) => U0_n_1872,
+      S(2) => U0_n_1873,
+      S(1) => U0_n_1874,
+      S(0) => U0_n_1875
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333909,10 +334001,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_767,
       DI(0) => U0_n_768,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_1882,
-      S(2) => U0_n_1883,
-      S(1) => U0_n_1884,
-      S(0) => U0_n_1885
+      S(3) => U0_n_1876,
+      S(2) => U0_n_1877,
+      S(1) => U0_n_1878,
+      S(0) => U0_n_1879
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333927,10 +334019,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_763,
       DI(0) => U0_n_764,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_1886,
-      S(2) => U0_n_1887,
-      S(1) => U0_n_1888,
-      S(0) => U0_n_1889
+      S(3) => U0_n_1880,
+      S(2) => U0_n_1881,
+      S(1) => U0_n_1882,
+      S(0) => U0_n_1883
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333940,15 +334032,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1870,
+      DI(3) => U0_n_1864,
       DI(2) => U0_n_758,
       DI(1) => U0_n_759,
       DI(0) => U0_n_760,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_1866,
-      S(2) => U0_n_1867,
-      S(1) => U0_n_1868,
-      S(0) => U0_n_1869
+      S(3) => U0_n_1860,
+      S(2) => U0_n_1861,
+      S(1) => U0_n_1862,
+      S(0) => U0_n_1863
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333958,15 +334050,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1934,
-      DI(2) => U0_n_1935,
-      DI(1) => U0_n_1936,
-      DI(0) => U0_n_1937,
+      DI(3) => U0_n_1928,
+      DI(2) => U0_n_1929,
+      DI(1) => U0_n_1930,
+      DI(0) => U0_n_1931,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_1938,
-      S(2) => U0_n_1939,
-      S(1) => U0_n_1940,
-      S(0) => U0_n_1941
+      S(3) => U0_n_1932,
+      S(2) => U0_n_1933,
+      S(1) => U0_n_1934,
+      S(0) => U0_n_1935
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333976,15 +334068,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1942,
-      DI(2) => U0_n_1943,
-      DI(1) => U0_n_1944,
-      DI(0) => U0_n_1945,
+      DI(3) => U0_n_1936,
+      DI(2) => U0_n_1937,
+      DI(1) => U0_n_1938,
+      DI(0) => U0_n_1939,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_1946,
-      S(2) => U0_n_1947,
-      S(1) => U0_n_1948,
-      S(0) => U0_n_1949
+      S(3) => U0_n_1940,
+      S(2) => U0_n_1941,
+      S(1) => U0_n_1942,
+      S(0) => U0_n_1943
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -333994,10 +334086,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1890,
-      DI(2) => U0_n_1891,
-      DI(1) => U0_n_1892,
-      DI(0) => U0_n_1893,
+      DI(3) => U0_n_1884,
+      DI(2) => U0_n_1885,
+      DI(1) => U0_n_1886,
+      DI(0) => U0_n_1887,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_1066,
       S(2) => U0_n_1067,
@@ -334017,10 +334109,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1072,
       DI(0) => U0_n_1073,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_1871,
-      S(2) => U0_n_1872,
-      S(1) => U0_n_1873,
-      S(0) => U0_n_1874
+      S(3) => U0_n_1865,
+      S(2) => U0_n_1866,
+      S(1) => U0_n_1867,
+      S(0) => U0_n_1868
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334030,15 +334122,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1898,
-      DI(2) => U0_n_1899,
-      DI(1) => U0_n_1900,
-      DI(0) => U0_n_1901,
+      DI(3) => U0_n_1892,
+      DI(2) => U0_n_1893,
+      DI(1) => U0_n_1894,
+      DI(0) => U0_n_1895,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_1894,
-      S(2) => U0_n_1895,
-      S(1) => U0_n_1896,
-      S(0) => U0_n_1897
+      S(3) => U0_n_1888,
+      S(2) => U0_n_1889,
+      S(1) => U0_n_1890,
+      S(0) => U0_n_1891
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334048,15 +334140,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1906,
-      DI(2) => U0_n_1907,
-      DI(1) => U0_n_1908,
-      DI(0) => U0_n_1909,
+      DI(3) => U0_n_1900,
+      DI(2) => U0_n_1901,
+      DI(1) => U0_n_1902,
+      DI(0) => U0_n_1903,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_1902,
-      S(2) => U0_n_1903,
-      S(1) => U0_n_1904,
-      S(0) => U0_n_1905
+      S(3) => U0_n_1896,
+      S(2) => U0_n_1897,
+      S(1) => U0_n_1898,
+      S(0) => U0_n_1899
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334066,15 +334158,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1914,
-      DI(2) => U0_n_1915,
-      DI(1) => U0_n_1916,
-      DI(0) => U0_n_1917,
+      DI(3) => U0_n_1908,
+      DI(2) => U0_n_1909,
+      DI(1) => U0_n_1910,
+      DI(0) => U0_n_1911,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_1910,
-      S(2) => U0_n_1911,
-      S(1) => U0_n_1912,
-      S(0) => U0_n_1913
+      S(3) => U0_n_1904,
+      S(2) => U0_n_1905,
+      S(1) => U0_n_1906,
+      S(0) => U0_n_1907
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334089,10 +334181,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1076,
       DI(0) => U0_n_1077,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_1918,
-      S(2) => U0_n_1919,
-      S(1) => U0_n_1920,
-      S(0) => U0_n_1921
+      S(3) => U0_n_1912,
+      S(2) => U0_n_1913,
+      S(1) => U0_n_1914,
+      S(0) => U0_n_1915
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334107,10 +334199,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1080,
       DI(0) => U0_n_1081,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_1922,
-      S(2) => U0_n_1923,
-      S(1) => U0_n_1924,
-      S(0) => U0_n_1925
+      S(3) => U0_n_1916,
+      S(2) => U0_n_1917,
+      S(1) => U0_n_1918,
+      S(0) => U0_n_1919
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334125,10 +334217,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1084,
       DI(0) => U0_n_1085,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_1926,
-      S(2) => U0_n_1927,
-      S(1) => U0_n_1928,
-      S(0) => U0_n_1929
+      S(3) => U0_n_1920,
+      S(2) => U0_n_1921,
+      S(1) => U0_n_1922,
+      S(0) => U0_n_1923
     );
 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334143,10 +334235,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1088,
       DI(0) => U0_n_1089,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_1930,
-      S(2) => U0_n_1931,
-      S(1) => U0_n_1932,
-      S(0) => U0_n_1933
+      S(3) => U0_n_1924,
+      S(2) => U0_n_1925,
+      S(1) => U0_n_1926,
+      S(0) => U0_n_1927
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334179,10 +334271,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_811,
       DI(0) => U0_n_812,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1290,
-      S(2) => U0_n_1291,
-      S(1) => U0_n_1292,
-      S(0) => U0_n_1293
+      S(3) => U0_n_1286,
+      S(2) => U0_n_1287,
+      S(1) => U0_n_1288,
+      S(0) => U0_n_1289
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334197,10 +334289,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_807,
       DI(0) => U0_n_808,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1294,
-      S(2) => U0_n_1295,
-      S(1) => U0_n_1296,
-      S(0) => U0_n_1297
+      S(3) => U0_n_1290,
+      S(2) => U0_n_1291,
+      S(1) => U0_n_1292,
+      S(0) => U0_n_1293
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334215,9 +334307,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_831,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_1959,
-      S(2) => U0_n_1960,
-      S(1) => U0_n_1961,
+      S(3) => U0_n_1953,
+      S(2) => U0_n_1954,
+      S(1) => U0_n_1955,
       S(0) => U0_n_832
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -334233,10 +334325,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_827,
       DI(0) => U0_n_828,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_1962,
-      S(2) => U0_n_1963,
-      S(1) => U0_n_1964,
-      S(0) => U0_n_1965
+      S(3) => U0_n_1956,
+      S(2) => U0_n_1957,
+      S(1) => U0_n_1958,
+      S(0) => U0_n_1959
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334251,10 +334343,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_823,
       DI(0) => U0_n_824,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_1966,
-      S(2) => U0_n_1967,
-      S(1) => U0_n_1968,
-      S(0) => U0_n_1969
+      S(3) => U0_n_1960,
+      S(2) => U0_n_1961,
+      S(1) => U0_n_1962,
+      S(0) => U0_n_1963
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334269,10 +334361,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_819,
       DI(0) => U0_n_820,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_1970,
-      S(2) => U0_n_1971,
-      S(1) => U0_n_1972,
-      S(0) => U0_n_1973
+      S(3) => U0_n_1964,
+      S(2) => U0_n_1965,
+      S(1) => U0_n_1966,
+      S(0) => U0_n_1967
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334282,15 +334374,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1954,
+      DI(3) => U0_n_1948,
       DI(2) => U0_n_814,
       DI(1) => U0_n_815,
       DI(0) => U0_n_816,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_1950,
-      S(2) => U0_n_1951,
-      S(1) => U0_n_1952,
-      S(0) => U0_n_1953
+      S(3) => U0_n_1944,
+      S(2) => U0_n_1945,
+      S(1) => U0_n_1946,
+      S(0) => U0_n_1947
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334300,15 +334392,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2018,
-      DI(2) => U0_n_2019,
-      DI(1) => U0_n_2020,
-      DI(0) => U0_n_2021,
+      DI(3) => U0_n_2012,
+      DI(2) => U0_n_2013,
+      DI(1) => U0_n_2014,
+      DI(0) => U0_n_2015,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2022,
-      S(2) => U0_n_2023,
-      S(1) => U0_n_2024,
-      S(0) => U0_n_2025
+      S(3) => U0_n_2016,
+      S(2) => U0_n_2017,
+      S(1) => U0_n_2018,
+      S(0) => U0_n_2019
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334318,15 +334410,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2026,
-      DI(2) => U0_n_2027,
-      DI(1) => U0_n_2028,
-      DI(0) => U0_n_2029,
+      DI(3) => U0_n_2020,
+      DI(2) => U0_n_2021,
+      DI(1) => U0_n_2022,
+      DI(0) => U0_n_2023,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2030,
-      S(2) => U0_n_2031,
-      S(1) => U0_n_2032,
-      S(0) => U0_n_2033
+      S(3) => U0_n_2024,
+      S(2) => U0_n_2025,
+      S(1) => U0_n_2026,
+      S(0) => U0_n_2027
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334336,10 +334428,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1974,
-      DI(2) => U0_n_1975,
-      DI(1) => U0_n_1976,
-      DI(0) => U0_n_1977,
+      DI(3) => U0_n_1968,
+      DI(2) => U0_n_1969,
+      DI(1) => U0_n_1970,
+      DI(0) => U0_n_1971,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_1128,
       S(2) => U0_n_1129,
@@ -334359,10 +334451,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1134,
       DI(0) => U0_n_1135,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_1955,
-      S(2) => U0_n_1956,
-      S(1) => U0_n_1957,
-      S(0) => U0_n_1958
+      S(3) => U0_n_1949,
+      S(2) => U0_n_1950,
+      S(1) => U0_n_1951,
+      S(0) => U0_n_1952
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334372,15 +334464,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1982,
-      DI(2) => U0_n_1983,
-      DI(1) => U0_n_1984,
-      DI(0) => U0_n_1985,
+      DI(3) => U0_n_1976,
+      DI(2) => U0_n_1977,
+      DI(1) => U0_n_1978,
+      DI(0) => U0_n_1979,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_1978,
-      S(2) => U0_n_1979,
-      S(1) => U0_n_1980,
-      S(0) => U0_n_1981
+      S(3) => U0_n_1972,
+      S(2) => U0_n_1973,
+      S(1) => U0_n_1974,
+      S(0) => U0_n_1975
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334390,15 +334482,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1990,
-      DI(2) => U0_n_1991,
-      DI(1) => U0_n_1992,
-      DI(0) => U0_n_1993,
+      DI(3) => U0_n_1984,
+      DI(2) => U0_n_1985,
+      DI(1) => U0_n_1986,
+      DI(0) => U0_n_1987,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_1986,
-      S(2) => U0_n_1987,
-      S(1) => U0_n_1988,
-      S(0) => U0_n_1989
+      S(3) => U0_n_1980,
+      S(2) => U0_n_1981,
+      S(1) => U0_n_1982,
+      S(0) => U0_n_1983
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334408,15 +334500,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1998,
-      DI(2) => U0_n_1999,
-      DI(1) => U0_n_2000,
-      DI(0) => U0_n_2001,
+      DI(3) => U0_n_1992,
+      DI(2) => U0_n_1993,
+      DI(1) => U0_n_1994,
+      DI(0) => U0_n_1995,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_1994,
-      S(2) => U0_n_1995,
-      S(1) => U0_n_1996,
-      S(0) => U0_n_1997
+      S(3) => U0_n_1988,
+      S(2) => U0_n_1989,
+      S(1) => U0_n_1990,
+      S(0) => U0_n_1991
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334431,10 +334523,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1138,
       DI(0) => U0_n_1139,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2002,
-      S(2) => U0_n_2003,
-      S(1) => U0_n_2004,
-      S(0) => U0_n_2005
+      S(3) => U0_n_1996,
+      S(2) => U0_n_1997,
+      S(1) => U0_n_1998,
+      S(0) => U0_n_1999
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334449,10 +334541,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1142,
       DI(0) => U0_n_1143,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2006,
-      S(2) => U0_n_2007,
-      S(1) => U0_n_2008,
-      S(0) => U0_n_2009
+      S(3) => U0_n_2000,
+      S(2) => U0_n_2001,
+      S(1) => U0_n_2002,
+      S(0) => U0_n_2003
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334467,10 +334559,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1146,
       DI(0) => U0_n_1147,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2010,
-      S(2) => U0_n_2011,
-      S(1) => U0_n_2012,
-      S(0) => U0_n_2013
+      S(3) => U0_n_2004,
+      S(2) => U0_n_2005,
+      S(1) => U0_n_2006,
+      S(0) => U0_n_2007
     );
 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334485,10 +334577,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1150,
       DI(0) => U0_n_1151,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2014,
-      S(2) => U0_n_2015,
-      S(1) => U0_n_2016,
-      S(0) => U0_n_2017
+      S(3) => U0_n_2008,
+      S(2) => U0_n_2009,
+      S(1) => U0_n_2010,
+      S(0) => U0_n_2011
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334521,10 +334613,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_783,
       DI(0) => U0_n_784,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1282,
-      S(2) => U0_n_1283,
-      S(1) => U0_n_1284,
-      S(0) => U0_n_1285
+      S(3) => U0_n_1278,
+      S(2) => U0_n_1279,
+      S(1) => U0_n_1280,
+      S(0) => U0_n_1281
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334539,10 +334631,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_779,
       DI(0) => U0_n_780,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1286,
-      S(2) => U0_n_1287,
-      S(1) => U0_n_1288,
-      S(0) => U0_n_1289
+      S(3) => U0_n_1282,
+      S(2) => U0_n_1283,
+      S(1) => U0_n_1284,
+      S(0) => U0_n_1285
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334557,9 +334649,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_803,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2043,
-      S(2) => U0_n_2044,
-      S(1) => U0_n_2045,
+      S(3) => U0_n_2037,
+      S(2) => U0_n_2038,
+      S(1) => U0_n_2039,
       S(0) => U0_n_804
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -334575,10 +334667,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_799,
       DI(0) => U0_n_800,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2046,
-      S(2) => U0_n_2047,
-      S(1) => U0_n_2048,
-      S(0) => U0_n_2049
+      S(3) => U0_n_2040,
+      S(2) => U0_n_2041,
+      S(1) => U0_n_2042,
+      S(0) => U0_n_2043
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334593,10 +334685,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_795,
       DI(0) => U0_n_796,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2050,
-      S(2) => U0_n_2051,
-      S(1) => U0_n_2052,
-      S(0) => U0_n_2053
+      S(3) => U0_n_2044,
+      S(2) => U0_n_2045,
+      S(1) => U0_n_2046,
+      S(0) => U0_n_2047
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334611,10 +334703,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_791,
       DI(0) => U0_n_792,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2054,
-      S(2) => U0_n_2055,
-      S(1) => U0_n_2056,
-      S(0) => U0_n_2057
+      S(3) => U0_n_2048,
+      S(2) => U0_n_2049,
+      S(1) => U0_n_2050,
+      S(0) => U0_n_2051
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334624,15 +334716,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2038,
+      DI(3) => U0_n_2032,
       DI(2) => U0_n_786,
       DI(1) => U0_n_787,
       DI(0) => U0_n_788,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2034,
-      S(2) => U0_n_2035,
-      S(1) => U0_n_2036,
-      S(0) => U0_n_2037
+      S(3) => U0_n_2028,
+      S(2) => U0_n_2029,
+      S(1) => U0_n_2030,
+      S(0) => U0_n_2031
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334642,15 +334734,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2102,
-      DI(2) => U0_n_2103,
-      DI(1) => U0_n_2104,
-      DI(0) => U0_n_2105,
+      DI(3) => U0_n_2096,
+      DI(2) => U0_n_2097,
+      DI(1) => U0_n_2098,
+      DI(0) => U0_n_2099,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2106,
-      S(2) => U0_n_2107,
-      S(1) => U0_n_2108,
-      S(0) => U0_n_2109
+      S(3) => U0_n_2100,
+      S(2) => U0_n_2101,
+      S(1) => U0_n_2102,
+      S(0) => U0_n_2103
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334660,15 +334752,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2110,
-      DI(2) => U0_n_2111,
-      DI(1) => U0_n_2112,
-      DI(0) => U0_n_2113,
+      DI(3) => U0_n_2104,
+      DI(2) => U0_n_2105,
+      DI(1) => U0_n_2106,
+      DI(0) => U0_n_2107,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2114,
-      S(2) => U0_n_2115,
-      S(1) => U0_n_2116,
-      S(0) => U0_n_2117
+      S(3) => U0_n_2108,
+      S(2) => U0_n_2109,
+      S(1) => U0_n_2110,
+      S(0) => U0_n_2111
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334678,10 +334770,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2058,
-      DI(2) => U0_n_2059,
-      DI(1) => U0_n_2060,
-      DI(0) => U0_n_2061,
+      DI(3) => U0_n_2052,
+      DI(2) => U0_n_2053,
+      DI(1) => U0_n_2054,
+      DI(0) => U0_n_2055,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_1097,
       S(2) => U0_n_1098,
@@ -334701,10 +334793,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1103,
       DI(0) => U0_n_1104,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2039,
-      S(2) => U0_n_2040,
-      S(1) => U0_n_2041,
-      S(0) => U0_n_2042
+      S(3) => U0_n_2033,
+      S(2) => U0_n_2034,
+      S(1) => U0_n_2035,
+      S(0) => U0_n_2036
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334714,15 +334806,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2066,
-      DI(2) => U0_n_2067,
-      DI(1) => U0_n_2068,
-      DI(0) => U0_n_2069,
+      DI(3) => U0_n_2060,
+      DI(2) => U0_n_2061,
+      DI(1) => U0_n_2062,
+      DI(0) => U0_n_2063,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2062,
-      S(2) => U0_n_2063,
-      S(1) => U0_n_2064,
-      S(0) => U0_n_2065
+      S(3) => U0_n_2056,
+      S(2) => U0_n_2057,
+      S(1) => U0_n_2058,
+      S(0) => U0_n_2059
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334732,15 +334824,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2074,
-      DI(2) => U0_n_2075,
-      DI(1) => U0_n_2076,
-      DI(0) => U0_n_2077,
+      DI(3) => U0_n_2068,
+      DI(2) => U0_n_2069,
+      DI(1) => U0_n_2070,
+      DI(0) => U0_n_2071,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2070,
-      S(2) => U0_n_2071,
-      S(1) => U0_n_2072,
-      S(0) => U0_n_2073
+      S(3) => U0_n_2064,
+      S(2) => U0_n_2065,
+      S(1) => U0_n_2066,
+      S(0) => U0_n_2067
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334750,15 +334842,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2082,
-      DI(2) => U0_n_2083,
-      DI(1) => U0_n_2084,
-      DI(0) => U0_n_2085,
+      DI(3) => U0_n_2076,
+      DI(2) => U0_n_2077,
+      DI(1) => U0_n_2078,
+      DI(0) => U0_n_2079,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2078,
-      S(2) => U0_n_2079,
-      S(1) => U0_n_2080,
-      S(0) => U0_n_2081
+      S(3) => U0_n_2072,
+      S(2) => U0_n_2073,
+      S(1) => U0_n_2074,
+      S(0) => U0_n_2075
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334773,10 +334865,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1107,
       DI(0) => U0_n_1108,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2086,
-      S(2) => U0_n_2087,
-      S(1) => U0_n_2088,
-      S(0) => U0_n_2089
+      S(3) => U0_n_2080,
+      S(2) => U0_n_2081,
+      S(1) => U0_n_2082,
+      S(0) => U0_n_2083
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334791,10 +334883,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1111,
       DI(0) => U0_n_1112,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2090,
-      S(2) => U0_n_2091,
-      S(1) => U0_n_2092,
-      S(0) => U0_n_2093
+      S(3) => U0_n_2084,
+      S(2) => U0_n_2085,
+      S(1) => U0_n_2086,
+      S(0) => U0_n_2087
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334809,10 +334901,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1115,
       DI(0) => U0_n_1116,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2094,
-      S(2) => U0_n_2095,
-      S(1) => U0_n_2096,
-      S(0) => U0_n_2097
+      S(3) => U0_n_2088,
+      S(2) => U0_n_2089,
+      S(1) => U0_n_2090,
+      S(0) => U0_n_2091
     );
 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334827,10 +334919,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_1119,
       DI(0) => U0_n_1120,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2098,
-      S(2) => U0_n_2099,
-      S(1) => U0_n_2100,
-      S(0) => U0_n_2101
+      S(3) => U0_n_2092,
+      S(2) => U0_n_2093,
+      S(1) => U0_n_2094,
+      S(0) => U0_n_2095
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334863,10 +334955,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_587,
       DI(0) => U0_n_588,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1226,
-      S(2) => U0_n_1227,
-      S(1) => U0_n_1228,
-      S(0) => U0_n_1229
+      S(3) => U0_n_1222,
+      S(2) => U0_n_1223,
+      S(1) => U0_n_1224,
+      S(0) => U0_n_1225
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334881,10 +334973,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_583,
       DI(0) => U0_n_584,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1230,
-      S(2) => U0_n_1231,
-      S(1) => U0_n_1232,
-      S(0) => U0_n_1233
+      S(3) => U0_n_1226,
+      S(2) => U0_n_1227,
+      S(1) => U0_n_1228,
+      S(0) => U0_n_1229
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334899,9 +334991,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_607,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2127,
-      S(2) => U0_n_2128,
-      S(1) => U0_n_2129,
+      S(3) => U0_n_2121,
+      S(2) => U0_n_2122,
+      S(1) => U0_n_2123,
       S(0) => U0_n_608
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -334917,10 +335009,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_603,
       DI(0) => U0_n_604,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2130,
-      S(2) => U0_n_2131,
-      S(1) => U0_n_2132,
-      S(0) => U0_n_2133
+      S(3) => U0_n_2124,
+      S(2) => U0_n_2125,
+      S(1) => U0_n_2126,
+      S(0) => U0_n_2127
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334935,10 +335027,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_599,
       DI(0) => U0_n_600,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2134,
-      S(2) => U0_n_2135,
-      S(1) => U0_n_2136,
-      S(0) => U0_n_2137
+      S(3) => U0_n_2128,
+      S(2) => U0_n_2129,
+      S(1) => U0_n_2130,
+      S(0) => U0_n_2131
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334953,10 +335045,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_595,
       DI(0) => U0_n_596,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2138,
-      S(2) => U0_n_2139,
-      S(1) => U0_n_2140,
-      S(0) => U0_n_2141
+      S(3) => U0_n_2132,
+      S(2) => U0_n_2133,
+      S(1) => U0_n_2134,
+      S(0) => U0_n_2135
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334966,15 +335058,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2122,
+      DI(3) => U0_n_2116,
       DI(2) => U0_n_590,
       DI(1) => U0_n_591,
       DI(0) => U0_n_592,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2118,
-      S(2) => U0_n_2119,
-      S(1) => U0_n_2120,
-      S(0) => U0_n_2121
+      S(3) => U0_n_2112,
+      S(2) => U0_n_2113,
+      S(1) => U0_n_2114,
+      S(0) => U0_n_2115
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -334984,15 +335076,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2186,
-      DI(2) => U0_n_2187,
-      DI(1) => U0_n_2188,
-      DI(0) => U0_n_2189,
+      DI(3) => U0_n_2180,
+      DI(2) => U0_n_2181,
+      DI(1) => U0_n_2182,
+      DI(0) => U0_n_2183,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2190,
-      S(2) => U0_n_2191,
-      S(1) => U0_n_2192,
-      S(0) => U0_n_2193
+      S(3) => U0_n_2184,
+      S(2) => U0_n_2185,
+      S(1) => U0_n_2186,
+      S(0) => U0_n_2187
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335002,15 +335094,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2194,
-      DI(2) => U0_n_2195,
-      DI(1) => U0_n_2196,
-      DI(0) => U0_n_2197,
+      DI(3) => U0_n_2188,
+      DI(2) => U0_n_2189,
+      DI(1) => U0_n_2190,
+      DI(0) => U0_n_2191,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2198,
-      S(2) => U0_n_2199,
-      S(1) => U0_n_2200,
-      S(0) => U0_n_2201
+      S(3) => U0_n_2192,
+      S(2) => U0_n_2193,
+      S(1) => U0_n_2194,
+      S(0) => U0_n_2195
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335020,10 +335112,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2142,
-      DI(2) => U0_n_2143,
-      DI(1) => U0_n_2144,
-      DI(0) => U0_n_2145,
+      DI(3) => U0_n_2136,
+      DI(2) => U0_n_2137,
+      DI(1) => U0_n_2138,
+      DI(0) => U0_n_2139,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_880,
       S(2) => U0_n_881,
@@ -335043,10 +335135,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_886,
       DI(0) => U0_n_887,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2123,
-      S(2) => U0_n_2124,
-      S(1) => U0_n_2125,
-      S(0) => U0_n_2126
+      S(3) => U0_n_2117,
+      S(2) => U0_n_2118,
+      S(1) => U0_n_2119,
+      S(0) => U0_n_2120
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335056,15 +335148,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2150,
-      DI(2) => U0_n_2151,
-      DI(1) => U0_n_2152,
-      DI(0) => U0_n_2153,
+      DI(3) => U0_n_2144,
+      DI(2) => U0_n_2145,
+      DI(1) => U0_n_2146,
+      DI(0) => U0_n_2147,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2146,
-      S(2) => U0_n_2147,
-      S(1) => U0_n_2148,
-      S(0) => U0_n_2149
+      S(3) => U0_n_2140,
+      S(2) => U0_n_2141,
+      S(1) => U0_n_2142,
+      S(0) => U0_n_2143
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335074,15 +335166,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2158,
-      DI(2) => U0_n_2159,
-      DI(1) => U0_n_2160,
-      DI(0) => U0_n_2161,
+      DI(3) => U0_n_2152,
+      DI(2) => U0_n_2153,
+      DI(1) => U0_n_2154,
+      DI(0) => U0_n_2155,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2154,
-      S(2) => U0_n_2155,
-      S(1) => U0_n_2156,
-      S(0) => U0_n_2157
+      S(3) => U0_n_2148,
+      S(2) => U0_n_2149,
+      S(1) => U0_n_2150,
+      S(0) => U0_n_2151
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335092,15 +335184,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2166,
-      DI(2) => U0_n_2167,
-      DI(1) => U0_n_2168,
-      DI(0) => U0_n_2169,
+      DI(3) => U0_n_2160,
+      DI(2) => U0_n_2161,
+      DI(1) => U0_n_2162,
+      DI(0) => U0_n_2163,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2162,
-      S(2) => U0_n_2163,
-      S(1) => U0_n_2164,
-      S(0) => U0_n_2165
+      S(3) => U0_n_2156,
+      S(2) => U0_n_2157,
+      S(1) => U0_n_2158,
+      S(0) => U0_n_2159
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335115,10 +335207,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_890,
       DI(0) => U0_n_891,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2170,
-      S(2) => U0_n_2171,
-      S(1) => U0_n_2172,
-      S(0) => U0_n_2173
+      S(3) => U0_n_2164,
+      S(2) => U0_n_2165,
+      S(1) => U0_n_2166,
+      S(0) => U0_n_2167
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335133,10 +335225,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_894,
       DI(0) => U0_n_895,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2174,
-      S(2) => U0_n_2175,
-      S(1) => U0_n_2176,
-      S(0) => U0_n_2177
+      S(3) => U0_n_2168,
+      S(2) => U0_n_2169,
+      S(1) => U0_n_2170,
+      S(0) => U0_n_2171
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335151,10 +335243,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_898,
       DI(0) => U0_n_899,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2178,
-      S(2) => U0_n_2179,
-      S(1) => U0_n_2180,
-      S(0) => U0_n_2181
+      S(3) => U0_n_2172,
+      S(2) => U0_n_2173,
+      S(1) => U0_n_2174,
+      S(0) => U0_n_2175
     );
 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335169,10 +335261,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_902,
       DI(0) => U0_n_903,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2182,
-      S(2) => U0_n_2183,
-      S(1) => U0_n_2184,
-      S(0) => U0_n_2185
+      S(3) => U0_n_2176,
+      S(2) => U0_n_2177,
+      S(1) => U0_n_2178,
+      S(0) => U0_n_2179
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335205,10 +335297,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_643,
       DI(0) => U0_n_644,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1242,
-      S(2) => U0_n_1243,
-      S(1) => U0_n_1244,
-      S(0) => U0_n_1245
+      S(3) => U0_n_1238,
+      S(2) => U0_n_1239,
+      S(1) => U0_n_1240,
+      S(0) => U0_n_1241
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335223,10 +335315,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_639,
       DI(0) => U0_n_640,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1246,
-      S(2) => U0_n_1247,
-      S(1) => U0_n_1248,
-      S(0) => U0_n_1249
+      S(3) => U0_n_1242,
+      S(2) => U0_n_1243,
+      S(1) => U0_n_1244,
+      S(0) => U0_n_1245
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335241,9 +335333,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_663,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2211,
-      S(2) => U0_n_2212,
-      S(1) => U0_n_2213,
+      S(3) => U0_n_2205,
+      S(2) => U0_n_2206,
+      S(1) => U0_n_2207,
       S(0) => U0_n_664
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -335259,10 +335351,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_659,
       DI(0) => U0_n_660,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2214,
-      S(2) => U0_n_2215,
-      S(1) => U0_n_2216,
-      S(0) => U0_n_2217
+      S(3) => U0_n_2208,
+      S(2) => U0_n_2209,
+      S(1) => U0_n_2210,
+      S(0) => U0_n_2211
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335277,10 +335369,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_655,
       DI(0) => U0_n_656,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2218,
-      S(2) => U0_n_2219,
-      S(1) => U0_n_2220,
-      S(0) => U0_n_2221
+      S(3) => U0_n_2212,
+      S(2) => U0_n_2213,
+      S(1) => U0_n_2214,
+      S(0) => U0_n_2215
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335295,10 +335387,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_651,
       DI(0) => U0_n_652,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2222,
-      S(2) => U0_n_2223,
-      S(1) => U0_n_2224,
-      S(0) => U0_n_2225
+      S(3) => U0_n_2216,
+      S(2) => U0_n_2217,
+      S(1) => U0_n_2218,
+      S(0) => U0_n_2219
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335308,15 +335400,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2206,
+      DI(3) => U0_n_2200,
       DI(2) => U0_n_646,
       DI(1) => U0_n_647,
       DI(0) => U0_n_648,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2202,
-      S(2) => U0_n_2203,
-      S(1) => U0_n_2204,
-      S(0) => U0_n_2205
+      S(3) => U0_n_2196,
+      S(2) => U0_n_2197,
+      S(1) => U0_n_2198,
+      S(0) => U0_n_2199
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335326,15 +335418,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2270,
-      DI(2) => U0_n_2271,
-      DI(1) => U0_n_2272,
-      DI(0) => U0_n_2273,
+      DI(3) => U0_n_2264,
+      DI(2) => U0_n_2265,
+      DI(1) => U0_n_2266,
+      DI(0) => U0_n_2267,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2274,
-      S(2) => U0_n_2275,
-      S(1) => U0_n_2276,
-      S(0) => U0_n_2277
+      S(3) => U0_n_2268,
+      S(2) => U0_n_2269,
+      S(1) => U0_n_2270,
+      S(0) => U0_n_2271
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335344,15 +335436,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2278,
-      DI(2) => U0_n_2279,
-      DI(1) => U0_n_2280,
-      DI(0) => U0_n_2281,
+      DI(3) => U0_n_2272,
+      DI(2) => U0_n_2273,
+      DI(1) => U0_n_2274,
+      DI(0) => U0_n_2275,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2282,
-      S(2) => U0_n_2283,
-      S(1) => U0_n_2284,
-      S(0) => U0_n_2285
+      S(3) => U0_n_2276,
+      S(2) => U0_n_2277,
+      S(1) => U0_n_2278,
+      S(0) => U0_n_2279
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335362,10 +335454,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2226,
-      DI(2) => U0_n_2227,
-      DI(1) => U0_n_2228,
-      DI(0) => U0_n_2229,
+      DI(3) => U0_n_2220,
+      DI(2) => U0_n_2221,
+      DI(1) => U0_n_2222,
+      DI(0) => U0_n_2223,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_942,
       S(2) => U0_n_943,
@@ -335385,10 +335477,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_948,
       DI(0) => U0_n_949,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2207,
-      S(2) => U0_n_2208,
-      S(1) => U0_n_2209,
-      S(0) => U0_n_2210
+      S(3) => U0_n_2201,
+      S(2) => U0_n_2202,
+      S(1) => U0_n_2203,
+      S(0) => U0_n_2204
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335398,15 +335490,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2234,
-      DI(2) => U0_n_2235,
-      DI(1) => U0_n_2236,
-      DI(0) => U0_n_2237,
+      DI(3) => U0_n_2228,
+      DI(2) => U0_n_2229,
+      DI(1) => U0_n_2230,
+      DI(0) => U0_n_2231,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2230,
-      S(2) => U0_n_2231,
-      S(1) => U0_n_2232,
-      S(0) => U0_n_2233
+      S(3) => U0_n_2224,
+      S(2) => U0_n_2225,
+      S(1) => U0_n_2226,
+      S(0) => U0_n_2227
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335416,15 +335508,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2242,
-      DI(2) => U0_n_2243,
-      DI(1) => U0_n_2244,
-      DI(0) => U0_n_2245,
+      DI(3) => U0_n_2236,
+      DI(2) => U0_n_2237,
+      DI(1) => U0_n_2238,
+      DI(0) => U0_n_2239,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2238,
-      S(2) => U0_n_2239,
-      S(1) => U0_n_2240,
-      S(0) => U0_n_2241
+      S(3) => U0_n_2232,
+      S(2) => U0_n_2233,
+      S(1) => U0_n_2234,
+      S(0) => U0_n_2235
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335434,15 +335526,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2250,
-      DI(2) => U0_n_2251,
-      DI(1) => U0_n_2252,
-      DI(0) => U0_n_2253,
+      DI(3) => U0_n_2244,
+      DI(2) => U0_n_2245,
+      DI(1) => U0_n_2246,
+      DI(0) => U0_n_2247,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2246,
-      S(2) => U0_n_2247,
-      S(1) => U0_n_2248,
-      S(0) => U0_n_2249
+      S(3) => U0_n_2240,
+      S(2) => U0_n_2241,
+      S(1) => U0_n_2242,
+      S(0) => U0_n_2243
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335457,10 +335549,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_952,
       DI(0) => U0_n_953,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2254,
-      S(2) => U0_n_2255,
-      S(1) => U0_n_2256,
-      S(0) => U0_n_2257
+      S(3) => U0_n_2248,
+      S(2) => U0_n_2249,
+      S(1) => U0_n_2250,
+      S(0) => U0_n_2251
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335475,10 +335567,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_956,
       DI(0) => U0_n_957,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2258,
-      S(2) => U0_n_2259,
-      S(1) => U0_n_2260,
-      S(0) => U0_n_2261
+      S(3) => U0_n_2252,
+      S(2) => U0_n_2253,
+      S(1) => U0_n_2254,
+      S(0) => U0_n_2255
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335493,10 +335585,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_960,
       DI(0) => U0_n_961,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2262,
-      S(2) => U0_n_2263,
-      S(1) => U0_n_2264,
-      S(0) => U0_n_2265
+      S(3) => U0_n_2256,
+      S(2) => U0_n_2257,
+      S(1) => U0_n_2258,
+      S(0) => U0_n_2259
     );
 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335511,10 +335603,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_964,
       DI(0) => U0_n_965,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2266,
-      S(2) => U0_n_2267,
-      S(1) => U0_n_2268,
-      S(0) => U0_n_2269
+      S(3) => U0_n_2260,
+      S(2) => U0_n_2261,
+      S(1) => U0_n_2262,
+      S(0) => U0_n_2263
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335547,10 +335639,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_615,
       DI(0) => U0_n_616,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1234,
-      S(2) => U0_n_1235,
-      S(1) => U0_n_1236,
-      S(0) => U0_n_1237
+      S(3) => U0_n_1230,
+      S(2) => U0_n_1231,
+      S(1) => U0_n_1232,
+      S(0) => U0_n_1233
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335565,10 +335657,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_611,
       DI(0) => U0_n_612,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1238,
-      S(2) => U0_n_1239,
-      S(1) => U0_n_1240,
-      S(0) => U0_n_1241
+      S(3) => U0_n_1234,
+      S(2) => U0_n_1235,
+      S(1) => U0_n_1236,
+      S(0) => U0_n_1237
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335583,9 +335675,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_635,
       DI(0) => '0',
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2295,
-      S(2) => U0_n_2296,
-      S(1) => U0_n_2297,
+      S(3) => U0_n_2289,
+      S(2) => U0_n_2290,
+      S(1) => U0_n_2291,
       S(0) => U0_n_636
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -335601,10 +335693,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_631,
       DI(0) => U0_n_632,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2298,
-      S(2) => U0_n_2299,
-      S(1) => U0_n_2300,
-      S(0) => U0_n_2301
+      S(3) => U0_n_2292,
+      S(2) => U0_n_2293,
+      S(1) => U0_n_2294,
+      S(0) => U0_n_2295
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335619,10 +335711,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_627,
       DI(0) => U0_n_628,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2302,
-      S(2) => U0_n_2303,
-      S(1) => U0_n_2304,
-      S(0) => U0_n_2305
+      S(3) => U0_n_2296,
+      S(2) => U0_n_2297,
+      S(1) => U0_n_2298,
+      S(0) => U0_n_2299
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335637,10 +335729,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_623,
       DI(0) => U0_n_624,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2306,
-      S(2) => U0_n_2307,
-      S(1) => U0_n_2308,
-      S(0) => U0_n_2309
+      S(3) => U0_n_2300,
+      S(2) => U0_n_2301,
+      S(1) => U0_n_2302,
+      S(0) => U0_n_2303
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335650,15 +335742,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2290,
+      DI(3) => U0_n_2284,
       DI(2) => U0_n_618,
       DI(1) => U0_n_619,
       DI(0) => U0_n_620,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2286,
-      S(2) => U0_n_2287,
-      S(1) => U0_n_2288,
-      S(0) => U0_n_2289
+      S(3) => U0_n_2280,
+      S(2) => U0_n_2281,
+      S(1) => U0_n_2282,
+      S(0) => U0_n_2283
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335668,15 +335760,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2354,
-      DI(2) => U0_n_2355,
-      DI(1) => U0_n_2356,
-      DI(0) => U0_n_2357,
+      DI(3) => U0_n_2348,
+      DI(2) => U0_n_2349,
+      DI(1) => U0_n_2350,
+      DI(0) => U0_n_2351,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2358,
-      S(2) => U0_n_2359,
-      S(1) => U0_n_2360,
-      S(0) => U0_n_2361
+      S(3) => U0_n_2352,
+      S(2) => U0_n_2353,
+      S(1) => U0_n_2354,
+      S(0) => U0_n_2355
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335686,15 +335778,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2362,
-      DI(2) => U0_n_2363,
-      DI(1) => U0_n_2364,
-      DI(0) => U0_n_2365,
+      DI(3) => U0_n_2356,
+      DI(2) => U0_n_2357,
+      DI(1) => U0_n_2358,
+      DI(0) => U0_n_2359,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2366,
-      S(2) => U0_n_2367,
-      S(1) => U0_n_2368,
-      S(0) => U0_n_2369
+      S(3) => U0_n_2360,
+      S(2) => U0_n_2361,
+      S(1) => U0_n_2362,
+      S(0) => U0_n_2363
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335704,10 +335796,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2310,
-      DI(2) => U0_n_2311,
-      DI(1) => U0_n_2312,
-      DI(0) => U0_n_2313,
+      DI(3) => U0_n_2304,
+      DI(2) => U0_n_2305,
+      DI(1) => U0_n_2306,
+      DI(0) => U0_n_2307,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_911,
       S(2) => U0_n_912,
@@ -335727,10 +335819,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_917,
       DI(0) => U0_n_918,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2291,
-      S(2) => U0_n_2292,
-      S(1) => U0_n_2293,
-      S(0) => U0_n_2294
+      S(3) => U0_n_2285,
+      S(2) => U0_n_2286,
+      S(1) => U0_n_2287,
+      S(0) => U0_n_2288
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335740,15 +335832,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2318,
-      DI(2) => U0_n_2319,
-      DI(1) => U0_n_2320,
-      DI(0) => U0_n_2321,
+      DI(3) => U0_n_2312,
+      DI(2) => U0_n_2313,
+      DI(1) => U0_n_2314,
+      DI(0) => U0_n_2315,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2314,
-      S(2) => U0_n_2315,
-      S(1) => U0_n_2316,
-      S(0) => U0_n_2317
+      S(3) => U0_n_2308,
+      S(2) => U0_n_2309,
+      S(1) => U0_n_2310,
+      S(0) => U0_n_2311
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335758,15 +335850,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2326,
-      DI(2) => U0_n_2327,
-      DI(1) => U0_n_2328,
-      DI(0) => U0_n_2329,
+      DI(3) => U0_n_2320,
+      DI(2) => U0_n_2321,
+      DI(1) => U0_n_2322,
+      DI(0) => U0_n_2323,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2322,
-      S(2) => U0_n_2323,
-      S(1) => U0_n_2324,
-      S(0) => U0_n_2325
+      S(3) => U0_n_2316,
+      S(2) => U0_n_2317,
+      S(1) => U0_n_2318,
+      S(0) => U0_n_2319
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335776,15 +335868,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2334,
-      DI(2) => U0_n_2335,
-      DI(1) => U0_n_2336,
-      DI(0) => U0_n_2337,
+      DI(3) => U0_n_2328,
+      DI(2) => U0_n_2329,
+      DI(1) => U0_n_2330,
+      DI(0) => U0_n_2331,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2330,
-      S(2) => U0_n_2331,
-      S(1) => U0_n_2332,
-      S(0) => U0_n_2333
+      S(3) => U0_n_2324,
+      S(2) => U0_n_2325,
+      S(1) => U0_n_2326,
+      S(0) => U0_n_2327
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335799,10 +335891,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_921,
       DI(0) => U0_n_922,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2338,
-      S(2) => U0_n_2339,
-      S(1) => U0_n_2340,
-      S(0) => U0_n_2341
+      S(3) => U0_n_2332,
+      S(2) => U0_n_2333,
+      S(1) => U0_n_2334,
+      S(0) => U0_n_2335
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335817,10 +335909,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_925,
       DI(0) => U0_n_926,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2342,
-      S(2) => U0_n_2343,
-      S(1) => U0_n_2344,
-      S(0) => U0_n_2345
+      S(3) => U0_n_2336,
+      S(2) => U0_n_2337,
+      S(1) => U0_n_2338,
+      S(0) => U0_n_2339
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335835,10 +335927,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_929,
       DI(0) => U0_n_930,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2346,
-      S(2) => U0_n_2347,
-      S(1) => U0_n_2348,
-      S(0) => U0_n_2349
+      S(3) => U0_n_2340,
+      S(2) => U0_n_2341,
+      S(1) => U0_n_2342,
+      S(0) => U0_n_2343
     );
 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -335853,299 +335945,281 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_933,
       DI(0) => U0_n_934,
       O(3 downto 0) => \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2350,
-      S(2) => U0_n_2351,
-      S(1) => U0_n_2352,
-      S(0) => U0_n_2353
+      S(3) => U0_n_2344,
+      S(2) => U0_n_2345,
+      S(1) => U0_n_2346,
+      S(0) => U0_n_2347
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_836,
       DI(2) => U0_n_837,
       DI(1) => U0_n_838,
       DI(0) => U0_n_839,
-      O(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(48),
-      O(2 downto 0) => \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED\(2 downto 0),
-      S(3) => U0_n_2386,
-      S(2) => U0_n_2387,
-      S(1) => U0_n_2388,
-      S(0) => U0_n_2389
+      O(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(48),
+      O(2 downto 0) => \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED\(2 downto 0),
+      S(3) => U0_n_2380,
+      S(2) => U0_n_2381,
+      S(1) => U0_n_2382,
+      S(0) => U0_n_2383
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12\: unisim.vcomponents.CARRY4
      port map (
       CI => '0',
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_848,
       DI(2) => U0_n_849,
       DI(1) => U0_n_850,
       DI(0) => '0',
-      O(3 downto 0) => \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED\(3 downto 0),
-      S(3) => U0_n_2375,
-      S(2) => U0_n_2376,
-      S(1) => U0_n_2377,
+      O(3 downto 0) => \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED\(3 downto 0),
+      S(3) => U0_n_2369,
+      S(2) => U0_n_2370,
+      S(1) => U0_n_2371,
       S(0) => U0_n_851
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_840,
       DI(2) => U0_n_841,
       DI(1) => U0_n_842,
       DI(0) => U0_n_843,
-      O(3 downto 0) => \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED\(3 downto 0),
-      S(3) => U0_n_2382,
-      S(2) => U0_n_2383,
-      S(1) => U0_n_2384,
-      S(0) => U0_n_2385
+      O(3 downto 0) => \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED\(3 downto 0),
+      S(3) => U0_n_2376,
+      S(2) => U0_n_2377,
+      S(1) => U0_n_2378,
+      S(0) => U0_n_2379
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_844,
       DI(2) => U0_n_845,
       DI(1) => U0_n_846,
       DI(0) => U0_n_847,
-      O(3 downto 0) => \NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED\(3 downto 0),
-      S(3) => U0_n_2378,
-      S(2) => U0_n_2379,
-      S(1) => U0_n_2380,
-      S(0) => U0_n_2381
+      O(3 downto 0) => \NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED\(3 downto 0),
+      S(3) => U0_n_2372,
+      S(2) => U0_n_2373,
+      S(1) => U0_n_2374,
+      S(0) => U0_n_2375
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2374,
+      DI(3) => U0_n_2368,
       DI(2) => U0_n_833,
       DI(1) => U0_n_834,
       DI(0) => U0_n_835,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(52 downto 49),
-      S(3) => U0_n_2370,
-      S(2) => U0_n_2371,
-      S(1) => U0_n_2372,
-      S(0) => U0_n_2373
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(52 downto 49),
+      S(3) => U0_n_2364,
+      S(2) => U0_n_2365,
+      S(1) => U0_n_2366,
+      S(0) => U0_n_2367
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2426,
-      DI(2) => U0_n_2427,
-      DI(1) => U0_n_2428,
-      DI(0) => U0_n_2429,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(56 downto 53),
-      S(3) => U0_n_2430,
-      S(2) => U0_n_2431,
-      S(1) => U0_n_2432,
-      S(0) => U0_n_2433
+      DI(3) => U0_n_2416,
+      DI(2) => U0_n_2417,
+      DI(1) => U0_n_2418,
+      DI(0) => U0_n_2419,
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(56 downto 53),
+      S(3) => U0_n_2420,
+      S(2) => U0_n_2421,
+      S(1) => U0_n_2422,
+      S(0) => U0_n_2423
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2434,
-      DI(2) => U0_n_2435,
-      DI(1) => U0_n_2436,
-      DI(0) => U0_n_2437,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(60 downto 57),
-      S(3) => U0_n_2438,
-      S(2) => U0_n_2439,
-      S(1) => U0_n_2440,
-      S(0) => U0_n_2441
+      DI(3) => U0_n_2424,
+      DI(2) => U0_n_2425,
+      DI(1) => U0_n_2426,
+      DI(0) => U0_n_2427,
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(60 downto 57),
+      S(3) => U0_n_2428,
+      S(2) => U0_n_2429,
+      S(1) => U0_n_2430,
+      S(0) => U0_n_2431
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2390,
-      DI(2) => U0_n_2391,
-      DI(1) => U0_n_2392,
-      DI(0) => U0_n_2393,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(64 downto 61),
+      DI(3) => U0_n_2384,
+      DI(2) => U0_n_2385,
+      DI(1) => U0_n_2386,
+      DI(0) => U0_n_2387,
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(64 downto 61),
       S(3) => U0_n_1159,
       S(2) => U0_n_1160,
       S(1) => U0_n_1161,
       S(0) => U0_n_1162
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1163,
       DI(2) => U0_n_1164,
       DI(1) => U0_n_1165,
       DI(0) => U0_n_1166,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(68 downto 65),
-      S(3) => U0_n_2394,
-      S(2) => U0_n_2395,
-      S(1) => U0_n_2396,
-      S(0) => U0_n_2397
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(68 downto 65),
+      S(3) => U0_n_2388,
+      S(2) => U0_n_2389,
+      S(1) => U0_n_2390,
+      S(0) => U0_n_2391
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1167,
       DI(2) => U0_n_1168,
       DI(1) => U0_n_1169,
       DI(0) => U0_n_1170,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(72 downto 69),
-      S(3) => U0_n_2398,
-      S(2) => U0_n_2399,
-      S(1) => U0_n_2400,
-      S(0) => U0_n_2401
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(72 downto 69),
+      S(3) => U0_n_2392,
+      S(2) => U0_n_2393,
+      S(1) => U0_n_2394,
+      S(0) => U0_n_2395
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1171,
       DI(2) => U0_n_1172,
       DI(1) => U0_n_1173,
       DI(0) => U0_n_1174,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(76 downto 73),
-      S(3) => U0_n_2402,
-      S(2) => U0_n_2403,
-      S(1) => U0_n_2404,
-      S(0) => U0_n_2405
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(76 downto 73),
+      S(3) => U0_n_2396,
+      S(2) => U0_n_2397,
+      S(1) => U0_n_2398,
+      S(0) => U0_n_2399
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1175,
       DI(2) => U0_n_1176,
       DI(1) => U0_n_1177,
       DI(0) => U0_n_1178,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(80 downto 77),
-      S(3) => U0_n_2406,
-      S(2) => U0_n_2407,
-      S(1) => U0_n_2408,
-      S(0) => U0_n_2409
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(80 downto 77),
+      S(3) => U0_n_2400,
+      S(2) => U0_n_2401,
+      S(1) => U0_n_2402,
+      S(0) => U0_n_2403
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1179,
       DI(2) => U0_n_1180,
       DI(1) => U0_n_1181,
       DI(0) => U0_n_1182,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(84 downto 81),
-      S(3) => U0_n_2410,
-      S(2) => U0_n_2411,
-      S(1) => U0_n_2412,
-      S(0) => U0_n_2413
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(84 downto 81),
+      S(3) => U0_n_2404,
+      S(2) => U0_n_2405,
+      S(1) => U0_n_2406,
+      S(0) => U0_n_2407
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1183,
       DI(2) => U0_n_1184,
       DI(1) => U0_n_1185,
       DI(0) => U0_n_1186,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(88 downto 85),
-      S(3) => U0_n_2414,
-      S(2) => U0_n_2415,
-      S(1) => U0_n_2416,
-      S(0) => U0_n_2417
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(88 downto 85),
+      S(3) => U0_n_2408,
+      S(2) => U0_n_2409,
+      S(1) => U0_n_2410,
+      S(0) => U0_n_2411
     );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
+\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3\,
+      CI => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0\,
+      CO(3) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0\,
+      CO(2) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1\,
+      CO(1) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2\,
+      CO(0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_1187,
       DI(2) => U0_n_1188,
       DI(1) => U0_n_1189,
       DI(0) => U0_n_1190,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(92 downto 89),
-      S(3) => U0_n_2418,
-      S(2) => U0_n_2419,
-      S(1) => U0_n_2420,
-      S(0) => U0_n_2421
-    );
-\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
-     port map (
-      CI => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0\,
-      CO(3) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_0\,
-      CO(2) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_1\,
-      CO(1) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_2\,
-      CO(0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_3\,
-      CYINIT => '0',
-      DI(3) => U0_n_1191,
-      DI(2) => U0_n_1192,
-      DI(1) => U0_n_1193,
-      DI(0) => U0_n_1194,
-      O(3 downto 0) => \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2\(96 downto 93),
-      S(3) => U0_n_2422,
-      S(2) => U0_n_2423,
-      S(1) => U0_n_2424,
-      S(0) => U0_n_2425
+      O(3 downto 0) => \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2\(92 downto 89),
+      S(3) => U0_n_2412,
+      S(2) => U0_n_2413,
+      S(1) => U0_n_2414,
+      S(0) => U0_n_2415
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336156,14 +336230,14 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_3\,
       CYINIT => '0',
       DI(3) => U0_n_860,
-      DI(2) => U0_n_1219,
-      DI(1) => U0_n_1220,
-      DI(0) => U0_n_1221,
+      DI(2) => U0_n_1215,
+      DI(1) => U0_n_1216,
+      DI(0) => U0_n_1217,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(100 downto 97),
-      S(3) => U0_n_1222,
-      S(2) => U0_n_1223,
-      S(1) => U0_n_1224,
-      S(0) => U0_n_1225
+      S(3) => U0_n_1218,
+      S(2) => U0_n_1219,
+      S(1) => U0_n_1220,
+      S(0) => U0_n_1221
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[104]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336178,10 +336252,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_858,
       DI(0) => U0_n_859,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(104 downto 101),
-      S(3) => U0_n_1298,
-      S(2) => U0_n_1299,
-      S(1) => U0_n_1300,
-      S(0) => U0_n_1301
+      S(3) => U0_n_1294,
+      S(2) => U0_n_1295,
+      S(1) => U0_n_1296,
+      S(0) => U0_n_1297
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[108]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336196,10 +336270,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_854,
       DI(0) => U0_n_855,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(108 downto 105),
-      S(3) => U0_n_1302,
-      S(2) => U0_n_1303,
-      S(1) => U0_n_1304,
-      S(0) => U0_n_1305
+      S(3) => U0_n_1298,
+      S(2) => U0_n_1299,
+      S(1) => U0_n_1300,
+      S(0) => U0_n_1301
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336215,10 +336289,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(0) => U0_n_867,
       O(3) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(48),
       O(2 downto 0) => \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1_O_UNCONNECTED\(2 downto 0),
-      S(3) => U0_n_2462,
-      S(2) => U0_n_2463,
-      S(1) => U0_n_2464,
-      S(0) => U0_n_2465
+      S(3) => U0_n_2452,
+      S(2) => U0_n_2453,
+      S(1) => U0_n_2454,
+      S(0) => U0_n_2455
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12\: unisim.vcomponents.CARRY4
      port map (
@@ -336233,9 +336307,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_878,
       DI(0) => '0',
       O(3 downto 0) => \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12_O_UNCONNECTED\(3 downto 0),
-      S(3) => U0_n_2451,
-      S(2) => U0_n_2452,
-      S(1) => U0_n_2453,
+      S(3) => U0_n_2441,
+      S(2) => U0_n_2442,
+      S(1) => U0_n_2443,
       S(0) => U0_n_879
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2\: unisim.vcomponents.CARRY4
@@ -336251,10 +336325,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_870,
       DI(0) => U0_n_871,
       O(3 downto 0) => \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2_O_UNCONNECTED\(3 downto 0),
-      S(3) => U0_n_2458,
-      S(2) => U0_n_2459,
-      S(1) => U0_n_2460,
-      S(0) => U0_n_2461
+      S(3) => U0_n_2448,
+      S(2) => U0_n_2449,
+      S(1) => U0_n_2450,
+      S(0) => U0_n_2451
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_7\: unisim.vcomponents.CARRY4
      port map (
@@ -336269,10 +336343,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_874,
       DI(0) => U0_n_875,
       O(3 downto 0) => \NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_7_O_UNCONNECTED\(3 downto 0),
-      S(3) => U0_n_2454,
-      S(2) => U0_n_2455,
-      S(1) => U0_n_2456,
-      S(0) => U0_n_2457
+      S(3) => U0_n_2444,
+      S(2) => U0_n_2445,
+      S(1) => U0_n_2446,
+      S(0) => U0_n_2447
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336282,15 +336356,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2446,
+      DI(3) => U0_n_2436,
       DI(2) => U0_n_861,
       DI(1) => U0_n_862,
       DI(0) => U0_n_863,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2442,
-      S(2) => U0_n_2443,
-      S(1) => U0_n_2444,
-      S(0) => U0_n_2445
+      S(3) => U0_n_2432,
+      S(2) => U0_n_2433,
+      S(1) => U0_n_2434,
+      S(0) => U0_n_2435
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336300,15 +336374,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2510,
-      DI(2) => U0_n_2511,
-      DI(1) => U0_n_2512,
-      DI(0) => U0_n_2513,
+      DI(3) => U0_n_2500,
+      DI(2) => U0_n_2501,
+      DI(1) => U0_n_2502,
+      DI(0) => U0_n_2503,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2514,
-      S(2) => U0_n_2515,
-      S(1) => U0_n_2516,
-      S(0) => U0_n_2517
+      S(3) => U0_n_2504,
+      S(2) => U0_n_2505,
+      S(1) => U0_n_2506,
+      S(0) => U0_n_2507
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336318,15 +336392,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2518,
-      DI(2) => U0_n_2519,
-      DI(1) => U0_n_2520,
-      DI(0) => U0_n_2521,
+      DI(3) => U0_n_2508,
+      DI(2) => U0_n_2509,
+      DI(1) => U0_n_2510,
+      DI(0) => U0_n_2511,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2522,
-      S(2) => U0_n_2523,
-      S(1) => U0_n_2524,
-      S(0) => U0_n_2525
+      S(3) => U0_n_2512,
+      S(2) => U0_n_2513,
+      S(1) => U0_n_2514,
+      S(0) => U0_n_2515
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336336,15 +336410,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2466,
-      DI(2) => U0_n_2467,
-      DI(1) => U0_n_2468,
-      DI(0) => U0_n_2469,
+      DI(3) => U0_n_2456,
+      DI(2) => U0_n_2457,
+      DI(1) => U0_n_2458,
+      DI(0) => U0_n_2459,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(64 downto 61),
-      S(3) => U0_n_1195,
-      S(2) => U0_n_1196,
-      S(1) => U0_n_1197,
-      S(0) => U0_n_1198
+      S(3) => U0_n_1191,
+      S(2) => U0_n_1192,
+      S(1) => U0_n_1193,
+      S(0) => U0_n_1194
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336354,15 +336428,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1199,
-      DI(2) => U0_n_1200,
-      DI(1) => U0_n_1201,
-      DI(0) => U0_n_1202,
+      DI(3) => U0_n_1195,
+      DI(2) => U0_n_1196,
+      DI(1) => U0_n_1197,
+      DI(0) => U0_n_1198,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2447,
-      S(2) => U0_n_2448,
-      S(1) => U0_n_2449,
-      S(0) => U0_n_2450
+      S(3) => U0_n_2437,
+      S(2) => U0_n_2438,
+      S(1) => U0_n_2439,
+      S(0) => U0_n_2440
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336372,15 +336446,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2474,
-      DI(2) => U0_n_2475,
-      DI(1) => U0_n_2476,
-      DI(0) => U0_n_2477,
+      DI(3) => U0_n_2464,
+      DI(2) => U0_n_2465,
+      DI(1) => U0_n_2466,
+      DI(0) => U0_n_2467,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2470,
-      S(2) => U0_n_2471,
-      S(1) => U0_n_2472,
-      S(0) => U0_n_2473
+      S(3) => U0_n_2460,
+      S(2) => U0_n_2461,
+      S(1) => U0_n_2462,
+      S(0) => U0_n_2463
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336390,15 +336464,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2482,
-      DI(2) => U0_n_2483,
-      DI(1) => U0_n_2484,
-      DI(0) => U0_n_2485,
+      DI(3) => U0_n_2472,
+      DI(2) => U0_n_2473,
+      DI(1) => U0_n_2474,
+      DI(0) => U0_n_2475,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2478,
-      S(2) => U0_n_2479,
-      S(1) => U0_n_2480,
-      S(0) => U0_n_2481
+      S(3) => U0_n_2468,
+      S(2) => U0_n_2469,
+      S(1) => U0_n_2470,
+      S(0) => U0_n_2471
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336408,15 +336482,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2490,
-      DI(2) => U0_n_2491,
-      DI(1) => U0_n_2492,
-      DI(0) => U0_n_2493,
+      DI(3) => U0_n_2480,
+      DI(2) => U0_n_2481,
+      DI(1) => U0_n_2482,
+      DI(0) => U0_n_2483,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2486,
-      S(2) => U0_n_2487,
-      S(1) => U0_n_2488,
-      S(0) => U0_n_2489
+      S(3) => U0_n_2476,
+      S(2) => U0_n_2477,
+      S(1) => U0_n_2478,
+      S(0) => U0_n_2479
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336426,15 +336500,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1203,
-      DI(2) => U0_n_1204,
-      DI(1) => U0_n_1205,
-      DI(0) => U0_n_1206,
+      DI(3) => U0_n_1199,
+      DI(2) => U0_n_1200,
+      DI(1) => U0_n_1201,
+      DI(0) => U0_n_1202,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2494,
-      S(2) => U0_n_2495,
-      S(1) => U0_n_2496,
-      S(0) => U0_n_2497
+      S(3) => U0_n_2484,
+      S(2) => U0_n_2485,
+      S(1) => U0_n_2486,
+      S(0) => U0_n_2487
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336444,15 +336518,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1207,
-      DI(2) => U0_n_1208,
-      DI(1) => U0_n_1209,
-      DI(0) => U0_n_1210,
+      DI(3) => U0_n_1203,
+      DI(2) => U0_n_1204,
+      DI(1) => U0_n_1205,
+      DI(0) => U0_n_1206,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2498,
-      S(2) => U0_n_2499,
-      S(1) => U0_n_2500,
-      S(0) => U0_n_2501
+      S(3) => U0_n_2488,
+      S(2) => U0_n_2489,
+      S(1) => U0_n_2490,
+      S(0) => U0_n_2491
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336462,15 +336536,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1211,
-      DI(2) => U0_n_1212,
-      DI(1) => U0_n_1213,
-      DI(0) => U0_n_1214,
+      DI(3) => U0_n_1207,
+      DI(2) => U0_n_1208,
+      DI(1) => U0_n_1209,
+      DI(0) => U0_n_1210,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2502,
-      S(2) => U0_n_2503,
-      S(1) => U0_n_2504,
-      S(0) => U0_n_2505
+      S(3) => U0_n_2492,
+      S(2) => U0_n_2493,
+      S(1) => U0_n_2494,
+      S(0) => U0_n_2495
     );
 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -336480,15 +336554,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_2\,
       CO(0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_1215,
-      DI(2) => U0_n_1216,
-      DI(1) => U0_n_1217,
-      DI(0) => U0_n_1218,
+      DI(3) => U0_n_1211,
+      DI(2) => U0_n_1212,
+      DI(1) => U0_n_1213,
+      DI(0) => U0_n_1214,
       O(3 downto 0) => \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2506,
-      S(2) => U0_n_2507,
-      S(1) => U0_n_2508,
-      S(0) => U0_n_2509
+      S(3) => U0_n_2496,
+      S(2) => U0_n_2497,
+      S(1) => U0_n_2498,
+      S(0) => U0_n_2499
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[100]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -337133,9 +337207,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_34,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2535,
-      S(2) => U0_n_2536,
-      S(1) => U0_n_2537,
+      S(3) => U0_n_2525,
+      S(2) => U0_n_2526,
+      S(1) => U0_n_2527,
       S(0) => U0_n_35
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__0\: unisim.vcomponents.CARRY4
@@ -337151,9 +337225,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_117,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2619,
-      S(2) => U0_n_2620,
-      S(1) => U0_n_2621,
+      S(3) => U0_n_2609,
+      S(2) => U0_n_2610,
+      S(1) => U0_n_2611,
       S(0) => U0_n_118
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__1\: unisim.vcomponents.CARRY4
@@ -337169,9 +337243,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_200,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2703,
-      S(2) => U0_n_2704,
-      S(1) => U0_n_2705,
+      S(3) => U0_n_2693,
+      S(2) => U0_n_2694,
+      S(1) => U0_n_2695,
       S(0) => U0_n_201
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__2\: unisim.vcomponents.CARRY4
@@ -337187,9 +337261,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_283,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2787,
-      S(2) => U0_n_2788,
-      S(1) => U0_n_2789,
+      S(3) => U0_n_2777,
+      S(2) => U0_n_2778,
+      S(1) => U0_n_2779,
       S(0) => U0_n_284
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__3\: unisim.vcomponents.CARRY4
@@ -337205,9 +337279,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_366,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2871,
-      S(2) => U0_n_2872,
-      S(1) => U0_n_2873,
+      S(3) => U0_n_2861,
+      S(2) => U0_n_2862,
+      S(1) => U0_n_2863,
       S(0) => U0_n_367
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__4\: unisim.vcomponents.CARRY4
@@ -337223,9 +337297,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_449,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_2955,
-      S(2) => U0_n_2956,
-      S(1) => U0_n_2957,
+      S(3) => U0_n_2945,
+      S(2) => U0_n_2946,
+      S(1) => U0_n_2947,
       S(0) => U0_n_450
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__5\: unisim.vcomponents.CARRY4
@@ -337241,9 +337315,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_532,
       DI(0) => '0',
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(36 downto 33),
-      S(3) => U0_n_3039,
-      S(2) => U0_n_3040,
-      S(1) => U0_n_3041,
+      S(3) => U0_n_3029,
+      S(2) => U0_n_3030,
+      S(1) => U0_n_3031,
       S(0) => U0_n_533
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1\: unisim.vcomponents.CARRY4
@@ -337259,10 +337333,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_30,
       DI(0) => U0_n_31,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2538,
-      S(2) => U0_n_2539,
-      S(1) => U0_n_2540,
-      S(0) => U0_n_2541
+      S(3) => U0_n_2528,
+      S(2) => U0_n_2529,
+      S(1) => U0_n_2530,
+      S(0) => U0_n_2531
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -337277,10 +337351,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_113,
       DI(0) => U0_n_114,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2622,
-      S(2) => U0_n_2623,
-      S(1) => U0_n_2624,
-      S(0) => U0_n_2625
+      S(3) => U0_n_2612,
+      S(2) => U0_n_2613,
+      S(1) => U0_n_2614,
+      S(0) => U0_n_2615
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -337295,10 +337369,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_196,
       DI(0) => U0_n_197,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2706,
-      S(2) => U0_n_2707,
-      S(1) => U0_n_2708,
-      S(0) => U0_n_2709
+      S(3) => U0_n_2696,
+      S(2) => U0_n_2697,
+      S(1) => U0_n_2698,
+      S(0) => U0_n_2699
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -337313,10 +337387,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_279,
       DI(0) => U0_n_280,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2790,
-      S(2) => U0_n_2791,
-      S(1) => U0_n_2792,
-      S(0) => U0_n_2793
+      S(3) => U0_n_2780,
+      S(2) => U0_n_2781,
+      S(1) => U0_n_2782,
+      S(0) => U0_n_2783
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -337331,10 +337405,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_362,
       DI(0) => U0_n_363,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2874,
-      S(2) => U0_n_2875,
-      S(1) => U0_n_2876,
-      S(0) => U0_n_2877
+      S(3) => U0_n_2864,
+      S(2) => U0_n_2865,
+      S(1) => U0_n_2866,
+      S(0) => U0_n_2867
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -337349,10 +337423,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_445,
       DI(0) => U0_n_446,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_2958,
-      S(2) => U0_n_2959,
-      S(1) => U0_n_2960,
-      S(0) => U0_n_2961
+      S(3) => U0_n_2948,
+      S(2) => U0_n_2949,
+      S(1) => U0_n_2950,
+      S(0) => U0_n_2951
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -337367,10 +337441,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_528,
       DI(0) => U0_n_529,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(40 downto 37),
-      S(3) => U0_n_3042,
-      S(2) => U0_n_3043,
-      S(1) => U0_n_3044,
-      S(0) => U0_n_3045
+      S(3) => U0_n_3032,
+      S(2) => U0_n_3033,
+      S(1) => U0_n_3034,
+      S(0) => U0_n_3035
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -337385,10 +337459,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_26,
       DI(0) => U0_n_27,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2542,
-      S(2) => U0_n_2543,
-      S(1) => U0_n_2544,
-      S(0) => U0_n_2545
+      S(3) => U0_n_2532,
+      S(2) => U0_n_2533,
+      S(1) => U0_n_2534,
+      S(0) => U0_n_2535
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -337403,10 +337477,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_109,
       DI(0) => U0_n_110,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2626,
-      S(2) => U0_n_2627,
-      S(1) => U0_n_2628,
-      S(0) => U0_n_2629
+      S(3) => U0_n_2616,
+      S(2) => U0_n_2617,
+      S(1) => U0_n_2618,
+      S(0) => U0_n_2619
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -337421,10 +337495,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_192,
       DI(0) => U0_n_193,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2710,
-      S(2) => U0_n_2711,
-      S(1) => U0_n_2712,
-      S(0) => U0_n_2713
+      S(3) => U0_n_2700,
+      S(2) => U0_n_2701,
+      S(1) => U0_n_2702,
+      S(0) => U0_n_2703
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -337439,10 +337513,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_275,
       DI(0) => U0_n_276,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2794,
-      S(2) => U0_n_2795,
-      S(1) => U0_n_2796,
-      S(0) => U0_n_2797
+      S(3) => U0_n_2784,
+      S(2) => U0_n_2785,
+      S(1) => U0_n_2786,
+      S(0) => U0_n_2787
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -337457,10 +337531,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_358,
       DI(0) => U0_n_359,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2878,
-      S(2) => U0_n_2879,
-      S(1) => U0_n_2880,
-      S(0) => U0_n_2881
+      S(3) => U0_n_2868,
+      S(2) => U0_n_2869,
+      S(1) => U0_n_2870,
+      S(0) => U0_n_2871
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -337475,10 +337549,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_441,
       DI(0) => U0_n_442,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_2962,
-      S(2) => U0_n_2963,
-      S(1) => U0_n_2964,
-      S(0) => U0_n_2965
+      S(3) => U0_n_2952,
+      S(2) => U0_n_2953,
+      S(1) => U0_n_2954,
+      S(0) => U0_n_2955
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -337493,10 +337567,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_524,
       DI(0) => U0_n_525,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(44 downto 41),
-      S(3) => U0_n_3046,
-      S(2) => U0_n_3047,
-      S(1) => U0_n_3048,
-      S(0) => U0_n_3049
+      S(3) => U0_n_3036,
+      S(2) => U0_n_3037,
+      S(1) => U0_n_3038,
+      S(0) => U0_n_3039
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -337511,10 +337585,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_22,
       DI(0) => U0_n_23,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2546,
-      S(2) => U0_n_2547,
-      S(1) => U0_n_2548,
-      S(0) => U0_n_2549
+      S(3) => U0_n_2536,
+      S(2) => U0_n_2537,
+      S(1) => U0_n_2538,
+      S(0) => U0_n_2539
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -337529,10 +337603,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_105,
       DI(0) => U0_n_106,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2630,
-      S(2) => U0_n_2631,
-      S(1) => U0_n_2632,
-      S(0) => U0_n_2633
+      S(3) => U0_n_2620,
+      S(2) => U0_n_2621,
+      S(1) => U0_n_2622,
+      S(0) => U0_n_2623
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -337547,10 +337621,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_188,
       DI(0) => U0_n_189,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2714,
-      S(2) => U0_n_2715,
-      S(1) => U0_n_2716,
-      S(0) => U0_n_2717
+      S(3) => U0_n_2704,
+      S(2) => U0_n_2705,
+      S(1) => U0_n_2706,
+      S(0) => U0_n_2707
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -337565,10 +337639,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_271,
       DI(0) => U0_n_272,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2798,
-      S(2) => U0_n_2799,
-      S(1) => U0_n_2800,
-      S(0) => U0_n_2801
+      S(3) => U0_n_2788,
+      S(2) => U0_n_2789,
+      S(1) => U0_n_2790,
+      S(0) => U0_n_2791
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -337583,10 +337657,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_354,
       DI(0) => U0_n_355,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2882,
-      S(2) => U0_n_2883,
-      S(1) => U0_n_2884,
-      S(0) => U0_n_2885
+      S(3) => U0_n_2872,
+      S(2) => U0_n_2873,
+      S(1) => U0_n_2874,
+      S(0) => U0_n_2875
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -337601,10 +337675,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_437,
       DI(0) => U0_n_438,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_2966,
-      S(2) => U0_n_2967,
-      S(1) => U0_n_2968,
-      S(0) => U0_n_2969
+      S(3) => U0_n_2956,
+      S(2) => U0_n_2957,
+      S(1) => U0_n_2958,
+      S(0) => U0_n_2959
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -337619,10 +337693,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_520,
       DI(0) => U0_n_521,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(48 downto 45),
-      S(3) => U0_n_3050,
-      S(2) => U0_n_3051,
-      S(1) => U0_n_3052,
-      S(0) => U0_n_3053
+      S(3) => U0_n_3040,
+      S(2) => U0_n_3041,
+      S(1) => U0_n_3042,
+      S(0) => U0_n_3043
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -337632,15 +337706,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2530,
+      DI(3) => U0_n_2520,
       DI(2) => U0_n_17,
       DI(1) => U0_n_18,
       DI(0) => U0_n_19,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2526,
-      S(2) => U0_n_2527,
-      S(1) => U0_n_2528,
-      S(0) => U0_n_2529
+      S(3) => U0_n_2516,
+      S(2) => U0_n_2517,
+      S(1) => U0_n_2518,
+      S(0) => U0_n_2519
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -337650,15 +337724,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2614,
+      DI(3) => U0_n_2604,
       DI(2) => U0_n_100,
       DI(1) => U0_n_101,
       DI(0) => U0_n_102,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2610,
-      S(2) => U0_n_2611,
-      S(1) => U0_n_2612,
-      S(0) => U0_n_2613
+      S(3) => U0_n_2600,
+      S(2) => U0_n_2601,
+      S(1) => U0_n_2602,
+      S(0) => U0_n_2603
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -337668,15 +337742,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2698,
+      DI(3) => U0_n_2688,
       DI(2) => U0_n_183,
       DI(1) => U0_n_184,
       DI(0) => U0_n_185,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2694,
-      S(2) => U0_n_2695,
-      S(1) => U0_n_2696,
-      S(0) => U0_n_2697
+      S(3) => U0_n_2684,
+      S(2) => U0_n_2685,
+      S(1) => U0_n_2686,
+      S(0) => U0_n_2687
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -337686,15 +337760,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2782,
+      DI(3) => U0_n_2772,
       DI(2) => U0_n_266,
       DI(1) => U0_n_267,
       DI(0) => U0_n_268,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2778,
-      S(2) => U0_n_2779,
-      S(1) => U0_n_2780,
-      S(0) => U0_n_2781
+      S(3) => U0_n_2768,
+      S(2) => U0_n_2769,
+      S(1) => U0_n_2770,
+      S(0) => U0_n_2771
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -337704,15 +337778,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2866,
+      DI(3) => U0_n_2856,
       DI(2) => U0_n_349,
       DI(1) => U0_n_350,
       DI(0) => U0_n_351,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2862,
-      S(2) => U0_n_2863,
-      S(1) => U0_n_2864,
-      S(0) => U0_n_2865
+      S(3) => U0_n_2852,
+      S(2) => U0_n_2853,
+      S(1) => U0_n_2854,
+      S(0) => U0_n_2855
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -337722,15 +337796,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2950,
+      DI(3) => U0_n_2940,
       DI(2) => U0_n_432,
       DI(1) => U0_n_433,
       DI(0) => U0_n_434,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_2946,
-      S(2) => U0_n_2947,
-      S(1) => U0_n_2948,
-      S(0) => U0_n_2949
+      S(3) => U0_n_2936,
+      S(2) => U0_n_2937,
+      S(1) => U0_n_2938,
+      S(0) => U0_n_2939
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -337740,15 +337814,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3034,
+      DI(3) => U0_n_3024,
       DI(2) => U0_n_515,
       DI(1) => U0_n_516,
       DI(0) => U0_n_517,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(52 downto 49),
-      S(3) => U0_n_3030,
-      S(2) => U0_n_3031,
-      S(1) => U0_n_3032,
-      S(0) => U0_n_3033
+      S(3) => U0_n_3020,
+      S(2) => U0_n_3021,
+      S(1) => U0_n_3022,
+      S(0) => U0_n_3023
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -337758,15 +337832,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2594,
-      DI(2) => U0_n_2595,
-      DI(1) => U0_n_2596,
-      DI(0) => U0_n_2597,
+      DI(3) => U0_n_2584,
+      DI(2) => U0_n_2585,
+      DI(1) => U0_n_2586,
+      DI(0) => U0_n_2587,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2598,
-      S(2) => U0_n_2599,
-      S(1) => U0_n_2600,
-      S(0) => U0_n_2601
+      S(3) => U0_n_2588,
+      S(2) => U0_n_2589,
+      S(1) => U0_n_2590,
+      S(0) => U0_n_2591
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -337776,15 +337850,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2678,
-      DI(2) => U0_n_2679,
-      DI(1) => U0_n_2680,
-      DI(0) => U0_n_2681,
+      DI(3) => U0_n_2668,
+      DI(2) => U0_n_2669,
+      DI(1) => U0_n_2670,
+      DI(0) => U0_n_2671,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2682,
-      S(2) => U0_n_2683,
-      S(1) => U0_n_2684,
-      S(0) => U0_n_2685
+      S(3) => U0_n_2672,
+      S(2) => U0_n_2673,
+      S(1) => U0_n_2674,
+      S(0) => U0_n_2675
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -337794,15 +337868,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2762,
-      DI(2) => U0_n_2763,
-      DI(1) => U0_n_2764,
-      DI(0) => U0_n_2765,
+      DI(3) => U0_n_2752,
+      DI(2) => U0_n_2753,
+      DI(1) => U0_n_2754,
+      DI(0) => U0_n_2755,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2766,
-      S(2) => U0_n_2767,
-      S(1) => U0_n_2768,
-      S(0) => U0_n_2769
+      S(3) => U0_n_2756,
+      S(2) => U0_n_2757,
+      S(1) => U0_n_2758,
+      S(0) => U0_n_2759
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -337812,15 +337886,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2846,
-      DI(2) => U0_n_2847,
-      DI(1) => U0_n_2848,
-      DI(0) => U0_n_2849,
+      DI(3) => U0_n_2836,
+      DI(2) => U0_n_2837,
+      DI(1) => U0_n_2838,
+      DI(0) => U0_n_2839,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2850,
-      S(2) => U0_n_2851,
-      S(1) => U0_n_2852,
-      S(0) => U0_n_2853
+      S(3) => U0_n_2840,
+      S(2) => U0_n_2841,
+      S(1) => U0_n_2842,
+      S(0) => U0_n_2843
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -337830,15 +337904,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2930,
-      DI(2) => U0_n_2931,
-      DI(1) => U0_n_2932,
-      DI(0) => U0_n_2933,
+      DI(3) => U0_n_2920,
+      DI(2) => U0_n_2921,
+      DI(1) => U0_n_2922,
+      DI(0) => U0_n_2923,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_2934,
-      S(2) => U0_n_2935,
-      S(1) => U0_n_2936,
-      S(0) => U0_n_2937
+      S(3) => U0_n_2924,
+      S(2) => U0_n_2925,
+      S(1) => U0_n_2926,
+      S(0) => U0_n_2927
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -337848,15 +337922,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3014,
-      DI(2) => U0_n_3015,
-      DI(1) => U0_n_3016,
-      DI(0) => U0_n_3017,
+      DI(3) => U0_n_3004,
+      DI(2) => U0_n_3005,
+      DI(1) => U0_n_3006,
+      DI(0) => U0_n_3007,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_3018,
-      S(2) => U0_n_3019,
-      S(1) => U0_n_3020,
-      S(0) => U0_n_3021
+      S(3) => U0_n_3008,
+      S(2) => U0_n_3009,
+      S(1) => U0_n_3010,
+      S(0) => U0_n_3011
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -337866,15 +337940,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3098,
-      DI(2) => U0_n_3099,
-      DI(1) => U0_n_3100,
-      DI(0) => U0_n_3101,
+      DI(3) => U0_n_3088,
+      DI(2) => U0_n_3089,
+      DI(1) => U0_n_3090,
+      DI(0) => U0_n_3091,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(56 downto 53),
-      S(3) => U0_n_3102,
-      S(2) => U0_n_3103,
-      S(1) => U0_n_3104,
-      S(0) => U0_n_3105
+      S(3) => U0_n_3092,
+      S(2) => U0_n_3093,
+      S(1) => U0_n_3094,
+      S(0) => U0_n_3095
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -337884,15 +337958,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2602,
-      DI(2) => U0_n_2603,
-      DI(1) => U0_n_2604,
-      DI(0) => U0_n_2605,
+      DI(3) => U0_n_2592,
+      DI(2) => U0_n_2593,
+      DI(1) => U0_n_2594,
+      DI(0) => U0_n_2595,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2606,
-      S(2) => U0_n_2607,
-      S(1) => U0_n_2608,
-      S(0) => U0_n_2609
+      S(3) => U0_n_2596,
+      S(2) => U0_n_2597,
+      S(1) => U0_n_2598,
+      S(0) => U0_n_2599
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -337902,15 +337976,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2686,
-      DI(2) => U0_n_2687,
-      DI(1) => U0_n_2688,
-      DI(0) => U0_n_2689,
+      DI(3) => U0_n_2676,
+      DI(2) => U0_n_2677,
+      DI(1) => U0_n_2678,
+      DI(0) => U0_n_2679,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2690,
-      S(2) => U0_n_2691,
-      S(1) => U0_n_2692,
-      S(0) => U0_n_2693
+      S(3) => U0_n_2680,
+      S(2) => U0_n_2681,
+      S(1) => U0_n_2682,
+      S(0) => U0_n_2683
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -337920,15 +337994,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2770,
-      DI(2) => U0_n_2771,
-      DI(1) => U0_n_2772,
-      DI(0) => U0_n_2773,
+      DI(3) => U0_n_2760,
+      DI(2) => U0_n_2761,
+      DI(1) => U0_n_2762,
+      DI(0) => U0_n_2763,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2774,
-      S(2) => U0_n_2775,
-      S(1) => U0_n_2776,
-      S(0) => U0_n_2777
+      S(3) => U0_n_2764,
+      S(2) => U0_n_2765,
+      S(1) => U0_n_2766,
+      S(0) => U0_n_2767
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -337938,15 +338012,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2854,
-      DI(2) => U0_n_2855,
-      DI(1) => U0_n_2856,
-      DI(0) => U0_n_2857,
+      DI(3) => U0_n_2844,
+      DI(2) => U0_n_2845,
+      DI(1) => U0_n_2846,
+      DI(0) => U0_n_2847,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2858,
-      S(2) => U0_n_2859,
-      S(1) => U0_n_2860,
-      S(0) => U0_n_2861
+      S(3) => U0_n_2848,
+      S(2) => U0_n_2849,
+      S(1) => U0_n_2850,
+      S(0) => U0_n_2851
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -337956,15 +338030,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2938,
-      DI(2) => U0_n_2939,
-      DI(1) => U0_n_2940,
-      DI(0) => U0_n_2941,
+      DI(3) => U0_n_2928,
+      DI(2) => U0_n_2929,
+      DI(1) => U0_n_2930,
+      DI(0) => U0_n_2931,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_2942,
-      S(2) => U0_n_2943,
-      S(1) => U0_n_2944,
-      S(0) => U0_n_2945
+      S(3) => U0_n_2932,
+      S(2) => U0_n_2933,
+      S(1) => U0_n_2934,
+      S(0) => U0_n_2935
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -337974,15 +338048,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3022,
-      DI(2) => U0_n_3023,
-      DI(1) => U0_n_3024,
-      DI(0) => U0_n_3025,
+      DI(3) => U0_n_3012,
+      DI(2) => U0_n_3013,
+      DI(1) => U0_n_3014,
+      DI(0) => U0_n_3015,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_3026,
-      S(2) => U0_n_3027,
-      S(1) => U0_n_3028,
-      S(0) => U0_n_3029
+      S(3) => U0_n_3016,
+      S(2) => U0_n_3017,
+      S(1) => U0_n_3018,
+      S(0) => U0_n_3019
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -337992,15 +338066,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3106,
-      DI(2) => U0_n_3107,
-      DI(1) => U0_n_3108,
-      DI(0) => U0_n_3109,
+      DI(3) => U0_n_3096,
+      DI(2) => U0_n_3097,
+      DI(1) => U0_n_3098,
+      DI(0) => U0_n_3099,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(60 downto 57),
-      S(3) => U0_n_3110,
-      S(2) => U0_n_3111,
-      S(1) => U0_n_3112,
-      S(0) => U0_n_3113
+      S(3) => U0_n_3100,
+      S(2) => U0_n_3101,
+      S(1) => U0_n_3102,
+      S(0) => U0_n_3103
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338010,10 +338084,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2550,
-      DI(2) => U0_n_2551,
-      DI(1) => U0_n_2552,
-      DI(0) => U0_n_2553,
+      DI(3) => U0_n_2540,
+      DI(2) => U0_n_2541,
+      DI(1) => U0_n_2542,
+      DI(0) => U0_n_2543,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_36,
       S(2) => U0_n_37,
@@ -338028,10 +338102,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2634,
-      DI(2) => U0_n_2635,
-      DI(1) => U0_n_2636,
-      DI(0) => U0_n_2637,
+      DI(3) => U0_n_2624,
+      DI(2) => U0_n_2625,
+      DI(1) => U0_n_2626,
+      DI(0) => U0_n_2627,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_119,
       S(2) => U0_n_120,
@@ -338046,10 +338120,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2718,
-      DI(2) => U0_n_2719,
-      DI(1) => U0_n_2720,
-      DI(0) => U0_n_2721,
+      DI(3) => U0_n_2708,
+      DI(2) => U0_n_2709,
+      DI(1) => U0_n_2710,
+      DI(0) => U0_n_2711,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_202,
       S(2) => U0_n_203,
@@ -338064,10 +338138,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2802,
-      DI(2) => U0_n_2803,
-      DI(1) => U0_n_2804,
-      DI(0) => U0_n_2805,
+      DI(3) => U0_n_2792,
+      DI(2) => U0_n_2793,
+      DI(1) => U0_n_2794,
+      DI(0) => U0_n_2795,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_285,
       S(2) => U0_n_286,
@@ -338082,10 +338156,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2886,
-      DI(2) => U0_n_2887,
-      DI(1) => U0_n_2888,
-      DI(0) => U0_n_2889,
+      DI(3) => U0_n_2876,
+      DI(2) => U0_n_2877,
+      DI(1) => U0_n_2878,
+      DI(0) => U0_n_2879,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_368,
       S(2) => U0_n_369,
@@ -338100,10 +338174,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2970,
-      DI(2) => U0_n_2971,
-      DI(1) => U0_n_2972,
-      DI(0) => U0_n_2973,
+      DI(3) => U0_n_2960,
+      DI(2) => U0_n_2961,
+      DI(1) => U0_n_2962,
+      DI(0) => U0_n_2963,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_451,
       S(2) => U0_n_452,
@@ -338118,10 +338192,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3054,
-      DI(2) => U0_n_3055,
-      DI(1) => U0_n_3056,
-      DI(0) => U0_n_3057,
+      DI(3) => U0_n_3044,
+      DI(2) => U0_n_3045,
+      DI(1) => U0_n_3046,
+      DI(0) => U0_n_3047,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(64 downto 61),
       S(3) => U0_n_534,
       S(2) => U0_n_535,
@@ -338141,10 +338215,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_42,
       DI(0) => U0_n_43,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2531,
-      S(2) => U0_n_2532,
-      S(1) => U0_n_2533,
-      S(0) => U0_n_2534
+      S(3) => U0_n_2521,
+      S(2) => U0_n_2522,
+      S(1) => U0_n_2523,
+      S(0) => U0_n_2524
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338159,10 +338233,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_125,
       DI(0) => U0_n_126,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2615,
-      S(2) => U0_n_2616,
-      S(1) => U0_n_2617,
-      S(0) => U0_n_2618
+      S(3) => U0_n_2605,
+      S(2) => U0_n_2606,
+      S(1) => U0_n_2607,
+      S(0) => U0_n_2608
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338177,10 +338251,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_208,
       DI(0) => U0_n_209,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2699,
-      S(2) => U0_n_2700,
-      S(1) => U0_n_2701,
-      S(0) => U0_n_2702
+      S(3) => U0_n_2689,
+      S(2) => U0_n_2690,
+      S(1) => U0_n_2691,
+      S(0) => U0_n_2692
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338195,10 +338269,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_291,
       DI(0) => U0_n_292,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2783,
-      S(2) => U0_n_2784,
-      S(1) => U0_n_2785,
-      S(0) => U0_n_2786
+      S(3) => U0_n_2773,
+      S(2) => U0_n_2774,
+      S(1) => U0_n_2775,
+      S(0) => U0_n_2776
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338213,10 +338287,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_374,
       DI(0) => U0_n_375,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2867,
-      S(2) => U0_n_2868,
-      S(1) => U0_n_2869,
-      S(0) => U0_n_2870
+      S(3) => U0_n_2857,
+      S(2) => U0_n_2858,
+      S(1) => U0_n_2859,
+      S(0) => U0_n_2860
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338231,10 +338305,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_457,
       DI(0) => U0_n_458,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_2951,
-      S(2) => U0_n_2952,
-      S(1) => U0_n_2953,
-      S(0) => U0_n_2954
+      S(3) => U0_n_2941,
+      S(2) => U0_n_2942,
+      S(1) => U0_n_2943,
+      S(0) => U0_n_2944
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -338249,10 +338323,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_540,
       DI(0) => U0_n_541,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(68 downto 65),
-      S(3) => U0_n_3035,
-      S(2) => U0_n_3036,
-      S(1) => U0_n_3037,
-      S(0) => U0_n_3038
+      S(3) => U0_n_3025,
+      S(2) => U0_n_3026,
+      S(1) => U0_n_3027,
+      S(0) => U0_n_3028
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338262,15 +338336,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2558,
-      DI(2) => U0_n_2559,
-      DI(1) => U0_n_2560,
-      DI(0) => U0_n_2561,
+      DI(3) => U0_n_2548,
+      DI(2) => U0_n_2549,
+      DI(1) => U0_n_2550,
+      DI(0) => U0_n_2551,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2554,
-      S(2) => U0_n_2555,
-      S(1) => U0_n_2556,
-      S(0) => U0_n_2557
+      S(3) => U0_n_2544,
+      S(2) => U0_n_2545,
+      S(1) => U0_n_2546,
+      S(0) => U0_n_2547
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338280,15 +338354,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2642,
-      DI(2) => U0_n_2643,
-      DI(1) => U0_n_2644,
-      DI(0) => U0_n_2645,
+      DI(3) => U0_n_2632,
+      DI(2) => U0_n_2633,
+      DI(1) => U0_n_2634,
+      DI(0) => U0_n_2635,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2638,
-      S(2) => U0_n_2639,
-      S(1) => U0_n_2640,
-      S(0) => U0_n_2641
+      S(3) => U0_n_2628,
+      S(2) => U0_n_2629,
+      S(1) => U0_n_2630,
+      S(0) => U0_n_2631
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338298,15 +338372,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2726,
-      DI(2) => U0_n_2727,
-      DI(1) => U0_n_2728,
-      DI(0) => U0_n_2729,
+      DI(3) => U0_n_2716,
+      DI(2) => U0_n_2717,
+      DI(1) => U0_n_2718,
+      DI(0) => U0_n_2719,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2722,
-      S(2) => U0_n_2723,
-      S(1) => U0_n_2724,
-      S(0) => U0_n_2725
+      S(3) => U0_n_2712,
+      S(2) => U0_n_2713,
+      S(1) => U0_n_2714,
+      S(0) => U0_n_2715
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338316,15 +338390,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2810,
-      DI(2) => U0_n_2811,
-      DI(1) => U0_n_2812,
-      DI(0) => U0_n_2813,
+      DI(3) => U0_n_2800,
+      DI(2) => U0_n_2801,
+      DI(1) => U0_n_2802,
+      DI(0) => U0_n_2803,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2806,
-      S(2) => U0_n_2807,
-      S(1) => U0_n_2808,
-      S(0) => U0_n_2809
+      S(3) => U0_n_2796,
+      S(2) => U0_n_2797,
+      S(1) => U0_n_2798,
+      S(0) => U0_n_2799
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338334,15 +338408,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2894,
-      DI(2) => U0_n_2895,
-      DI(1) => U0_n_2896,
-      DI(0) => U0_n_2897,
+      DI(3) => U0_n_2884,
+      DI(2) => U0_n_2885,
+      DI(1) => U0_n_2886,
+      DI(0) => U0_n_2887,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2890,
-      S(2) => U0_n_2891,
-      S(1) => U0_n_2892,
-      S(0) => U0_n_2893
+      S(3) => U0_n_2880,
+      S(2) => U0_n_2881,
+      S(1) => U0_n_2882,
+      S(0) => U0_n_2883
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338352,15 +338426,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2978,
-      DI(2) => U0_n_2979,
-      DI(1) => U0_n_2980,
-      DI(0) => U0_n_2981,
+      DI(3) => U0_n_2968,
+      DI(2) => U0_n_2969,
+      DI(1) => U0_n_2970,
+      DI(0) => U0_n_2971,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_2974,
-      S(2) => U0_n_2975,
-      S(1) => U0_n_2976,
-      S(0) => U0_n_2977
+      S(3) => U0_n_2964,
+      S(2) => U0_n_2965,
+      S(1) => U0_n_2966,
+      S(0) => U0_n_2967
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -338370,15 +338444,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3062,
-      DI(2) => U0_n_3063,
-      DI(1) => U0_n_3064,
-      DI(0) => U0_n_3065,
+      DI(3) => U0_n_3052,
+      DI(2) => U0_n_3053,
+      DI(1) => U0_n_3054,
+      DI(0) => U0_n_3055,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(72 downto 69),
-      S(3) => U0_n_3058,
-      S(2) => U0_n_3059,
-      S(1) => U0_n_3060,
-      S(0) => U0_n_3061
+      S(3) => U0_n_3048,
+      S(2) => U0_n_3049,
+      S(1) => U0_n_3050,
+      S(0) => U0_n_3051
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338388,15 +338462,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2566,
-      DI(2) => U0_n_2567,
-      DI(1) => U0_n_2568,
-      DI(0) => U0_n_2569,
+      DI(3) => U0_n_2556,
+      DI(2) => U0_n_2557,
+      DI(1) => U0_n_2558,
+      DI(0) => U0_n_2559,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2562,
-      S(2) => U0_n_2563,
-      S(1) => U0_n_2564,
-      S(0) => U0_n_2565
+      S(3) => U0_n_2552,
+      S(2) => U0_n_2553,
+      S(1) => U0_n_2554,
+      S(0) => U0_n_2555
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338406,15 +338480,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2650,
-      DI(2) => U0_n_2651,
-      DI(1) => U0_n_2652,
-      DI(0) => U0_n_2653,
+      DI(3) => U0_n_2640,
+      DI(2) => U0_n_2641,
+      DI(1) => U0_n_2642,
+      DI(0) => U0_n_2643,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2646,
-      S(2) => U0_n_2647,
-      S(1) => U0_n_2648,
-      S(0) => U0_n_2649
+      S(3) => U0_n_2636,
+      S(2) => U0_n_2637,
+      S(1) => U0_n_2638,
+      S(0) => U0_n_2639
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338424,15 +338498,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2734,
-      DI(2) => U0_n_2735,
-      DI(1) => U0_n_2736,
-      DI(0) => U0_n_2737,
+      DI(3) => U0_n_2724,
+      DI(2) => U0_n_2725,
+      DI(1) => U0_n_2726,
+      DI(0) => U0_n_2727,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2730,
-      S(2) => U0_n_2731,
-      S(1) => U0_n_2732,
-      S(0) => U0_n_2733
+      S(3) => U0_n_2720,
+      S(2) => U0_n_2721,
+      S(1) => U0_n_2722,
+      S(0) => U0_n_2723
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338442,15 +338516,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2818,
-      DI(2) => U0_n_2819,
-      DI(1) => U0_n_2820,
-      DI(0) => U0_n_2821,
+      DI(3) => U0_n_2808,
+      DI(2) => U0_n_2809,
+      DI(1) => U0_n_2810,
+      DI(0) => U0_n_2811,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2814,
-      S(2) => U0_n_2815,
-      S(1) => U0_n_2816,
-      S(0) => U0_n_2817
+      S(3) => U0_n_2804,
+      S(2) => U0_n_2805,
+      S(1) => U0_n_2806,
+      S(0) => U0_n_2807
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338460,15 +338534,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2902,
-      DI(2) => U0_n_2903,
-      DI(1) => U0_n_2904,
-      DI(0) => U0_n_2905,
+      DI(3) => U0_n_2892,
+      DI(2) => U0_n_2893,
+      DI(1) => U0_n_2894,
+      DI(0) => U0_n_2895,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2898,
-      S(2) => U0_n_2899,
-      S(1) => U0_n_2900,
-      S(0) => U0_n_2901
+      S(3) => U0_n_2888,
+      S(2) => U0_n_2889,
+      S(1) => U0_n_2890,
+      S(0) => U0_n_2891
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338478,15 +338552,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2986,
-      DI(2) => U0_n_2987,
-      DI(1) => U0_n_2988,
-      DI(0) => U0_n_2989,
+      DI(3) => U0_n_2976,
+      DI(2) => U0_n_2977,
+      DI(1) => U0_n_2978,
+      DI(0) => U0_n_2979,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_2982,
-      S(2) => U0_n_2983,
-      S(1) => U0_n_2984,
-      S(0) => U0_n_2985
+      S(3) => U0_n_2972,
+      S(2) => U0_n_2973,
+      S(1) => U0_n_2974,
+      S(0) => U0_n_2975
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -338496,15 +338570,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3070,
-      DI(2) => U0_n_3071,
-      DI(1) => U0_n_3072,
-      DI(0) => U0_n_3073,
+      DI(3) => U0_n_3060,
+      DI(2) => U0_n_3061,
+      DI(1) => U0_n_3062,
+      DI(0) => U0_n_3063,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(76 downto 73),
-      S(3) => U0_n_3066,
-      S(2) => U0_n_3067,
-      S(1) => U0_n_3068,
-      S(0) => U0_n_3069
+      S(3) => U0_n_3056,
+      S(2) => U0_n_3057,
+      S(1) => U0_n_3058,
+      S(0) => U0_n_3059
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338514,15 +338588,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2574,
-      DI(2) => U0_n_2575,
-      DI(1) => U0_n_2576,
-      DI(0) => U0_n_2577,
+      DI(3) => U0_n_2564,
+      DI(2) => U0_n_2565,
+      DI(1) => U0_n_2566,
+      DI(0) => U0_n_2567,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2570,
-      S(2) => U0_n_2571,
-      S(1) => U0_n_2572,
-      S(0) => U0_n_2573
+      S(3) => U0_n_2560,
+      S(2) => U0_n_2561,
+      S(1) => U0_n_2562,
+      S(0) => U0_n_2563
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338532,15 +338606,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2658,
-      DI(2) => U0_n_2659,
-      DI(1) => U0_n_2660,
-      DI(0) => U0_n_2661,
+      DI(3) => U0_n_2648,
+      DI(2) => U0_n_2649,
+      DI(1) => U0_n_2650,
+      DI(0) => U0_n_2651,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2654,
-      S(2) => U0_n_2655,
-      S(1) => U0_n_2656,
-      S(0) => U0_n_2657
+      S(3) => U0_n_2644,
+      S(2) => U0_n_2645,
+      S(1) => U0_n_2646,
+      S(0) => U0_n_2647
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338550,15 +338624,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2742,
-      DI(2) => U0_n_2743,
-      DI(1) => U0_n_2744,
-      DI(0) => U0_n_2745,
+      DI(3) => U0_n_2732,
+      DI(2) => U0_n_2733,
+      DI(1) => U0_n_2734,
+      DI(0) => U0_n_2735,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2738,
-      S(2) => U0_n_2739,
-      S(1) => U0_n_2740,
-      S(0) => U0_n_2741
+      S(3) => U0_n_2728,
+      S(2) => U0_n_2729,
+      S(1) => U0_n_2730,
+      S(0) => U0_n_2731
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338568,15 +338642,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2826,
-      DI(2) => U0_n_2827,
-      DI(1) => U0_n_2828,
-      DI(0) => U0_n_2829,
+      DI(3) => U0_n_2816,
+      DI(2) => U0_n_2817,
+      DI(1) => U0_n_2818,
+      DI(0) => U0_n_2819,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2822,
-      S(2) => U0_n_2823,
-      S(1) => U0_n_2824,
-      S(0) => U0_n_2825
+      S(3) => U0_n_2812,
+      S(2) => U0_n_2813,
+      S(1) => U0_n_2814,
+      S(0) => U0_n_2815
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338586,15 +338660,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2910,
-      DI(2) => U0_n_2911,
-      DI(1) => U0_n_2912,
-      DI(0) => U0_n_2913,
+      DI(3) => U0_n_2900,
+      DI(2) => U0_n_2901,
+      DI(1) => U0_n_2902,
+      DI(0) => U0_n_2903,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2906,
-      S(2) => U0_n_2907,
-      S(1) => U0_n_2908,
-      S(0) => U0_n_2909
+      S(3) => U0_n_2896,
+      S(2) => U0_n_2897,
+      S(1) => U0_n_2898,
+      S(0) => U0_n_2899
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338604,15 +338678,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_2994,
-      DI(2) => U0_n_2995,
-      DI(1) => U0_n_2996,
-      DI(0) => U0_n_2997,
+      DI(3) => U0_n_2984,
+      DI(2) => U0_n_2985,
+      DI(1) => U0_n_2986,
+      DI(0) => U0_n_2987,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_2990,
-      S(2) => U0_n_2991,
-      S(1) => U0_n_2992,
-      S(0) => U0_n_2993
+      S(3) => U0_n_2980,
+      S(2) => U0_n_2981,
+      S(1) => U0_n_2982,
+      S(0) => U0_n_2983
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -338622,15 +338696,15 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       CO(1) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_2\,
       CO(0) => \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_3\,
       CYINIT => '0',
-      DI(3) => U0_n_3078,
-      DI(2) => U0_n_3079,
-      DI(1) => U0_n_3080,
-      DI(0) => U0_n_3081,
+      DI(3) => U0_n_3068,
+      DI(2) => U0_n_3069,
+      DI(1) => U0_n_3070,
+      DI(0) => U0_n_3071,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(80 downto 77),
-      S(3) => U0_n_3074,
-      S(2) => U0_n_3075,
-      S(1) => U0_n_3076,
-      S(0) => U0_n_3077
+      S(3) => U0_n_3064,
+      S(2) => U0_n_3065,
+      S(1) => U0_n_3066,
+      S(0) => U0_n_3067
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338645,10 +338719,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_46,
       DI(0) => U0_n_47,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2578,
-      S(2) => U0_n_2579,
-      S(1) => U0_n_2580,
-      S(0) => U0_n_2581
+      S(3) => U0_n_2568,
+      S(2) => U0_n_2569,
+      S(1) => U0_n_2570,
+      S(0) => U0_n_2571
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338663,10 +338737,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_129,
       DI(0) => U0_n_130,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2662,
-      S(2) => U0_n_2663,
-      S(1) => U0_n_2664,
-      S(0) => U0_n_2665
+      S(3) => U0_n_2652,
+      S(2) => U0_n_2653,
+      S(1) => U0_n_2654,
+      S(0) => U0_n_2655
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338681,10 +338755,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_212,
       DI(0) => U0_n_213,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2746,
-      S(2) => U0_n_2747,
-      S(1) => U0_n_2748,
-      S(0) => U0_n_2749
+      S(3) => U0_n_2736,
+      S(2) => U0_n_2737,
+      S(1) => U0_n_2738,
+      S(0) => U0_n_2739
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338699,10 +338773,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_295,
       DI(0) => U0_n_296,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2830,
-      S(2) => U0_n_2831,
-      S(1) => U0_n_2832,
-      S(0) => U0_n_2833
+      S(3) => U0_n_2820,
+      S(2) => U0_n_2821,
+      S(1) => U0_n_2822,
+      S(0) => U0_n_2823
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338717,10 +338791,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_378,
       DI(0) => U0_n_379,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2914,
-      S(2) => U0_n_2915,
-      S(1) => U0_n_2916,
-      S(0) => U0_n_2917
+      S(3) => U0_n_2904,
+      S(2) => U0_n_2905,
+      S(1) => U0_n_2906,
+      S(0) => U0_n_2907
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338735,10 +338809,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_461,
       DI(0) => U0_n_462,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_2998,
-      S(2) => U0_n_2999,
-      S(1) => U0_n_3000,
-      S(0) => U0_n_3001
+      S(3) => U0_n_2988,
+      S(2) => U0_n_2989,
+      S(1) => U0_n_2990,
+      S(0) => U0_n_2991
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -338753,10 +338827,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_544,
       DI(0) => U0_n_545,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(84 downto 81),
-      S(3) => U0_n_3082,
-      S(2) => U0_n_3083,
-      S(1) => U0_n_3084,
-      S(0) => U0_n_3085
+      S(3) => U0_n_3072,
+      S(2) => U0_n_3073,
+      S(1) => U0_n_3074,
+      S(0) => U0_n_3075
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338771,10 +338845,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_50,
       DI(0) => U0_n_51,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2582,
-      S(2) => U0_n_2583,
-      S(1) => U0_n_2584,
-      S(0) => U0_n_2585
+      S(3) => U0_n_2572,
+      S(2) => U0_n_2573,
+      S(1) => U0_n_2574,
+      S(0) => U0_n_2575
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338789,10 +338863,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_133,
       DI(0) => U0_n_134,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2666,
-      S(2) => U0_n_2667,
-      S(1) => U0_n_2668,
-      S(0) => U0_n_2669
+      S(3) => U0_n_2656,
+      S(2) => U0_n_2657,
+      S(1) => U0_n_2658,
+      S(0) => U0_n_2659
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338807,10 +338881,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_216,
       DI(0) => U0_n_217,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2750,
-      S(2) => U0_n_2751,
-      S(1) => U0_n_2752,
-      S(0) => U0_n_2753
+      S(3) => U0_n_2740,
+      S(2) => U0_n_2741,
+      S(1) => U0_n_2742,
+      S(0) => U0_n_2743
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338825,10 +338899,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_299,
       DI(0) => U0_n_300,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2834,
-      S(2) => U0_n_2835,
-      S(1) => U0_n_2836,
-      S(0) => U0_n_2837
+      S(3) => U0_n_2824,
+      S(2) => U0_n_2825,
+      S(1) => U0_n_2826,
+      S(0) => U0_n_2827
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338843,10 +338917,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_382,
       DI(0) => U0_n_383,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_2918,
-      S(2) => U0_n_2919,
-      S(1) => U0_n_2920,
-      S(0) => U0_n_2921
+      S(3) => U0_n_2908,
+      S(2) => U0_n_2909,
+      S(1) => U0_n_2910,
+      S(0) => U0_n_2911
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338861,10 +338935,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_465,
       DI(0) => U0_n_466,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_3002,
-      S(2) => U0_n_3003,
-      S(1) => U0_n_3004,
-      S(0) => U0_n_3005
+      S(3) => U0_n_2992,
+      S(2) => U0_n_2993,
+      S(1) => U0_n_2994,
+      S(0) => U0_n_2995
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -338879,10 +338953,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_548,
       DI(0) => U0_n_549,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(88 downto 85),
-      S(3) => U0_n_3086,
-      S(2) => U0_n_3087,
-      S(1) => U0_n_3088,
-      S(0) => U0_n_3089
+      S(3) => U0_n_3076,
+      S(2) => U0_n_3077,
+      S(1) => U0_n_3078,
+      S(0) => U0_n_3079
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -338897,10 +338971,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_54,
       DI(0) => U0_n_55,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2586,
-      S(2) => U0_n_2587,
-      S(1) => U0_n_2588,
-      S(0) => U0_n_2589
+      S(3) => U0_n_2576,
+      S(2) => U0_n_2577,
+      S(1) => U0_n_2578,
+      S(0) => U0_n_2579
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -338915,10 +338989,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_137,
       DI(0) => U0_n_138,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2670,
-      S(2) => U0_n_2671,
-      S(1) => U0_n_2672,
-      S(0) => U0_n_2673
+      S(3) => U0_n_2660,
+      S(2) => U0_n_2661,
+      S(1) => U0_n_2662,
+      S(0) => U0_n_2663
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -338933,10 +339007,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_220,
       DI(0) => U0_n_221,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2754,
-      S(2) => U0_n_2755,
-      S(1) => U0_n_2756,
-      S(0) => U0_n_2757
+      S(3) => U0_n_2744,
+      S(2) => U0_n_2745,
+      S(1) => U0_n_2746,
+      S(0) => U0_n_2747
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -338951,10 +339025,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_303,
       DI(0) => U0_n_304,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2838,
-      S(2) => U0_n_2839,
-      S(1) => U0_n_2840,
-      S(0) => U0_n_2841
+      S(3) => U0_n_2828,
+      S(2) => U0_n_2829,
+      S(1) => U0_n_2830,
+      S(0) => U0_n_2831
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -338969,10 +339043,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_386,
       DI(0) => U0_n_387,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_2922,
-      S(2) => U0_n_2923,
-      S(1) => U0_n_2924,
-      S(0) => U0_n_2925
+      S(3) => U0_n_2912,
+      S(2) => U0_n_2913,
+      S(1) => U0_n_2914,
+      S(0) => U0_n_2915
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -338987,10 +339061,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_469,
       DI(0) => U0_n_470,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_3006,
-      S(2) => U0_n_3007,
-      S(1) => U0_n_3008,
-      S(0) => U0_n_3009
+      S(3) => U0_n_2996,
+      S(2) => U0_n_2997,
+      S(1) => U0_n_2998,
+      S(0) => U0_n_2999
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -339005,10 +339079,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_552,
       DI(0) => U0_n_553,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(92 downto 89),
-      S(3) => U0_n_3090,
-      S(2) => U0_n_3091,
-      S(1) => U0_n_3092,
-      S(0) => U0_n_3093
+      S(3) => U0_n_3080,
+      S(2) => U0_n_3081,
+      S(1) => U0_n_3082,
+      S(0) => U0_n_3083
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1\: unisim.vcomponents.CARRY4
      port map (
@@ -339023,10 +339097,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_58,
       DI(0) => U0_n_59,
       O(3 downto 0) => \grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2590,
-      S(2) => U0_n_2591,
-      S(1) => U0_n_2592,
-      S(0) => U0_n_2593
+      S(3) => U0_n_2580,
+      S(2) => U0_n_2581,
+      S(1) => U0_n_2582,
+      S(0) => U0_n_2583
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__0\: unisim.vcomponents.CARRY4
      port map (
@@ -339041,10 +339115,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_141,
       DI(0) => U0_n_142,
       O(3 downto 0) => \grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2674,
-      S(2) => U0_n_2675,
-      S(1) => U0_n_2676,
-      S(0) => U0_n_2677
+      S(3) => U0_n_2664,
+      S(2) => U0_n_2665,
+      S(1) => U0_n_2666,
+      S(0) => U0_n_2667
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__1\: unisim.vcomponents.CARRY4
      port map (
@@ -339059,10 +339133,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_224,
       DI(0) => U0_n_225,
       O(3 downto 0) => \grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2758,
-      S(2) => U0_n_2759,
-      S(1) => U0_n_2760,
-      S(0) => U0_n_2761
+      S(3) => U0_n_2748,
+      S(2) => U0_n_2749,
+      S(1) => U0_n_2750,
+      S(0) => U0_n_2751
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__2\: unisim.vcomponents.CARRY4
      port map (
@@ -339077,10 +339151,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_307,
       DI(0) => U0_n_308,
       O(3 downto 0) => \grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2842,
-      S(2) => U0_n_2843,
-      S(1) => U0_n_2844,
-      S(0) => U0_n_2845
+      S(3) => U0_n_2832,
+      S(2) => U0_n_2833,
+      S(1) => U0_n_2834,
+      S(0) => U0_n_2835
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__3\: unisim.vcomponents.CARRY4
      port map (
@@ -339095,10 +339169,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_390,
       DI(0) => U0_n_391,
       O(3 downto 0) => \grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_2926,
-      S(2) => U0_n_2927,
-      S(1) => U0_n_2928,
-      S(0) => U0_n_2929
+      S(3) => U0_n_2916,
+      S(2) => U0_n_2917,
+      S(1) => U0_n_2918,
+      S(0) => U0_n_2919
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__4\: unisim.vcomponents.CARRY4
      port map (
@@ -339113,10 +339187,10 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_473,
       DI(0) => U0_n_474,
       O(3 downto 0) => \grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_3010,
-      S(2) => U0_n_3011,
-      S(1) => U0_n_3012,
-      S(0) => U0_n_3013
+      S(3) => U0_n_3000,
+      S(2) => U0_n_3001,
+      S(1) => U0_n_3002,
+      S(0) => U0_n_3003
     );
 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__5\: unisim.vcomponents.CARRY4
      port map (
@@ -339131,9 +339205,9 @@ U0: entity work.design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2
       DI(1) => U0_n_556,
       DI(0) => U0_n_557,
       O(3 downto 0) => \grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3\(96 downto 93),
-      S(3) => U0_n_3094,
-      S(2) => U0_n_3095,
-      S(1) => U0_n_3096,
-      S(0) => U0_n_3097
+      S(3) => U0_n_3084,
+      S(2) => U0_n_3085,
+      S(1) => U0_n_3086,
+      S(0) => U0_n_3087
     );
 end STRUCTURE;

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'sin_2000'
 ================================================================
-* Date:           Fri Nov  6 10:53:16 2026
+* Date:           Fri Nov 27 10:46:10 2026
 
 * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
 * Project:        sin_gen_varAmp2_3phi_x64
@@ -210,7 +210,8 @@ Target clock period: 10ns, clock uncertainty: 2.7ns.
  <State 1>: 7.15ns
 The critical path consists of the following:
 	wire read on port 'theta_in' (../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:121) [4]  (0 ns)
-	'add' operation ('angulo.V') [6]  (3 ns)
+	'add' operation ('angulo.V') [23]  (3 ns)
+	'select' operation ('select_ln144', ../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:144) [24]  (0 ns)
 	'select' operation ('angulo.V') [25]  (0.831 ns)
 	'select' operation ('angulo.V', ../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:132) [28]  (0.831 ns)
 	'select' operation ('angulo.V', ../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp:135) [32]  (0.831 ns)

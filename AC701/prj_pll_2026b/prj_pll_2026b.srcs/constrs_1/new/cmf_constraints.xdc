@@ -57,6 +57,10 @@ set_property -dict {PACKAGE_PIN U6 IOSTANDARD LVCMOS15} [get_ports {Sel_1[3]}]
 set_property -dict {PACKAGE_PIN R5 IOSTANDARD LVCMOS15} [get_ports {Sel_1[4]}]
 
 
+
+
+
+
 # ============================================================================
 # 3. SAIDAS PWM - USER GPIO PMOD J48
 # Banco 14 - alimentacao de I/O de 3,3 V
@@ -94,3 +98,4 @@ set_property IOSTANDARD LVCMOS18 [get_ports {pwm1_n_0[0]}]
 
 
 # set_property IOSTANDARD LVDS_25 [get_ports sys_diff_clock_clk_p]
+

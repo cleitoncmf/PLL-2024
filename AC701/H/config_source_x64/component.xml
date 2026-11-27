@@ -58,7 +58,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>15a40e99</spirit:value>
+            <spirit:value>866de964</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -74,7 +74,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>15a40e99</spirit:value>
+            <spirit:value>866de964</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -211,7 +211,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -241,7 +241,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -271,7 +271,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -301,7 +301,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -331,7 +331,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -361,7 +361,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -391,7 +391,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -421,7 +421,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -451,7 +451,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -481,7 +481,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -511,7 +511,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -541,7 +541,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -571,7 +571,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">0</spirit:left>
+            <spirit:left spirit:format="long">63</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -616,7 +616,7 @@
       <spirit:file>
         <spirit:name>solution1/impl/vhdl/config_source_x64.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_acfe2db7</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_53a9c5cf</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -669,24 +669,27 @@
       </xilinx:taxonomies>
       <xilinx:displayName>config_source_x64_v1_0</xilinx:displayName>
       <xilinx:definitionSource>package_project</xilinx:definitionSource>
+      <xilinx:xpmLibraries>
+        <xilinx:xpmLibrary>XPM_CDC</xilinx:xpmLibrary>
+      </xilinx:xpmLibraries>
       <xilinx:coreRevision>2</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-11-04T19:05:01Z</xilinx:coreCreationDateTime>
+      <xilinx:coreCreationDateTime>2026-11-25T18:08:01Z</xilinx:coreCreationDateTime>
       <xilinx:tags>
         <xilinx:tag xilinx:name="nopcore"/>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@cc3f032_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@135fe31_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@6e6ea1de_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@5f5ad296_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@493fd4d2_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@6fe468de_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
-        <xilinx:tag xilinx:name="ui.data.coregen.dd@5e5988de_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@283be3e9_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@660ee3aa_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@61ddea90_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@d5bce1b_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3c862622_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5976ecd2_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3ded1be_ARCHIVE_LOCATION">c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/H/config_source_x64</xilinx:tag>
       </xilinx:tags>
     </xilinx:coreExtensions>
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2020.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="8dbc1aa5"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="32f3ef4b"/>
-      <xilinx:checksum xilinx:scope="ports" xilinx:value="b8031054"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="7a3f1a9e"/>
+      <xilinx:checksum xilinx:scope="ports" xilinx:value="1ba1fe4e"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="0e8eaec0"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>

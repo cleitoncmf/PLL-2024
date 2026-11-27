@@ -76,6 +76,26 @@
           <constraint constraint_type="pragma interface" mode="ap_none" register_option="0"/>
         </hw>
       </arg>
+      <arg id="15" access_type="w" src_name="mod0" src_type="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="Register" hw_name="mod0" hw_bitwidth="64" hw_size_or_depth="1">
+          <constraint constraint_type="pragma interface" mode="ap_none" register_option="0"/>
+        </hw>
+      </arg>
+      <arg id="16" access_type="w" src_name="mod0_n" src_type="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="Register" hw_name="mod0_n" hw_bitwidth="64" hw_size_or_depth="1">
+          <constraint constraint_type="pragma interface" mode="ap_none" register_option="0"/>
+        </hw>
+      </arg>
+      <arg id="17" access_type="w" src_name="mod1" src_type="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="Register" hw_name="mod1" hw_bitwidth="64" hw_size_or_depth="1">
+          <constraint constraint_type="pragma interface" mode="ap_none" register_option="0"/>
+        </hw>
+      </arg>
+      <arg id="18" access_type="w" src_name="mod1_n" src_type="ap_fixed&lt;64, 16, AP_TRN, AP_WRAP, 0&gt;*" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
+        <hw hw_usage="data" hw_interface="Register" hw_name="mod1_n" hw_bitwidth="64" hw_size_or_depth="1">
+          <constraint constraint_type="pragma interface" mode="ap_none" register_option="0"/>
+        </hw>
+      </arg>
     </args>
     <return src_type="void" src_bitwidth="0" offset="0x0">
       <hw hw_usage="data" hw_interface="" hw_name="" hw_bitwidth="0"/>

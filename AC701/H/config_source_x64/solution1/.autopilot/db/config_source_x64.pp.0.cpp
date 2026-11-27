@@ -5598,19 +5598,19 @@ typedef ap_uint<5> uint5_t;
 
 
 __attribute__((sdx_kernel("config_source_x64", 0))) void config_source_x64(uint1_t sinc, uint5_t Sel,
-                    uint1_t *f,
-                    uint1_t *A_1p,
-                    uint1_t *Ang_1p,
-                    uint1_t *A_1n,
-                    uint1_t *Ang_1n,
-                    uint1_t *A_5p,
-                    uint1_t *Ang_5p,
-                    uint1_t *A_5n,
-                    uint1_t *Ang_5n,
-                    uint1_t *A_7p,
-                    uint1_t *Ang_7p,
-                    uint1_t *A_7n,
-                    uint1_t *Ang_7n);
+  data_t *f,
+  data_t *A_1p,
+  data_t *Ang_1p,
+  data_t *A_1n,
+  data_t *Ang_1n,
+  data_t *A_5p,
+  data_t *Ang_5p,
+  data_t *A_5n,
+  data_t *Ang_5n,
+  data_t *A_7p,
+  data_t *Ang_7p,
+  data_t *A_7n,
+  data_t *Ang_7n);
 # 2 "../../C-Codes/Fixed_x64/config_source_x64.cpp" 2
 
 
@@ -5618,19 +5618,19 @@ __attribute__((sdx_kernel("config_source_x64", 0))) void config_source_x64(uint1
 
 
 __attribute__((sdx_kernel("config_source_x64", 0))) void config_source_x64(uint1_t sinc, uint5_t Sel,
-                    uint1_t *f,
-                    uint1_t *A_1p,
-                    uint1_t *Ang_1p,
-                    uint1_t *A_1n,
-                    uint1_t *Ang_1n,
-                    uint1_t *A_5p,
-                    uint1_t *Ang_5p,
-                    uint1_t *A_5n,
-                    uint1_t *Ang_5n,
-                    uint1_t *A_7p,
-                    uint1_t *Ang_7p,
-                    uint1_t *A_7n,
-                    uint1_t *Ang_7n){
+      data_t *f,
+      data_t *A_1p,
+      data_t *Ang_1p,
+      data_t *A_1n,
+      data_t *Ang_1n,
+      data_t *A_5p,
+      data_t *Ang_5p,
+      data_t *A_5n,
+      data_t *Ang_5n,
+      data_t *A_7p,
+      data_t *Ang_7p,
+      data_t *A_7n,
+      data_t *Ang_7n){
 #pragma HLS TOP name=config_source_x64
 # 20 "../../C-Codes/Fixed_x64/config_source_x64.cpp"
 

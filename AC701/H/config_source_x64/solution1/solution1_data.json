@@ -44,8 +44,8 @@
     "f": {
       "index": "2",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -66,8 +66,8 @@
     "A_1p": {
       "index": "3",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -88,8 +88,8 @@
     "Ang_1p": {
       "index": "4",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -110,8 +110,8 @@
     "A_1n": {
       "index": "5",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -132,8 +132,8 @@
     "Ang_1n": {
       "index": "6",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -154,8 +154,8 @@
     "A_5p": {
       "index": "7",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -176,8 +176,8 @@
     "Ang_5p": {
       "index": "8",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -198,8 +198,8 @@
     "A_5n": {
       "index": "9",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -220,8 +220,8 @@
     "Ang_5n": {
       "index": "10",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -242,8 +242,8 @@
     "A_7p": {
       "index": "11",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -264,8 +264,8 @@
     "Ang_7p": {
       "index": "12",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -286,8 +286,8 @@
     "A_7n": {
       "index": "13",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -308,8 +308,8 @@
     "Ang_7n": {
       "index": "14",
       "direction": "out",
-      "srcType": "ap_uint<1>*",
-      "srcSize": "8",
+      "srcType": "ap_fixed<64, 16, AP_TRN, AP_WRAP, 0>*",
+      "srcSize": "64",
       "hwRefs": [
         {
           "type": "port",
@@ -363,10 +363,7 @@
     "IpMisc": ["impl\/misc\/logo.png"],
     "DesignXml": ".autopilot\/db\/config_source_x64.design.xml",
     "DebugDir": ".debug",
-    "ProtoInst": [
-      "C:\/Users\/cleit\/OneDrive\/Documents\/GitHub\/PLL-2024\/AC701\/H\/config_source_x64\/solution1\/.debug\/config_source_x64.protoinst",
-      "C:\/Users\/cleit\/OneDrive\/Documents\/GitHub\/PLL-2024\/AC701\/H\/config_source_x64\/solution1\/.debug\/muxPWMout_x64.protoinst"
-    ]
+    "ProtoInst": ["C:\/Users\/cleit\/OneDrive\/Documents\/GitHub\/PLL-2024\/AC701\/H\/config_source_x64\/solution1\/.debug\/config_source_x64.protoinst"]
   },
   "SubcoreInfo": {
     "HasXpmMemory": false,
@@ -378,7 +375,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"A_1n": "DATA"},
       "ports": ["A_1n"],
       "constraints": [{
@@ -392,7 +389,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"A_1p": "DATA"},
       "ports": ["A_1p"],
       "constraints": [{
@@ -406,7 +403,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"A_5n": "DATA"},
       "ports": ["A_5n"],
       "constraints": [{
@@ -420,7 +417,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"A_5p": "DATA"},
       "ports": ["A_5p"],
       "constraints": [{
@@ -434,7 +431,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"A_7n": "DATA"},
       "ports": ["A_7n"],
       "constraints": [{
@@ -448,7 +445,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"A_7p": "DATA"},
       "ports": ["A_7p"],
       "constraints": [{
@@ -462,7 +459,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"Ang_1n": "DATA"},
       "ports": ["Ang_1n"],
       "constraints": [{
@@ -476,7 +473,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"Ang_1p": "DATA"},
       "ports": ["Ang_1p"],
       "constraints": [{
@@ -490,7 +487,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"Ang_5n": "DATA"},
       "ports": ["Ang_5n"],
       "constraints": [{
@@ -504,7 +501,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"Ang_5p": "DATA"},
       "ports": ["Ang_5p"],
       "constraints": [{
@@ -518,7 +515,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"Ang_7n": "DATA"},
       "ports": ["Ang_7n"],
       "constraints": [{
@@ -532,7 +529,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"Ang_7p": "DATA"},
       "ports": ["Ang_7p"],
       "constraints": [{
@@ -579,7 +576,7 @@
       "type": "data",
       "busTypeName": "data",
       "mode": "master",
-      "dataWidth": "1",
+      "dataWidth": "64",
       "portMap": {"f": "DATA"},
       "ports": ["f"],
       "constraints": [{
@@ -654,8 +651,7 @@
     },
     "f": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "f_ap_vld": {
       "dir": "out",
@@ -663,8 +659,7 @@
     },
     "A_1p": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "A_1p_ap_vld": {
       "dir": "out",
@@ -672,8 +667,7 @@
     },
     "Ang_1p": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "Ang_1p_ap_vld": {
       "dir": "out",
@@ -681,8 +675,7 @@
     },
     "A_1n": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "A_1n_ap_vld": {
       "dir": "out",
@@ -690,8 +683,7 @@
     },
     "Ang_1n": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "Ang_1n_ap_vld": {
       "dir": "out",
@@ -699,8 +691,7 @@
     },
     "A_5p": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "A_5p_ap_vld": {
       "dir": "out",
@@ -708,8 +699,7 @@
     },
     "Ang_5p": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "Ang_5p_ap_vld": {
       "dir": "out",
@@ -717,8 +707,7 @@
     },
     "A_5n": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "A_5n_ap_vld": {
       "dir": "out",
@@ -726,8 +715,7 @@
     },
     "Ang_5n": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "Ang_5n_ap_vld": {
       "dir": "out",
@@ -735,8 +723,7 @@
     },
     "A_7p": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "A_7p_ap_vld": {
       "dir": "out",
@@ -744,8 +731,7 @@
     },
     "Ang_7p": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "Ang_7p_ap_vld": {
       "dir": "out",
@@ -753,8 +739,7 @@
     },
     "A_7n": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "A_7n_ap_vld": {
       "dir": "out",
@@ -762,8 +747,7 @@
     },
     "Ang_7n": {
       "dir": "out",
-      "width": "1",
-      "isVector": "true"
+      "width": "64"
     },
     "Ang_7n_ap_vld": {
       "dir": "out",
@@ -791,13 +775,13 @@
         "Timing": {
           "Target": "10.00",
           "Uncertainty": "2.70",
-          "Estimate": "3.108"
+          "Estimate": "2.124"
         },
         "Area": {
-          "FF": "112",
+          "FF": "119",
           "AVAIL_FF": "269200",
           "UTIL_FF": "~0",
-          "LUT": "313",
+          "LUT": "451",
           "AVAIL_LUT": "134600",
           "UTIL_LUT": "~0",
           "BRAM_18K": "0",
@@ -815,7 +799,7 @@
   "GenerateBdFiles": "0",
   "GenData": {
     "DataVersion": "0.2",
-    "Time": "2026-11-04 16:04:00 -0300",
+    "Time": "2026-11-25 15:06:15 -0300",
     "ToolName": "vivado_hls",
     "ToolVersion": "2020.2"
   }

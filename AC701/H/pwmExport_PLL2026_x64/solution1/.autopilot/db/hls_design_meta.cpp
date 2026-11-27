@@ -26,5 +26,13 @@ const Port_Property HLS_Design_Meta::port_props[]={
 	Port_Property("pwm1_n_ap_vld", 1, hls_out, 13, "ap_vld", "out_vld", 1),
 	Port_Property("trig", 64, hls_out, 14, "ap_vld", "out_data", 1),
 	Port_Property("trig_ap_vld", 1, hls_out, 14, "ap_vld", "out_vld", 1),
+	Port_Property("mod0", 64, hls_out, 15, "ap_vld", "out_data", 1),
+	Port_Property("mod0_ap_vld", 1, hls_out, 15, "ap_vld", "out_vld", 1),
+	Port_Property("mod0_n", 64, hls_out, 16, "ap_vld", "out_data", 1),
+	Port_Property("mod0_n_ap_vld", 1, hls_out, 16, "ap_vld", "out_vld", 1),
+	Port_Property("mod1", 64, hls_out, 17, "ap_vld", "out_data", 1),
+	Port_Property("mod1_ap_vld", 1, hls_out, 17, "ap_vld", "out_vld", 1),
+	Port_Property("mod1_n", 64, hls_out, 18, "ap_vld", "out_data", 1),
+	Port_Property("mod1_n_ap_vld", 1, hls_out, 18, "ap_vld", "out_vld", 1),
 };
 const char* HLS_Design_Meta::dut_name = "pwmExport_PLL2026_x64";

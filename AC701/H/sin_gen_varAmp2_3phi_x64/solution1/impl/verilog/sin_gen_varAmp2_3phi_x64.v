@@ -7,7 +7,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="sin_gen_varAmp2_3phi_x64_sin_gen_varAmp2_3phi_x64,hls_ip_2020_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7a200t-fbg676-2,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=7.300000,HLS_SYN_LAT=21,HLS_SYN_TPT=none,HLS_SYN_MEM=42,HLS_SYN_DSP=0,HLS_SYN_FF=13657,HLS_SYN_LUT=19527,HLS_VERSION=2020_2}" *)
+(* CORE_GENERATION_INFO="sin_gen_varAmp2_3phi_x64_sin_gen_varAmp2_3phi_x64,hls_ip_2020_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7a200t-fbg676-2,HLS_INPUT_CLOCK=10.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=7.300000,HLS_SYN_LAT=21,HLS_SYN_TPT=none,HLS_SYN_MEM=42,HLS_SYN_DSP=0,HLS_SYN_FF=13653,HLS_SYN_LUT=19527,HLS_VERSION=2020_2}" *)
 
 module sin_gen_varAmp2_3phi_x64 (
         ap_clk,
@@ -109,13 +109,13 @@ reg dwtout_ap_vld;
 wire    ap_CS_fsm_state1;
 reg   [0:0] aux_sinc_V;
 reg   [63:0] wt_V;
-reg   [49:0] dwt_V;
+reg   [47:0] dwt_V;
 reg   [63:0] va_V;
 reg   [63:0] vb_V;
 reg   [63:0] vc_V;
 wire   [0:0] xor_ln870_fu_244_p2;
 reg   [0:0] xor_ln870_reg_595;
-reg  signed [49:0] trunc_ln_reg_609;
+reg  signed [47:0] trunc_ln_reg_609;
 wire    ap_CS_fsm_state5;
 wire  signed [63:0] r_V_1_fu_299_p3;
 reg  signed [63:0] r_V_1_reg_614;
@@ -227,8 +227,8 @@ reg    grp_sin_2000_fu_233_ap_start_reg;
 reg   [63:0] ap_sig_allocacmp_va_V_load;
 reg   [63:0] ap_sig_allocacmp_vb_V_load;
 reg   [63:0] ap_sig_allocacmp_vc_V_load;
-wire   [34:0] grp_fu_264_p1;
-wire   [97:0] grp_fu_264_p2;
+wire   [32:0] grp_fu_264_p1;
+wire   [95:0] grp_fu_264_p2;
 wire  signed [63:0] sext_ln708_fu_286_p1;
 wire   [0:0] icmp_ln1495_fu_289_p2;
 wire   [63:0] add_ln703_fu_294_p2;
@@ -258,7 +258,7 @@ initial begin
 #0 ap_CS_fsm = 20'd1;
 #0 aux_sinc_V = 1'd0;
 #0 wt_V = 64'd0;
-#0 dwt_V = 50'd0;
+#0 dwt_V = 48'd0;
 #0 va_V = 64'd0;
 #0 vb_V = 64'd0;
 #0 vc_V = 64'd0;
@@ -348,13 +348,13 @@ sin_gen_varAmp2_3phi_x64_sin_2000 grp_sin_2000_fu_233(
     .ap_return(grp_sin_2000_fu_233_ap_return)
 );
 
-sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1 #(
+sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1 #(
     .ID( 1 ),
     .NUM_STAGE( 5 ),
     .din0_WIDTH( 64 ),
-    .din1_WIDTH( 35 ),
-    .dout_WIDTH( 98 ))
-mul_64s_35ns_98_5_1_U5(
+    .din1_WIDTH( 33 ),
+    .dout_WIDTH( 96 ))
+mul_64s_33ns_96_5_1_U5(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(f),
@@ -641,8 +641,8 @@ end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state5)) begin
-        dwt_V <= {{grp_fu_264_p2[97:48]}};
-        trunc_ln_reg_609 <= {{grp_fu_264_p2[97:48]}};
+        dwt_V <= {{grp_fu_264_p2[95:48]}};
+        trunc_ln_reg_609 <= {{grp_fu_264_p2[95:48]}};
     end
 end
 
@@ -950,7 +950,7 @@ end
 
 assign dwtout = $signed(dwt_V);
 
-assign grp_fu_264_p1 = 98'd8842797190;
+assign grp_fu_264_p1 = 96'd3537118876;
 
 assign grp_fu_316_p1 = 112'd1407374883553280;
 

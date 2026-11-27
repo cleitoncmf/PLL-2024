@@ -26237,7 +26237,7 @@ __attribute__((sdx_kernel("sin_gen_varAmp2_3phi_x64", 0))) void sin_gen_varAmp2_
         wt_old = wt;
 
 
-        dwt = data_t(3.141592653589793e-05)*f;
+        dwt = data_t(1.25663706144e-05)*f;
 
         if (wt<data_t(6.283185307179586)){
          wt = wt_old + dwt;

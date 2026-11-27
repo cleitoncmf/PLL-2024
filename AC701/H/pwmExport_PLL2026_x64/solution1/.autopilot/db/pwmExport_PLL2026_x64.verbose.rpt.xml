@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'pwmExport_PLL2026_x64'" level="0">
-<item name = "Date">Wed Nov 18 14:59:26 2026
+<item name = "Date">Wed Nov 25 16:20:00 2026
 </item>
 <item name = "Version">2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)</item>
 <item name = "Project">pwmExport_PLL2026_x64</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 12.112 ns, 5.40 ns</column>
+<column name="ap_clk">10.00 ns, 7.463 ns, 2.70 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">1, 2, 20.000 ns, 40.000 ns, 2, 3, none</column>
+<column name="">1, 11, 10.000 ns, 0.110 us, 2, 12, none</column>
 </table>
 </item>
 <item name = "Detail">
@@ -47,23 +47,28 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 570, -</column>
+<column name="Expression">-, -, 0, 893, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">-, 8, 0, 141, -</column>
+<column name="Instance">-, 18, 3528, 2048, -</column>
 <column name="Memory">-, -, -, -, -</column>
-<column name="Multiplexer">-, -, -, 97, -</column>
-<column name="Register">-, -, 269, -, -</column>
+<column name="Multiplexer">-, -, -, 359, -</column>
+<column name="Register">-, -, 1261, -, -</column>
 <specialColumn name="Available">730, 740, 269200, 134600, 0</specialColumn>
-<specialColumn name="Utilization (%)">0, 1, ~0, ~0, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 2, 1, 2, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="mul_64s_50ns_112_1_1_U1">mul_64s_50ns_112_1_1, 0, 2, 0, 47, 0</column>
-<column name="mul_64s_50ns_112_1_1_U2">mul_64s_50ns_112_1_1, 0, 2, 0, 47, 0</column>
-<column name="mul_64s_53ns_112_1_1_U3">mul_64s_53ns_112_1_1, 0, 4, 0, 47, 0</column>
+<column name="mul_64s_47ns_110_5_1_U3">mul_64s_47ns_110_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_50ns_112_5_1_U1">mul_64s_50ns_112_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_50ns_112_5_1_U2">mul_64s_50ns_112_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_50ns_112_5_1_U4">mul_64s_50ns_112_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_50ns_112_5_1_U5">mul_64s_50ns_112_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_50ns_112_5_1_U6">mul_64s_50ns_112_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_50ns_112_5_1_U8">mul_64s_50ns_112_5_1, 0, 2, 441, 256, 0</column>
+<column name="mul_64s_53ns_112_5_1_U7">mul_64s_53ns_112_5_1, 0, 4, 441, 256, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -80,56 +85,81 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln703_1_fu_231_p2">+, 0, 0, 71, 64, 51</column>
-<column name="add_ln703_fu_255_p2">+, 0, 0, 71, 64, 50</column>
-<column name="sub_ln703_fu_380_p2">-, 0, 0, 71, 1, 64</column>
-<column name="and_ln819_fu_369_p2">and, 0, 0, 2, 1, 1</column>
-<column name="ap_condition_130">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln121_fu_385_p2">icmp, 0, 0, 29, 64, 64</column>
-<column name="icmp_ln129_fu_402_p2">icmp, 0, 0, 29, 64, 64</column>
-<column name="icmp_ln1496_1_fu_420_p2">icmp, 0, 0, 29, 64, 1</column>
-<column name="icmp_ln1496_fu_267_p2">icmp, 0, 0, 29, 64, 55</column>
-<column name="icmp_ln1497_fu_243_p2">icmp, 0, 0, 29, 64, 56</column>
-<column name="icmp_ln819_fu_287_p2">icmp, 0, 0, 8, 2, 3</column>
-<column name="or_ln819_fu_320_p2">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln819_1_fu_361_p3">select, 0, 0, 64, 1, 64</column>
-<column name="select_ln819_2_fu_373_p3">select, 0, 0, 64, 1, 64</column>
-<column name="select_ln819_fu_344_p3">select, 0, 0, 64, 1, 64</column>
-<column name="xor_ln121_fu_390_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln129_fu_408_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln870_fu_211_p2">xor, 0, 0, 2, 1, 1</column>
+<column name="add_ln703_1_fu_357_p2">+, 0, 0, 71, 64, 51</column>
+<column name="add_ln703_fu_383_p2">+, 0, 0, 71, 64, 50</column>
+<column name="sub_ln703_1_fu_473_p2">-, 0, 0, 71, 1, 64</column>
+<column name="sub_ln703_2_fu_527_p2">-, 0, 0, 71, 1, 64</column>
+<column name="sub_ln703_3_fu_510_p2">-, 0, 0, 70, 1, 63</column>
+<column name="sub_ln703_4_fu_658_p2">-, 0, 0, 71, 1, 64</column>
+<column name="sub_ln703_5_fu_647_p2">-, 0, 0, 71, 1, 64</column>
+<column name="sub_ln703_6_fu_680_p2">-, 0, 0, 71, 1, 64</column>
+<column name="sub_ln703_7_fu_669_p2">-, 0, 0, 71, 1, 64</column>
+<column name="sub_ln703_fu_485_p2">-, 0, 0, 71, 1, 64</column>
+<column name="ap_condition_328">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln122_fu_691_p2">icmp, 0, 0, 29, 64, 64</column>
+<column name="icmp_ln130_fu_709_p2">icmp, 0, 0, 29, 64, 64</column>
+<column name="icmp_ln139_fu_775_p2">icmp, 0, 0, 29, 64, 64</column>
+<column name="icmp_ln1496_1_fu_793_p2">icmp, 0, 0, 29, 64, 64</column>
+<column name="icmp_ln1496_fu_397_p2">icmp, 0, 0, 29, 64, 55</column>
+<column name="icmp_ln1497_fu_371_p2">icmp, 0, 0, 29, 64, 56</column>
+<column name="xor_ln122_fu_697_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln130_fu_715_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln139_fu_781_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln870_fu_337_p2">xor, 0, 0, 2, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
 <keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
-<column name="ap_NS_fsm">17, 4, 1, 4</column>
-<column name="ap_phi_mux_aux_trig_V_loc_1_phi_fu_188_p6">9, 2, 64, 128</column>
-<column name="ap_sig_allocacmp_aux0_pwm_V_load">9, 2, 1, 2</column>
-<column name="ap_sig_allocacmp_aux0_pwm_n_V_load">9, 2, 1, 2</column>
-<column name="ap_sig_allocacmp_aux1_pwm_V_load">13, 3, 1, 3</column>
+<column name="ap_NS_fsm">165, 37, 1, 37</column>
+<column name="ap_phi_mux_aux_trig_V_loc_1_phi_fu_318_p6">9, 2, 64, 128</column>
+<column name="ap_sig_allocacmp_aux1_pwm_V_load">9, 2, 1, 2</column>
 <column name="ap_sig_allocacmp_aux1_pwm_n_V_load">13, 3, 1, 3</column>
+<column name="aux0_V">17, 4, 64, 256</column>
+<column name="aux0_n_V">17, 4, 64, 256</column>
+<column name="aux1_V">17, 4, 64, 256</column>
+<column name="aux1_n_V">17, 4, 64, 256</column>
 <column name="aux_trig_V">9, 2, 64, 128</column>
-<column name="aux_trig_V_loc_0_reg_171">9, 2, 64, 128</column>
-<column name="aux_trig_V_loc_1_reg_185">9, 2, 64, 128</column>
+<column name="aux_trig_V_loc_0_reg_247">9, 2, 64, 128</column>
+<column name="aux_trig_V_loc_1_reg_315">9, 2, 64, 128</column>
+<column name="empty_10_reg_289">17, 4, 64, 256</column>
+<column name="empty_11_reg_302">17, 4, 64, 256</column>
+<column name="empty_8_reg_261">17, 4, 64, 256</column>
+<column name="empty_9_reg_275">17, 4, 64, 256</column>
 </table>
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="ap_CS_fsm">3, 0, 3, 0</column>
+<column name="ap_CS_fsm">36, 0, 36, 0</column>
+<column name="aux0_V">64, 0, 64, 0</column>
+<column name="aux0_n_V">64, 0, 64, 0</column>
 <column name="aux0_pwm_V">1, 0, 1, 0</column>
 <column name="aux0_pwm_n_V">1, 0, 1, 0</column>
+<column name="aux1_V">64, 0, 64, 0</column>
+<column name="aux1_n_V">64, 0, 64, 0</column>
 <column name="aux1_pwm_V">1, 0, 1, 0</column>
 <column name="aux1_pwm_n_V">1, 0, 1, 0</column>
 <column name="aux_sinc_V">1, 0, 1, 0</column>
 <column name="aux_trig_V">64, 0, 64, 0</column>
-<column name="aux_trig_V_loc_0_reg_171">64, 0, 64, 0</column>
-<column name="aux_trig_V_loc_1_reg_185">64, 0, 64, 0</column>
-<column name="empty_6_reg_490">1, 0, 1, 0</column>
-<column name="icmp_ln819_reg_532">1, 0, 1, 0</column>
-<column name="p_Result_s_reg_526">1, 0, 1, 0</column>
-<column name="select_ln819_2_reg_537">64, 0, 64, 0</column>
+<column name="aux_trig_V_loc_0_reg_247">64, 0, 64, 0</column>
+<column name="aux_trig_V_loc_1_reg_315">64, 0, 64, 0</column>
+<column name="empty_10_reg_289">64, 0, 64, 0</column>
+<column name="empty_11_reg_302">64, 0, 64, 0</column>
+<column name="empty_8_reg_261">64, 0, 64, 0</column>
+<column name="empty_9_reg_275">64, 0, 64, 0</column>
+<column name="empty_reg_877">1, 0, 1, 0</column>
+<column name="p_Result_1_reg_933">1, 0, 1, 0</column>
+<column name="p_Result_s_reg_899">1, 0, 1, 0</column>
 <column name="subida_V">1, 0, 1, 0</column>
-<column name="xor_ln870_reg_496">1, 0, 1, 0</column>
+<column name="tmp_reg_929">1, 0, 1, 0</column>
+<column name="trunc_ln708_1_reg_923">64, 0, 64, 0</column>
+<column name="trunc_ln708_2_reg_969">64, 0, 64, 0</column>
+<column name="trunc_ln708_3_reg_963">62, 0, 62, 0</column>
+<column name="trunc_ln708_4_reg_1001">64, 0, 64, 0</column>
+<column name="trunc_ln708_5_reg_975">64, 0, 64, 0</column>
+<column name="trunc_ln708_6_reg_1013">64, 0, 64, 0</column>
+<column name="trunc_ln708_7_reg_1007">64, 0, 64, 0</column>
+<column name="trunc_ln_reg_957">64, 0, 64, 0</column>
+<column name="xor_ln870_reg_881">1, 0, 1, 0</column>
 </table>
 </item>
 </section>
@@ -165,6 +195,14 @@
 <column name="pwm1_n_ap_vld">out, 1, ap_vld, pwm1_n, pointer</column>
 <column name="trig">out, 64, ap_vld, trig, pointer</column>
 <column name="trig_ap_vld">out, 1, ap_vld, trig, pointer</column>
+<column name="mod0">out, 64, ap_vld, mod0, pointer</column>
+<column name="mod0_ap_vld">out, 1, ap_vld, mod0, pointer</column>
+<column name="mod0_n">out, 64, ap_vld, mod0_n, pointer</column>
+<column name="mod0_n_ap_vld">out, 1, ap_vld, mod0_n, pointer</column>
+<column name="mod1">out, 64, ap_vld, mod1, pointer</column>
+<column name="mod1_ap_vld">out, 1, ap_vld, mod1, pointer</column>
+<column name="mod1_n">out, 64, ap_vld, mod1_n, pointer</column>
+<column name="mod1_n_ap_vld">out, 1, ap_vld, mod1_n, pointer</column>
 </table>
 </item>
 </section>

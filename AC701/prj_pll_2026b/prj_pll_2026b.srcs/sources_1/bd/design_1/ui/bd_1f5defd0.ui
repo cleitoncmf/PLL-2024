@@ -24,8 +24,8 @@ preplace inst xlconstant_11 -pg 1 -lvl 2 -x 360 -y 1350 -defaultsOSRD
 preplace inst xlconstant_12 -pg 1 -lvl 2 -x 360 -y 1250 -defaultsOSRD
 preplace inst xlconstant_13 -pg 1 -lvl 1 -x 100 -y 580 -defaultsOSRD
 preplace inst xlconstant_14 -pg 1 -lvl 1 -x 100 -y 680 -defaultsOSRD
-preplace inst sin_gen_varAmp2_3phi_0 -pg 1 -lvl 2 -x 360 -y 340 -defaultsOSRD
 preplace inst PLL2026_x64_0 -pg 1 -lvl 3 -x 740 -y 1230 -defaultsOSRD
+preplace inst sin_gen_varAmp2_3phi_0 -pg 1 -lvl 2 -x 360 -y 340 -defaultsOSRD
 preplace netloc xlconstant_0_dout 1 1 1 200J 160n
 preplace netloc sim_clk_gen_0_clk 1 1 1 230J 40n
 preplace netloc sim_clk_gen_1_clk 1 1 1 230J 230n

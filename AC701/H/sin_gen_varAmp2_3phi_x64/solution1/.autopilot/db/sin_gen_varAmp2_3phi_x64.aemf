@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1793973199898">
-  <ports id="1" name="sinc" type="PortType" originalName="sinc.V" coreId="1735355503" bitwidth="1">
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1795787173717">
+  <ports id="1" name="sinc" type="PortType" originalName="sinc.V" coreId="661810983" bitwidth="1">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="2" name="opt" type="PortType" originalName="opt" coreId="1953850912" bitwidth="1"/>
+  <ports id="2" name="opt" type="PortType" originalName="opt" coreId="1" bitwidth="1"/>
   <ports id="3" name="f" type="PortType" originalName="f.V" coreId="1735355503" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="4" name="A_1p" type="PortType" originalName="A_1p.V" coreId="1953850912" bitwidth="64">
+  <ports id="4" name="A_1p" type="PortType" originalName="A_1p.V" coreId="1735355503" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="5" name="Ang_1p" type="PortType" originalName="Ang_1p.V" coreId="808591443" bitwidth="64">
+  <ports id="5" name="Ang_1p" type="PortType" originalName="Ang_1p.V" coreId="186928928" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="6" name="A_1n" type="PortType" originalName="A_1n.V" coreId="808591443" bitwidth="64">
+  <ports id="6" name="A_1n" type="PortType" originalName="A_1n.V" coreId="1735355503" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
   <ports id="7" name="Ang_1n" type="PortType" originalName="Ang_1n.V" coreId="1735355503" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="8" name="A_5p" type="PortType" originalName="A_5p" coreId="1953850912" bitwidth="64"/>
-  <ports id="9" name="Ang_5p" type="PortType" originalName="Ang_5p" coreId="841887794" bitwidth="64"/>
-  <ports id="10" name="A_5n" type="PortType" originalName="A_5n.V" coreId="1953850912" bitwidth="64">
+  <ports id="8" name="A_5p" type="PortType" originalName="A_5p" coreId="1" bitwidth="64"/>
+  <ports id="9" name="Ang_5p" type="PortType" originalName="Ang_5p" coreId="1735355503" bitwidth="64"/>
+  <ports id="10" name="A_5n" type="PortType" originalName="A_5n.V" coreId="1735355503" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="11" name="Ang_5n" type="PortType" originalName="Ang_5n.V" coreId="841887794" bitwidth="64">
+  <ports id="11" name="Ang_5n" type="PortType" originalName="Ang_5n.V" coreId="1735355503" bitwidth="64">
     <dataOutputObjs>read</dataOutputObjs>
   </ports>
-  <ports id="12" name="A_7p" type="PortType" originalName="A_7p" coreId="808591443" bitwidth="64"/>
-  <ports id="13" name="Ang_7p" type="PortType" originalName="Ang_7p" coreId="841887794" bitwidth="64"/>
-  <ports id="14" name="A_7n" type="PortType" originalName="A_7n" coreId="808591443" bitwidth="64"/>
-  <ports id="15" name="Ang_7n" type="PortType" originalName="Ang_7n" coreId="841887794" bitwidth="64"/>
-  <ports id="16" name="vout_a" type="PortType" originalName="vout_a" coreId="1953850912" bitwidth="64" direction="DirOut">
+  <ports id="12" name="A_7p" type="PortType" originalName="A_7p" coreId="1735355503" bitwidth="64"/>
+  <ports id="13" name="Ang_7p" type="PortType" originalName="Ang_7p" coreId="1735355503" bitwidth="64"/>
+  <ports id="14" name="A_7n" type="PortType" originalName="A_7n" coreId="1735355503" bitwidth="64"/>
+  <ports id="15" name="Ang_7n" type="PortType" originalName="Ang_7n" coreId="1769218148" bitwidth="64"/>
+  <ports id="16" name="vout_a" type="PortType" originalName="vout_a" coreId="703463195" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="17" name="vout_b" type="PortType" originalName="vout_b" coreId="759377710" bitwidth="64" direction="DirOut">
+  <ports id="17" name="vout_b" type="PortType" originalName="vout_b" coreId="1702260589" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="18" name="vout_c" type="PortType" originalName="vout_c" coreId="1885415456" bitwidth="64" direction="DirOut">
+  <ports id="18" name="vout_c" type="PortType" originalName="vout_c" coreId="791950968" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="19" name="wtout" type="PortType" originalName="wtout" coreId="997485606" bitwidth="64" direction="DirOut">
+  <ports id="19" name="wtout" type="PortType" originalName="wtout" coreId="807418469" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
-  <ports id="20" name="dwtout" type="PortType" originalName="dwtout" coreId="1629498410" bitwidth="64" direction="DirOut">
+  <ports id="20" name="dwtout" type="PortType" originalName="dwtout" coreId="205247968" bitwidth="64" direction="DirOut">
     <dataInputObjs>write</dataInputObjs>
   </ports>
   <edges id="167" source_obj="//@ports.10" sink_obj="//@blocks.0/@node_objs.0"/>
@@ -193,64 +193,64 @@
     <controlOutputObjs>phi</controlOutputObjs>
     <controlOutputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi128ELi32ELb1ELS0_5ELS1_3ELi0EEERK13ap_fixed_baseIXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit</controlOutputObjs>
     <controlOutputObjs>._crit_edge</controlOutputObjs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="73" name="Ang_5n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="2071115616" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="73" name="Ang_5n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>Ang_5n</dataInputObjs>
       <dataOutputObjs>add</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="74" name="A_5n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="74" name="A_5n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="673197109" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>A_5n</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="75" name="Ang_1n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="4294967295" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="75" name="Ang_1n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="605517492" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>Ang_1n</dataInputObjs>
       <dataOutputObjs>add</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="76" name="A_1n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="76" name="A_1n_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1952673397" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>A_1n</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="77" name="Ang_1p_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1919950949" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="77" name="Ang_1p_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>Ang_1p</dataInputObjs>
       <dataOutputObjs>add</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="78" name="A_1p_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1007304293" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="78" name="A_1p_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="186493616" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>A_1p</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="79" name="f_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1601463666" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="79" name="f_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1701869908" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="read" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>f</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="80" name="sinc_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1769236822" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="1" opcode="read" m_display="0" m_topoIndex="8" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="80" name="sinc_read" lineNumber="7" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1919950949" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="1" opcode="read" m_display="0" m_topoIndex="8" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="7" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>sinc</dataInputObjs>
       <dataOutputObjs>xor</dataOutputObjs>
       <dataOutputObjs>store</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="81" name="aux_sinc_V_load" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." coreId="2075240064" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="load" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="81" name="aux_sinc_V_load" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." coreId="93" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="load" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="870" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator==&amp;lt;1, false&amp;gt;"/>
       <dataOutputObjs>xor</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="82" name="xor_ln870" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="xor_ln870_fu_244_p2" opType="xor" coreId="1769239141" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="10" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="82" name="xor_ln870" lineNumber="870" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" fileDirectory=".." rtlName="xor_ln870_fu_244_p2" opType="xor" coreId="1919950949" contextFuncName="operator_eq_1_false" bitwidth="1" opcode="xor" m_display="0" m_delay="0.8" m_topoIndex="10" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_int_base.h" linenumber="870" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator==&amp;lt;1, false&amp;gt;"/>
       <dataInputObjs>load</dataInputObjs>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>br</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="83" name="wt_V_load" lineNumber="38" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="2019219076" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="load" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="83" name="wt_V_load" lineNumber="38" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1701869908" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="load" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="38" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataOutputObjs>icmp</dataOutputObjs>
       <dataOutputObjs>add</dataOutputObjs>
       <dataOutputObjs>phi</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="84" name="br_ln32" lineNumber="32" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="93" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="br" m_display="0" m_delay="1.32" m_topoIndex="12" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="84" name="br_ln32" lineNumber="32" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1713401449" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="br" m_display="0" m_delay="1.32" m_topoIndex="12" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="32" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>xor</dataInputObjs>
       <controlInputObjs>._crit_edge</controlInputObjs>
@@ -270,38 +270,38 @@
     <controlOutputObjs>br</controlOutputObjs>
     <controlOutputObjs>phi</controlOutputObjs>
     <controlOutputObjs>._crit_edge</controlOutputObjs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="86" name="aux_sinc_V_write_ln36" lineNumber="36" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="2019210884" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="86" name="aux_sinc_V_write_ln36" lineNumber="36" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="36" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>read</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="87" name="sext_ln1118" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="98" opcode="sext" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="87" name="sext_ln1118" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="16" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="96" opcode="sext" m_display="0" m_topoIndex="14" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="88" name="r_V" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_64s_35ns_98_5_1_U5" opType="mul" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="98" opcode="mul" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="15" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="88" name="r_V" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_64s_33ns_96_5_1_U5" opType="mul" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="96" opcode="mul" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="15" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>partselect</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="89" name="trunc_ln" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln_reg_609" coreId="1953458271" contextFuncName="operator_assign_128_32_true_AP_TRN_AP_WRAP_0" bitwidth="50" opcode="partselect" nodeLabel="4.0" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="89" name="trunc_ln" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln_reg_609" coreId="1747871091" contextFuncName="operator_assign_128_32_true_AP_TRN_AP_WRAP_0" bitwidth="48" opcode="partselect" nodeLabel="4.0" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="708" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator=&amp;lt;128, 32, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>mul</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="90" name="sext_ln708" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="sext_ln708_fu_286_p1" coreId="0" contextFuncName="operator_assign_128_32_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="sext" nodeLabel="5.0" m_display="0" m_topoIndex="18" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="90" name="sext_ln708" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="sext_ln708_fu_286_p1" coreId="29" contextFuncName="operator_assign_128_32_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="sext" nodeLabel="5.0" m_display="0" m_topoIndex="18" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="708" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator=&amp;lt;128, 32, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>partselect</dataInputObjs>
       <dataOutputObjs>add</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="91" name="dwt_V_write_ln41" lineNumber="41" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1702390118" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="4.0" m_display="0" m_topoIndex="17" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="91" name="dwt_V_write_ln41" lineNumber="41" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1953458271" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="4.0" m_display="0" m_topoIndex="17" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="41" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>partselect</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="92" name="icmp_ln1495" lineNumber="1495" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="icmp_ln1495_fu_289_p2" opType="icmp" coreId="1768316784" contextFuncName="operator_lt_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="1" opcode="icmp" nodeLabel="5.0" m_display="0" m_delay="2.34" m_topoIndex="19" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="92" name="icmp_ln1495" lineNumber="1495" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="icmp_ln1495_fu_289_p2" opType="icmp" coreId="1919950949" contextFuncName="operator_lt_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="1" opcode="icmp" nodeLabel="5.0" m_display="0" m_delay="2.34" m_topoIndex="19" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1495" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator&amp;lt;&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>load</dataInputObjs>
       <dataOutputObjs>select</dataOutputObjs>
@@ -324,7 +324,7 @@
       <dataOutputObjs>phi</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="95" name="wt_V_write_ln44" lineNumber="44" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1853187616" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="5.0" m_display="0" m_topoIndex="22" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="95" name="wt_V_write_ln44" lineNumber="44" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="5.0" m_display="0" m_topoIndex="22" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="44" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>select</dataInputObjs>
     </node_objs>
@@ -339,7 +339,7 @@
       <dataOutputObjs>partselect</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="98" name="trunc_ln708_1" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln708_1_reg_627" coreId="1701080941" contextFuncName="operator_assign_128_32_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="partselect" nodeLabel="10.0" m_display="0" m_topoIndex="25" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="98" name="trunc_ln708_1" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="trunc_ln708_1_reg_627" coreId="0" contextFuncName="operator_assign_128_32_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="partselect" nodeLabel="10.0" m_display="0" m_topoIndex="25" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="708" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator=&amp;lt;128, 32, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>mul</dataInputObjs>
       <dataOutputObjs>add</dataOutputObjs>
@@ -391,14 +391,14 @@
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="106" name="sext_ln1115_2" lineNumber="1115" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="sext_ln1115_2_fu_388_p1" coreId="1885415456" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="47" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="106" name="sext_ln1115_2" lineNumber="1115" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="sext_ln1115_2_fu_388_p1" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="47" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1115" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="107" name="sext_ln1118_2" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="741681509" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="48" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="107" name="sext_ln1118_2" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="48" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
@@ -429,7 +429,7 @@
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="112" name="sext_ln1115_3" lineNumber="1115" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="sext_ln1115_3_fu_400_p1" coreId="1701080941" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="50" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="112" name="sext_ln1115_3" lineNumber="1115" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="sext_ln1115_3_fu_400_p1" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="50" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1115" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>read</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
@@ -441,7 +441,7 @@
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="114" name="r_V_5" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U9" opType="mul" coreId="1768316784" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="52" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="114" name="r_V_5" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U9" opType="mul" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="52" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataInputObjs>sext</dataInputObjs>
@@ -475,7 +475,7 @@
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="120" name="sext_ln1118_4" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="2416748499" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="53" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="120" name="sext_ln1118_4" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="1" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="53" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
@@ -498,12 +498,12 @@
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="124" name="sext_ln1118_5" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="1685024095" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="55" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="124" name="sext_ln1118_5" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="6" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="55" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="125" name="r_V_7" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U11" opType="mul" coreId="539768369" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="56" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="125" name="r_V_7" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U11" opType="mul" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="56" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataInputObjs>sext</dataInputObjs>
@@ -521,18 +521,18 @@
       <dataOutputObjs>call</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="128" name="op2_V_5" lineNumber="93" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_212" coreId="1701080941" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="40" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="128" name="op2_V_5" lineNumber="93" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_212" coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="40" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="93" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>add</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="129" name="sext_ln1118_6" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="741681509" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="57" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="129" name="sext_ln1118_6" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="57" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="130" name="r_V_8" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U12" opType="mul" coreId="741681509" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="58" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="130" name="r_V_8" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U12" opType="mul" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="58" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataInputObjs>sext</dataInputObjs>
@@ -544,13 +544,13 @@
       <dataInputObjs>mul</dataInputObjs>
       <dataOutputObjs>partselect</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="132" name="trunc_ln708_3" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="vb_V" coreId="1970435104" contextFuncName="operator_assign_130_34_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="partselect" nodeLabel="19.0" m_display="0" m_topoIndex="71" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="132" name="trunc_ln708_3" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="vb_V" coreId="0" contextFuncName="operator_assign_130_34_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="partselect" nodeLabel="19.0" m_display="0" m_topoIndex="71" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="708" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator=&amp;lt;130, 34, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>add</dataInputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="133" name="vb_V_write_ln91" lineNumber="91" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="909927525" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="19.0" m_display="0" m_topoIndex="72" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="133" name="vb_V_write_ln91" lineNumber="91" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="19.0" m_display="0" m_topoIndex="72" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="91" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>partselect</dataInputObjs>
     </node_objs>
@@ -560,18 +560,18 @@
       <dataOutputObjs>call</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="135" name="op2_V_6" lineNumber="96" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_219" coreId="909189164" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="41" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="135" name="op2_V_6" lineNumber="96" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_219" coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="41" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="96" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>add</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="136" name="sext_ln1118_7" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="1717530721" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="59" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="136" name="sext_ln1118_7" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="59" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="137" name="r_V_9" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U13" opType="mul" coreId="539767593" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="60" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="137" name="r_V_9" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U13" opType="mul" coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="60" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataInputObjs>sext</dataInputObjs>
@@ -583,18 +583,18 @@
       <dataOutputObjs>call</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="139" name="op2_V_7" lineNumber="97" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_226" coreId="540946464" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="42" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="139" name="op2_V_7" lineNumber="97" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_226" coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="42" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="97" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>add</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="140" name="sext_ln1118_8" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="1601134448" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="61" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="140" name="sext_ln1118_8" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="61" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="141" name="r_V_10" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U14" opType="mul" coreId="673197109" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="62" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="141" name="r_V_10" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U14" opType="mul" coreId="6" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="62" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataInputObjs>sext</dataInputObjs>
@@ -612,18 +612,18 @@
       <dataOutputObjs>call</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="144" name="op2_V_8" lineNumber="98" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_233" coreId="824192052" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="43" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="144" name="op2_V_8" lineNumber="98" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="grp_sin_2000_fu_233" coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="call" nodeLabel="12.0" nodeLatency="1" m_display="0" m_delay="7.3" m_topoIndex="43" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="98" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>add</dataInputObjs>
       <dataOutputObjs>sext</dataOutputObjs>
       <constName>sin_2000</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="145" name="sext_ln1118_9" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="913858404" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="63" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="145" name="sext_ln1118_9" lineNumber="1118" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." coreId="0" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="sext" nodeLabel="14.0" m_display="0" m_topoIndex="63" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>call</dataInputObjs>
       <dataOutputObjs>mul</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="146" name="r_V_11" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U15" opType="mul" coreId="742273340" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="64" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="146" name="r_V_11" lineNumber="1118" originalName="r.V" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="mul_50s_64s_112_5_1_U15" opType="mul" coreId="6" contextFuncName="operator_mul_64_16_true_AP_TRN_AP_WRAP_0" bitwidth="112" opcode="mul" nodeLabel="14.0" nodeLatency="4" m_display="0" m_delay="5.71" m_topoIndex="64" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="1118" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator*&amp;lt;64, 16, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataInputObjs>sext</dataInputObjs>
@@ -635,17 +635,17 @@
       <dataInputObjs>mul</dataInputObjs>
       <dataOutputObjs>partselect</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="148" name="trunc_ln708_4" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="vc_V" coreId="1601134448" contextFuncName="operator_assign_130_34_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="partselect" nodeLabel="19.0" m_display="0" m_topoIndex="75" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="148" name="trunc_ln708_4" lineNumber="708" fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" fileDirectory=".." rtlName="vc_V" coreId="0" contextFuncName="operator_assign_130_34_true_AP_TRN_AP_WRAP_0" bitwidth="64" opcode="partselect" nodeLabel="19.0" m_display="0" m_topoIndex="75" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h" linenumber="708" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="operator=&amp;lt;130, 34, true, AP_TRN, AP_WRAP, 0&amp;gt;"/>
       <dataInputObjs>add</dataInputObjs>
       <dataOutputObjs>store</dataOutputObjs>
       <constName>empty</constName>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="149" name="vc_V_write_ln96" lineNumber="96" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="2020173407" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="19.0" m_display="0" m_topoIndex="76" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="149" name="vc_V_write_ln96" lineNumber="96" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="store" nodeLabel="19.0" m_display="0" m_topoIndex="76" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="96" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>partselect</dataInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="150" name="br_ln0" coreId="1013212536" opcode="br" nodeLabel="19.0" m_display="0" m_delay="1.32" m_topoIndex="77" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="150" name="br_ln0" coreId="0" opcode="br" nodeLabel="19.0" m_display="0" m_delay="1.32" m_topoIndex="77" m_clusterGroupNumber="-1">
       <controlInputObjs>._crit_edge</controlInputObjs>
     </node_objs>
     <fileValidLineNumbers fileName="C:/Xilinx/Vitis_HLS/2020.2/common/technology/autopilot\ap_fixed_base.h">
@@ -677,14 +677,14 @@
     <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi128ELi32ELb1ELS0_5ELS1_3ELi0EEERK13ap_fixed_baseIXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit</controlInputObjs>
     <controlOutputObjs>br</controlOutputObjs>
     <controlOutputObjs>br</controlOutputObjs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="152" name="wt_V_loc_0" originalName="r.V" coreId="93" bitwidth="64" opcode="phi" nodeLabel="19.0" m_display="0" m_topoIndex="78" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="152" name="wt_V_loc_0" originalName="r.V" coreId="0" bitwidth="64" opcode="phi" nodeLabel="19.0" m_display="0" m_topoIndex="78" m_clusterGroupNumber="-1">
       <dataInputObjs>select</dataInputObjs>
       <dataInputObjs>load</dataInputObjs>
       <dataOutputObjs>write</dataOutputObjs>
       <controlInputObjs>_ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi128ELi32ELb1ELS0_5ELS1_3ELi0EEERK13ap_fixed_baseIXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit</controlInputObjs>
       <controlInputObjs>block_85</controlInputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="153" name="wtout_write_ln107" lineNumber="107" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="6" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="write" nodeLabel="19.0" m_display="0" m_topoIndex="79" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="153" name="wtout_write_ln107" lineNumber="107" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="write" nodeLabel="19.0" m_display="0" m_topoIndex="79" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="107" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>phi</dataInputObjs>
       <dataOutputObjs>wtout</dataOutputObjs>
@@ -707,30 +707,30 @@
       <dataInputObjs>load</dataInputObjs>
       <dataOutputObjs>vout_b</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="158" name="vc_V_load" lineNumber="110" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="load" nodeLabel="19.0" m_display="0" m_topoIndex="84" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="158" name="vc_V_load" lineNumber="110" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="93" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="load" nodeLabel="19.0" m_display="0" m_topoIndex="84" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="110" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataOutputObjs>write</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="159" name="vout_c_write_ln110" lineNumber="110" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="6" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="write" nodeLabel="19.0" m_display="0" m_topoIndex="85" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="159" name="vout_c_write_ln110" lineNumber="110" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="909189164" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="write" nodeLabel="19.0" m_display="0" m_topoIndex="85" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="110" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>load</dataInputObjs>
       <dataOutputObjs>vout_c</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="160" name="dwt_V_load" lineNumber="111" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="50" opcode="load" nodeLabel="19.0" m_display="0" m_topoIndex="86" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="160" name="dwt_V_load" lineNumber="111" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="741619260" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="48" opcode="load" nodeLabel="19.0" m_display="0" m_topoIndex="86" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="111" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataOutputObjs>sext</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="161" name="sext_ln111" lineNumber="111" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="dwtout" coreId="1" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="sext" nodeLabel="19.0" m_display="0" m_topoIndex="87" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="161" name="sext_ln111" lineNumber="111" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." rtlName="dwtout" coreId="737522334" contextFuncName="sin_gen_varAmp2_3phi_x64" bitwidth="64" opcode="sext" nodeLabel="19.0" m_display="0" m_topoIndex="87" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="111" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>load</dataInputObjs>
       <dataOutputObjs>write</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="162" name="dwtout_write_ln111" lineNumber="111" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="6" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="write" nodeLabel="19.0" m_display="0" m_topoIndex="88" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="162" name="dwtout_write_ln111" lineNumber="111" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="1868525665" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="write" nodeLabel="19.0" m_display="0" m_topoIndex="88" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="111" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
       <dataInputObjs>sext</dataInputObjs>
       <dataOutputObjs>dwtout</dataOutputObjs>
     </node_objs>
-    <node_objs xsi:type="cdfg:CdfgNode" id="163" name="_ln115" lineNumber="115" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="0" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="ret" nodeLabel="19.0" m_display="0" m_topoIndex="89" m_clusterGroupNumber="-1">
+    <node_objs xsi:type="cdfg:CdfgNode" id="163" name="_ln115" lineNumber="115" fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" fileDirectory=".." coreId="694510703" contextFuncName="sin_gen_varAmp2_3phi_x64" opcode="ret" nodeLabel="19.0" m_display="0" m_topoIndex="89" m_clusterGroupNumber="-1">
       <inlineStackInfo fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp" linenumber="115" fileDirectory="C:\Users\cleit\OneDrive\Documents\GitHub\PLL-2024\AC701\H" functionName="sin_gen_varAmp2_3phi_x64"/>
     </node_objs>
     <fileValidLineNumbers fileName="../../C-Codes/Fixed_x64/sin_gen_varAmp2_3phi_x64.cpp">

@@ -99,7 +99,7 @@ set_property ip_output_repo c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_ip -quiet c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.srcs/sources_1/bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0.xci
+read_ip -quiet C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.srcs/sources_1/bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0.xci
 
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

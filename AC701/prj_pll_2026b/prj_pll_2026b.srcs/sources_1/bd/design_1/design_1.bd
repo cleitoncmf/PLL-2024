@@ -29,8 +29,8 @@
       "xlconstant_12": "",
       "xlconstant_13": "",
       "xlconstant_14": "",
-      "sin_gen_varAmp2_3phi_0": "",
-      "PLL2026_x64_0": ""
+      "PLL2026_x64_0": "",
+      "sin_gen_varAmp2_3phi_0": ""
     },
     "components": {
       "xlconstant_0": {
@@ -228,17 +228,17 @@
           }
         }
       },
-      "sin_gen_varAmp2_3phi_0": {
-        "vlnv": "xilinx.com:user:sin_gen_varAmp2_3phi_x64:1.0",
-        "xci_name": "design_1_sin_gen_varAmp2_3phi_0_0",
-        "xci_path": "ip\\design_1_sin_gen_varAmp2_3phi_0_0\\design_1_sin_gen_varAmp2_3phi_0_0.xci",
-        "inst_hier_path": "sin_gen_varAmp2_3phi_0"
-      },
       "PLL2026_x64_0": {
         "vlnv": "xilinx.com:user:PLL2026_x64:1.0",
         "xci_name": "design_1_PLL2026_x64_0_0",
         "xci_path": "ip\\design_1_PLL2026_x64_0_0\\design_1_PLL2026_x64_0_0.xci",
         "inst_hier_path": "PLL2026_x64_0"
+      },
+      "sin_gen_varAmp2_3phi_0": {
+        "vlnv": "xilinx.com:user:sin_gen_varAmp2_3phi_x64:1.0",
+        "xci_name": "design_1_sin_gen_varAmp2_3phi_0_0",
+        "xci_path": "ip\\design_1_sin_gen_varAmp2_3phi_0_0\\design_1_sin_gen_varAmp2_3phi_0_0.xci",
+        "inst_hier_path": "sin_gen_varAmp2_3phi_0"
       }
     },
     "nets": {

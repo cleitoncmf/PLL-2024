@@ -13,7 +13,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_ATAN2_LUT_fu_553/grp_ATAN2_LUT_fu_553_activity": {
+				"grp_ATAN2_LUT_fu_555/grp_ATAN2_LUT_fu_555_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -23,7 +23,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_ATAN2_LUT_fu_553/grp_ATAN_LUT_fu_99/grp_ATAN_LUT_fu_99_activity": {
+				"grp_ATAN2_LUT_fu_555/grp_ATAN_LUT_fu_99/grp_ATAN_LUT_fu_99_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -33,7 +33,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_ATAN2_LUT_fu_553/grp_INV_LUT_fu_87/grp_INV_LUT_fu_87_activity": {
+				"grp_ATAN2_LUT_fu_555/grp_INV_LUT_fu_87/grp_INV_LUT_fu_87_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -43,7 +43,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_cos_2000_fu_571/grp_cos_2000_fu_571_activity": {
+				"grp_cos_2000_fu_573/grp_cos_2000_fu_573_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -53,7 +53,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_cos_2000_fu_578/grp_cos_2000_fu_578_activity": {
+				"grp_cos_2000_fu_580/grp_cos_2000_fu_580_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -63,7 +63,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_sin_2000_fu_585/grp_sin_2000_fu_585_activity": {
+				"grp_sin_2000_fu_587/grp_sin_2000_fu_587_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -73,7 +73,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_sin_2000_fu_592/grp_sin_2000_fu_592_activity": {
+				"grp_sin_2000_fu_594/grp_sin_2000_fu_594_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},

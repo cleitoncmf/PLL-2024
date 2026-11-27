@@ -1198,7 +1198,7 @@ _ZN8ap_fixedILi64ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2Ei.exit584:3 %br_ln128 =
 
 <Node id="142" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
-ap_fixed_base.exit283:0 %add_ln703 = add i64 %time_V_load, i64 1407374883
+ap_fixed_base.exit283:0 %add_ln703 = add i64 %time_V_load, i64 562949953
 
 ]]></Node>
 <StgValue><ssdm name="add_ln703"/></StgValue>
@@ -1408,10 +1408,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="160" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:14 %r_V_5 = mul i112 %sext_ln1118_1, i112 162509653574040
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:14 %r_V_6 = mul i112 %sext_ln1118_1, i112 162509653574040
 
 ]]></Node>
-<StgValue><ssdm name="r_V_5"/></StgValue>
+<StgValue><ssdm name="r_V_6"/></StgValue>
 </operation>
 
 <operation id="102" st_id="2" stage="1" lat="1">
@@ -1424,7 +1424,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="161" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:15 %trunc_ln708_1 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_5, i32 48, i32 111
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:15 %trunc_ln708_1 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_6, i32 48, i32 111
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln708_1"/></StgValue>
@@ -1520,10 +1520,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="167" bw="50" op_0_bw="50" op_1_bw="64" op_2_bw="49">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:21 %r_V_12 = call i50 @cos_2000, i64 %shl_ln708, i49 %table_V
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:21 %r_V_13 = call i50 @cos_2000, i64 %shl_ln708, i49 %table_V
 
 ]]></Node>
-<StgValue><ssdm name="r_V_12"/></StgValue>
+<StgValue><ssdm name="r_V_13"/></StgValue>
 </operation>
 </state>
 
@@ -1643,10 +1643,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="167" bw="50" op_0_bw="50" op_1_bw="64" op_2_bw="49">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:21 %r_V_12 = call i50 @cos_2000, i64 %shl_ln708, i49 %table_V
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:21 %r_V_13 = call i50 @cos_2000, i64 %shl_ln708, i49 %table_V
 
 ]]></Node>
-<StgValue><ssdm name="r_V_12"/></StgValue>
+<StgValue><ssdm name="r_V_13"/></StgValue>
 </operation>
 </state>
 
@@ -1691,10 +1691,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="170" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:24 %r_V_6 = mul i112 %sext_ln1118_2, i112 %sext_ln1115
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:24 %r_V_7 = mul i112 %sext_ln1118_2, i112 %sext_ln1115
 
 ]]></Node>
-<StgValue><ssdm name="r_V_6"/></StgValue>
+<StgValue><ssdm name="r_V_7"/></StgValue>
 </operation>
 
 <operation id="120" st_id="4" stage="1" lat="1">
@@ -1706,7 +1706,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="171" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:25 %trunc_ln708_2 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_6, i32 48, i32 111
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:25 %trunc_ln708_2 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_7, i32 48, i32 111
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln708_2"/></StgValue>
@@ -1751,10 +1751,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="174" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:28 %r_V_7 = mul i112 %sext_ln1118_3, i112 %sext_ln1115_1
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:28 %r_V_9 = mul i112 %sext_ln1118_3, i112 %sext_ln1115_1
 
 ]]></Node>
-<StgValue><ssdm name="r_V_7"/></StgValue>
+<StgValue><ssdm name="r_V_9"/></StgValue>
 </operation>
 
 <operation id="124" st_id="4" stage="1" lat="1">
@@ -1766,7 +1766,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="175" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:29 %trunc_ln708_3 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_7, i32 48, i32 111
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:29 %trunc_ln708_3 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_9, i32 48, i32 111
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln708_3"/></StgValue>
@@ -1781,10 +1781,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="176" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:30 %r_V_9 = mul i112 %sext_ln1115_1, i112 %sext_ln1118_2
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:30 %r_V_10 = mul i112 %sext_ln1115_1, i112 %sext_ln1118_2
 
 ]]></Node>
-<StgValue><ssdm name="r_V_9"/></StgValue>
+<StgValue><ssdm name="r_V_10"/></StgValue>
 </operation>
 
 <operation id="126" st_id="4" stage="1" lat="1">
@@ -1796,7 +1796,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="177" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:31 %trunc_ln708_4 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_9, i32 48, i32 111
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:31 %trunc_ln708_4 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_10, i32 48, i32 111
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln708_4"/></StgValue>
@@ -1811,10 +1811,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="178" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:32 %r_V_10 = mul i112 %sext_ln1118_3, i112 %sext_ln1115
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:32 %r_V_11 = mul i112 %sext_ln1118_3, i112 %sext_ln1115
 
 ]]></Node>
-<StgValue><ssdm name="r_V_10"/></StgValue>
+<StgValue><ssdm name="r_V_11"/></StgValue>
 </operation>
 
 <operation id="128" st_id="4" stage="1" lat="1">
@@ -1826,7 +1826,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="179" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:33 %trunc_ln708_5 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_10, i32 48, i32 111
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:33 %trunc_ln708_5 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %r_V_11, i32 48, i32 111
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln708_5"/></StgValue>
@@ -1931,10 +1931,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="196" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:50 %r_V_11 = mul i112 %sext_ln1118_4, i112 %sext_ln1115_2
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:50 %r_V_12 = mul i112 %sext_ln1118_4, i112 %sext_ln1115_2
 
 ]]></Node>
-<StgValue><ssdm name="r_V_11"/></StgValue>
+<StgValue><ssdm name="r_V_12"/></StgValue>
 </operation>
 
 <operation id="136" st_id="4" stage="1" lat="1">
@@ -1946,7 +1946,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="201" bw="112" op_0_bw="50">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:55 %sext_ln1115_3 = sext i50 %r_V_12
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:55 %sext_ln1115_3 = sext i50 %r_V_13
 
 ]]></Node>
 <StgValue><ssdm name="sext_ln1115_3"/></StgValue>
@@ -1961,10 +1961,10 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="202" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:56 %r_V_13 = mul i112 %sext_ln1118_4, i112 %sext_ln1115_3
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:56 %r_V_14 = mul i112 %sext_ln1118_4, i112 %sext_ln1115_3
 
 ]]></Node>
-<StgValue><ssdm name="r_V_13"/></StgValue>
+<StgValue><ssdm name="r_V_14"/></StgValue>
 </operation>
 </state>
 
@@ -2099,7 +2099,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="198" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:52 %ret_V_7 = sub i112 %lhs_V_1, i112 %r_V_11
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:52 %ret_V_7 = sub i112 %lhs_V_1, i112 %r_V_12
 
 ]]></Node>
 <StgValue><ssdm name="ret_V_7"/></StgValue>
@@ -2159,7 +2159,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="204" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:58 %ret_V_8 = add i112 %lhs_V_3, i112 %r_V_13
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:58 %ret_V_8 = add i112 %lhs_V_3, i112 %r_V_14
 
 ]]></Node>
 <StgValue><ssdm name="ret_V_8"/></StgValue>
@@ -2202,7 +2202,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="207" bw="112" op_0_bw="64">
+<Node id="207" bw="101" op_0_bw="64">
 <![CDATA[
 _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:61 %sext_ln1118_5 = sext i64 %sub_ln703_2
 
@@ -2211,52 +2211,52 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 </operation>
 
 <operation id="154" st_id="5" stage="1" lat="1">
+<core>Multiplier</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="208" bw="101" op_0_bw="101" op_1_bw="101">
+<![CDATA[
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:62 %r_V_15 = mul i101 %sext_ln1118_5, i101 112589990684
+
+]]></Node>
+<StgValue><ssdm name="r_V_15"/></StgValue>
+</operation>
+
+<operation id="155" st_id="5" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="208" bw="105" op_0_bw="64">
+<Node id="215" bw="62" op_0_bw="64">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:62 %sext_ln1118_6 = sext i64 %sub_ln703_2
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:69 %trunc_ln1118 = trunc i64 %sub_ln703_2
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln1118_6"/></StgValue>
-</operation>
-
-<operation id="155" st_id="5" stage="1" lat="1">
-<core>Multiplier</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="209" bw="105" op_0_bw="105" op_1_bw="105">
-<![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:63 %r_V_14 = mul i105 %sext_ln1118_6, i105 1407374883553
-
-]]></Node>
-<StgValue><ssdm name="r_V_14"/></StgValue>
-</operation>
-
-<operation id="156" st_id="5" stage="1" lat="1">
-<core>Multiplier</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="216" bw="112" op_0_bw="112" op_1_bw="112">
-<![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:70 %r_V_15 = mul i112 %sext_ln1118_5, i112 5629499534213120
-
-]]></Node>
-<StgValue><ssdm name="r_V_15"/></StgValue>
+<StgValue><ssdm name="trunc_ln1118"/></StgValue>
 </operation>
 </state>
 
 <state id="6" st_id="6">
+
+<operation id="156" st_id="6" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="209" bw="112" op_0_bw="112" op_1_bw="64" op_2_bw="48">
+<![CDATA[
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:63 %lhs_V_5 = bitconcatenate i112 @_ssdm_op_BitConcatenate.i112.i64.i48, i64 %lhs_V_4, i48 0
+
+]]></Node>
+<StgValue><ssdm name="lhs_V_5"/></StgValue>
+</operation>
 
 <operation id="157" st_id="6" stage="1" lat="1">
 <core>NULL</core>
@@ -2265,42 +2265,42 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="210" bw="112" op_0_bw="112" op_1_bw="64" op_2_bw="48">
+<Node id="210" bw="112" op_0_bw="101">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:64 %lhs_V_5 = bitconcatenate i112 @_ssdm_op_BitConcatenate.i112.i64.i48, i64 %lhs_V_4, i48 0
-
-]]></Node>
-<StgValue><ssdm name="lhs_V_5"/></StgValue>
-</operation>
-
-<operation id="158" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="211" bw="112" op_0_bw="105">
-<![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:65 %sext_ln703_2 = sext i105 %r_V_14
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:64 %sext_ln703_2 = sext i101 %r_V_15
 
 ]]></Node>
 <StgValue><ssdm name="sext_ln703_2"/></StgValue>
 </operation>
 
-<operation id="159" st_id="6" stage="1" lat="1">
+<operation id="158" st_id="6" stage="1" lat="1">
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="212" bw="112" op_0_bw="112" op_1_bw="112">
+<Node id="211" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:66 %ret_V_9 = add i112 %lhs_V_5, i112 %sext_ln703_2
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:65 %ret_V_9 = add i112 %lhs_V_5, i112 %sext_ln703_2
 
 ]]></Node>
 <StgValue><ssdm name="ret_V_9"/></StgValue>
+</operation>
+
+<operation id="159" st_id="6" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="212" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
+<![CDATA[
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:66 %rhs_1 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %ret_V_9, i32 48, i32 111
+
+]]></Node>
+<StgValue><ssdm name="rhs_1"/></StgValue>
 </operation>
 
 <operation id="160" st_id="6" stage="1" lat="1">
@@ -2310,42 +2310,42 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="213" bw="64" op_0_bw="64" op_1_bw="112" op_2_bw="32" op_3_bw="32">
+<Node id="213" bw="0" op_0_bw="64" op_1_bw="64" op_2_bw="0">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:67 %rhs_1 = partselect i64 @_ssdm_op_PartSelect.i64.i112.i32.i32, i112 %ret_V_9, i32 48, i32 111
-
-]]></Node>
-<StgValue><ssdm name="rhs_1"/></StgValue>
-</operation>
-
-<operation id="161" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="214" bw="0" op_0_bw="64" op_1_bw="64" op_2_bw="0">
-<![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:68 %store_ln202 = store i64 %rhs_1, i64 %wi_V
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:67 %store_ln202 = store i64 %rhs_1, i64 %wi_V
 
 ]]></Node>
 <StgValue><ssdm name="store_ln202"/></StgValue>
 </operation>
 
-<operation id="162" st_id="6" stage="1" lat="1">
+<operation id="161" st_id="6" stage="1" lat="1">
 <core>Adder</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="215" bw="64" op_0_bw="64" op_1_bw="64">
+<Node id="214" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:69 %ret_V_19 = add i64 %rhs_1, i64 84442493013196800
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:68 %ret_V_19 = add i64 %rhs_1, i64 84442493013196800
 
 ]]></Node>
 <StgValue><ssdm name="ret_V_19"/></StgValue>
+</operation>
+
+<operation id="162" st_id="6" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="216" bw="112" op_0_bw="112" op_1_bw="62" op_2_bw="50">
+<![CDATA[
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:70 %r_V_3 = bitconcatenate i112 @_ssdm_op_BitConcatenate.i112.i62.i50, i62 %trunc_ln1118, i50 0
+
+]]></Node>
+<StgValue><ssdm name="r_V_3"/></StgValue>
 </operation>
 
 <operation id="163" st_id="6" stage="1" lat="1">
@@ -2372,7 +2372,7 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 
 <Node id="218" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:72 %ret_V_11 = add i112 %lhs_V_7, i112 %r_V_15
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:72 %ret_V_11 = add i112 %lhs_V_7, i112 %r_V_3
 
 ]]></Node>
 <StgValue><ssdm name="ret_V_11"/></StgValue>
@@ -2434,12 +2434,12 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 </and_exp></or_exp>
 </condition>
 
-<Node id="222" bw="95" op_0_bw="64">
+<Node id="222" bw="94" op_0_bw="64">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:76 %sext_ln1118_7 = sext i64 %trunc_ln708_9
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:76 %sext_ln1118_6 = sext i64 %trunc_ln708_9
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln1118_7"/></StgValue>
+<StgValue><ssdm name="sext_ln1118_6"/></StgValue>
 </operation>
 
 <operation id="169" st_id="7" stage="1" lat="1">
@@ -2450,9 +2450,9 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 </and_exp></or_exp>
 </condition>
 
-<Node id="223" bw="95" op_0_bw="95" op_1_bw="95">
+<Node id="223" bw="94" op_0_bw="94" op_1_bw="94">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:77 %r_V_16 = mul i95 %sext_ln1118_7, i95 1407374883
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:77 %r_V_16 = mul i94 %sext_ln1118_6, i94 562949953
 
 ]]></Node>
 <StgValue><ssdm name="r_V_16"/></StgValue>
@@ -2635,9 +2635,9 @@ _ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1
 </and_exp></or_exp>
 </condition>
 
-<Node id="225" bw="112" op_0_bw="95">
+<Node id="225" bw="112" op_0_bw="94">
 <![CDATA[
-_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:79 %sext_ln703_3 = sext i95 %r_V_16
+_ZN13ap_fixed_baseILi65ELi17ELb1EL9ap_q_mode5EL9ap_o_mode3ELi0EEC2ILi64ELi16ELb1ELS0_5ELS1_3ELi0EEERKS_IXT_EXT0_EXT1_EXT2_EXT3_EXT4_EE.exit.i974_ifconv:79 %sext_ln703_3 = sext i94 %r_V_16
 
 ]]></Node>
 <StgValue><ssdm name="sext_ln703_3"/></StgValue>
@@ -3421,12 +3421,12 @@ ap_fixed_base.exit85:3 %ret_V_15 = sub i65 %sext_ln703_4, i65 %sext_ln703_5
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="284" bw="107" op_0_bw="65">
+<Node id="284" bw="105" op_0_bw="65">
 <![CDATA[
-ap_fixed_base.exit85:4 %sext_ln1118_8 = sext i65 %ret_V_15
+ap_fixed_base.exit85:4 %sext_ln1118_7 = sext i65 %ret_V_15
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln1118_8"/></StgValue>
+<StgValue><ssdm name="sext_ln1118_7"/></StgValue>
 </operation>
 
 <operation id="232" st_id="13" stage="1" lat="1">
@@ -3436,9 +3436,9 @@ ap_fixed_base.exit85:4 %sext_ln1118_8 = sext i65 %ret_V_15
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="285" bw="107" op_0_bw="107" op_1_bw="107">
+<Node id="285" bw="105" op_0_bw="105" op_1_bw="105">
 <![CDATA[
-ap_fixed_base.exit85:5 %r_V_22 = mul i107 %sext_ln1118_8, i107 2652831286753
+ap_fixed_base.exit85:5 %r_V_22 = mul i105 %sext_ln1118_7, i105 1061132514701
 
 ]]></Node>
 <StgValue><ssdm name="r_V_22"/></StgValue>
@@ -3559,9 +3559,9 @@ ap_fixed_base.exit85:6 %lhs_V_12 = bitconcatenate i112 @_ssdm_op_BitConcatenate.
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="287" bw="112" op_0_bw="107">
+<Node id="287" bw="112" op_0_bw="105">
 <![CDATA[
-ap_fixed_base.exit85:7 %sext_ln703_6 = sext i107 %r_V_22
+ap_fixed_base.exit85:7 %sext_ln703_6 = sext i105 %r_V_22
 
 ]]></Node>
 <StgValue><ssdm name="sext_ln703_6"/></StgValue>
@@ -3742,12 +3742,12 @@ ap_fixed_base.exit85:13 %ret_V_17 = sub i65 %sext_ln703_7, i65 %sext_ln703_8
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="294" bw="109" op_0_bw="65">
+<Node id="294" bw="107" op_0_bw="65">
 <![CDATA[
-ap_fixed_base.exit85:14 %sext_ln1118_9 = sext i65 %ret_V_17
+ap_fixed_base.exit85:14 %sext_ln1118_8 = sext i65 %ret_V_17
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln1118_9"/></StgValue>
+<StgValue><ssdm name="sext_ln1118_8"/></StgValue>
 </operation>
 
 <operation id="253" st_id="15" stage="1" lat="1">
@@ -3757,9 +3757,9 @@ ap_fixed_base.exit85:14 %sext_ln1118_9 = sext i65 %ret_V_17
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="295" bw="109" op_0_bw="109" op_1_bw="109">
+<Node id="295" bw="107" op_0_bw="107" op_1_bw="107">
 <![CDATA[
-ap_fixed_base.exit85:15 %r_V_23 = mul i109 %sext_ln1118_9, i109 10611353294512
+ap_fixed_base.exit85:15 %r_V_23 = mul i107 %sext_ln1118_8, i107 4244541317805
 
 ]]></Node>
 <StgValue><ssdm name="r_V_23"/></StgValue>
@@ -3820,9 +3820,9 @@ ap_fixed_base.exit85:16 %lhs_V_15 = bitconcatenate i112 @_ssdm_op_BitConcatenate
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="297" bw="112" op_0_bw="109">
+<Node id="297" bw="112" op_0_bw="107">
 <![CDATA[
-ap_fixed_base.exit85:17 %sext_ln703_9 = sext i109 %r_V_23
+ap_fixed_base.exit85:17 %sext_ln703_9 = sext i107 %r_V_23
 
 ]]></Node>
 <StgValue><ssdm name="sext_ln703_9"/></StgValue>
@@ -3932,10 +3932,10 @@ ap_fixed_base.exit85:23 %sext_ln1115_6 = sext i64 %r_V_24
 
 <Node id="304" bw="112" op_0_bw="50">
 <![CDATA[
-ap_fixed_base.exit85:24 %sext_ln1118_10 = sext i50 %op2_V
+ap_fixed_base.exit85:24 %sext_ln1118_9 = sext i50 %op2_V
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln1118_10"/></StgValue>
+<StgValue><ssdm name="sext_ln1118_9"/></StgValue>
 </operation>
 
 <operation id="265" st_id="17" stage="1" lat="1">
@@ -3948,7 +3948,7 @@ ap_fixed_base.exit85:24 %sext_ln1118_10 = sext i50 %op2_V
 
 <Node id="305" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-ap_fixed_base.exit85:25 %r_V_25 = mul i112 %sext_ln1118_10, i112 %sext_ln1115_6
+ap_fixed_base.exit85:25 %r_V_25 = mul i112 %sext_ln1118_9, i112 %sext_ln1115_6
 
 ]]></Node>
 <StgValue><ssdm name="r_V_25"/></StgValue>
@@ -3996,10 +3996,10 @@ ap_fixed_base.exit85:27 %store_ln277 = store i64 %trunc_ln708_7, i64 %v1_q_comp_
 
 <Node id="309" bw="112" op_0_bw="50">
 <![CDATA[
-ap_fixed_base.exit85:29 %sext_ln1118_11 = sext i50 %op2_V_1
+ap_fixed_base.exit85:29 %sext_ln1118_10 = sext i50 %op2_V_1
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln1118_11"/></StgValue>
+<StgValue><ssdm name="sext_ln1118_10"/></StgValue>
 </operation>
 
 <operation id="269" st_id="17" stage="1" lat="1">
@@ -4012,7 +4012,7 @@ ap_fixed_base.exit85:29 %sext_ln1118_11 = sext i50 %op2_V_1
 
 <Node id="310" bw="112" op_0_bw="112" op_1_bw="112">
 <![CDATA[
-ap_fixed_base.exit85:30 %r_V_26 = mul i112 %sext_ln1118_11, i112 %sext_ln1115_6
+ap_fixed_base.exit85:30 %r_V_26 = mul i112 %sext_ln1118_10, i112 %sext_ln1115_6
 
 ]]></Node>
 <StgValue><ssdm name="r_V_26"/></StgValue>

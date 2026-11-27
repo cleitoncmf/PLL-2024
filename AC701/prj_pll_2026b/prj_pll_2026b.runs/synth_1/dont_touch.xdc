@@ -9,14 +9,8 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3 ||
 # IP: bd/design_3/ip/design_3_FreqDiV_0_0/design_3_FreqDiV_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_FreqDiV_0_0 || ORIG_REF_NAME==design_3_FreqDiV_0_0} -quiet] -quiet
 
-# IP: bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_PLL2026_x64_0_0 || ORIG_REF_NAME==design_3_PLL2026_x64_0_0} -quiet] -quiet
-
 # IP: bd/design_3/ip/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_clk_wiz_0_0 || ORIG_REF_NAME==design_3_clk_wiz_0_0} -quiet] -quiet
-
-# IP: bd/design_3/ip/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_config_source_x64_0_0 || ORIG_REF_NAME==design_3_config_source_x64_0_0} -quiet] -quiet
 
 # IP: bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_sin_gen_varAmp2_3phi_0_0 || ORIG_REF_NAME==design_3_sin_gen_varAmp2_3phi_0_0} -quiet] -quiet
@@ -36,10 +30,25 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_xl
 # IP: bd/design_3/ip/design_3_xlconstant_6_0/design_3_xlconstant_6_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_xlconstant_6_0 || ORIG_REF_NAME==design_3_xlconstant_6_0} -quiet] -quiet
 
+# IP: bd/design_3/ip/design_3_xlconstant_6_1/design_3_xlconstant_6_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_xlconstant_6_1 || ORIG_REF_NAME==design_3_xlconstant_6_1} -quiet] -quiet
+
+# IP: bd/design_3/ip/design_3_xlconstant_16_1/design_3_xlconstant_16_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_xlconstant_16_1 || ORIG_REF_NAME==design_3_xlconstant_16_1} -quiet] -quiet
+
+# IP: bd/design_3/ip/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_config_source_x64_0_0 || ORIG_REF_NAME==design_3_config_source_x64_0_0} -quiet] -quiet
+
 # IP: bd/design_3/ip/design_3_pwmExport_PLL2026_x64_0_0/design_3_pwmExport_PLL2026_x64_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_pwmExport_PLL2026_x64_0_0 || ORIG_REF_NAME==design_3_pwmExport_PLL2026_x64_0_0} -quiet] -quiet
 
-# IP: bd/design_3/ip/design_3_xlconstant_6_1/design_3_xlconstant_6_1.xci
-set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_xlconstant_6_1 || ORIG_REF_NAME==design_3_xlconstant_6_1} -quiet] -quiet
+# IP: bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_PLL2026_x64_0_0 || ORIG_REF_NAME==design_3_PLL2026_x64_0_0} -quiet] -quiet
+
+# IP: bd/design_3/ip/design_3_FreqDiV_0_1/design_3_FreqDiV_0_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_FreqDiV_0_1 || ORIG_REF_NAME==design_3_FreqDiV_0_1} -quiet] -quiet
+
+# IP: bd/design_3/ip/design_3_xlconstant_17_1/design_3_xlconstant_17_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_3_xlconstant_17_1 || ORIG_REF_NAME==design_3_xlconstant_17_1} -quiet] -quiet
 
 # XDC: c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/design_3_ooc.xdc

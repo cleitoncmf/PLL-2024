@@ -1,0 +1,76 @@
+## ==============================================================
+## Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2020.2 (64-bit)
+## Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+## ==============================================================
+
+BEGIN config_source_x64_top
+
+## Peripheral Options
+OPTION IPTYPE = PERIPHERAL
+OPTION IMP_NETLIST = TRUE
+OPTION HDL = VHDL
+OPTION ARCH_SUPPORT_MAP = (artix7=DEVELOPMENT)
+OPTION IP_GROUP = MICROBLAZE:PPC:USER
+OPTION DESC = config_source_x64_top
+
+# OPTION STYLE = MIX
+# OPTION RUN_NGCBUILD = TRUE
+
+PARAMETER RESET_ACTIVE_LOW = 1, DT = integer, RANGE = (0, 1)
+PORT aclk = "", DIR = I, SIGIS = Clk, ASSIGNMENT = REQUIRE
+PORT aresetn = "", DIR = I, SIGIS = Rst, ASSIGNMENT = REQUIRE
+
+
+#####################Direct Connection##################
+## sinc
+PORT sinc = "", DIR = I
+## Sel
+PORT Sel = "", DIR = I, VEC = [4:0]
+## f
+PORT f = "", DIR = O, VEC = [63:0]
+PORT f_ap_vld = "", DIR = O
+## A_1p
+PORT A_1p = "", DIR = O, VEC = [63:0]
+PORT A_1p_ap_vld = "", DIR = O
+## Ang_1p
+PORT Ang_1p = "", DIR = O, VEC = [63:0]
+PORT Ang_1p_ap_vld = "", DIR = O
+## A_1n
+PORT A_1n = "", DIR = O, VEC = [63:0]
+PORT A_1n_ap_vld = "", DIR = O
+## Ang_1n
+PORT Ang_1n = "", DIR = O, VEC = [63:0]
+PORT Ang_1n_ap_vld = "", DIR = O
+## A_5p
+PORT A_5p = "", DIR = O, VEC = [63:0]
+PORT A_5p_ap_vld = "", DIR = O
+## Ang_5p
+PORT Ang_5p = "", DIR = O, VEC = [63:0]
+PORT Ang_5p_ap_vld = "", DIR = O
+## A_5n
+PORT A_5n = "", DIR = O, VEC = [63:0]
+PORT A_5n_ap_vld = "", DIR = O
+## Ang_5n
+PORT Ang_5n = "", DIR = O, VEC = [63:0]
+PORT Ang_5n_ap_vld = "", DIR = O
+## A_7p
+PORT A_7p = "", DIR = O, VEC = [63:0]
+PORT A_7p_ap_vld = "", DIR = O
+## Ang_7p
+PORT Ang_7p = "", DIR = O, VEC = [63:0]
+PORT Ang_7p_ap_vld = "", DIR = O
+## A_7n
+PORT A_7n = "", DIR = O, VEC = [63:0]
+PORT A_7n_ap_vld = "", DIR = O
+## Ang_7n
+PORT Ang_7n = "", DIR = O, VEC = [63:0]
+PORT Ang_7n_ap_vld = "", DIR = O
+## ap_ctrl
+PORT ap_start = "", DIR = I
+PORT ap_ready = "", DIR = O
+PORT ap_done = "", DIR = O
+PORT ap_idle = "", DIR = O
+########################################################
+
+
+END

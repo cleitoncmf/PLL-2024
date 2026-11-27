@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date         : Wed Nov 18 15:52:44 2026
+| Date         : Fri Nov 27 10:22:09 2026
 | Host         : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file design_3_PLL2026_x64_0_0_utilization_synth.rpt -pb design_3_PLL2026_x64_0_0_utilization_synth.pb
 | Design       : design_3_PLL2026_x64_0_0
@@ -30,11 +30,11 @@ Table of Contents
 +-------------------------+-------+-------+-----------+-------+
 |        Site Type        |  Used | Fixed | Available | Util% |
 +-------------------------+-------+-------+-----------+-------+
-| Slice LUTs*             | 14812 |     0 |    134600 | 11.00 |
-|   LUT as Logic          | 14812 |     0 |    134600 | 11.00 |
+| Slice LUTs*             | 14657 |     0 |    134600 | 10.89 |
+|   LUT as Logic          | 14657 |     0 |    134600 | 10.89 |
 |   LUT as Memory         |     0 |     0 |     46200 |  0.00 |
-| Slice Registers         |  4845 |     0 |    269200 |  1.80 |
-|   Register as Flip Flop |  4845 |     0 |    269200 |  1.80 |
+| Slice Registers         |  4907 |     0 |    269200 |  1.82 |
+|   Register as Flip Flop |  4907 |     0 |    269200 |  1.82 |
 |   Register as Latch     |     0 |     0 |    269200 |  0.00 |
 | F7 Muxes                |     0 |     0 |     67300 |  0.00 |
 | F8 Muxes                |     0 |     0 |     33650 |  0.00 |
@@ -57,7 +57,7 @@ Table of Contents
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
 | 33    |          Yes |         Set |            - |
-| 4812  |          Yes |       Reset |            - |
+| 4874  |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -82,8 +82,8 @@ Table of Contents
 +----------------+------+-------+-----------+-------+
 |    Site Type   | Used | Fixed | Available | Util% |
 +----------------+------+-------+-----------+-------+
-| DSPs           |  370 |     0 |       740 | 50.00 |
-|   DSP48E1 only |  370 |       |           |       |
+| DSPs           |  357 |     0 |       740 | 48.24 |
+|   DSP48E1 only |  357 |       |           |       |
 +----------------+------+-------+-----------+-------+
 
 
@@ -152,15 +152,15 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT2     | 5760 |                 LUT |
-| FDRE     | 4812 |        Flop & Latch |
-| LUT6     | 3194 |                 LUT |
-| CARRY4   | 2754 |          CarryLogic |
-| LUT5     | 2646 |                 LUT |
-| LUT3     | 2353 |                 LUT |
-| LUT1     | 2145 |                 LUT |
-| LUT4     | 2106 |                 LUT |
-| DSP48E1  |  370 |    Block Arithmetic |
+| LUT2     | 5723 |                 LUT |
+| FDRE     | 4874 |        Flop & Latch |
+| LUT6     | 3123 |                 LUT |
+| CARRY4   | 2731 |          CarryLogic |
+| LUT5     | 2645 |                 LUT |
+| LUT3     | 2338 |                 LUT |
+| LUT1     | 2146 |                 LUT |
+| LUT4     | 2095 |                 LUT |
+| DSP48E1  |  357 |    Block Arithmetic |
 | RAMB18E1 |   36 |        Block Memory |
 | FDSE     |   33 |        Flop & Latch |
 | RAMB36E1 |    4 |        Block Memory |

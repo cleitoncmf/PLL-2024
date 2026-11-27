@@ -19,8 +19,8 @@ typedef  ap_fixed<64,16, AP_TRN, AP_WRAP> data_t;
 typedef ap_uint<1> uint1_t;
 
 //Definições
-//#define Ts data_t(500e-9)
-#define Ts data_t(5e-6)
+#define Ts data_t(2e-6)
+//#define Ts data_t(5e-6)
 #define Ts2 data_t(500e-9)
 #define pi data_t(3.141592653589793)
 #define pi2 data_t(6.283185307179586)
@@ -35,9 +35,9 @@ typedef ap_uint<1> uint1_t;
 
 
 // Constantes dos PLLs
-#define ki_phi data_t(1000)
+#define ki_phi data_t(200) // anterior era 1000
 //#define ki_phi data_t(5000)
-#define kp_phi data_t(20)
+#define kp_phi data_t(4) // anterior era 20
 //#define kp_phi data_t(100)
 #define wcd data_t(1884.95)
 #define wca data_t(7539.82)
@@ -46,10 +46,10 @@ typedef ap_uint<1> uint1_t;
 #define k_beta data_t(0.577350269189626)
 
 
-#define Ts_wcd data_t(0.009424750000000)
-#define Ts_wca data_t(0.037699100000000)
+#define Ts_wcd data_t(0.0037699)
+#define Ts_wca data_t(0.01507964)
 
-#define Ts_ki_phi data_t(0.005000000000000)
+#define Ts_ki_phi data_t(0.000400)
 
 
 

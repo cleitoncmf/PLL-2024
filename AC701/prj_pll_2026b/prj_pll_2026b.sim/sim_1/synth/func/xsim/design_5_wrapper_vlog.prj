@@ -1,0 +1,6 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/d0f7" --include "../../../../../prj_pll_2026b.gen/sources_1/bd/design_4/ipshared/d0f7" --include "../../../../../prj_pll_2026b.gen/sources_1/bd/design_2/ipshared/d0f7" \
+"design_5_wrapper_func_synth.v" \
+
+# Do not sort compile order
+nosort

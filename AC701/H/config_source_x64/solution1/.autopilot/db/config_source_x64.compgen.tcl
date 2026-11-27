@@ -49,7 +49,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_f \
     op interface \
-    ports { f { O 1 vector } f_ap_vld { O 1 bit } } \
+    ports { f { O 64 vector } f_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -64,7 +64,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_A_1p \
     op interface \
-    ports { A_1p { O 1 vector } A_1p_ap_vld { O 1 bit } } \
+    ports { A_1p { O 64 vector } A_1p_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -79,7 +79,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_Ang_1p \
     op interface \
-    ports { Ang_1p { O 1 vector } Ang_1p_ap_vld { O 1 bit } } \
+    ports { Ang_1p { O 64 vector } Ang_1p_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -94,7 +94,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_A_1n \
     op interface \
-    ports { A_1n { O 1 vector } A_1n_ap_vld { O 1 bit } } \
+    ports { A_1n { O 64 vector } A_1n_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -109,7 +109,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_Ang_1n \
     op interface \
-    ports { Ang_1n { O 1 vector } Ang_1n_ap_vld { O 1 bit } } \
+    ports { Ang_1n { O 64 vector } Ang_1n_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -124,7 +124,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_A_5p \
     op interface \
-    ports { A_5p { O 1 vector } A_5p_ap_vld { O 1 bit } } \
+    ports { A_5p { O 64 vector } A_5p_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -139,7 +139,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_Ang_5p \
     op interface \
-    ports { Ang_5p { O 1 vector } Ang_5p_ap_vld { O 1 bit } } \
+    ports { Ang_5p { O 64 vector } Ang_5p_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -154,7 +154,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_A_5n \
     op interface \
-    ports { A_5n { O 1 vector } A_5n_ap_vld { O 1 bit } } \
+    ports { A_5n { O 64 vector } A_5n_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -169,7 +169,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_Ang_5n \
     op interface \
-    ports { Ang_5n { O 1 vector } Ang_5n_ap_vld { O 1 bit } } \
+    ports { Ang_5n { O 64 vector } Ang_5n_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -184,7 +184,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_A_7p \
     op interface \
-    ports { A_7p { O 1 vector } A_7p_ap_vld { O 1 bit } } \
+    ports { A_7p { O 64 vector } A_7p_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -199,7 +199,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_Ang_7p \
     op interface \
-    ports { Ang_7p { O 1 vector } Ang_7p_ap_vld { O 1 bit } } \
+    ports { Ang_7p { O 64 vector } Ang_7p_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -214,7 +214,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_A_7n \
     op interface \
-    ports { A_7n { O 1 vector } A_7n_ap_vld { O 1 bit } } \
+    ports { A_7n { O 64 vector } A_7n_ap_vld { O 1 bit } } \
 } "
 }
 
@@ -229,7 +229,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename dc_Ang_7n \
     op interface \
-    ports { Ang_7n { O 1 vector } Ang_7n_ap_vld { O 1 bit } } \
+    ports { Ang_7n { O 64 vector } Ang_7n_ap_vld { O 1 bit } } \
 } "
 }
 

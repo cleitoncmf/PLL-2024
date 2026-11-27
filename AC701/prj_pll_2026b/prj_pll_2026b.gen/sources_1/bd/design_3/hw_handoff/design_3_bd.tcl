@@ -177,6 +177,9 @@ proc create_root_design { parentCell } {
   # Create instance: FreqDiV_0, and set properties
   set FreqDiV_0 [ create_bd_cell -type ip -vlnv xilinx.com:user:FreqDiV:1.0 FreqDiV_0 ]
 
+  # Create instance: FreqDiV_1, and set properties
+  set FreqDiV_1 [ create_bd_cell -type ip -vlnv xilinx.com:user:FreqDiV:1.0 FreqDiV_1 ]
+
   # Create instance: PLL2026_x64_0, and set properties
   set PLL2026_x64_0 [ create_bd_cell -type ip -vlnv xilinx.com:user:PLL2026_x64:1.0 PLL2026_x64_0 ]
 
@@ -234,22 +237,36 @@ proc create_root_design { parentCell } {
    CONFIG.CONST_WIDTH {32} \
  ] $xlconstant_17
 
+  # Create instance: xlconstant_18, and set properties
+  set xlconstant_18 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_18 ]
+  set_property -dict [ list \
+   CONFIG.CONST_VAL {0} \
+ ] $xlconstant_18
+
+  # Create instance: xlconstant_19, and set properties
+  set xlconstant_19 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_19 ]
+  set_property -dict [ list \
+   CONFIG.CONST_VAL {40} \
+   CONFIG.CONST_WIDTH {32} \
+ ] $xlconstant_19
+
   # Create interface connections
   connect_bd_intf_net -intf_net sys_diff_clock_1 [get_bd_intf_ports sys_diff_clock] [get_bd_intf_pins clk_wiz_0/CLK_IN1_D]
 
   # Create port connections
-  connect_bd_net -net FreqDiV_0_outPulse [get_bd_pins FreqDiV_0/outPulse] [get_bd_pins PLL2026_x64_0/sinc] [get_bd_pins config_source_x64_0/sinc] [get_bd_pins pwmExport_PLL2026_x64_0/sinc] [get_bd_pins sin_gen_varAmp2_3phi_0/sinc]
+  connect_bd_net -net FreqDiV_1_outPulse [get_bd_pins FreqDiV_1/outPulse] [get_bd_pins PLL2026_x64_0/sinc] [get_bd_pins config_source_x64_0/sinc] [get_bd_pins sin_gen_varAmp2_3phi_0/sinc]
   connect_bd_net -net PLL2026_x64_0_Amp_vneg_out [get_bd_pins PLL2026_x64_0/Amp_vneg_out] [get_bd_pins pwmExport_PLL2026_x64_0/IN_Amp_neg]
   connect_bd_net -net PLL2026_x64_0_amp_vPos_out [get_bd_pins PLL2026_x64_0/amp_vPos_out] [get_bd_pins pwmExport_PLL2026_x64_0/IN_Amp_pos]
   connect_bd_net -net PLL2026_x64_0_pll_alpha_out [get_bd_pins PLL2026_x64_0/pll_alpha_out] [get_bd_pins pwmExport_PLL2026_x64_0/IN_pll_alpha]
   connect_bd_net -net PLL2026_x64_0_pll_beta_out [get_bd_pins PLL2026_x64_0/pll_beta_out] [get_bd_pins pwmExport_PLL2026_x64_0/IN_pll_beta]
   connect_bd_net -net PLL2026_x64_0_theta_out [get_bd_pins PLL2026_x64_0/theta_out] [get_bd_pins pwmExport_PLL2026_x64_0/IN_theta]
   connect_bd_net -net PLL2026_x64_0_v_alfa_in [get_bd_pins PLL2026_x64_0/v_alfa_in] [get_bd_pins pwmExport_PLL2026_x64_0/IN_vin_alpha]
+  connect_bd_net -net PLL2026_x64_0_v_beta_in [get_bd_pins PLL2026_x64_0/v_beta_in] [get_bd_pins pwmExport_PLL2026_x64_0/IN_vin_beta]
   connect_bd_net -net PLL2026_x64_0_w_out [get_bd_pins PLL2026_x64_0/w_out] [get_bd_pins pwmExport_PLL2026_x64_0/IN_wout]
   connect_bd_net -net Sel_0_1 [get_bd_ports Sel_0] [get_bd_pins pwmExport_PLL2026_x64_0/Sel]
   connect_bd_net -net Sel_1_1 [get_bd_ports Sel_1] [get_bd_pins config_source_x64_0/Sel]
-  connect_bd_net -net clk_wiz_0_clk_out1 [get_bd_pins FreqDiV_0/ap_clk] [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins config_source_x64_0/ap_clk] [get_bd_pins sin_gen_varAmp2_3phi_0/ap_clk]
-  connect_bd_net -net clk_wiz_0_clk_out2 [get_bd_pins FreqDiV_0/sinc] [get_bd_pins clk_wiz_0/clk_out2]
+  connect_bd_net -net clk_wiz_0_clk_out1 [get_bd_pins FreqDiV_0/ap_clk] [get_bd_pins FreqDiV_1/ap_clk] [get_bd_pins clk_wiz_0/clk_out1] [get_bd_pins config_source_x64_0/ap_clk] [get_bd_pins sin_gen_varAmp2_3phi_0/ap_clk]
+  connect_bd_net -net clk_wiz_0_clk_out2 [get_bd_pins FreqDiV_0/sinc] [get_bd_pins FreqDiV_1/sinc] [get_bd_pins clk_wiz_0/clk_out2] [get_bd_pins pwmExport_PLL2026_x64_0/sinc]
   connect_bd_net -net clk_wiz_0_clk_out3 [get_bd_pins PLL2026_x64_0/ap_clk] [get_bd_pins clk_wiz_0/clk_out3] [get_bd_pins pwmExport_PLL2026_x64_0/ap_clk]
   connect_bd_net -net config_source_x64_0_A_1n [get_bd_pins config_source_x64_0/A_1n] [get_bd_pins sin_gen_varAmp2_3phi_0/A_1n]
   connect_bd_net -net config_source_x64_0_A_1p [get_bd_pins config_source_x64_0/A_1p] [get_bd_pins sin_gen_varAmp2_3phi_0/A_1p]
@@ -268,14 +285,15 @@ proc create_root_design { parentCell } {
   connect_bd_net -net pwmExport_PLL2026_x64_0_pwm0_n [get_bd_ports pwm0_n_0] [get_bd_pins pwmExport_PLL2026_x64_0/pwm0_n]
   connect_bd_net -net pwmExport_PLL2026_x64_0_pwm1 [get_bd_ports pwm1_0] [get_bd_pins pwmExport_PLL2026_x64_0/pwm1]
   connect_bd_net -net pwmExport_PLL2026_x64_0_pwm1_n [get_bd_ports pwm1_n_0] [get_bd_pins pwmExport_PLL2026_x64_0/pwm1_n]
-  connect_bd_net -net reset_1 [get_bd_ports reset] [get_bd_pins clk_wiz_0/reset]
-  connect_bd_net -net sin_gen_varAmp2_3phi_0_vout_a [get_bd_pins PLL2026_x64_0/vin_a] [get_bd_pins pwmExport_PLL2026_x64_0/IN_vin_beta] [get_bd_pins sin_gen_varAmp2_3phi_0/vout_a]
+  connect_bd_net -net reset_1 [get_bd_ports reset] [get_bd_pins FreqDiV_0/ap_rst] [get_bd_pins FreqDiV_1/ap_rst] [get_bd_pins PLL2026_x64_0/ap_rst] [get_bd_pins clk_wiz_0/reset] [get_bd_pins config_source_x64_0/ap_rst] [get_bd_pins pwmExport_PLL2026_x64_0/ap_rst] [get_bd_pins sin_gen_varAmp2_3phi_0/ap_rst]
+  connect_bd_net -net sin_gen_varAmp2_3phi_0_vout_a [get_bd_pins PLL2026_x64_0/vin_a] [get_bd_pins sin_gen_varAmp2_3phi_0/vout_a]
   connect_bd_net -net sin_gen_varAmp2_3phi_0_vout_b [get_bd_pins PLL2026_x64_0/vin_b] [get_bd_pins sin_gen_varAmp2_3phi_0/vout_b]
   connect_bd_net -net sin_gen_varAmp2_3phi_0_vout_c [get_bd_pins PLL2026_x64_0/vin_c] [get_bd_pins sin_gen_varAmp2_3phi_0/vout_c]
   connect_bd_net -net xlconstant_0_dout [get_bd_pins sin_gen_varAmp2_3phi_0/ap_start] [get_bd_pins xlconstant_0/dout]
   connect_bd_net -net xlconstant_13_dout [get_bd_pins config_source_x64_0/ap_start] [get_bd_pins xlconstant_13/dout]
-  connect_bd_net -net xlconstant_16_dout [get_bd_pins FreqDiV_0/ap_start] [get_bd_pins xlconstant_16/dout]
+  connect_bd_net -net xlconstant_16_dout [get_bd_pins FreqDiV_0/ap_start] [get_bd_pins FreqDiV_1/ap_start] [get_bd_pins xlconstant_16/dout]
   connect_bd_net -net xlconstant_17_dout [get_bd_pins FreqDiV_0/DIV] [get_bd_pins xlconstant_17/dout]
+  connect_bd_net -net xlconstant_19_dout [get_bd_pins FreqDiV_1/DIV] [get_bd_pins xlconstant_19/dout]
   connect_bd_net -net xlconstant_6_dout [get_bd_pins PLL2026_x64_0/ap_start] [get_bd_pins xlconstant_6/dout]
   connect_bd_net -net xlconstant_7_dout [get_bd_pins pwmExport_PLL2026_x64_0/ap_start] [get_bd_pins xlconstant_7/dout]
 

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Wed Nov 18 15:51:12 2026" VIVADOVERSION="2020.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Nov 27 14:06:16 2026" VIVADOVERSION="2020.2">
 
   <SYSTEMINFO ARCH="artix7" BOARD="xilinx.com:ac701:part0:1.4" DEVICE="7a200t" NAME="design_3" PACKAGE="fbg676" SPEEDGRADE="-2"/>
 
@@ -12,16 +12,12 @@
     <PORT DIR="I" NAME="reset" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
       <CONNECTIONS>
         <CONNECTION INSTANCE="clk_wiz_0" PORT="reset"/>
-      </CONNECTIONS>
-    </PORT>
-    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="sys_diff_clock_clk_n" SIGIS="clk" SIGNAME="clk_wiz_0_clk_in1_n">
-      <CONNECTIONS>
-        <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_in1_n"/>
-      </CONNECTIONS>
-    </PORT>
-    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="sys_diff_clock_clk_p" SIGIS="clk" SIGNAME="clk_wiz_0_clk_in1_p">
-      <CONNECTIONS>
-        <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_in1_p"/>
+        <CONNECTION INSTANCE="FreqDiV_0" PORT="ap_rst"/>
+        <CONNECTION INSTANCE="config_source_x64_0" PORT="ap_rst"/>
+        <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="ap_rst"/>
+        <CONNECTION INSTANCE="PLL2026_x64_0" PORT="ap_rst"/>
+        <CONNECTION INSTANCE="FreqDiV_1" PORT="ap_rst"/>
+        <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="ap_rst"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="O" LEFT="0" NAME="pwm0_0" RIGHT="0" SIGIS="undef" SIGNAME="pwmExport_PLL2026_x64_0_pwm0">
@@ -47,6 +43,16 @@
     <PORT DIR="I" LEFT="3" NAME="Sel_0" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Sel_0">
       <CONNECTIONS>
         <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="Sel"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="sys_diff_clock_clk_n" SIGIS="clk" SIGNAME="clk_wiz_0_clk_in1_n">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_in1_n"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="sys_diff_clock_clk_p" SIGIS="clk" SIGNAME="clk_wiz_0_clk_in1_p">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_in1_p"/>
       </CONNECTIONS>
     </PORT>
   </EXTERNALPORTS>
@@ -75,7 +81,11 @@
             <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out1"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_LOW" SIGIS="rst"/>
+        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" NAME="ap_start" SIGIS="undef" SIGNAME="xlconstant_16_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="xlconstant_16" PORT="dout"/>
@@ -94,12 +104,51 @@
             <CONNECTION INSTANCE="xlconstant_17" PORT="dout"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="0" NAME="outPulse" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_0_outPulse">
+        <PORT DIR="O" LEFT="0" NAME="outPulse" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" NAME="outPulse_ap_vld" SIGIS="undef"/>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="2" FULLNAME="/FreqDiV_1" HWVERSION="1.0" INSTANCE="FreqDiV_1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="FreqDiV" VLNV="xilinx.com:user:FreqDiV:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="design_3_FreqDiV_0_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT CLKFREQUENCY="100000000" DIR="I" NAME="ap_clk" SIGIS="clk" SIGNAME="clk_wiz_0_clk_out1">
           <CONNECTIONS>
+            <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out1"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="ap_start" SIGIS="undef" SIGNAME="xlconstant_16_dout">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="xlconstant_16" PORT="dout"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="ap_done" SIGIS="undef"/>
+        <PORT DIR="O" NAME="ap_idle" SIGIS="undef"/>
+        <PORT DIR="O" NAME="ap_ready" SIGIS="undef"/>
+        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="clk_wiz_0_clk_out2">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out2"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="31" NAME="DIV" RIGHT="0" SIGIS="undef" SIGNAME="xlconstant_19_dout">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="xlconstant_19" PORT="dout"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="outPulse" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_1_outPulse">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="PLL2026_x64_0" PORT="sinc"/>
             <CONNECTION INSTANCE="config_source_x64_0" PORT="sinc"/>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="sinc"/>
-            <CONNECTION INSTANCE="PLL2026_x64_0" PORT="sinc"/>
-            <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="sinc"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="outPulse_ap_vld" SIGIS="undef"/>
@@ -118,7 +167,11 @@
             <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out3"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_LOW" SIGIS="rst"/>
+        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" NAME="ap_start" SIGIS="undef" SIGNAME="xlconstant_6_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="xlconstant_6" PORT="dout"/>
@@ -127,9 +180,9 @@
         <PORT DIR="O" NAME="ap_done" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_idle" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_ready" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_0_outPulse">
+        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_1_outPulse">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="FreqDiV_0" PORT="outPulse"/>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="outPulse"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="63" NAME="vin_a" RIGHT="0" SIGIS="undef" SIGNAME="sin_gen_varAmp2_3phi_0_vout_a">
@@ -193,7 +246,11 @@
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="v_alfa_in_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="63" NAME="v_beta_in" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" LEFT="63" NAME="v_beta_in" RIGHT="0" SIGIS="undef" SIGNAME="PLL2026_x64_0_v_beta_in">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="IN_vin_beta"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="O" NAME="v_beta_in_ap_vld" SIGIS="undef"/>
         <PORT DIR="O" LEFT="63" NAME="Amp_vneg_raw_base_out" RIGHT="0" SIGIS="undef"/>
         <PORT DIR="O" NAME="Amp_vneg_raw_base_out_ap_vld" SIGIS="undef"/>
@@ -815,18 +872,21 @@
           <CONNECTIONS>
             <CONNECTION INSTANCE="FreqDiV_0" PORT="ap_clk"/>
             <CONNECTION INSTANCE="config_source_x64_0" PORT="ap_clk"/>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="ap_clk"/>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="ap_clk"/>
           </CONNECTIONS>
         </PORT>
         <PORT CLKFREQUENCY="10000000" DIR="O" NAME="clk_out2" SIGIS="clk" SIGNAME="clk_wiz_0_clk_out2">
           <CONNECTIONS>
             <CONNECTION INSTANCE="FreqDiV_0" PORT="sinc"/>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="sinc"/>
+            <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="sinc"/>
           </CONNECTIONS>
         </PORT>
         <PORT CLKFREQUENCY="50000000" DIR="O" NAME="clk_out3" SIGIS="clk" SIGNAME="clk_wiz_0_clk_out3">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="PLL2026_x64_0" PORT="ap_clk"/>
             <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="ap_clk"/>
+            <CONNECTION INSTANCE="PLL2026_x64_0" PORT="ap_clk"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="locked" SIGIS="undef"/>
@@ -854,7 +914,11 @@
             <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out1"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_LOW" SIGIS="rst"/>
+        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" NAME="ap_start" SIGIS="undef" SIGNAME="xlconstant_13_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="xlconstant_13" PORT="dout"/>
@@ -863,9 +927,9 @@
         <PORT DIR="O" NAME="ap_done" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_idle" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_ready" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_0_outPulse">
+        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_1_outPulse">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="FreqDiV_0" PORT="outPulse"/>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="outPulse"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="4" NAME="Sel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Sel_1">
@@ -873,79 +937,79 @@
             <CONNECTION INSTANCE="External_Ports" PORT="Sel_1"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="O" LEFT="0" NAME="f" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_f">
+        <PORT DIR="O" LEFT="63" NAME="f" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_f">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="f"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="f_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="A_1p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_1p">
+        <PORT DIR="O" LEFT="63" NAME="A_1p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_1p">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="A_1p"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="A_1p_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="Ang_1p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_1p">
+        <PORT DIR="O" LEFT="63" NAME="Ang_1p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_1p">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="Ang_1p"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="Ang_1p_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="A_1n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_1n">
+        <PORT DIR="O" LEFT="63" NAME="A_1n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_1n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="A_1n"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="A_1n_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="Ang_1n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_1n">
+        <PORT DIR="O" LEFT="63" NAME="Ang_1n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_1n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="Ang_1n"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="Ang_1n_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="A_5p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_5p">
+        <PORT DIR="O" LEFT="63" NAME="A_5p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_5p">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="A_5p"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="A_5p_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="Ang_5p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_5p">
+        <PORT DIR="O" LEFT="63" NAME="Ang_5p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_5p">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="Ang_5p"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="Ang_5p_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="A_5n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_5n">
+        <PORT DIR="O" LEFT="63" NAME="A_5n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_5n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="A_5n"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="A_5n_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="Ang_5n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_5n">
+        <PORT DIR="O" LEFT="63" NAME="Ang_5n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_5n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="Ang_5n"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="Ang_5n_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="A_7p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_7p">
+        <PORT DIR="O" LEFT="63" NAME="A_7p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_7p">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="A_7p"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="A_7p_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="Ang_7p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_7p">
+        <PORT DIR="O" LEFT="63" NAME="Ang_7p" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_7p">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="Ang_7p"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="Ang_7p_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="A_7n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_7n">
+        <PORT DIR="O" LEFT="63" NAME="A_7n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_A_7n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="A_7n"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="A_7n_ap_vld" SIGIS="undef"/>
-        <PORT DIR="O" LEFT="0" NAME="Ang_7n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_7n">
+        <PORT DIR="O" LEFT="63" NAME="Ang_7n" RIGHT="0" SIGIS="undef" SIGNAME="config_source_x64_0_Ang_7n">
           <CONNECTIONS>
             <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="Ang_7n"/>
           </CONNECTIONS>
@@ -966,7 +1030,11 @@
             <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out3"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_LOW" SIGIS="rst"/>
+        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" NAME="ap_start" SIGIS="undef" SIGNAME="xlconstant_7_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="xlconstant_7" PORT="dout"/>
@@ -975,9 +1043,9 @@
         <PORT DIR="O" NAME="ap_done" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_idle" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_ready" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_0_outPulse">
+        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="clk_wiz_0_clk_out2">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="FreqDiV_0" PORT="outPulse"/>
+            <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out2"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="3" NAME="Sel" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_Sel_0">
@@ -1000,9 +1068,9 @@
             <CONNECTION INSTANCE="PLL2026_x64_0" PORT="v_alfa_in"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" LEFT="63" NAME="IN_vin_beta" RIGHT="0" SIGIS="undef" SIGNAME="sin_gen_varAmp2_3phi_0_vout_a">
+        <PORT DIR="I" LEFT="63" NAME="IN_vin_beta" RIGHT="0" SIGIS="undef" SIGNAME="PLL2026_x64_0_v_beta_in">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="sin_gen_varAmp2_3phi_0" PORT="vout_a"/>
+            <CONNECTION INSTANCE="PLL2026_x64_0" PORT="v_beta_in"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="63" NAME="IN_wout" RIGHT="0" SIGIS="undef" SIGNAME="PLL2026_x64_0_w_out">
@@ -1051,6 +1119,14 @@
         <PORT DIR="O" NAME="pwm1_n_ap_vld" SIGIS="undef"/>
         <PORT DIR="O" LEFT="63" NAME="trig" RIGHT="0" SIGIS="undef"/>
         <PORT DIR="O" NAME="trig_ap_vld" SIGIS="undef"/>
+        <PORT DIR="O" LEFT="63" NAME="mod0" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" NAME="mod0_ap_vld" SIGIS="undef"/>
+        <PORT DIR="O" LEFT="63" NAME="mod0_n" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" NAME="mod0_n_ap_vld" SIGIS="undef"/>
+        <PORT DIR="O" LEFT="63" NAME="mod1" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" NAME="mod1_ap_vld" SIGIS="undef"/>
+        <PORT DIR="O" LEFT="63" NAME="mod1_n" RIGHT="0" SIGIS="undef"/>
+        <PORT DIR="O" NAME="mod1_n_ap_vld" SIGIS="undef"/>
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
@@ -1066,7 +1142,11 @@
             <CONNECTION INSTANCE="clk_wiz_0" PORT="clk_out1"/>
           </CONNECTIONS>
         </PORT>
-        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_LOW" SIGIS="rst"/>
+        <PORT DIR="I" NAME="ap_rst" POLARITY="ACTIVE_HIGH" SIGIS="rst" SIGNAME="External_Ports_reset">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="reset"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT DIR="I" NAME="ap_start" SIGIS="undef" SIGNAME="xlconstant_0_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="xlconstant_0" PORT="dout"/>
@@ -1075,9 +1155,9 @@
         <PORT DIR="O" NAME="ap_done" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_idle" SIGIS="undef"/>
         <PORT DIR="O" NAME="ap_ready" SIGIS="undef"/>
-        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_0_outPulse">
+        <PORT DIR="I" LEFT="0" NAME="sinc" RIGHT="0" SIGIS="undef" SIGNAME="FreqDiV_1_outPulse">
           <CONNECTIONS>
-            <CONNECTION INSTANCE="FreqDiV_0" PORT="outPulse"/>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="outPulse"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" LEFT="0" NAME="opt" RIGHT="0" SIGIS="undef"/>
@@ -1149,7 +1229,6 @@
         <PORT DIR="O" LEFT="63" NAME="vout_a" RIGHT="0" SIGIS="undef" SIGNAME="sin_gen_varAmp2_3phi_0_vout_a">
           <CONNECTIONS>
             <CONNECTION INSTANCE="PLL2026_x64_0" PORT="vin_a"/>
-            <CONNECTION INSTANCE="pwmExport_PLL2026_x64_0" PORT="IN_vin_beta"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" NAME="vout_a_ap_vld" SIGIS="undef"/>
@@ -1218,6 +1297,7 @@
         <PORT DIR="O" LEFT="0" NAME="dout" RIGHT="0" SIGIS="undef" SIGNAME="xlconstant_16_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="FreqDiV_0" PORT="ap_start"/>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="ap_start"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>
@@ -1235,6 +1315,36 @@
         <PORT DIR="O" LEFT="31" NAME="dout" RIGHT="0" SIGIS="undef" SIGNAME="xlconstant_17_dout">
           <CONNECTIONS>
             <CONNECTION INSTANCE="FreqDiV_0" PORT="DIV"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="7" FULLNAME="/xlconstant_18" HWVERSION="1.1" INSTANCE="xlconstant_18" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xlconstant" VLNV="xilinx.com:ip:xlconstant:1.1">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="CONST_WIDTH" VALUE="1"/>
+        <PARAMETER NAME="CONST_VAL" VALUE="0x0"/>
+        <PARAMETER NAME="Component_Name" VALUE="design_3_xlconstant_16_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="O" LEFT="0" NAME="dout" RIGHT="0" SIGIS="undef"/>
+      </PORTS>
+      <BUSINTERFACES/>
+    </MODULE>
+    <MODULE COREREVISION="7" FULLNAME="/xlconstant_19" HWVERSION="1.1" INSTANCE="xlconstant_19" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xlconstant" VLNV="xilinx.com:ip:xlconstant:1.1">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="CONST_WIDTH" VALUE="32"/>
+        <PARAMETER NAME="CONST_VAL" VALUE="0x00000028"/>
+        <PARAMETER NAME="Component_Name" VALUE="design_3_xlconstant_17_1"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="O" LEFT="31" NAME="dout" RIGHT="0" SIGIS="undef" SIGNAME="xlconstant_19_dout">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="FreqDiV_1" PORT="DIV"/>
           </CONNECTIONS>
         </PORT>
       </PORTS>

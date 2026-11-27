@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'config_source_x64'
 ================================================================
-* Date:           Wed Nov  4 16:03:59 2026
+* Date:           Wed Nov 25 15:06:14 2026
 
 * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
 * Project:        config_source_x64
@@ -20,7 +20,7 @@
     +--------+----------+----------+------------+
     |  Clock |  Target  | Estimated| Uncertainty|
     +--------+----------+----------+------------+
-    |ap_clk  |  10.00 ns|  3.108 ns|     2.70 ns|
+    |ap_clk  |  10.00 ns|  2.124 ns|     2.70 ns|
     +--------+----------+----------+------------+
 
 + Latency: 
@@ -49,14 +49,14 @@
 |       Name      | BRAM_18K| DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+-----+--------+--------+-----+
 |DSP              |        -|    -|       -|       -|    -|
-|Expression       |        -|    -|       0|     259|    -|
+|Expression       |        -|    -|       0|     357|    -|
 |FIFO             |        -|    -|       -|       -|    -|
 |Instance         |        -|    -|       -|       -|    -|
 |Memory           |        -|    -|       -|       -|    -|
-|Multiplexer      |        -|    -|       -|      54|    -|
-|Register         |        -|    -|     112|       -|    -|
+|Multiplexer      |        -|    -|       -|      94|    -|
+|Register         |        -|    -|     119|       -|    -|
 +-----------------+---------+-----+--------+--------+-----+
-|Total            |        0|    0|     112|     313|    0|
+|Total            |        0|    0|     119|     451|    0|
 +-----------------+---------+-----+--------+--------+-----+
 |Available        |      730|  740|  269200|  134600|    0|
 +-----------------+---------+-----+--------+--------+-----+
@@ -80,39 +80,36 @@
     +------------------------+----------+----+---+----+------------+------------+
     |      Variable Name     | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +------------------------+----------+----+---+----+------------+------------+
-    |and_ln353_1_fu_380_p2   |       and|   0|  0|   2|           1|           1|
-    |and_ln353_2_fu_428_p2   |       and|   0|  0|   2|           1|           1|
-    |and_ln353_3_fu_471_p2   |       and|   0|  0|   2|           1|           1|
-    |and_ln353_fu_332_p2     |       and|   0|  0|   2|           1|           1|
-    |icmp_ln850_1_fu_374_p2  |      icmp|   0|  0|  23|          48|           1|
-    |icmp_ln850_2_fu_422_p2  |      icmp|   0|  0|  23|          48|           1|
-    |icmp_ln850_3_fu_465_p2  |      icmp|   0|  0|  23|          48|           1|
-    |icmp_ln850_fu_326_p2    |      icmp|   0|  0|  23|          48|           1|
-    |select_ln101_fu_260_p3  |    select|   0|  0|  50|           1|          50|
-    |select_ln112_fu_288_p3  |    select|   0|  0|  49|           1|          49|
-    |select_ln71_fu_226_p3   |    select|   0|  0|  50|           1|          50|
-    |Ang_1n                  |       xor|   0|  0|   2|           1|           1|
-    |Ang_1p                  |       xor|   0|  0|   2|           1|           1|
-    |Ang_5n                  |       xor|   0|  0|   2|           1|           1|
-    |Ang_7p                  |       xor|   0|  0|   2|           1|           1|
-    |xor_ln870_fu_206_p2     |       xor|   0|  0|   2|           1|           1|
+    |ap_condition_70         |       and|   0|  0|   2|           1|           1|
+    |A_1n                    |    select|   0|  0|  51|           1|          51|
+    |A_5n                    |    select|   0|  0|  51|           1|          51|
+    |A_7p                    |    select|   0|  0|  50|           1|          50|
+    |select_ln101_fu_291_p3  |    select|   0|  0|  50|           1|          50|
+    |select_ln112_fu_319_p3  |    select|   0|  0|  49|           1|          49|
+    |select_ln62_fu_229_p3   |    select|   0|  0|  52|           1|          51|
+    |select_ln71_fu_251_p3   |    select|   0|  0|  50|           1|          50|
+    |xor_ln870_fu_217_p2     |       xor|   0|  0|   2|           1|           1|
     +------------------------+----------+----+---+----+------------+------------+
-    |Total                   |          |   0|  0| 259|         204|         162|
+    |Total                   |          |   0|  0| 357|           9|         354|
     +------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +----------------------------------+----+-----------+-----+-----------+
-    |               Name               | LUT| Input Size| Bits| Total Bits|
-    +----------------------------------+----+-----------+-----+-----------+
-    |ap_sig_allocacmp_aux_A_1n_V_load  |   9|          2|    1|          2|
-    |ap_sig_allocacmp_aux_A_5n_V_load  |   9|          2|    1|          2|
-    |ap_sig_allocacmp_p_Val2_1         |   9|          2|   27|         54|
-    |ap_sig_allocacmp_p_Val2_2         |   9|          2|   27|         54|
-    |ap_sig_allocacmp_p_Val2_3         |   9|          2|   27|         54|
-    |ap_sig_allocacmp_p_Val2_s         |   9|          2|   27|         54|
-    +----------------------------------+----+-----------+-----+-----------+
-    |Total                             |  54|         12|  110|        220|
-    +----------------------------------+----+-----------+-----+-----------+
+    +------------------------------------+----+-----------+-----+-----------+
+    |                Name                | LUT| Input Size| Bits| Total Bits|
+    +------------------------------------+----+-----------+-----+-----------+
+    |ap_sig_allocacmp_aux_A_1n_V_load    |   9|          2|    1|          2|
+    |ap_sig_allocacmp_aux_A_1p_V_load    |  13|          3|    4|         12|
+    |ap_sig_allocacmp_aux_A_5n_V_load    |   9|          2|    1|          2|
+    |ap_sig_allocacmp_aux_A_7p_V_load    |   9|          2|    1|          2|
+    |ap_sig_allocacmp_aux_Ang_1n_V_load  |   9|          2|   27|         54|
+    |ap_sig_allocacmp_aux_Ang_1p_V_load  |   9|          2|   27|         54|
+    |ap_sig_allocacmp_aux_Ang_5n_V_load  |   9|          2|   27|         54|
+    |ap_sig_allocacmp_aux_Ang_7p_V_load  |   9|          2|   27|         54|
+    |ap_sig_allocacmp_aux_f_V_load       |   9|          2|    2|          4|
+    |aux_A_1p_V                          |   9|          2|    4|          8|
+    +------------------------------------+----+-----------+-----+-----------+
+    |Total                               |  94|         21|  121|        246|
+    +------------------------------------+----+-----------+-----+-----------+
 
     * Register: 
     +--------------+----+----+-----+-----------+
@@ -120,14 +117,17 @@
     +--------------+----+----+-----+-----------+
     |ap_CS_fsm     |   1|   0|    1|          0|
     |aux_A_1n_V    |   1|   0|    1|          0|
+    |aux_A_1p_V    |   4|   0|   53|         49|
     |aux_A_5n_V    |   1|   0|    1|          0|
+    |aux_A_7p_V    |   1|   0|    1|          0|
     |aux_Ang_1n_V  |  27|   0|   50|         23|
     |aux_Ang_1p_V  |  27|   0|   49|         22|
     |aux_Ang_5n_V  |  27|   0|   50|         23|
     |aux_Ang_7p_V  |  27|   0|   50|         23|
+    |aux_f_V       |   2|   0|   51|         49|
     |aux_sinc_V    |   1|   0|    1|          0|
     +--------------+----+----+-----+-----------+
-    |Total         | 112|   0|  203|         91|
+    |Total         | 119|   0|  308|        189|
     +--------------+----+----+-----+-----------+
 
 
@@ -147,31 +147,31 @@
 |ap_ready       |  out|    1|  ap_ctrl_hs|  config_source_x64|  return value|
 |sinc           |   in|    1|     ap_none|               sinc|        scalar|
 |Sel            |   in|    5|     ap_none|                Sel|        scalar|
-|f              |  out|    1|      ap_vld|                  f|       pointer|
+|f              |  out|   64|      ap_vld|                  f|       pointer|
 |f_ap_vld       |  out|    1|      ap_vld|                  f|       pointer|
-|A_1p           |  out|    1|      ap_vld|               A_1p|       pointer|
+|A_1p           |  out|   64|      ap_vld|               A_1p|       pointer|
 |A_1p_ap_vld    |  out|    1|      ap_vld|               A_1p|       pointer|
-|Ang_1p         |  out|    1|      ap_vld|             Ang_1p|       pointer|
+|Ang_1p         |  out|   64|      ap_vld|             Ang_1p|       pointer|
 |Ang_1p_ap_vld  |  out|    1|      ap_vld|             Ang_1p|       pointer|
-|A_1n           |  out|    1|      ap_vld|               A_1n|       pointer|
+|A_1n           |  out|   64|      ap_vld|               A_1n|       pointer|
 |A_1n_ap_vld    |  out|    1|      ap_vld|               A_1n|       pointer|
-|Ang_1n         |  out|    1|      ap_vld|             Ang_1n|       pointer|
+|Ang_1n         |  out|   64|      ap_vld|             Ang_1n|       pointer|
 |Ang_1n_ap_vld  |  out|    1|      ap_vld|             Ang_1n|       pointer|
-|A_5p           |  out|    1|      ap_vld|               A_5p|       pointer|
+|A_5p           |  out|   64|      ap_vld|               A_5p|       pointer|
 |A_5p_ap_vld    |  out|    1|      ap_vld|               A_5p|       pointer|
-|Ang_5p         |  out|    1|      ap_vld|             Ang_5p|       pointer|
+|Ang_5p         |  out|   64|      ap_vld|             Ang_5p|       pointer|
 |Ang_5p_ap_vld  |  out|    1|      ap_vld|             Ang_5p|       pointer|
-|A_5n           |  out|    1|      ap_vld|               A_5n|       pointer|
+|A_5n           |  out|   64|      ap_vld|               A_5n|       pointer|
 |A_5n_ap_vld    |  out|    1|      ap_vld|               A_5n|       pointer|
-|Ang_5n         |  out|    1|      ap_vld|             Ang_5n|       pointer|
+|Ang_5n         |  out|   64|      ap_vld|             Ang_5n|       pointer|
 |Ang_5n_ap_vld  |  out|    1|      ap_vld|             Ang_5n|       pointer|
-|A_7p           |  out|    1|      ap_vld|               A_7p|       pointer|
+|A_7p           |  out|   64|      ap_vld|               A_7p|       pointer|
 |A_7p_ap_vld    |  out|    1|      ap_vld|               A_7p|       pointer|
-|Ang_7p         |  out|    1|      ap_vld|             Ang_7p|       pointer|
+|Ang_7p         |  out|   64|      ap_vld|             Ang_7p|       pointer|
 |Ang_7p_ap_vld  |  out|    1|      ap_vld|             Ang_7p|       pointer|
-|A_7n           |  out|    1|      ap_vld|               A_7n|       pointer|
+|A_7n           |  out|   64|      ap_vld|               A_7n|       pointer|
 |A_7n_ap_vld    |  out|    1|      ap_vld|               A_7n|       pointer|
-|Ang_7n         |  out|    1|      ap_vld|             Ang_7n|       pointer|
+|Ang_7n         |  out|   64|      ap_vld|             Ang_7n|       pointer|
 |Ang_7n_ap_vld  |  out|    1|      ap_vld|             Ang_7n|       pointer|
 +---------------+-----+-----+------------+-------------------+--------------+
 

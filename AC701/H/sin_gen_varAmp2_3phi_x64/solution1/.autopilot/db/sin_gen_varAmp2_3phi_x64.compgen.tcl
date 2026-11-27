@@ -1,7 +1,7 @@
 # This script segment is generated automatically by AutoPilot
 
 set id 5
-set name sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1
+set name sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1
 set corename simcore_mul
 set op mul
 set stage_num 5
@@ -13,11 +13,11 @@ set reset_width 1
 set reset_signed 0
 set in0_width 64
 set in0_signed 1
-set in1_width 35
+set in1_width 33
 set in1_signed 0
 set ce_width 1
 set ce_signed 0
-set out_width 98
+set out_width 96
 if {${::AESL::PGuard_simmodel_gen}} {
 if {[info proc ap_gen_simcore_mul] == "ap_gen_simcore_mul"} {
 eval "ap_gen_simcore_mul { \

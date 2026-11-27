@@ -1,0 +1,403 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x23434A71AA2BA2F8",
+      "device": "xc7a200tfbg676-2",
+      "gen_directory": "../../../../prj_pll_2026b.gen/sources_1/bd/design_4",
+      "name": "design_4",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2020.2"
+    },
+    "design_tree": {
+      "clk_wiz_0": "",
+      "FreqDiV_0": "",
+      "xlconstant_0": "",
+      "xlconstant_17": "",
+      "xlconstant_1": "",
+      "xlconstant_2": "",
+      "xlconstant_3": "",
+      "xlconstant_4": "",
+      "xlconstant_5": "",
+      "xlconstant_6": "",
+      "xlconstant_7": "",
+      "xlconstant_8": "",
+      "xlconstant_9": "",
+      "pwmExport_PLL2026_x64_0": ""
+    },
+    "interface_ports": {
+      "sys_diff_clock": {
+        "mode": "Slave",
+        "vlnv": "xilinx.com:interface:diff_clock_rtl:1.0",
+        "parameters": {
+          "FREQ_HZ": {
+            "value": "200000000"
+          }
+        }
+      }
+    },
+    "ports": {
+      "Sel_0": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
+      },
+      "pwm0_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "pwm0_n_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "pwm1_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "pwm1_n_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      }
+    },
+    "components": {
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "xci_name": "design_4_clk_wiz_0_0",
+        "xci_path": "ip\\design_4_clk_wiz_0_0\\design_4_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "parameters": {
+          "CLKOUT2_JITTER": {
+            "value": "178.053"
+          },
+          "CLKOUT2_PHASE_ERROR": {
+            "value": "89.971"
+          },
+          "CLKOUT2_REQUESTED_OUT_FREQ": {
+            "value": "10.000"
+          },
+          "CLKOUT2_USED": {
+            "value": "true"
+          },
+          "CLKOUT3_JITTER": {
+            "value": "129.198"
+          },
+          "CLKOUT3_PHASE_ERROR": {
+            "value": "89.971"
+          },
+          "CLKOUT3_REQUESTED_OUT_FREQ": {
+            "value": "50.000"
+          },
+          "CLKOUT3_USED": {
+            "value": "true"
+          },
+          "CLK_IN1_BOARD_INTERFACE": {
+            "value": "sys_diff_clock"
+          },
+          "MMCM_CLKOUT1_DIVIDE": {
+            "value": "100"
+          },
+          "MMCM_CLKOUT2_DIVIDE": {
+            "value": "20"
+          },
+          "NUM_OUT_CLKS": {
+            "value": "3"
+          },
+          "USE_BOARD_FLOW": {
+            "value": "true"
+          }
+        }
+      },
+      "FreqDiV_0": {
+        "vlnv": "xilinx.com:user:FreqDiV:1.0",
+        "xci_name": "design_4_FreqDiV_0_0",
+        "xci_path": "ip\\design_4_FreqDiV_0_0\\design_4_FreqDiV_0_0.xci",
+        "inst_hier_path": "FreqDiV_0"
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_0_0",
+        "xci_path": "ip\\design_4_xlconstant_0_0\\design_4_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0"
+      },
+      "xlconstant_17": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_17_0",
+        "xci_path": "ip\\design_4_xlconstant_17_0\\design_4_xlconstant_17_0.xci",
+        "inst_hier_path": "xlconstant_17",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "10"
+          },
+          "CONST_WIDTH": {
+            "value": "32"
+          }
+        }
+      },
+      "xlconstant_1": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_0_2",
+        "xci_path": "ip\\design_4_xlconstant_0_2\\design_4_xlconstant_0_2.xci",
+        "inst_hier_path": "xlconstant_1",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x14000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_2": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_1_0",
+        "xci_path": "ip\\design_4_xlconstant_1_0\\design_4_xlconstant_1_0.xci",
+        "inst_hier_path": "xlconstant_2",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0xffec000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_3": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_1_1",
+        "xci_path": "ip\\design_4_xlconstant_1_1\\design_4_xlconstant_1_1.xci",
+        "inst_hier_path": "xlconstant_3",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0xa000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_4": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_1_2",
+        "xci_path": "ip\\design_4_xlconstant_1_2\\design_4_xlconstant_1_2.xci",
+        "inst_hier_path": "xlconstant_4",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x0"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_5": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_1_3",
+        "xci_path": "ip\\design_4_xlconstant_1_3\\design_4_xlconstant_1_3.xci",
+        "inst_hier_path": "xlconstant_5",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x15e000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_6": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_2_0",
+        "xci_path": "ip\\design_4_xlconstant_2_0\\design_4_xlconstant_2_0.xci",
+        "inst_hier_path": "xlconstant_6",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x2000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_7": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_3_0",
+        "xci_path": "ip\\design_4_xlconstant_3_0\\design_4_xlconstant_3_0.xci",
+        "inst_hier_path": "xlconstant_7",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x5000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_8": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_4_0",
+        "xci_path": "ip\\design_4_xlconstant_4_0\\design_4_xlconstant_4_0.xci",
+        "inst_hier_path": "xlconstant_8",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0xf000000000000"
+          },
+          "CONST_WIDTH": {
+            "value": "64"
+          }
+        }
+      },
+      "xlconstant_9": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "xci_name": "design_4_xlconstant_0_3",
+        "xci_path": "ip\\design_4_xlconstant_0_3\\design_4_xlconstant_0_3.xci",
+        "inst_hier_path": "xlconstant_9",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      },
+      "pwmExport_PLL2026_x64_0": {
+        "vlnv": "xilinx.com:user:pwmExport_PLL2026_x64:1.0",
+        "xci_name": "design_4_pwmExport_PLL2026_x64_0_0",
+        "xci_path": "ip\\design_4_pwmExport_PLL2026_x64_0_0\\design_4_pwmExport_PLL2026_x64_0_0.xci",
+        "inst_hier_path": "pwmExport_PLL2026_x64_0"
+      }
+    },
+    "interface_nets": {
+      "sys_diff_clock_1": {
+        "interface_ports": [
+          "sys_diff_clock",
+          "clk_wiz_0/CLK_IN1_D"
+        ]
+      }
+    },
+    "nets": {
+      "FreqDiV_0_outPulse": {
+        "ports": [
+          "FreqDiV_0/outPulse",
+          "pwmExport_PLL2026_x64_0/sinc"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "FreqDiV_0/ap_clk"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "FreqDiV_0/ap_start",
+          "pwmExport_PLL2026_x64_0/ap_start"
+        ]
+      },
+      "xlconstant_17_dout": {
+        "ports": [
+          "xlconstant_17/dout",
+          "FreqDiV_0/DIV"
+        ]
+      },
+      "clk_wiz_0_clk_out2": {
+        "ports": [
+          "clk_wiz_0/clk_out2",
+          "FreqDiV_0/sinc"
+        ]
+      },
+      "clk_wiz_0_clk_out3": {
+        "ports": [
+          "clk_wiz_0/clk_out3",
+          "pwmExport_PLL2026_x64_0/ap_clk"
+        ]
+      },
+      "Sel_0_1": {
+        "ports": [
+          "Sel_0",
+          "pwmExport_PLL2026_x64_0/Sel"
+        ]
+      },
+      "xlconstant_1_dout": {
+        "ports": [
+          "xlconstant_1/dout",
+          "pwmExport_PLL2026_x64_0/IN_pll_alpha"
+        ]
+      },
+      "xlconstant_2_dout": {
+        "ports": [
+          "xlconstant_2/dout",
+          "pwmExport_PLL2026_x64_0/IN_pll_beta"
+        ]
+      },
+      "xlconstant_3_dout": {
+        "ports": [
+          "xlconstant_3/dout",
+          "pwmExport_PLL2026_x64_0/IN_vin_alpha"
+        ]
+      },
+      "xlconstant_4_dout": {
+        "ports": [
+          "xlconstant_4/dout",
+          "pwmExport_PLL2026_x64_0/IN_vin_beta"
+        ]
+      },
+      "xlconstant_5_dout": {
+        "ports": [
+          "xlconstant_5/dout",
+          "pwmExport_PLL2026_x64_0/IN_wout"
+        ]
+      },
+      "xlconstant_6_dout": {
+        "ports": [
+          "xlconstant_6/dout",
+          "pwmExport_PLL2026_x64_0/IN_theta"
+        ]
+      },
+      "xlconstant_8_dout": {
+        "ports": [
+          "xlconstant_8/dout",
+          "pwmExport_PLL2026_x64_0/IN_Amp_pos"
+        ]
+      },
+      "xlconstant_7_dout": {
+        "ports": [
+          "xlconstant_7/dout",
+          "pwmExport_PLL2026_x64_0/IN_Amp_neg"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm0": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm0",
+          "pwm0_0"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm0_n": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm0_n",
+          "pwm0_n_0"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm1": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm1",
+          "pwm1_0"
+        ]
+      },
+      "pwmExport_PLL2026_x64_0_pwm1_n": {
+        "ports": [
+          "pwmExport_PLL2026_x64_0/pwm1_n",
+          "pwm1_n_0"
+        ]
+      },
+      "xlconstant_9_dout": {
+        "ports": [
+          "xlconstant_9/dout",
+          "FreqDiV_0/ap_rst",
+          "pwmExport_PLL2026_x64_0/ap_rst"
+        ]
+      }
+    }
+  }
+}

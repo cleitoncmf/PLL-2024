@@ -80,7 +80,15 @@ ENTITY design_3_pwmExport_PLL2026_x64_0_0 IS
     pwm1_n : OUT STD_LOGIC_VECTOR(0 DOWNTO 0);
     pwm1_n_ap_vld : OUT STD_LOGIC;
     trig : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    trig_ap_vld : OUT STD_LOGIC
+    trig_ap_vld : OUT STD_LOGIC;
+    mod0 : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+    mod0_ap_vld : OUT STD_LOGIC;
+    mod0_n : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+    mod0_n_ap_vld : OUT STD_LOGIC;
+    mod1 : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+    mod1_ap_vld : OUT STD_LOGIC;
+    mod1_n : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+    mod1_n_ap_vld : OUT STD_LOGIC
   );
 END design_3_pwmExport_PLL2026_x64_0_0;
 
@@ -114,7 +122,15 @@ ARCHITECTURE design_3_pwmExport_PLL2026_x64_0_0_arch OF design_3_pwmExport_PLL20
       pwm1_n : OUT STD_LOGIC_VECTOR(0 DOWNTO 0);
       pwm1_n_ap_vld : OUT STD_LOGIC;
       trig : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      trig_ap_vld : OUT STD_LOGIC
+      trig_ap_vld : OUT STD_LOGIC;
+      mod0 : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+      mod0_ap_vld : OUT STD_LOGIC;
+      mod0_n : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+      mod0_n_ap_vld : OUT STD_LOGIC;
+      mod1 : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+      mod1_ap_vld : OUT STD_LOGIC;
+      mod1_n : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
+      mod1_n_ap_vld : OUT STD_LOGIC
     );
   END COMPONENT pwmExport_PLL2026_x64;
   ATTRIBUTE IP_DEFINITION_SOURCE : STRING;
@@ -153,6 +169,14 @@ BEGIN
       pwm1_n => pwm1_n,
       pwm1_n_ap_vld => pwm1_n_ap_vld,
       trig => trig,
-      trig_ap_vld => trig_ap_vld
+      trig_ap_vld => trig_ap_vld,
+      mod0 => mod0,
+      mod0_ap_vld => mod0_ap_vld,
+      mod0_n => mod0_n,
+      mod0_n_ap_vld => mod0_n_ap_vld,
+      mod1 => mod1,
+      mod1_ap_vld => mod1_ap_vld,
+      mod1_n => mod1_n,
+      mod1_n_ap_vld => mod1_n_ap_vld
     );
 END design_3_pwmExport_PLL2026_x64_0_0_arch;

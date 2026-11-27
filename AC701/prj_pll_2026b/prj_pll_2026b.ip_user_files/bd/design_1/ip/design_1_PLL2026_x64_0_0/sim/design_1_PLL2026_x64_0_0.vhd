@@ -62,18 +62,9 @@ ENTITY design_1_PLL2026_x64_0_0 IS
     ap_idle : OUT STD_LOGIC;
     ap_ready : OUT STD_LOGIC;
     sinc : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    EN1 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    EN2 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    EN3 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    EN4 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    EN5 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-    EN6 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
     vin_a : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
     vin_b : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
     vin_c : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
-    in_1 : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
-    in_2 : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
-    in_3 : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
     w_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
     w_out_ap_vld : OUT STD_LOGIC;
     wi_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
@@ -113,19 +104,7 @@ ENTITY design_1_PLL2026_x64_0_0 IS
     v2_d_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
     v2_d_out_ap_vld : OUT STD_LOGIC;
     v2_q_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    v2_q_out_ap_vld : OUT STD_LOGIC;
-    in_inv : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    in_inv_ap_vld : OUT STD_LOGIC;
-    out_inv : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    out_inv_ap_vld : OUT STD_LOGIC;
-    in_atan : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    in_atan_ap_vld : OUT STD_LOGIC;
-    out_atan : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    out_atan_ap_vld : OUT STD_LOGIC;
-    in_sqrt : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    in_sqrt_ap_vld : OUT STD_LOGIC;
-    out_sqrt : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-    out_sqrt_ap_vld : OUT STD_LOGIC
+    v2_q_out_ap_vld : OUT STD_LOGIC
   );
 END design_1_PLL2026_x64_0_0;
 
@@ -141,18 +120,9 @@ ARCHITECTURE design_1_PLL2026_x64_0_0_arch OF design_1_PLL2026_x64_0_0 IS
       ap_idle : OUT STD_LOGIC;
       ap_ready : OUT STD_LOGIC;
       sinc : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-      EN1 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-      EN2 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-      EN3 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-      EN4 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-      EN5 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
-      EN6 : IN STD_LOGIC_VECTOR(0 DOWNTO 0);
       vin_a : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
       vin_b : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
       vin_c : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
-      in_1 : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
-      in_2 : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
-      in_3 : IN STD_LOGIC_VECTOR(63 DOWNTO 0);
       w_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
       w_out_ap_vld : OUT STD_LOGIC;
       wi_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
@@ -192,19 +162,7 @@ ARCHITECTURE design_1_PLL2026_x64_0_0_arch OF design_1_PLL2026_x64_0_0 IS
       v2_d_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
       v2_d_out_ap_vld : OUT STD_LOGIC;
       v2_q_out : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      v2_q_out_ap_vld : OUT STD_LOGIC;
-      in_inv : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      in_inv_ap_vld : OUT STD_LOGIC;
-      out_inv : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      out_inv_ap_vld : OUT STD_LOGIC;
-      in_atan : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      in_atan_ap_vld : OUT STD_LOGIC;
-      out_atan : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      out_atan_ap_vld : OUT STD_LOGIC;
-      in_sqrt : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      in_sqrt_ap_vld : OUT STD_LOGIC;
-      out_sqrt : OUT STD_LOGIC_VECTOR(63 DOWNTO 0);
-      out_sqrt_ap_vld : OUT STD_LOGIC
+      v2_q_out_ap_vld : OUT STD_LOGIC
     );
   END COMPONENT PLL2026_x64;
   ATTRIBUTE IP_DEFINITION_SOURCE : STRING;
@@ -225,18 +183,9 @@ BEGIN
       ap_idle => ap_idle,
       ap_ready => ap_ready,
       sinc => sinc,
-      EN1 => EN1,
-      EN2 => EN2,
-      EN3 => EN3,
-      EN4 => EN4,
-      EN5 => EN5,
-      EN6 => EN6,
       vin_a => vin_a,
       vin_b => vin_b,
       vin_c => vin_c,
-      in_1 => in_1,
-      in_2 => in_2,
-      in_3 => in_3,
       w_out => w_out,
       w_out_ap_vld => w_out_ap_vld,
       wi_out => wi_out,
@@ -276,18 +225,6 @@ BEGIN
       v2_d_out => v2_d_out,
       v2_d_out_ap_vld => v2_d_out_ap_vld,
       v2_q_out => v2_q_out,
-      v2_q_out_ap_vld => v2_q_out_ap_vld,
-      in_inv => in_inv,
-      in_inv_ap_vld => in_inv_ap_vld,
-      out_inv => out_inv,
-      out_inv_ap_vld => out_inv_ap_vld,
-      in_atan => in_atan,
-      in_atan_ap_vld => in_atan_ap_vld,
-      out_atan => out_atan,
-      out_atan_ap_vld => out_atan_ap_vld,
-      in_sqrt => in_sqrt,
-      in_sqrt_ap_vld => in_sqrt_ap_vld,
-      out_sqrt => out_sqrt,
-      out_sqrt_ap_vld => out_sqrt_ap_vld
+      v2_q_out_ap_vld => v2_q_out_ap_vld
     );
 END design_1_PLL2026_x64_0_0_arch;

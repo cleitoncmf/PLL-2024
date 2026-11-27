@@ -1,18 +1,18 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-// Date        : Fri Nov  6 11:28:38 2026
+// Date        : Fri Nov 27 10:54:05 2026
 // Host        : CMF-UERJ-GB4 running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode funcsim -rename_top design_3_sin_gen_varAmp2_3phi_0_0 -prefix
-//               design_3_sin_gen_varAmp2_3phi_0_0_ design_2_sin_gen_varAmp2_3phi_0_0_sim_netlist.v
-// Design      : design_2_sin_gen_varAmp2_3phi_0_0
+// Command     : write_verilog -force -mode funcsim
+//               c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0_sim_netlist.v
+// Design      : design_3_sin_gen_varAmp2_3phi_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
 // Device      : xc7a200tfbg676-2
 // --------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CHECK_LICENSE_TYPE = "design_2_sin_gen_varAmp2_3phi_0_0,sin_gen_varAmp2_3phi_x64,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* ip_definition_source = "package_project" *) 
+(* CHECK_LICENSE_TYPE = "design_3_sin_gen_varAmp2_3phi_0_0,sin_gen_varAmp2_3phi_x64,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* ip_definition_source = "package_project" *) 
 (* x_core_info = "sin_gen_varAmp2_3phi_x64,Vivado 2020.2" *) 
 (* NotValidForBitStream *)
 module design_3_sin_gen_varAmp2_3phi_0_0
@@ -47,7 +47,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
     wtout_ap_vld,
     dwtout,
     dwtout_ap_vld);
-  (* x_interface_info = "xilinx.com:signal:clock:1.0 ap_clk CLK" *) (* x_interface_parameter = "XIL_INTERFACENAME ap_clk, ASSOCIATED_RESET ap_rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_2_clk_wiz_0_0_clk_out1, INSERT_VIP 0" *) input ap_clk;
+  (* x_interface_info = "xilinx.com:signal:clock:1.0 ap_clk CLK" *) (* x_interface_parameter = "XIL_INTERFACENAME ap_clk, ASSOCIATED_RESET ap_rst, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_3_clk_wiz_0_0_clk_out1, INSERT_VIP 0" *) input ap_clk;
   (* x_interface_info = "xilinx.com:signal:reset:1.0 ap_rst RST" *) (* x_interface_parameter = "XIL_INTERFACENAME ap_rst, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input ap_rst;
   input ap_start;
   output ap_done;
@@ -424,10 +424,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0
   wire U0_n_130;
   wire U0_n_1300;
   wire U0_n_1301;
-  wire U0_n_1302;
-  wire U0_n_1303;
-  wire U0_n_1304;
-  wire U0_n_1305;
   wire U0_n_131;
   wire U0_n_132;
   wire U0_n_133;
@@ -461,7 +457,13 @@ module design_3_sin_gen_varAmp2_3phi_0_0
   wire U0_n_159;
   wire U0_n_16;
   wire U0_n_160;
+  wire U0_n_1608;
+  wire U0_n_1609;
   wire U0_n_161;
+  wire U0_n_1610;
+  wire U0_n_1611;
+  wire U0_n_1612;
+  wire U0_n_1613;
   wire U0_n_1614;
   wire U0_n_1615;
   wire U0_n_1616;
@@ -2118,17 +2120,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
   wire U0_n_3101;
   wire U0_n_3102;
   wire U0_n_3103;
-  wire U0_n_3104;
-  wire U0_n_3105;
-  wire U0_n_3106;
-  wire U0_n_3107;
-  wire U0_n_3108;
-  wire U0_n_3109;
   wire U0_n_311;
-  wire U0_n_3110;
-  wire U0_n_3111;
-  wire U0_n_3112;
-  wire U0_n_3113;
   wire U0_n_312;
   wire U0_n_313;
   wire U0_n_314;
@@ -3598,71 +3590,67 @@ module design_3_sin_gen_varAmp2_3phi_0_0
   wire \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_1 ;
   wire \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_2 ;
   wire \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_3 ;
-  wire [96:48]\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_0 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_1 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_2 ;
-  wire \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_3 ;
+  wire [92:48]\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2 ;
+  wire \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3 ;
   wire [108:48]\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 ;
   wire \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_0 ;
   wire \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_1 ;
@@ -4333,10 +4321,10 @@ module design_3_sin_gen_varAmp2_3phi_0_0
   wire [63:0]vout_b;
   wire [63:0]vout_c;
   wire [63:0]wtout;
-  wire [2:0]\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED ;
-  wire [3:0]\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED ;
-  wire [3:0]\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED ;
-  wire [3:0]\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED ;
+  wire [2:0]\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED ;
+  wire [3:0]\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED ;
+  wire [3:0]\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED ;
+  wire [3:0]\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED ;
   wire [2:0]\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1_O_UNCONNECTED ;
   wire [3:0]\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12_O_UNCONNECTED ;
   wire [3:0]\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2_O_UNCONNECTED ;
@@ -4358,7 +4346,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0
   assign dwtout[51] = \^dwtout [63];
   assign dwtout[50] = \^dwtout [63];
   assign dwtout[49] = \^dwtout [63];
-  assign dwtout[48:0] = \^dwtout [48:0];
+  assign dwtout[48] = \^dwtout [63];
+  assign dwtout[47] = \^dwtout [63];
+  assign dwtout[46:0] = \^dwtout [46:0];
   assign dwtout_ap_vld = ap_done;
   assign vout_a_ap_vld = ap_done;
   assign vout_b_ap_vld = ap_done;
@@ -4375,7 +4365,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .D(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 ),
         .DI({U0_n_40,U0_n_41,U0_n_42,U0_n_43}),
         .P({U0_n_0,U0_n_1,U0_n_2,U0_n_3,U0_n_4,U0_n_5,U0_n_6,U0_n_7,U0_n_8,U0_n_9,U0_n_10,U0_n_11,U0_n_12,U0_n_13,U0_n_14,U0_n_15,U0_n_16}),
-        .Q({\^dwtout [63],\^dwtout [48:0]}),
+        .Q({\^dwtout [63],\^dwtout [46:0]}),
         .S({U0_n_36,U0_n_37,U0_n_38,U0_n_39}),
         .ap_clk(ap_clk),
         .ap_done(ap_done),
@@ -4383,40 +4373,40 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .ap_rst(ap_rst),
         .ap_start(ap_start),
         .buff1_reg({U0_n_48,U0_n_49,U0_n_50,U0_n_51}),
-        .\buff1_reg[11] ({U0_n_1662,U0_n_1663,U0_n_1664,U0_n_1665}),
-        .\buff1_reg[11]_0 ({U0_n_1746,U0_n_1747,U0_n_1748,U0_n_1749}),
-        .\buff1_reg[11]_1 ({U0_n_1830,U0_n_1831,U0_n_1832,U0_n_1833}),
-        .\buff1_reg[11]_10 ({U0_n_2658,U0_n_2659,U0_n_2660,U0_n_2661}),
-        .\buff1_reg[11]_11 ({U0_n_2742,U0_n_2743,U0_n_2744,U0_n_2745}),
-        .\buff1_reg[11]_12 ({U0_n_2826,U0_n_2827,U0_n_2828,U0_n_2829}),
-        .\buff1_reg[11]_13 ({U0_n_2910,U0_n_2911,U0_n_2912,U0_n_2913}),
-        .\buff1_reg[11]_14 ({U0_n_2994,U0_n_2995,U0_n_2996,U0_n_2997}),
-        .\buff1_reg[11]_15 ({U0_n_3078,U0_n_3079,U0_n_3080,U0_n_3081}),
-        .\buff1_reg[11]_2 ({U0_n_1914,U0_n_1915,U0_n_1916,U0_n_1917}),
-        .\buff1_reg[11]_3 ({U0_n_1998,U0_n_1999,U0_n_2000,U0_n_2001}),
-        .\buff1_reg[11]_4 ({U0_n_2082,U0_n_2083,U0_n_2084,U0_n_2085}),
-        .\buff1_reg[11]_5 ({U0_n_2166,U0_n_2167,U0_n_2168,U0_n_2169}),
-        .\buff1_reg[11]_6 ({U0_n_2250,U0_n_2251,U0_n_2252,U0_n_2253}),
-        .\buff1_reg[11]_7 ({U0_n_2334,U0_n_2335,U0_n_2336,U0_n_2337}),
-        .\buff1_reg[11]_8 ({U0_n_2490,U0_n_2491,U0_n_2492,U0_n_2493}),
-        .\buff1_reg[11]_9 ({U0_n_2574,U0_n_2575,U0_n_2576,U0_n_2577}),
-        .\buff1_reg[12] ({U0_n_1658,U0_n_1659,U0_n_1660,U0_n_1661}),
-        .\buff1_reg[12]_0 ({U0_n_1742,U0_n_1743,U0_n_1744,U0_n_1745}),
-        .\buff1_reg[12]_1 ({U0_n_1826,U0_n_1827,U0_n_1828,U0_n_1829}),
-        .\buff1_reg[12]_10 ({U0_n_2654,U0_n_2655,U0_n_2656,U0_n_2657}),
-        .\buff1_reg[12]_11 ({U0_n_2738,U0_n_2739,U0_n_2740,U0_n_2741}),
-        .\buff1_reg[12]_12 ({U0_n_2822,U0_n_2823,U0_n_2824,U0_n_2825}),
-        .\buff1_reg[12]_13 ({U0_n_2906,U0_n_2907,U0_n_2908,U0_n_2909}),
-        .\buff1_reg[12]_14 ({U0_n_2990,U0_n_2991,U0_n_2992,U0_n_2993}),
-        .\buff1_reg[12]_15 ({U0_n_3074,U0_n_3075,U0_n_3076,U0_n_3077}),
-        .\buff1_reg[12]_2 ({U0_n_1910,U0_n_1911,U0_n_1912,U0_n_1913}),
-        .\buff1_reg[12]_3 ({U0_n_1994,U0_n_1995,U0_n_1996,U0_n_1997}),
-        .\buff1_reg[12]_4 ({U0_n_2078,U0_n_2079,U0_n_2080,U0_n_2081}),
-        .\buff1_reg[12]_5 ({U0_n_2162,U0_n_2163,U0_n_2164,U0_n_2165}),
-        .\buff1_reg[12]_6 ({U0_n_2246,U0_n_2247,U0_n_2248,U0_n_2249}),
-        .\buff1_reg[12]_7 ({U0_n_2330,U0_n_2331,U0_n_2332,U0_n_2333}),
-        .\buff1_reg[12]_8 ({U0_n_2486,U0_n_2487,U0_n_2488,U0_n_2489}),
-        .\buff1_reg[12]_9 ({U0_n_2570,U0_n_2571,U0_n_2572,U0_n_2573}),
+        .\buff1_reg[11] ({U0_n_1656,U0_n_1657,U0_n_1658,U0_n_1659}),
+        .\buff1_reg[11]_0 ({U0_n_1740,U0_n_1741,U0_n_1742,U0_n_1743}),
+        .\buff1_reg[11]_1 ({U0_n_1824,U0_n_1825,U0_n_1826,U0_n_1827}),
+        .\buff1_reg[11]_10 ({U0_n_2648,U0_n_2649,U0_n_2650,U0_n_2651}),
+        .\buff1_reg[11]_11 ({U0_n_2732,U0_n_2733,U0_n_2734,U0_n_2735}),
+        .\buff1_reg[11]_12 ({U0_n_2816,U0_n_2817,U0_n_2818,U0_n_2819}),
+        .\buff1_reg[11]_13 ({U0_n_2900,U0_n_2901,U0_n_2902,U0_n_2903}),
+        .\buff1_reg[11]_14 ({U0_n_2984,U0_n_2985,U0_n_2986,U0_n_2987}),
+        .\buff1_reg[11]_15 ({U0_n_3068,U0_n_3069,U0_n_3070,U0_n_3071}),
+        .\buff1_reg[11]_2 ({U0_n_1908,U0_n_1909,U0_n_1910,U0_n_1911}),
+        .\buff1_reg[11]_3 ({U0_n_1992,U0_n_1993,U0_n_1994,U0_n_1995}),
+        .\buff1_reg[11]_4 ({U0_n_2076,U0_n_2077,U0_n_2078,U0_n_2079}),
+        .\buff1_reg[11]_5 ({U0_n_2160,U0_n_2161,U0_n_2162,U0_n_2163}),
+        .\buff1_reg[11]_6 ({U0_n_2244,U0_n_2245,U0_n_2246,U0_n_2247}),
+        .\buff1_reg[11]_7 ({U0_n_2328,U0_n_2329,U0_n_2330,U0_n_2331}),
+        .\buff1_reg[11]_8 ({U0_n_2480,U0_n_2481,U0_n_2482,U0_n_2483}),
+        .\buff1_reg[11]_9 ({U0_n_2564,U0_n_2565,U0_n_2566,U0_n_2567}),
+        .\buff1_reg[12] ({U0_n_1652,U0_n_1653,U0_n_1654,U0_n_1655}),
+        .\buff1_reg[12]_0 ({U0_n_1736,U0_n_1737,U0_n_1738,U0_n_1739}),
+        .\buff1_reg[12]_1 ({U0_n_1820,U0_n_1821,U0_n_1822,U0_n_1823}),
+        .\buff1_reg[12]_10 ({U0_n_2644,U0_n_2645,U0_n_2646,U0_n_2647}),
+        .\buff1_reg[12]_11 ({U0_n_2728,U0_n_2729,U0_n_2730,U0_n_2731}),
+        .\buff1_reg[12]_12 ({U0_n_2812,U0_n_2813,U0_n_2814,U0_n_2815}),
+        .\buff1_reg[12]_13 ({U0_n_2896,U0_n_2897,U0_n_2898,U0_n_2899}),
+        .\buff1_reg[12]_14 ({U0_n_2980,U0_n_2981,U0_n_2982,U0_n_2983}),
+        .\buff1_reg[12]_15 ({U0_n_3064,U0_n_3065,U0_n_3066,U0_n_3067}),
+        .\buff1_reg[12]_2 ({U0_n_1904,U0_n_1905,U0_n_1906,U0_n_1907}),
+        .\buff1_reg[12]_3 ({U0_n_1988,U0_n_1989,U0_n_1990,U0_n_1991}),
+        .\buff1_reg[12]_4 ({U0_n_2072,U0_n_2073,U0_n_2074,U0_n_2075}),
+        .\buff1_reg[12]_5 ({U0_n_2156,U0_n_2157,U0_n_2158,U0_n_2159}),
+        .\buff1_reg[12]_6 ({U0_n_2240,U0_n_2241,U0_n_2242,U0_n_2243}),
+        .\buff1_reg[12]_7 ({U0_n_2324,U0_n_2325,U0_n_2326,U0_n_2327}),
+        .\buff1_reg[12]_8 ({U0_n_2476,U0_n_2477,U0_n_2478,U0_n_2479}),
+        .\buff1_reg[12]_9 ({U0_n_2560,U0_n_2561,U0_n_2562,U0_n_2563}),
         .\buff1_reg[14] ({U0_n_44,U0_n_45,U0_n_46,U0_n_47}),
         .\buff1_reg[14]_0 ({U0_n_127,U0_n_128,U0_n_129,U0_n_130}),
         .\buff1_reg[14]_1 ({U0_n_210,U0_n_211,U0_n_212,U0_n_213}),
@@ -4425,7 +4415,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .\buff1_reg[14]_12 ({U0_n_1074,U0_n_1075,U0_n_1076,U0_n_1077}),
         .\buff1_reg[14]_13 ({U0_n_1105,U0_n_1106,U0_n_1107,U0_n_1108}),
         .\buff1_reg[14]_14 ({U0_n_1136,U0_n_1137,U0_n_1138,U0_n_1139}),
-        .\buff1_reg[14]_15 ({U0_n_1203,U0_n_1204,U0_n_1205,U0_n_1206}),
+        .\buff1_reg[14]_15 ({U0_n_1199,U0_n_1200,U0_n_1201,U0_n_1202}),
         .\buff1_reg[14]_2 ({U0_n_293,U0_n_294,U0_n_295,U0_n_296}),
         .\buff1_reg[14]_3 ({U0_n_376,U0_n_377,U0_n_378,U0_n_379}),
         .\buff1_reg[14]_4 ({U0_n_459,U0_n_460,U0_n_461,U0_n_462}),
@@ -4435,79 +4425,79 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .\buff1_reg[14]_8 ({U0_n_950,U0_n_951,U0_n_952,U0_n_953}),
         .\buff1_reg[14]_9 ({U0_n_981,U0_n_982,U0_n_983,U0_n_984}),
         .\buff1_reg[15] ({U0_n_1163,U0_n_1164,U0_n_1165,U0_n_1166}),
-        .\buff1_reg[1] ({U0_n_2370,U0_n_2371,U0_n_2372,U0_n_2373}),
-        .\buff1_reg[3] ({U0_n_1646,U0_n_1647,U0_n_1648,U0_n_1649}),
-        .\buff1_reg[3]_0 ({U0_n_1730,U0_n_1731,U0_n_1732,U0_n_1733}),
-        .\buff1_reg[3]_1 ({U0_n_1814,U0_n_1815,U0_n_1816,U0_n_1817}),
-        .\buff1_reg[3]_10 ({U0_n_2642,U0_n_2643,U0_n_2644,U0_n_2645}),
-        .\buff1_reg[3]_11 ({U0_n_2726,U0_n_2727,U0_n_2728,U0_n_2729}),
-        .\buff1_reg[3]_12 ({U0_n_2810,U0_n_2811,U0_n_2812,U0_n_2813}),
-        .\buff1_reg[3]_13 ({U0_n_2894,U0_n_2895,U0_n_2896,U0_n_2897}),
-        .\buff1_reg[3]_14 ({U0_n_2978,U0_n_2979,U0_n_2980,U0_n_2981}),
-        .\buff1_reg[3]_15 ({U0_n_3062,U0_n_3063,U0_n_3064,U0_n_3065}),
-        .\buff1_reg[3]_2 ({U0_n_1898,U0_n_1899,U0_n_1900,U0_n_1901}),
-        .\buff1_reg[3]_3 ({U0_n_1982,U0_n_1983,U0_n_1984,U0_n_1985}),
-        .\buff1_reg[3]_4 ({U0_n_2066,U0_n_2067,U0_n_2068,U0_n_2069}),
-        .\buff1_reg[3]_5 ({U0_n_2150,U0_n_2151,U0_n_2152,U0_n_2153}),
-        .\buff1_reg[3]_6 ({U0_n_2234,U0_n_2235,U0_n_2236,U0_n_2237}),
-        .\buff1_reg[3]_7 ({U0_n_2318,U0_n_2319,U0_n_2320,U0_n_2321}),
-        .\buff1_reg[3]_8 ({U0_n_2474,U0_n_2475,U0_n_2476,U0_n_2477}),
-        .\buff1_reg[3]_9 ({U0_n_2558,U0_n_2559,U0_n_2560,U0_n_2561}),
-        .\buff1_reg[4] ({U0_n_1642,U0_n_1643,U0_n_1644,U0_n_1645}),
-        .\buff1_reg[4]_0 ({U0_n_1726,U0_n_1727,U0_n_1728,U0_n_1729}),
-        .\buff1_reg[4]_1 ({U0_n_1810,U0_n_1811,U0_n_1812,U0_n_1813}),
-        .\buff1_reg[4]_10 ({U0_n_2554,U0_n_2555,U0_n_2556,U0_n_2557}),
-        .\buff1_reg[4]_11 ({U0_n_2638,U0_n_2639,U0_n_2640,U0_n_2641}),
-        .\buff1_reg[4]_12 ({U0_n_2722,U0_n_2723,U0_n_2724,U0_n_2725}),
-        .\buff1_reg[4]_13 ({U0_n_2806,U0_n_2807,U0_n_2808,U0_n_2809}),
-        .\buff1_reg[4]_14 ({U0_n_2890,U0_n_2891,U0_n_2892,U0_n_2893}),
-        .\buff1_reg[4]_15 ({U0_n_2974,U0_n_2975,U0_n_2976,U0_n_2977}),
-        .\buff1_reg[4]_16 ({U0_n_3058,U0_n_3059,U0_n_3060,U0_n_3061}),
-        .\buff1_reg[4]_2 ({U0_n_1894,U0_n_1895,U0_n_1896,U0_n_1897}),
-        .\buff1_reg[4]_3 ({U0_n_1978,U0_n_1979,U0_n_1980,U0_n_1981}),
-        .\buff1_reg[4]_4 ({U0_n_2062,U0_n_2063,U0_n_2064,U0_n_2065}),
-        .\buff1_reg[4]_5 ({U0_n_2146,U0_n_2147,U0_n_2148,U0_n_2149}),
-        .\buff1_reg[4]_6 ({U0_n_2230,U0_n_2231,U0_n_2232,U0_n_2233}),
-        .\buff1_reg[4]_7 ({U0_n_2314,U0_n_2315,U0_n_2316,U0_n_2317}),
-        .\buff1_reg[4]_8 ({U0_n_2426,U0_n_2427,U0_n_2428,U0_n_2429}),
-        .\buff1_reg[4]_9 ({U0_n_2470,U0_n_2471,U0_n_2472,U0_n_2473}),
-        .\buff1_reg[5] ({U0_n_2430,U0_n_2431,U0_n_2432,U0_n_2433}),
-        .\buff1_reg[7] ({U0_n_1654,U0_n_1655,U0_n_1656,U0_n_1657}),
-        .\buff1_reg[7]_0 ({U0_n_1738,U0_n_1739,U0_n_1740,U0_n_1741}),
-        .\buff1_reg[7]_1 ({U0_n_1822,U0_n_1823,U0_n_1824,U0_n_1825}),
-        .\buff1_reg[7]_10 ({U0_n_2650,U0_n_2651,U0_n_2652,U0_n_2653}),
-        .\buff1_reg[7]_11 ({U0_n_2734,U0_n_2735,U0_n_2736,U0_n_2737}),
-        .\buff1_reg[7]_12 ({U0_n_2818,U0_n_2819,U0_n_2820,U0_n_2821}),
-        .\buff1_reg[7]_13 ({U0_n_2902,U0_n_2903,U0_n_2904,U0_n_2905}),
-        .\buff1_reg[7]_14 ({U0_n_2986,U0_n_2987,U0_n_2988,U0_n_2989}),
-        .\buff1_reg[7]_15 ({U0_n_3070,U0_n_3071,U0_n_3072,U0_n_3073}),
-        .\buff1_reg[7]_2 ({U0_n_1906,U0_n_1907,U0_n_1908,U0_n_1909}),
-        .\buff1_reg[7]_3 ({U0_n_1990,U0_n_1991,U0_n_1992,U0_n_1993}),
-        .\buff1_reg[7]_4 ({U0_n_2074,U0_n_2075,U0_n_2076,U0_n_2077}),
-        .\buff1_reg[7]_5 ({U0_n_2158,U0_n_2159,U0_n_2160,U0_n_2161}),
-        .\buff1_reg[7]_6 ({U0_n_2242,U0_n_2243,U0_n_2244,U0_n_2245}),
-        .\buff1_reg[7]_7 ({U0_n_2326,U0_n_2327,U0_n_2328,U0_n_2329}),
-        .\buff1_reg[7]_8 ({U0_n_2482,U0_n_2483,U0_n_2484,U0_n_2485}),
-        .\buff1_reg[7]_9 ({U0_n_2566,U0_n_2567,U0_n_2568,U0_n_2569}),
-        .\buff1_reg[8] ({U0_n_1650,U0_n_1651,U0_n_1652,U0_n_1653}),
-        .\buff1_reg[8]_0 ({U0_n_1734,U0_n_1735,U0_n_1736,U0_n_1737}),
-        .\buff1_reg[8]_1 ({U0_n_1818,U0_n_1819,U0_n_1820,U0_n_1821}),
-        .\buff1_reg[8]_10 ({U0_n_2562,U0_n_2563,U0_n_2564,U0_n_2565}),
-        .\buff1_reg[8]_11 ({U0_n_2646,U0_n_2647,U0_n_2648,U0_n_2649}),
-        .\buff1_reg[8]_12 ({U0_n_2730,U0_n_2731,U0_n_2732,U0_n_2733}),
-        .\buff1_reg[8]_13 ({U0_n_2814,U0_n_2815,U0_n_2816,U0_n_2817}),
-        .\buff1_reg[8]_14 ({U0_n_2898,U0_n_2899,U0_n_2900,U0_n_2901}),
-        .\buff1_reg[8]_15 ({U0_n_2982,U0_n_2983,U0_n_2984,U0_n_2985}),
-        .\buff1_reg[8]_16 ({U0_n_3066,U0_n_3067,U0_n_3068,U0_n_3069}),
-        .\buff1_reg[8]_2 ({U0_n_1902,U0_n_1903,U0_n_1904,U0_n_1905}),
-        .\buff1_reg[8]_3 ({U0_n_1986,U0_n_1987,U0_n_1988,U0_n_1989}),
-        .\buff1_reg[8]_4 ({U0_n_2070,U0_n_2071,U0_n_2072,U0_n_2073}),
-        .\buff1_reg[8]_5 ({U0_n_2154,U0_n_2155,U0_n_2156,U0_n_2157}),
-        .\buff1_reg[8]_6 ({U0_n_2238,U0_n_2239,U0_n_2240,U0_n_2241}),
-        .\buff1_reg[8]_7 ({U0_n_2322,U0_n_2323,U0_n_2324,U0_n_2325}),
-        .\buff1_reg[8]_8 ({U0_n_2434,U0_n_2435,U0_n_2436,U0_n_2437}),
-        .\buff1_reg[8]_9 ({U0_n_2478,U0_n_2479,U0_n_2480,U0_n_2481}),
-        .\buff1_reg[9] ({U0_n_2438,U0_n_2439,U0_n_2440,U0_n_2441}),
+        .\buff1_reg[1] ({U0_n_2364,U0_n_2365,U0_n_2366,U0_n_2367}),
+        .\buff1_reg[3] ({U0_n_1640,U0_n_1641,U0_n_1642,U0_n_1643}),
+        .\buff1_reg[3]_0 ({U0_n_1724,U0_n_1725,U0_n_1726,U0_n_1727}),
+        .\buff1_reg[3]_1 ({U0_n_1808,U0_n_1809,U0_n_1810,U0_n_1811}),
+        .\buff1_reg[3]_10 ({U0_n_2632,U0_n_2633,U0_n_2634,U0_n_2635}),
+        .\buff1_reg[3]_11 ({U0_n_2716,U0_n_2717,U0_n_2718,U0_n_2719}),
+        .\buff1_reg[3]_12 ({U0_n_2800,U0_n_2801,U0_n_2802,U0_n_2803}),
+        .\buff1_reg[3]_13 ({U0_n_2884,U0_n_2885,U0_n_2886,U0_n_2887}),
+        .\buff1_reg[3]_14 ({U0_n_2968,U0_n_2969,U0_n_2970,U0_n_2971}),
+        .\buff1_reg[3]_15 ({U0_n_3052,U0_n_3053,U0_n_3054,U0_n_3055}),
+        .\buff1_reg[3]_2 ({U0_n_1892,U0_n_1893,U0_n_1894,U0_n_1895}),
+        .\buff1_reg[3]_3 ({U0_n_1976,U0_n_1977,U0_n_1978,U0_n_1979}),
+        .\buff1_reg[3]_4 ({U0_n_2060,U0_n_2061,U0_n_2062,U0_n_2063}),
+        .\buff1_reg[3]_5 ({U0_n_2144,U0_n_2145,U0_n_2146,U0_n_2147}),
+        .\buff1_reg[3]_6 ({U0_n_2228,U0_n_2229,U0_n_2230,U0_n_2231}),
+        .\buff1_reg[3]_7 ({U0_n_2312,U0_n_2313,U0_n_2314,U0_n_2315}),
+        .\buff1_reg[3]_8 ({U0_n_2464,U0_n_2465,U0_n_2466,U0_n_2467}),
+        .\buff1_reg[3]_9 ({U0_n_2548,U0_n_2549,U0_n_2550,U0_n_2551}),
+        .\buff1_reg[4] ({U0_n_1636,U0_n_1637,U0_n_1638,U0_n_1639}),
+        .\buff1_reg[4]_0 ({U0_n_1720,U0_n_1721,U0_n_1722,U0_n_1723}),
+        .\buff1_reg[4]_1 ({U0_n_1804,U0_n_1805,U0_n_1806,U0_n_1807}),
+        .\buff1_reg[4]_10 ({U0_n_2544,U0_n_2545,U0_n_2546,U0_n_2547}),
+        .\buff1_reg[4]_11 ({U0_n_2628,U0_n_2629,U0_n_2630,U0_n_2631}),
+        .\buff1_reg[4]_12 ({U0_n_2712,U0_n_2713,U0_n_2714,U0_n_2715}),
+        .\buff1_reg[4]_13 ({U0_n_2796,U0_n_2797,U0_n_2798,U0_n_2799}),
+        .\buff1_reg[4]_14 ({U0_n_2880,U0_n_2881,U0_n_2882,U0_n_2883}),
+        .\buff1_reg[4]_15 ({U0_n_2964,U0_n_2965,U0_n_2966,U0_n_2967}),
+        .\buff1_reg[4]_16 ({U0_n_3048,U0_n_3049,U0_n_3050,U0_n_3051}),
+        .\buff1_reg[4]_2 ({U0_n_1888,U0_n_1889,U0_n_1890,U0_n_1891}),
+        .\buff1_reg[4]_3 ({U0_n_1972,U0_n_1973,U0_n_1974,U0_n_1975}),
+        .\buff1_reg[4]_4 ({U0_n_2056,U0_n_2057,U0_n_2058,U0_n_2059}),
+        .\buff1_reg[4]_5 ({U0_n_2140,U0_n_2141,U0_n_2142,U0_n_2143}),
+        .\buff1_reg[4]_6 ({U0_n_2224,U0_n_2225,U0_n_2226,U0_n_2227}),
+        .\buff1_reg[4]_7 ({U0_n_2308,U0_n_2309,U0_n_2310,U0_n_2311}),
+        .\buff1_reg[4]_8 ({U0_n_2416,U0_n_2417,U0_n_2418,U0_n_2419}),
+        .\buff1_reg[4]_9 ({U0_n_2460,U0_n_2461,U0_n_2462,U0_n_2463}),
+        .\buff1_reg[5] ({U0_n_2420,U0_n_2421,U0_n_2422,U0_n_2423}),
+        .\buff1_reg[7] ({U0_n_1648,U0_n_1649,U0_n_1650,U0_n_1651}),
+        .\buff1_reg[7]_0 ({U0_n_1732,U0_n_1733,U0_n_1734,U0_n_1735}),
+        .\buff1_reg[7]_1 ({U0_n_1816,U0_n_1817,U0_n_1818,U0_n_1819}),
+        .\buff1_reg[7]_10 ({U0_n_2640,U0_n_2641,U0_n_2642,U0_n_2643}),
+        .\buff1_reg[7]_11 ({U0_n_2724,U0_n_2725,U0_n_2726,U0_n_2727}),
+        .\buff1_reg[7]_12 ({U0_n_2808,U0_n_2809,U0_n_2810,U0_n_2811}),
+        .\buff1_reg[7]_13 ({U0_n_2892,U0_n_2893,U0_n_2894,U0_n_2895}),
+        .\buff1_reg[7]_14 ({U0_n_2976,U0_n_2977,U0_n_2978,U0_n_2979}),
+        .\buff1_reg[7]_15 ({U0_n_3060,U0_n_3061,U0_n_3062,U0_n_3063}),
+        .\buff1_reg[7]_2 ({U0_n_1900,U0_n_1901,U0_n_1902,U0_n_1903}),
+        .\buff1_reg[7]_3 ({U0_n_1984,U0_n_1985,U0_n_1986,U0_n_1987}),
+        .\buff1_reg[7]_4 ({U0_n_2068,U0_n_2069,U0_n_2070,U0_n_2071}),
+        .\buff1_reg[7]_5 ({U0_n_2152,U0_n_2153,U0_n_2154,U0_n_2155}),
+        .\buff1_reg[7]_6 ({U0_n_2236,U0_n_2237,U0_n_2238,U0_n_2239}),
+        .\buff1_reg[7]_7 ({U0_n_2320,U0_n_2321,U0_n_2322,U0_n_2323}),
+        .\buff1_reg[7]_8 ({U0_n_2472,U0_n_2473,U0_n_2474,U0_n_2475}),
+        .\buff1_reg[7]_9 ({U0_n_2556,U0_n_2557,U0_n_2558,U0_n_2559}),
+        .\buff1_reg[8] ({U0_n_1644,U0_n_1645,U0_n_1646,U0_n_1647}),
+        .\buff1_reg[8]_0 ({U0_n_1728,U0_n_1729,U0_n_1730,U0_n_1731}),
+        .\buff1_reg[8]_1 ({U0_n_1812,U0_n_1813,U0_n_1814,U0_n_1815}),
+        .\buff1_reg[8]_10 ({U0_n_2552,U0_n_2553,U0_n_2554,U0_n_2555}),
+        .\buff1_reg[8]_11 ({U0_n_2636,U0_n_2637,U0_n_2638,U0_n_2639}),
+        .\buff1_reg[8]_12 ({U0_n_2720,U0_n_2721,U0_n_2722,U0_n_2723}),
+        .\buff1_reg[8]_13 ({U0_n_2804,U0_n_2805,U0_n_2806,U0_n_2807}),
+        .\buff1_reg[8]_14 ({U0_n_2888,U0_n_2889,U0_n_2890,U0_n_2891}),
+        .\buff1_reg[8]_15 ({U0_n_2972,U0_n_2973,U0_n_2974,U0_n_2975}),
+        .\buff1_reg[8]_16 ({U0_n_3056,U0_n_3057,U0_n_3058,U0_n_3059}),
+        .\buff1_reg[8]_2 ({U0_n_1896,U0_n_1897,U0_n_1898,U0_n_1899}),
+        .\buff1_reg[8]_3 ({U0_n_1980,U0_n_1981,U0_n_1982,U0_n_1983}),
+        .\buff1_reg[8]_4 ({U0_n_2064,U0_n_2065,U0_n_2066,U0_n_2067}),
+        .\buff1_reg[8]_5 ({U0_n_2148,U0_n_2149,U0_n_2150,U0_n_2151}),
+        .\buff1_reg[8]_6 ({U0_n_2232,U0_n_2233,U0_n_2234,U0_n_2235}),
+        .\buff1_reg[8]_7 ({U0_n_2316,U0_n_2317,U0_n_2318,U0_n_2319}),
+        .\buff1_reg[8]_8 ({U0_n_2424,U0_n_2425,U0_n_2426,U0_n_2427}),
+        .\buff1_reg[8]_9 ({U0_n_2468,U0_n_2469,U0_n_2470,U0_n_2471}),
+        .\buff1_reg[9] ({U0_n_2428,U0_n_2429,U0_n_2430,U0_n_2431}),
         .buff1_reg_0({U0_n_52,U0_n_53,U0_n_54,U0_n_55}),
         .buff1_reg_1({U0_n_56,U0_n_57,U0_n_58,U0_n_59}),
         .buff1_reg_10({U0_n_139,U0_n_140,U0_n_141,U0_n_142}),
@@ -4525,10 +4515,10 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .buff1_reg_110({U0_n_1179,U0_n_1180,U0_n_1181,U0_n_1182}),
         .buff1_reg_111({U0_n_1183,U0_n_1184,U0_n_1185,U0_n_1186}),
         .buff1_reg_112({U0_n_1187,U0_n_1188,U0_n_1189,U0_n_1190}),
-        .buff1_reg_113({U0_n_1191,U0_n_1192,U0_n_1193,U0_n_1194}),
+        .buff1_reg_113({U0_n_1203,U0_n_1204,U0_n_1205,U0_n_1206}),
         .buff1_reg_114({U0_n_1207,U0_n_1208,U0_n_1209,U0_n_1210}),
         .buff1_reg_115({U0_n_1211,U0_n_1212,U0_n_1213,U0_n_1214}),
-        .buff1_reg_116({U0_n_1215,U0_n_1216,U0_n_1217,U0_n_1218}),
+        .buff1_reg_116({U0_n_1218,U0_n_1219,U0_n_1220,U0_n_1221}),
         .buff1_reg_117({U0_n_1222,U0_n_1223,U0_n_1224,U0_n_1225}),
         .buff1_reg_118({U0_n_1226,U0_n_1227,U0_n_1228,U0_n_1229}),
         .buff1_reg_119({U0_n_1230,U0_n_1231,U0_n_1232,U0_n_1233}),
@@ -4551,7 +4541,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .buff1_reg_134({U0_n_1290,U0_n_1291,U0_n_1292,U0_n_1293}),
         .buff1_reg_135({U0_n_1294,U0_n_1295,U0_n_1296,U0_n_1297}),
         .buff1_reg_136({U0_n_1298,U0_n_1299,U0_n_1300,U0_n_1301}),
-        .buff1_reg_137({U0_n_1302,U0_n_1303,U0_n_1304,U0_n_1305}),
         .buff1_reg_14({U0_n_158,U0_n_159,U0_n_160,U0_n_161}),
         .buff1_reg_15({U0_n_162,U0_n_163,U0_n_164,U0_n_165}),
         .buff1_reg_16({U0_n_166,U0_n_167,U0_n_168,U0_n_169,U0_n_170,U0_n_171,U0_n_172,U0_n_173,U0_n_174,U0_n_175,U0_n_176,U0_n_177,U0_n_178,U0_n_179,U0_n_180,U0_n_181,U0_n_182}),
@@ -4650,108 +4639,107 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .buff1_reg__0_0({U0_n_123,U0_n_124,U0_n_125,U0_n_126}),
         .buff1_reg__0_1({U0_n_143,U0_n_144,U0_n_145}),
         .buff1_reg__0_10({U0_n_538,U0_n_539,U0_n_540,U0_n_541}),
-        .buff1_reg__0_100({U0_n_2270,U0_n_2271,U0_n_2272,U0_n_2273}),
-        .buff1_reg__0_101({U0_n_2274,U0_n_2275,U0_n_2276,U0_n_2277}),
-        .buff1_reg__0_102({U0_n_2278,U0_n_2279,U0_n_2280,U0_n_2281}),
-        .buff1_reg__0_103({U0_n_2282,U0_n_2283,U0_n_2284,U0_n_2285}),
-        .buff1_reg__0_104({U0_n_2286,U0_n_2287,U0_n_2288,U0_n_2289}),
-        .buff1_reg__0_105({U0_n_2338,U0_n_2339,U0_n_2340,U0_n_2341}),
-        .buff1_reg__0_106({U0_n_2342,U0_n_2343,U0_n_2344,U0_n_2345}),
-        .buff1_reg__0_107({U0_n_2346,U0_n_2347,U0_n_2348,U0_n_2349}),
-        .buff1_reg__0_108({U0_n_2350,U0_n_2351,U0_n_2352,U0_n_2353}),
-        .buff1_reg__0_109({U0_n_2354,U0_n_2355,U0_n_2356,U0_n_2357}),
+        .buff1_reg__0_100({U0_n_2264,U0_n_2265,U0_n_2266,U0_n_2267}),
+        .buff1_reg__0_101({U0_n_2268,U0_n_2269,U0_n_2270,U0_n_2271}),
+        .buff1_reg__0_102({U0_n_2272,U0_n_2273,U0_n_2274,U0_n_2275}),
+        .buff1_reg__0_103({U0_n_2276,U0_n_2277,U0_n_2278,U0_n_2279}),
+        .buff1_reg__0_104({U0_n_2280,U0_n_2281,U0_n_2282,U0_n_2283}),
+        .buff1_reg__0_105({U0_n_2332,U0_n_2333,U0_n_2334,U0_n_2335}),
+        .buff1_reg__0_106({U0_n_2336,U0_n_2337,U0_n_2338,U0_n_2339}),
+        .buff1_reg__0_107({U0_n_2340,U0_n_2341,U0_n_2342,U0_n_2343}),
+        .buff1_reg__0_108({U0_n_2344,U0_n_2345,U0_n_2346,U0_n_2347}),
+        .buff1_reg__0_109({U0_n_2348,U0_n_2349,U0_n_2350,U0_n_2351}),
         .buff1_reg__0_11({U0_n_558,U0_n_559,U0_n_560}),
-        .buff1_reg__0_110({U0_n_2358,U0_n_2359,U0_n_2360,U0_n_2361}),
-        .buff1_reg__0_111({U0_n_2362,U0_n_2363,U0_n_2364,U0_n_2365}),
-        .buff1_reg__0_112({U0_n_2366,U0_n_2367,U0_n_2368,U0_n_2369}),
-        .buff1_reg__0_113({U0_n_2394,U0_n_2395,U0_n_2396,U0_n_2397}),
-        .buff1_reg__0_114({U0_n_2398,U0_n_2399,U0_n_2400,U0_n_2401}),
-        .buff1_reg__0_115({U0_n_2402,U0_n_2403,U0_n_2404,U0_n_2405}),
-        .buff1_reg__0_116({U0_n_2406,U0_n_2407,U0_n_2408,U0_n_2409}),
-        .buff1_reg__0_117({U0_n_2410,U0_n_2411,U0_n_2412,U0_n_2413}),
-        .buff1_reg__0_118({U0_n_2414,U0_n_2415,U0_n_2416,U0_n_2417}),
-        .buff1_reg__0_119({U0_n_2418,U0_n_2419,U0_n_2420,U0_n_2421}),
+        .buff1_reg__0_110({U0_n_2352,U0_n_2353,U0_n_2354,U0_n_2355}),
+        .buff1_reg__0_111({U0_n_2356,U0_n_2357,U0_n_2358,U0_n_2359}),
+        .buff1_reg__0_112({U0_n_2360,U0_n_2361,U0_n_2362,U0_n_2363}),
+        .buff1_reg__0_113({U0_n_2388,U0_n_2389,U0_n_2390,U0_n_2391}),
+        .buff1_reg__0_114({U0_n_2392,U0_n_2393,U0_n_2394,U0_n_2395}),
+        .buff1_reg__0_115({U0_n_2396,U0_n_2397,U0_n_2398,U0_n_2399}),
+        .buff1_reg__0_116({U0_n_2400,U0_n_2401,U0_n_2402,U0_n_2403}),
+        .buff1_reg__0_117({U0_n_2404,U0_n_2405,U0_n_2406,U0_n_2407}),
+        .buff1_reg__0_118({U0_n_2408,U0_n_2409,U0_n_2410,U0_n_2411}),
+        .buff1_reg__0_119({U0_n_2412,U0_n_2413,U0_n_2414,U0_n_2415}),
         .buff1_reg__0_12({U0_n_884,U0_n_885,U0_n_886,U0_n_887}),
-        .buff1_reg__0_120({U0_n_2422,U0_n_2423,U0_n_2424,U0_n_2425}),
-        .buff1_reg__0_121({U0_n_2442,U0_n_2443,U0_n_2444,U0_n_2445}),
-        .buff1_reg__0_122({U0_n_2494,U0_n_2495,U0_n_2496,U0_n_2497}),
-        .buff1_reg__0_123({U0_n_2498,U0_n_2499,U0_n_2500,U0_n_2501}),
-        .buff1_reg__0_124({U0_n_2502,U0_n_2503,U0_n_2504,U0_n_2505}),
-        .buff1_reg__0_125({U0_n_2506,U0_n_2507,U0_n_2508,U0_n_2509}),
-        .buff1_reg__0_126({U0_n_2510,U0_n_2511,U0_n_2512,U0_n_2513}),
-        .buff1_reg__0_127({U0_n_2514,U0_n_2515,U0_n_2516,U0_n_2517}),
-        .buff1_reg__0_128({U0_n_2518,U0_n_2519,U0_n_2520,U0_n_2521}),
-        .buff1_reg__0_129({U0_n_2522,U0_n_2523,U0_n_2524,U0_n_2525}),
+        .buff1_reg__0_120({U0_n_2432,U0_n_2433,U0_n_2434,U0_n_2435}),
+        .buff1_reg__0_121({U0_n_2484,U0_n_2485,U0_n_2486,U0_n_2487}),
+        .buff1_reg__0_122({U0_n_2488,U0_n_2489,U0_n_2490,U0_n_2491}),
+        .buff1_reg__0_123({U0_n_2492,U0_n_2493,U0_n_2494,U0_n_2495}),
+        .buff1_reg__0_124({U0_n_2496,U0_n_2497,U0_n_2498,U0_n_2499}),
+        .buff1_reg__0_125({U0_n_2500,U0_n_2501,U0_n_2502,U0_n_2503}),
+        .buff1_reg__0_126({U0_n_2504,U0_n_2505,U0_n_2506,U0_n_2507}),
+        .buff1_reg__0_127({U0_n_2508,U0_n_2509,U0_n_2510,U0_n_2511}),
+        .buff1_reg__0_128({U0_n_2512,U0_n_2513,U0_n_2514,U0_n_2515}),
+        .buff1_reg__0_129({U0_n_2516,U0_n_2517,U0_n_2518,U0_n_2519}),
         .buff1_reg__0_13({U0_n_904,U0_n_905,U0_n_906}),
-        .buff1_reg__0_130({U0_n_2526,U0_n_2527,U0_n_2528,U0_n_2529}),
-        .buff1_reg__0_131({U0_n_2578,U0_n_2579,U0_n_2580,U0_n_2581}),
-        .buff1_reg__0_132({U0_n_2582,U0_n_2583,U0_n_2584,U0_n_2585}),
-        .buff1_reg__0_133({U0_n_2586,U0_n_2587,U0_n_2588,U0_n_2589}),
-        .buff1_reg__0_134({U0_n_2590,U0_n_2591,U0_n_2592,U0_n_2593}),
-        .buff1_reg__0_135({U0_n_2594,U0_n_2595,U0_n_2596,U0_n_2597}),
-        .buff1_reg__0_136({U0_n_2598,U0_n_2599,U0_n_2600,U0_n_2601}),
-        .buff1_reg__0_137({U0_n_2602,U0_n_2603,U0_n_2604,U0_n_2605}),
-        .buff1_reg__0_138({U0_n_2606,U0_n_2607,U0_n_2608,U0_n_2609}),
-        .buff1_reg__0_139({U0_n_2610,U0_n_2611,U0_n_2612,U0_n_2613}),
+        .buff1_reg__0_130({U0_n_2568,U0_n_2569,U0_n_2570,U0_n_2571}),
+        .buff1_reg__0_131({U0_n_2572,U0_n_2573,U0_n_2574,U0_n_2575}),
+        .buff1_reg__0_132({U0_n_2576,U0_n_2577,U0_n_2578,U0_n_2579}),
+        .buff1_reg__0_133({U0_n_2580,U0_n_2581,U0_n_2582,U0_n_2583}),
+        .buff1_reg__0_134({U0_n_2584,U0_n_2585,U0_n_2586,U0_n_2587}),
+        .buff1_reg__0_135({U0_n_2588,U0_n_2589,U0_n_2590,U0_n_2591}),
+        .buff1_reg__0_136({U0_n_2592,U0_n_2593,U0_n_2594,U0_n_2595}),
+        .buff1_reg__0_137({U0_n_2596,U0_n_2597,U0_n_2598,U0_n_2599}),
+        .buff1_reg__0_138({U0_n_2600,U0_n_2601,U0_n_2602,U0_n_2603}),
+        .buff1_reg__0_139({U0_n_2652,U0_n_2653,U0_n_2654,U0_n_2655}),
         .buff1_reg__0_14({U0_n_915,U0_n_916,U0_n_917,U0_n_918}),
-        .buff1_reg__0_140({U0_n_2662,U0_n_2663,U0_n_2664,U0_n_2665}),
-        .buff1_reg__0_141({U0_n_2666,U0_n_2667,U0_n_2668,U0_n_2669}),
-        .buff1_reg__0_142({U0_n_2670,U0_n_2671,U0_n_2672,U0_n_2673}),
-        .buff1_reg__0_143({U0_n_2674,U0_n_2675,U0_n_2676,U0_n_2677}),
-        .buff1_reg__0_144({U0_n_2678,U0_n_2679,U0_n_2680,U0_n_2681}),
-        .buff1_reg__0_145({U0_n_2682,U0_n_2683,U0_n_2684,U0_n_2685}),
-        .buff1_reg__0_146({U0_n_2686,U0_n_2687,U0_n_2688,U0_n_2689}),
-        .buff1_reg__0_147({U0_n_2690,U0_n_2691,U0_n_2692,U0_n_2693}),
-        .buff1_reg__0_148({U0_n_2694,U0_n_2695,U0_n_2696,U0_n_2697}),
-        .buff1_reg__0_149({U0_n_2746,U0_n_2747,U0_n_2748,U0_n_2749}),
+        .buff1_reg__0_140({U0_n_2656,U0_n_2657,U0_n_2658,U0_n_2659}),
+        .buff1_reg__0_141({U0_n_2660,U0_n_2661,U0_n_2662,U0_n_2663}),
+        .buff1_reg__0_142({U0_n_2664,U0_n_2665,U0_n_2666,U0_n_2667}),
+        .buff1_reg__0_143({U0_n_2668,U0_n_2669,U0_n_2670,U0_n_2671}),
+        .buff1_reg__0_144({U0_n_2672,U0_n_2673,U0_n_2674,U0_n_2675}),
+        .buff1_reg__0_145({U0_n_2676,U0_n_2677,U0_n_2678,U0_n_2679}),
+        .buff1_reg__0_146({U0_n_2680,U0_n_2681,U0_n_2682,U0_n_2683}),
+        .buff1_reg__0_147({U0_n_2684,U0_n_2685,U0_n_2686,U0_n_2687}),
+        .buff1_reg__0_148({U0_n_2736,U0_n_2737,U0_n_2738,U0_n_2739}),
+        .buff1_reg__0_149({U0_n_2740,U0_n_2741,U0_n_2742,U0_n_2743}),
         .buff1_reg__0_15({U0_n_935,U0_n_936,U0_n_937}),
-        .buff1_reg__0_150({U0_n_2750,U0_n_2751,U0_n_2752,U0_n_2753}),
-        .buff1_reg__0_151({U0_n_2754,U0_n_2755,U0_n_2756,U0_n_2757}),
-        .buff1_reg__0_152({U0_n_2758,U0_n_2759,U0_n_2760,U0_n_2761}),
-        .buff1_reg__0_153({U0_n_2762,U0_n_2763,U0_n_2764,U0_n_2765}),
-        .buff1_reg__0_154({U0_n_2766,U0_n_2767,U0_n_2768,U0_n_2769}),
-        .buff1_reg__0_155({U0_n_2770,U0_n_2771,U0_n_2772,U0_n_2773}),
-        .buff1_reg__0_156({U0_n_2774,U0_n_2775,U0_n_2776,U0_n_2777}),
-        .buff1_reg__0_157({U0_n_2778,U0_n_2779,U0_n_2780,U0_n_2781}),
-        .buff1_reg__0_158({U0_n_2830,U0_n_2831,U0_n_2832,U0_n_2833}),
-        .buff1_reg__0_159({U0_n_2834,U0_n_2835,U0_n_2836,U0_n_2837}),
+        .buff1_reg__0_150({U0_n_2744,U0_n_2745,U0_n_2746,U0_n_2747}),
+        .buff1_reg__0_151({U0_n_2748,U0_n_2749,U0_n_2750,U0_n_2751}),
+        .buff1_reg__0_152({U0_n_2752,U0_n_2753,U0_n_2754,U0_n_2755}),
+        .buff1_reg__0_153({U0_n_2756,U0_n_2757,U0_n_2758,U0_n_2759}),
+        .buff1_reg__0_154({U0_n_2760,U0_n_2761,U0_n_2762,U0_n_2763}),
+        .buff1_reg__0_155({U0_n_2764,U0_n_2765,U0_n_2766,U0_n_2767}),
+        .buff1_reg__0_156({U0_n_2768,U0_n_2769,U0_n_2770,U0_n_2771}),
+        .buff1_reg__0_157({U0_n_2820,U0_n_2821,U0_n_2822,U0_n_2823}),
+        .buff1_reg__0_158({U0_n_2824,U0_n_2825,U0_n_2826,U0_n_2827}),
+        .buff1_reg__0_159({U0_n_2828,U0_n_2829,U0_n_2830,U0_n_2831}),
         .buff1_reg__0_16({U0_n_946,U0_n_947,U0_n_948,U0_n_949}),
-        .buff1_reg__0_160({U0_n_2838,U0_n_2839,U0_n_2840,U0_n_2841}),
-        .buff1_reg__0_161({U0_n_2842,U0_n_2843,U0_n_2844,U0_n_2845}),
-        .buff1_reg__0_162({U0_n_2846,U0_n_2847,U0_n_2848,U0_n_2849}),
-        .buff1_reg__0_163({U0_n_2850,U0_n_2851,U0_n_2852,U0_n_2853}),
-        .buff1_reg__0_164({U0_n_2854,U0_n_2855,U0_n_2856,U0_n_2857}),
-        .buff1_reg__0_165({U0_n_2858,U0_n_2859,U0_n_2860,U0_n_2861}),
-        .buff1_reg__0_166({U0_n_2862,U0_n_2863,U0_n_2864,U0_n_2865}),
-        .buff1_reg__0_167({U0_n_2914,U0_n_2915,U0_n_2916,U0_n_2917}),
-        .buff1_reg__0_168({U0_n_2918,U0_n_2919,U0_n_2920,U0_n_2921}),
-        .buff1_reg__0_169({U0_n_2922,U0_n_2923,U0_n_2924,U0_n_2925}),
+        .buff1_reg__0_160({U0_n_2832,U0_n_2833,U0_n_2834,U0_n_2835}),
+        .buff1_reg__0_161({U0_n_2836,U0_n_2837,U0_n_2838,U0_n_2839}),
+        .buff1_reg__0_162({U0_n_2840,U0_n_2841,U0_n_2842,U0_n_2843}),
+        .buff1_reg__0_163({U0_n_2844,U0_n_2845,U0_n_2846,U0_n_2847}),
+        .buff1_reg__0_164({U0_n_2848,U0_n_2849,U0_n_2850,U0_n_2851}),
+        .buff1_reg__0_165({U0_n_2852,U0_n_2853,U0_n_2854,U0_n_2855}),
+        .buff1_reg__0_166({U0_n_2904,U0_n_2905,U0_n_2906,U0_n_2907}),
+        .buff1_reg__0_167({U0_n_2908,U0_n_2909,U0_n_2910,U0_n_2911}),
+        .buff1_reg__0_168({U0_n_2912,U0_n_2913,U0_n_2914,U0_n_2915}),
+        .buff1_reg__0_169({U0_n_2916,U0_n_2917,U0_n_2918,U0_n_2919}),
         .buff1_reg__0_17({U0_n_966,U0_n_967,U0_n_968}),
-        .buff1_reg__0_170({U0_n_2926,U0_n_2927,U0_n_2928,U0_n_2929}),
-        .buff1_reg__0_171({U0_n_2930,U0_n_2931,U0_n_2932,U0_n_2933}),
-        .buff1_reg__0_172({U0_n_2934,U0_n_2935,U0_n_2936,U0_n_2937}),
-        .buff1_reg__0_173({U0_n_2938,U0_n_2939,U0_n_2940,U0_n_2941}),
-        .buff1_reg__0_174({U0_n_2942,U0_n_2943,U0_n_2944,U0_n_2945}),
-        .buff1_reg__0_175({U0_n_2946,U0_n_2947,U0_n_2948,U0_n_2949}),
-        .buff1_reg__0_176({U0_n_2998,U0_n_2999,U0_n_3000,U0_n_3001}),
-        .buff1_reg__0_177({U0_n_3002,U0_n_3003,U0_n_3004,U0_n_3005}),
-        .buff1_reg__0_178({U0_n_3006,U0_n_3007,U0_n_3008,U0_n_3009}),
-        .buff1_reg__0_179({U0_n_3010,U0_n_3011,U0_n_3012,U0_n_3013}),
+        .buff1_reg__0_170({U0_n_2920,U0_n_2921,U0_n_2922,U0_n_2923}),
+        .buff1_reg__0_171({U0_n_2924,U0_n_2925,U0_n_2926,U0_n_2927}),
+        .buff1_reg__0_172({U0_n_2928,U0_n_2929,U0_n_2930,U0_n_2931}),
+        .buff1_reg__0_173({U0_n_2932,U0_n_2933,U0_n_2934,U0_n_2935}),
+        .buff1_reg__0_174({U0_n_2936,U0_n_2937,U0_n_2938,U0_n_2939}),
+        .buff1_reg__0_175({U0_n_2988,U0_n_2989,U0_n_2990,U0_n_2991}),
+        .buff1_reg__0_176({U0_n_2992,U0_n_2993,U0_n_2994,U0_n_2995}),
+        .buff1_reg__0_177({U0_n_2996,U0_n_2997,U0_n_2998,U0_n_2999}),
+        .buff1_reg__0_178({U0_n_3000,U0_n_3001,U0_n_3002,U0_n_3003}),
+        .buff1_reg__0_179({U0_n_3004,U0_n_3005,U0_n_3006,U0_n_3007}),
         .buff1_reg__0_18({U0_n_977,U0_n_978,U0_n_979,U0_n_980}),
-        .buff1_reg__0_180({U0_n_3014,U0_n_3015,U0_n_3016,U0_n_3017}),
-        .buff1_reg__0_181({U0_n_3018,U0_n_3019,U0_n_3020,U0_n_3021}),
-        .buff1_reg__0_182({U0_n_3022,U0_n_3023,U0_n_3024,U0_n_3025}),
-        .buff1_reg__0_183({U0_n_3026,U0_n_3027,U0_n_3028,U0_n_3029}),
-        .buff1_reg__0_184({U0_n_3030,U0_n_3031,U0_n_3032,U0_n_3033}),
-        .buff1_reg__0_185({U0_n_3082,U0_n_3083,U0_n_3084,U0_n_3085}),
-        .buff1_reg__0_186({U0_n_3086,U0_n_3087,U0_n_3088,U0_n_3089}),
-        .buff1_reg__0_187({U0_n_3090,U0_n_3091,U0_n_3092,U0_n_3093}),
-        .buff1_reg__0_188({U0_n_3094,U0_n_3095,U0_n_3096,U0_n_3097}),
-        .buff1_reg__0_189({U0_n_3098,U0_n_3099,U0_n_3100,U0_n_3101}),
+        .buff1_reg__0_180({U0_n_3008,U0_n_3009,U0_n_3010,U0_n_3011}),
+        .buff1_reg__0_181({U0_n_3012,U0_n_3013,U0_n_3014,U0_n_3015}),
+        .buff1_reg__0_182({U0_n_3016,U0_n_3017,U0_n_3018,U0_n_3019}),
+        .buff1_reg__0_183({U0_n_3020,U0_n_3021,U0_n_3022,U0_n_3023}),
+        .buff1_reg__0_184({U0_n_3072,U0_n_3073,U0_n_3074,U0_n_3075}),
+        .buff1_reg__0_185({U0_n_3076,U0_n_3077,U0_n_3078,U0_n_3079}),
+        .buff1_reg__0_186({U0_n_3080,U0_n_3081,U0_n_3082,U0_n_3083}),
+        .buff1_reg__0_187({U0_n_3084,U0_n_3085,U0_n_3086,U0_n_3087}),
+        .buff1_reg__0_188({U0_n_3088,U0_n_3089,U0_n_3090,U0_n_3091}),
+        .buff1_reg__0_189({U0_n_3092,U0_n_3093,U0_n_3094,U0_n_3095}),
         .buff1_reg__0_19({U0_n_997,U0_n_998,U0_n_999}),
-        .buff1_reg__0_190({U0_n_3102,U0_n_3103,U0_n_3104,U0_n_3105}),
-        .buff1_reg__0_191({U0_n_3106,U0_n_3107,U0_n_3108,U0_n_3109}),
-        .buff1_reg__0_192({U0_n_3110,U0_n_3111,U0_n_3112,U0_n_3113}),
+        .buff1_reg__0_190({U0_n_3096,U0_n_3097,U0_n_3098,U0_n_3099}),
+        .buff1_reg__0_191({U0_n_3100,U0_n_3101,U0_n_3102,U0_n_3103}),
         .buff1_reg__0_2({U0_n_206,U0_n_207,U0_n_208,U0_n_209}),
         .buff1_reg__0_20({U0_n_1008,U0_n_1009,U0_n_1010,U0_n_1011}),
         .buff1_reg__0_21({U0_n_1028,U0_n_1029,U0_n_1030}),
@@ -4764,148 +4752,148 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .buff1_reg__0_28({U0_n_1132,U0_n_1133,U0_n_1134,U0_n_1135}),
         .buff1_reg__0_29({U0_n_1152,U0_n_1153,U0_n_1154}),
         .buff1_reg__0_3({U0_n_226,U0_n_227,U0_n_228}),
-        .buff1_reg__0_30({U0_n_1199,U0_n_1200,U0_n_1201,U0_n_1202}),
-        .buff1_reg__0_31({U0_n_1219,U0_n_1220,U0_n_1221}),
-        .buff1_reg__0_32({U0_n_1614,U0_n_1615,U0_n_1616,U0_n_1617}),
-        .buff1_reg__0_33({U0_n_1666,U0_n_1667,U0_n_1668,U0_n_1669}),
-        .buff1_reg__0_34({U0_n_1670,U0_n_1671,U0_n_1672,U0_n_1673}),
-        .buff1_reg__0_35({U0_n_1674,U0_n_1675,U0_n_1676,U0_n_1677}),
-        .buff1_reg__0_36({U0_n_1678,U0_n_1679,U0_n_1680,U0_n_1681}),
-        .buff1_reg__0_37({U0_n_1682,U0_n_1683,U0_n_1684,U0_n_1685}),
-        .buff1_reg__0_38({U0_n_1686,U0_n_1687,U0_n_1688,U0_n_1689}),
-        .buff1_reg__0_39({U0_n_1690,U0_n_1691,U0_n_1692,U0_n_1693}),
+        .buff1_reg__0_30({U0_n_1195,U0_n_1196,U0_n_1197,U0_n_1198}),
+        .buff1_reg__0_31({U0_n_1215,U0_n_1216,U0_n_1217}),
+        .buff1_reg__0_32({U0_n_1608,U0_n_1609,U0_n_1610,U0_n_1611}),
+        .buff1_reg__0_33({U0_n_1660,U0_n_1661,U0_n_1662,U0_n_1663}),
+        .buff1_reg__0_34({U0_n_1664,U0_n_1665,U0_n_1666,U0_n_1667}),
+        .buff1_reg__0_35({U0_n_1668,U0_n_1669,U0_n_1670,U0_n_1671}),
+        .buff1_reg__0_36({U0_n_1672,U0_n_1673,U0_n_1674,U0_n_1675}),
+        .buff1_reg__0_37({U0_n_1676,U0_n_1677,U0_n_1678,U0_n_1679}),
+        .buff1_reg__0_38({U0_n_1680,U0_n_1681,U0_n_1682,U0_n_1683}),
+        .buff1_reg__0_39({U0_n_1684,U0_n_1685,U0_n_1686,U0_n_1687}),
         .buff1_reg__0_4({U0_n_289,U0_n_290,U0_n_291,U0_n_292}),
-        .buff1_reg__0_40({U0_n_1694,U0_n_1695,U0_n_1696,U0_n_1697}),
-        .buff1_reg__0_41({U0_n_1698,U0_n_1699,U0_n_1700,U0_n_1701}),
-        .buff1_reg__0_42({U0_n_1750,U0_n_1751,U0_n_1752,U0_n_1753}),
-        .buff1_reg__0_43({U0_n_1754,U0_n_1755,U0_n_1756,U0_n_1757}),
-        .buff1_reg__0_44({U0_n_1758,U0_n_1759,U0_n_1760,U0_n_1761}),
-        .buff1_reg__0_45({U0_n_1762,U0_n_1763,U0_n_1764,U0_n_1765}),
-        .buff1_reg__0_46({U0_n_1766,U0_n_1767,U0_n_1768,U0_n_1769}),
-        .buff1_reg__0_47({U0_n_1770,U0_n_1771,U0_n_1772,U0_n_1773}),
-        .buff1_reg__0_48({U0_n_1774,U0_n_1775,U0_n_1776,U0_n_1777}),
-        .buff1_reg__0_49({U0_n_1778,U0_n_1779,U0_n_1780,U0_n_1781}),
+        .buff1_reg__0_40({U0_n_1688,U0_n_1689,U0_n_1690,U0_n_1691}),
+        .buff1_reg__0_41({U0_n_1692,U0_n_1693,U0_n_1694,U0_n_1695}),
+        .buff1_reg__0_42({U0_n_1744,U0_n_1745,U0_n_1746,U0_n_1747}),
+        .buff1_reg__0_43({U0_n_1748,U0_n_1749,U0_n_1750,U0_n_1751}),
+        .buff1_reg__0_44({U0_n_1752,U0_n_1753,U0_n_1754,U0_n_1755}),
+        .buff1_reg__0_45({U0_n_1756,U0_n_1757,U0_n_1758,U0_n_1759}),
+        .buff1_reg__0_46({U0_n_1760,U0_n_1761,U0_n_1762,U0_n_1763}),
+        .buff1_reg__0_47({U0_n_1764,U0_n_1765,U0_n_1766,U0_n_1767}),
+        .buff1_reg__0_48({U0_n_1768,U0_n_1769,U0_n_1770,U0_n_1771}),
+        .buff1_reg__0_49({U0_n_1772,U0_n_1773,U0_n_1774,U0_n_1775}),
         .buff1_reg__0_5({U0_n_309,U0_n_310,U0_n_311}),
-        .buff1_reg__0_50({U0_n_1782,U0_n_1783,U0_n_1784,U0_n_1785}),
-        .buff1_reg__0_51({U0_n_1834,U0_n_1835,U0_n_1836,U0_n_1837}),
-        .buff1_reg__0_52({U0_n_1838,U0_n_1839,U0_n_1840,U0_n_1841}),
-        .buff1_reg__0_53({U0_n_1842,U0_n_1843,U0_n_1844,U0_n_1845}),
-        .buff1_reg__0_54({U0_n_1846,U0_n_1847,U0_n_1848,U0_n_1849}),
-        .buff1_reg__0_55({U0_n_1850,U0_n_1851,U0_n_1852,U0_n_1853}),
-        .buff1_reg__0_56({U0_n_1854,U0_n_1855,U0_n_1856,U0_n_1857}),
-        .buff1_reg__0_57({U0_n_1858,U0_n_1859,U0_n_1860,U0_n_1861}),
-        .buff1_reg__0_58({U0_n_1862,U0_n_1863,U0_n_1864,U0_n_1865}),
-        .buff1_reg__0_59({U0_n_1866,U0_n_1867,U0_n_1868,U0_n_1869}),
+        .buff1_reg__0_50({U0_n_1776,U0_n_1777,U0_n_1778,U0_n_1779}),
+        .buff1_reg__0_51({U0_n_1828,U0_n_1829,U0_n_1830,U0_n_1831}),
+        .buff1_reg__0_52({U0_n_1832,U0_n_1833,U0_n_1834,U0_n_1835}),
+        .buff1_reg__0_53({U0_n_1836,U0_n_1837,U0_n_1838,U0_n_1839}),
+        .buff1_reg__0_54({U0_n_1840,U0_n_1841,U0_n_1842,U0_n_1843}),
+        .buff1_reg__0_55({U0_n_1844,U0_n_1845,U0_n_1846,U0_n_1847}),
+        .buff1_reg__0_56({U0_n_1848,U0_n_1849,U0_n_1850,U0_n_1851}),
+        .buff1_reg__0_57({U0_n_1852,U0_n_1853,U0_n_1854,U0_n_1855}),
+        .buff1_reg__0_58({U0_n_1856,U0_n_1857,U0_n_1858,U0_n_1859}),
+        .buff1_reg__0_59({U0_n_1860,U0_n_1861,U0_n_1862,U0_n_1863}),
         .buff1_reg__0_6({U0_n_372,U0_n_373,U0_n_374,U0_n_375}),
-        .buff1_reg__0_60({U0_n_1918,U0_n_1919,U0_n_1920,U0_n_1921}),
-        .buff1_reg__0_61({U0_n_1922,U0_n_1923,U0_n_1924,U0_n_1925}),
-        .buff1_reg__0_62({U0_n_1926,U0_n_1927,U0_n_1928,U0_n_1929}),
-        .buff1_reg__0_63({U0_n_1930,U0_n_1931,U0_n_1932,U0_n_1933}),
-        .buff1_reg__0_64({U0_n_1934,U0_n_1935,U0_n_1936,U0_n_1937}),
-        .buff1_reg__0_65({U0_n_1938,U0_n_1939,U0_n_1940,U0_n_1941}),
-        .buff1_reg__0_66({U0_n_1942,U0_n_1943,U0_n_1944,U0_n_1945}),
-        .buff1_reg__0_67({U0_n_1946,U0_n_1947,U0_n_1948,U0_n_1949}),
-        .buff1_reg__0_68({U0_n_1950,U0_n_1951,U0_n_1952,U0_n_1953}),
-        .buff1_reg__0_69({U0_n_2002,U0_n_2003,U0_n_2004,U0_n_2005}),
+        .buff1_reg__0_60({U0_n_1912,U0_n_1913,U0_n_1914,U0_n_1915}),
+        .buff1_reg__0_61({U0_n_1916,U0_n_1917,U0_n_1918,U0_n_1919}),
+        .buff1_reg__0_62({U0_n_1920,U0_n_1921,U0_n_1922,U0_n_1923}),
+        .buff1_reg__0_63({U0_n_1924,U0_n_1925,U0_n_1926,U0_n_1927}),
+        .buff1_reg__0_64({U0_n_1928,U0_n_1929,U0_n_1930,U0_n_1931}),
+        .buff1_reg__0_65({U0_n_1932,U0_n_1933,U0_n_1934,U0_n_1935}),
+        .buff1_reg__0_66({U0_n_1936,U0_n_1937,U0_n_1938,U0_n_1939}),
+        .buff1_reg__0_67({U0_n_1940,U0_n_1941,U0_n_1942,U0_n_1943}),
+        .buff1_reg__0_68({U0_n_1944,U0_n_1945,U0_n_1946,U0_n_1947}),
+        .buff1_reg__0_69({U0_n_1996,U0_n_1997,U0_n_1998,U0_n_1999}),
         .buff1_reg__0_7({U0_n_392,U0_n_393,U0_n_394}),
-        .buff1_reg__0_70({U0_n_2006,U0_n_2007,U0_n_2008,U0_n_2009}),
-        .buff1_reg__0_71({U0_n_2010,U0_n_2011,U0_n_2012,U0_n_2013}),
-        .buff1_reg__0_72({U0_n_2014,U0_n_2015,U0_n_2016,U0_n_2017}),
-        .buff1_reg__0_73({U0_n_2018,U0_n_2019,U0_n_2020,U0_n_2021}),
-        .buff1_reg__0_74({U0_n_2022,U0_n_2023,U0_n_2024,U0_n_2025}),
-        .buff1_reg__0_75({U0_n_2026,U0_n_2027,U0_n_2028,U0_n_2029}),
-        .buff1_reg__0_76({U0_n_2030,U0_n_2031,U0_n_2032,U0_n_2033}),
-        .buff1_reg__0_77({U0_n_2034,U0_n_2035,U0_n_2036,U0_n_2037}),
-        .buff1_reg__0_78({U0_n_2086,U0_n_2087,U0_n_2088,U0_n_2089}),
-        .buff1_reg__0_79({U0_n_2090,U0_n_2091,U0_n_2092,U0_n_2093}),
+        .buff1_reg__0_70({U0_n_2000,U0_n_2001,U0_n_2002,U0_n_2003}),
+        .buff1_reg__0_71({U0_n_2004,U0_n_2005,U0_n_2006,U0_n_2007}),
+        .buff1_reg__0_72({U0_n_2008,U0_n_2009,U0_n_2010,U0_n_2011}),
+        .buff1_reg__0_73({U0_n_2012,U0_n_2013,U0_n_2014,U0_n_2015}),
+        .buff1_reg__0_74({U0_n_2016,U0_n_2017,U0_n_2018,U0_n_2019}),
+        .buff1_reg__0_75({U0_n_2020,U0_n_2021,U0_n_2022,U0_n_2023}),
+        .buff1_reg__0_76({U0_n_2024,U0_n_2025,U0_n_2026,U0_n_2027}),
+        .buff1_reg__0_77({U0_n_2028,U0_n_2029,U0_n_2030,U0_n_2031}),
+        .buff1_reg__0_78({U0_n_2080,U0_n_2081,U0_n_2082,U0_n_2083}),
+        .buff1_reg__0_79({U0_n_2084,U0_n_2085,U0_n_2086,U0_n_2087}),
         .buff1_reg__0_8({U0_n_455,U0_n_456,U0_n_457,U0_n_458}),
-        .buff1_reg__0_80({U0_n_2094,U0_n_2095,U0_n_2096,U0_n_2097}),
-        .buff1_reg__0_81({U0_n_2098,U0_n_2099,U0_n_2100,U0_n_2101}),
-        .buff1_reg__0_82({U0_n_2102,U0_n_2103,U0_n_2104,U0_n_2105}),
-        .buff1_reg__0_83({U0_n_2106,U0_n_2107,U0_n_2108,U0_n_2109}),
-        .buff1_reg__0_84({U0_n_2110,U0_n_2111,U0_n_2112,U0_n_2113}),
-        .buff1_reg__0_85({U0_n_2114,U0_n_2115,U0_n_2116,U0_n_2117}),
-        .buff1_reg__0_86({U0_n_2118,U0_n_2119,U0_n_2120,U0_n_2121}),
-        .buff1_reg__0_87({U0_n_2170,U0_n_2171,U0_n_2172,U0_n_2173}),
-        .buff1_reg__0_88({U0_n_2174,U0_n_2175,U0_n_2176,U0_n_2177}),
-        .buff1_reg__0_89({U0_n_2178,U0_n_2179,U0_n_2180,U0_n_2181}),
+        .buff1_reg__0_80({U0_n_2088,U0_n_2089,U0_n_2090,U0_n_2091}),
+        .buff1_reg__0_81({U0_n_2092,U0_n_2093,U0_n_2094,U0_n_2095}),
+        .buff1_reg__0_82({U0_n_2096,U0_n_2097,U0_n_2098,U0_n_2099}),
+        .buff1_reg__0_83({U0_n_2100,U0_n_2101,U0_n_2102,U0_n_2103}),
+        .buff1_reg__0_84({U0_n_2104,U0_n_2105,U0_n_2106,U0_n_2107}),
+        .buff1_reg__0_85({U0_n_2108,U0_n_2109,U0_n_2110,U0_n_2111}),
+        .buff1_reg__0_86({U0_n_2112,U0_n_2113,U0_n_2114,U0_n_2115}),
+        .buff1_reg__0_87({U0_n_2164,U0_n_2165,U0_n_2166,U0_n_2167}),
+        .buff1_reg__0_88({U0_n_2168,U0_n_2169,U0_n_2170,U0_n_2171}),
+        .buff1_reg__0_89({U0_n_2172,U0_n_2173,U0_n_2174,U0_n_2175}),
         .buff1_reg__0_9({U0_n_475,U0_n_476,U0_n_477}),
-        .buff1_reg__0_90({U0_n_2182,U0_n_2183,U0_n_2184,U0_n_2185}),
-        .buff1_reg__0_91({U0_n_2186,U0_n_2187,U0_n_2188,U0_n_2189}),
-        .buff1_reg__0_92({U0_n_2190,U0_n_2191,U0_n_2192,U0_n_2193}),
-        .buff1_reg__0_93({U0_n_2194,U0_n_2195,U0_n_2196,U0_n_2197}),
-        .buff1_reg__0_94({U0_n_2198,U0_n_2199,U0_n_2200,U0_n_2201}),
-        .buff1_reg__0_95({U0_n_2202,U0_n_2203,U0_n_2204,U0_n_2205}),
-        .buff1_reg__0_96({U0_n_2254,U0_n_2255,U0_n_2256,U0_n_2257}),
-        .buff1_reg__0_97({U0_n_2258,U0_n_2259,U0_n_2260,U0_n_2261}),
-        .buff1_reg__0_98({U0_n_2262,U0_n_2263,U0_n_2264,U0_n_2265}),
-        .buff1_reg__0_99({U0_n_2266,U0_n_2267,U0_n_2268,U0_n_2269}),
+        .buff1_reg__0_90({U0_n_2176,U0_n_2177,U0_n_2178,U0_n_2179}),
+        .buff1_reg__0_91({U0_n_2180,U0_n_2181,U0_n_2182,U0_n_2183}),
+        .buff1_reg__0_92({U0_n_2184,U0_n_2185,U0_n_2186,U0_n_2187}),
+        .buff1_reg__0_93({U0_n_2188,U0_n_2189,U0_n_2190,U0_n_2191}),
+        .buff1_reg__0_94({U0_n_2192,U0_n_2193,U0_n_2194,U0_n_2195}),
+        .buff1_reg__0_95({U0_n_2196,U0_n_2197,U0_n_2198,U0_n_2199}),
+        .buff1_reg__0_96({U0_n_2248,U0_n_2249,U0_n_2250,U0_n_2251}),
+        .buff1_reg__0_97({U0_n_2252,U0_n_2253,U0_n_2254,U0_n_2255}),
+        .buff1_reg__0_98({U0_n_2256,U0_n_2257,U0_n_2258,U0_n_2259}),
+        .buff1_reg__0_99({U0_n_2260,U0_n_2261,U0_n_2262,U0_n_2263}),
         .buff1_reg__1({U0_n_833,U0_n_834,U0_n_835,U0_n_836,U0_n_837,U0_n_838,U0_n_839,U0_n_840,U0_n_841,U0_n_842,U0_n_843,U0_n_844,U0_n_845,U0_n_846,U0_n_847,U0_n_848,U0_n_849,U0_n_850,U0_n_851}),
         .buff1_reg__1_0({U0_n_1159,U0_n_1160,U0_n_1161,U0_n_1162}),
-        .buff1_reg__1_1({U0_n_1619,U0_n_1620,U0_n_1621,U0_n_1622}),
-        .buff1_reg__1_10(U0_n_2374),
-        .buff1_reg__1_11({U0_n_2375,U0_n_2376,U0_n_2377}),
-        .buff1_reg__1_12({U0_n_2378,U0_n_2379,U0_n_2380,U0_n_2381}),
-        .buff1_reg__1_13({U0_n_2382,U0_n_2383,U0_n_2384,U0_n_2385}),
-        .buff1_reg__1_14({U0_n_2386,U0_n_2387,U0_n_2388,U0_n_2389}),
-        .buff1_reg__1_15({U0_n_2390,U0_n_2391,U0_n_2392,U0_n_2393}),
-        .buff1_reg__1_16({U0_n_2447,U0_n_2448,U0_n_2449,U0_n_2450}),
-        .buff1_reg__1_17({U0_n_2531,U0_n_2532,U0_n_2533,U0_n_2534}),
-        .buff1_reg__1_18({U0_n_2615,U0_n_2616,U0_n_2617,U0_n_2618}),
-        .buff1_reg__1_19({U0_n_2699,U0_n_2700,U0_n_2701,U0_n_2702}),
-        .buff1_reg__1_2({U0_n_1703,U0_n_1704,U0_n_1705,U0_n_1706}),
-        .buff1_reg__1_20({U0_n_2783,U0_n_2784,U0_n_2785,U0_n_2786}),
-        .buff1_reg__1_21({U0_n_2867,U0_n_2868,U0_n_2869,U0_n_2870}),
-        .buff1_reg__1_22({U0_n_2951,U0_n_2952,U0_n_2953,U0_n_2954}),
-        .buff1_reg__1_23({U0_n_3035,U0_n_3036,U0_n_3037,U0_n_3038}),
-        .buff1_reg__1_3({U0_n_1787,U0_n_1788,U0_n_1789,U0_n_1790}),
-        .buff1_reg__1_4({U0_n_1871,U0_n_1872,U0_n_1873,U0_n_1874}),
-        .buff1_reg__1_5({U0_n_1955,U0_n_1956,U0_n_1957,U0_n_1958}),
-        .buff1_reg__1_6({U0_n_2039,U0_n_2040,U0_n_2041,U0_n_2042}),
-        .buff1_reg__1_7({U0_n_2123,U0_n_2124,U0_n_2125,U0_n_2126}),
-        .buff1_reg__1_8({U0_n_2207,U0_n_2208,U0_n_2209,U0_n_2210}),
-        .buff1_reg__1_9({U0_n_2291,U0_n_2292,U0_n_2293,U0_n_2294}),
+        .buff1_reg__1_1({U0_n_1613,U0_n_1614,U0_n_1615,U0_n_1616}),
+        .buff1_reg__1_10(U0_n_2368),
+        .buff1_reg__1_11({U0_n_2369,U0_n_2370,U0_n_2371}),
+        .buff1_reg__1_12({U0_n_2372,U0_n_2373,U0_n_2374,U0_n_2375}),
+        .buff1_reg__1_13({U0_n_2376,U0_n_2377,U0_n_2378,U0_n_2379}),
+        .buff1_reg__1_14({U0_n_2380,U0_n_2381,U0_n_2382,U0_n_2383}),
+        .buff1_reg__1_15({U0_n_2384,U0_n_2385,U0_n_2386,U0_n_2387}),
+        .buff1_reg__1_16({U0_n_2437,U0_n_2438,U0_n_2439,U0_n_2440}),
+        .buff1_reg__1_17({U0_n_2521,U0_n_2522,U0_n_2523,U0_n_2524}),
+        .buff1_reg__1_18({U0_n_2605,U0_n_2606,U0_n_2607,U0_n_2608}),
+        .buff1_reg__1_19({U0_n_2689,U0_n_2690,U0_n_2691,U0_n_2692}),
+        .buff1_reg__1_2({U0_n_1697,U0_n_1698,U0_n_1699,U0_n_1700}),
+        .buff1_reg__1_20({U0_n_2773,U0_n_2774,U0_n_2775,U0_n_2776}),
+        .buff1_reg__1_21({U0_n_2857,U0_n_2858,U0_n_2859,U0_n_2860}),
+        .buff1_reg__1_22({U0_n_2941,U0_n_2942,U0_n_2943,U0_n_2944}),
+        .buff1_reg__1_23({U0_n_3025,U0_n_3026,U0_n_3027,U0_n_3028}),
+        .buff1_reg__1_3({U0_n_1781,U0_n_1782,U0_n_1783,U0_n_1784}),
+        .buff1_reg__1_4({U0_n_1865,U0_n_1866,U0_n_1867,U0_n_1868}),
+        .buff1_reg__1_5({U0_n_1949,U0_n_1950,U0_n_1951,U0_n_1952}),
+        .buff1_reg__1_6({U0_n_2033,U0_n_2034,U0_n_2035,U0_n_2036}),
+        .buff1_reg__1_7({U0_n_2117,U0_n_2118,U0_n_2119,U0_n_2120}),
+        .buff1_reg__1_8({U0_n_2201,U0_n_2202,U0_n_2203,U0_n_2204}),
+        .buff1_reg__1_9({U0_n_2285,U0_n_2286,U0_n_2287,U0_n_2288}),
         .buff1_reg__2({U0_n_17,U0_n_18,U0_n_19,U0_n_20,U0_n_21,U0_n_22,U0_n_23,U0_n_24,U0_n_25,U0_n_26,U0_n_27,U0_n_28,U0_n_29,U0_n_30,U0_n_31,U0_n_32,U0_n_33,U0_n_34,U0_n_35}),
         .buff1_reg__2_0({U0_n_100,U0_n_101,U0_n_102,U0_n_103,U0_n_104,U0_n_105,U0_n_106,U0_n_107,U0_n_108,U0_n_109,U0_n_110,U0_n_111,U0_n_112,U0_n_113,U0_n_114,U0_n_115,U0_n_116,U0_n_117,U0_n_118}),
         .buff1_reg__2_1({U0_n_119,U0_n_120,U0_n_121,U0_n_122}),
         .buff1_reg__2_10({U0_n_515,U0_n_516,U0_n_517,U0_n_518,U0_n_519,U0_n_520,U0_n_521,U0_n_522,U0_n_523,U0_n_524,U0_n_525,U0_n_526,U0_n_527,U0_n_528,U0_n_529,U0_n_530,U0_n_531,U0_n_532,U0_n_533}),
-        .buff1_reg__2_100({U0_n_2622,U0_n_2623,U0_n_2624,U0_n_2625}),
-        .buff1_reg__2_101({U0_n_2626,U0_n_2627,U0_n_2628,U0_n_2629}),
-        .buff1_reg__2_102({U0_n_2630,U0_n_2631,U0_n_2632,U0_n_2633}),
-        .buff1_reg__2_103({U0_n_2634,U0_n_2635,U0_n_2636,U0_n_2637}),
-        .buff1_reg__2_104(U0_n_2698),
-        .buff1_reg__2_105({U0_n_2703,U0_n_2704,U0_n_2705}),
-        .buff1_reg__2_106({U0_n_2706,U0_n_2707,U0_n_2708,U0_n_2709}),
-        .buff1_reg__2_107({U0_n_2710,U0_n_2711,U0_n_2712,U0_n_2713}),
-        .buff1_reg__2_108({U0_n_2714,U0_n_2715,U0_n_2716,U0_n_2717}),
-        .buff1_reg__2_109({U0_n_2718,U0_n_2719,U0_n_2720,U0_n_2721}),
+        .buff1_reg__2_100({U0_n_2612,U0_n_2613,U0_n_2614,U0_n_2615}),
+        .buff1_reg__2_101({U0_n_2616,U0_n_2617,U0_n_2618,U0_n_2619}),
+        .buff1_reg__2_102({U0_n_2620,U0_n_2621,U0_n_2622,U0_n_2623}),
+        .buff1_reg__2_103({U0_n_2624,U0_n_2625,U0_n_2626,U0_n_2627}),
+        .buff1_reg__2_104(U0_n_2688),
+        .buff1_reg__2_105({U0_n_2693,U0_n_2694,U0_n_2695}),
+        .buff1_reg__2_106({U0_n_2696,U0_n_2697,U0_n_2698,U0_n_2699}),
+        .buff1_reg__2_107({U0_n_2700,U0_n_2701,U0_n_2702,U0_n_2703}),
+        .buff1_reg__2_108({U0_n_2704,U0_n_2705,U0_n_2706,U0_n_2707}),
+        .buff1_reg__2_109({U0_n_2708,U0_n_2709,U0_n_2710,U0_n_2711}),
         .buff1_reg__2_11({U0_n_534,U0_n_535,U0_n_536,U0_n_537}),
-        .buff1_reg__2_110(U0_n_2782),
-        .buff1_reg__2_111({U0_n_2787,U0_n_2788,U0_n_2789}),
-        .buff1_reg__2_112({U0_n_2790,U0_n_2791,U0_n_2792,U0_n_2793}),
-        .buff1_reg__2_113({U0_n_2794,U0_n_2795,U0_n_2796,U0_n_2797}),
-        .buff1_reg__2_114({U0_n_2798,U0_n_2799,U0_n_2800,U0_n_2801}),
-        .buff1_reg__2_115({U0_n_2802,U0_n_2803,U0_n_2804,U0_n_2805}),
-        .buff1_reg__2_116(U0_n_2866),
-        .buff1_reg__2_117({U0_n_2871,U0_n_2872,U0_n_2873}),
-        .buff1_reg__2_118({U0_n_2874,U0_n_2875,U0_n_2876,U0_n_2877}),
-        .buff1_reg__2_119({U0_n_2878,U0_n_2879,U0_n_2880,U0_n_2881}),
+        .buff1_reg__2_110(U0_n_2772),
+        .buff1_reg__2_111({U0_n_2777,U0_n_2778,U0_n_2779}),
+        .buff1_reg__2_112({U0_n_2780,U0_n_2781,U0_n_2782,U0_n_2783}),
+        .buff1_reg__2_113({U0_n_2784,U0_n_2785,U0_n_2786,U0_n_2787}),
+        .buff1_reg__2_114({U0_n_2788,U0_n_2789,U0_n_2790,U0_n_2791}),
+        .buff1_reg__2_115({U0_n_2792,U0_n_2793,U0_n_2794,U0_n_2795}),
+        .buff1_reg__2_116(U0_n_2856),
+        .buff1_reg__2_117({U0_n_2861,U0_n_2862,U0_n_2863}),
+        .buff1_reg__2_118({U0_n_2864,U0_n_2865,U0_n_2866,U0_n_2867}),
+        .buff1_reg__2_119({U0_n_2868,U0_n_2869,U0_n_2870,U0_n_2871}),
         .buff1_reg__2_12({U0_n_590,U0_n_591,U0_n_592,U0_n_593,U0_n_594,U0_n_595,U0_n_596,U0_n_597,U0_n_598,U0_n_599,U0_n_600,U0_n_601,U0_n_602,U0_n_603,U0_n_604,U0_n_605,U0_n_606,U0_n_607,U0_n_608}),
-        .buff1_reg__2_120({U0_n_2882,U0_n_2883,U0_n_2884,U0_n_2885}),
-        .buff1_reg__2_121({U0_n_2886,U0_n_2887,U0_n_2888,U0_n_2889}),
-        .buff1_reg__2_122(U0_n_2950),
-        .buff1_reg__2_123({U0_n_2955,U0_n_2956,U0_n_2957}),
-        .buff1_reg__2_124({U0_n_2958,U0_n_2959,U0_n_2960,U0_n_2961}),
-        .buff1_reg__2_125({U0_n_2962,U0_n_2963,U0_n_2964,U0_n_2965}),
-        .buff1_reg__2_126({U0_n_2966,U0_n_2967,U0_n_2968,U0_n_2969}),
-        .buff1_reg__2_127({U0_n_2970,U0_n_2971,U0_n_2972,U0_n_2973}),
-        .buff1_reg__2_128(U0_n_3034),
-        .buff1_reg__2_129({U0_n_3039,U0_n_3040,U0_n_3041}),
+        .buff1_reg__2_120({U0_n_2872,U0_n_2873,U0_n_2874,U0_n_2875}),
+        .buff1_reg__2_121({U0_n_2876,U0_n_2877,U0_n_2878,U0_n_2879}),
+        .buff1_reg__2_122(U0_n_2940),
+        .buff1_reg__2_123({U0_n_2945,U0_n_2946,U0_n_2947}),
+        .buff1_reg__2_124({U0_n_2948,U0_n_2949,U0_n_2950,U0_n_2951}),
+        .buff1_reg__2_125({U0_n_2952,U0_n_2953,U0_n_2954,U0_n_2955}),
+        .buff1_reg__2_126({U0_n_2956,U0_n_2957,U0_n_2958,U0_n_2959}),
+        .buff1_reg__2_127({U0_n_2960,U0_n_2961,U0_n_2962,U0_n_2963}),
+        .buff1_reg__2_128(U0_n_3024),
+        .buff1_reg__2_129({U0_n_3029,U0_n_3030,U0_n_3031}),
         .buff1_reg__2_13({U0_n_618,U0_n_619,U0_n_620,U0_n_621,U0_n_622,U0_n_623,U0_n_624,U0_n_625,U0_n_626,U0_n_627,U0_n_628,U0_n_629,U0_n_630,U0_n_631,U0_n_632,U0_n_633,U0_n_634,U0_n_635,U0_n_636}),
-        .buff1_reg__2_130({U0_n_3042,U0_n_3043,U0_n_3044,U0_n_3045}),
-        .buff1_reg__2_131({U0_n_3046,U0_n_3047,U0_n_3048,U0_n_3049}),
-        .buff1_reg__2_132({U0_n_3050,U0_n_3051,U0_n_3052,U0_n_3053}),
-        .buff1_reg__2_133({U0_n_3054,U0_n_3055,U0_n_3056,U0_n_3057}),
+        .buff1_reg__2_130({U0_n_3032,U0_n_3033,U0_n_3034,U0_n_3035}),
+        .buff1_reg__2_131({U0_n_3036,U0_n_3037,U0_n_3038,U0_n_3039}),
+        .buff1_reg__2_132({U0_n_3040,U0_n_3041,U0_n_3042,U0_n_3043}),
+        .buff1_reg__2_133({U0_n_3044,U0_n_3045,U0_n_3046,U0_n_3047}),
         .buff1_reg__2_14({U0_n_646,U0_n_647,U0_n_648,U0_n_649,U0_n_650,U0_n_651,U0_n_652,U0_n_653,U0_n_654,U0_n_655,U0_n_656,U0_n_657,U0_n_658,U0_n_659,U0_n_660,U0_n_661,U0_n_662,U0_n_663,U0_n_664}),
         .buff1_reg__2_15({U0_n_674,U0_n_675,U0_n_676,U0_n_677,U0_n_678,U0_n_679,U0_n_680,U0_n_681,U0_n_682,U0_n_683,U0_n_684,U0_n_685,U0_n_686,U0_n_687,U0_n_688,U0_n_689,U0_n_690,U0_n_691,U0_n_692}),
         .buff1_reg__2_16({U0_n_702,U0_n_703,U0_n_704,U0_n_705,U0_n_706,U0_n_707,U0_n_708,U0_n_709,U0_n_710,U0_n_711,U0_n_712,U0_n_713,U0_n_714,U0_n_715,U0_n_716,U0_n_717,U0_n_718,U0_n_719,U0_n_720}),
@@ -4925,81 +4913,81 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .buff1_reg__2_29({U0_n_1097,U0_n_1098,U0_n_1099,U0_n_1100}),
         .buff1_reg__2_3({U0_n_202,U0_n_203,U0_n_204,U0_n_205}),
         .buff1_reg__2_30({U0_n_1128,U0_n_1129,U0_n_1130,U0_n_1131}),
-        .buff1_reg__2_31({U0_n_1195,U0_n_1196,U0_n_1197,U0_n_1198}),
-        .buff1_reg__2_32(U0_n_1618),
-        .buff1_reg__2_33({U0_n_1623,U0_n_1624,U0_n_1625}),
-        .buff1_reg__2_34({U0_n_1626,U0_n_1627,U0_n_1628,U0_n_1629}),
-        .buff1_reg__2_35({U0_n_1630,U0_n_1631,U0_n_1632,U0_n_1633}),
-        .buff1_reg__2_36({U0_n_1634,U0_n_1635,U0_n_1636,U0_n_1637}),
-        .buff1_reg__2_37({U0_n_1638,U0_n_1639,U0_n_1640,U0_n_1641}),
-        .buff1_reg__2_38(U0_n_1702),
-        .buff1_reg__2_39({U0_n_1707,U0_n_1708,U0_n_1709}),
+        .buff1_reg__2_31({U0_n_1191,U0_n_1192,U0_n_1193,U0_n_1194}),
+        .buff1_reg__2_32(U0_n_1612),
+        .buff1_reg__2_33({U0_n_1617,U0_n_1618,U0_n_1619}),
+        .buff1_reg__2_34({U0_n_1620,U0_n_1621,U0_n_1622,U0_n_1623}),
+        .buff1_reg__2_35({U0_n_1624,U0_n_1625,U0_n_1626,U0_n_1627}),
+        .buff1_reg__2_36({U0_n_1628,U0_n_1629,U0_n_1630,U0_n_1631}),
+        .buff1_reg__2_37({U0_n_1632,U0_n_1633,U0_n_1634,U0_n_1635}),
+        .buff1_reg__2_38(U0_n_1696),
+        .buff1_reg__2_39({U0_n_1701,U0_n_1702,U0_n_1703}),
         .buff1_reg__2_4({U0_n_266,U0_n_267,U0_n_268,U0_n_269,U0_n_270,U0_n_271,U0_n_272,U0_n_273,U0_n_274,U0_n_275,U0_n_276,U0_n_277,U0_n_278,U0_n_279,U0_n_280,U0_n_281,U0_n_282,U0_n_283,U0_n_284}),
-        .buff1_reg__2_40({U0_n_1710,U0_n_1711,U0_n_1712,U0_n_1713}),
-        .buff1_reg__2_41({U0_n_1714,U0_n_1715,U0_n_1716,U0_n_1717}),
-        .buff1_reg__2_42({U0_n_1718,U0_n_1719,U0_n_1720,U0_n_1721}),
-        .buff1_reg__2_43({U0_n_1722,U0_n_1723,U0_n_1724,U0_n_1725}),
-        .buff1_reg__2_44(U0_n_1786),
-        .buff1_reg__2_45({U0_n_1791,U0_n_1792,U0_n_1793}),
-        .buff1_reg__2_46({U0_n_1794,U0_n_1795,U0_n_1796,U0_n_1797}),
-        .buff1_reg__2_47({U0_n_1798,U0_n_1799,U0_n_1800,U0_n_1801}),
-        .buff1_reg__2_48({U0_n_1802,U0_n_1803,U0_n_1804,U0_n_1805}),
-        .buff1_reg__2_49({U0_n_1806,U0_n_1807,U0_n_1808,U0_n_1809}),
+        .buff1_reg__2_40({U0_n_1704,U0_n_1705,U0_n_1706,U0_n_1707}),
+        .buff1_reg__2_41({U0_n_1708,U0_n_1709,U0_n_1710,U0_n_1711}),
+        .buff1_reg__2_42({U0_n_1712,U0_n_1713,U0_n_1714,U0_n_1715}),
+        .buff1_reg__2_43({U0_n_1716,U0_n_1717,U0_n_1718,U0_n_1719}),
+        .buff1_reg__2_44(U0_n_1780),
+        .buff1_reg__2_45({U0_n_1785,U0_n_1786,U0_n_1787}),
+        .buff1_reg__2_46({U0_n_1788,U0_n_1789,U0_n_1790,U0_n_1791}),
+        .buff1_reg__2_47({U0_n_1792,U0_n_1793,U0_n_1794,U0_n_1795}),
+        .buff1_reg__2_48({U0_n_1796,U0_n_1797,U0_n_1798,U0_n_1799}),
+        .buff1_reg__2_49({U0_n_1800,U0_n_1801,U0_n_1802,U0_n_1803}),
         .buff1_reg__2_5({U0_n_285,U0_n_286,U0_n_287,U0_n_288}),
-        .buff1_reg__2_50(U0_n_1870),
-        .buff1_reg__2_51({U0_n_1875,U0_n_1876,U0_n_1877}),
-        .buff1_reg__2_52({U0_n_1878,U0_n_1879,U0_n_1880,U0_n_1881}),
-        .buff1_reg__2_53({U0_n_1882,U0_n_1883,U0_n_1884,U0_n_1885}),
-        .buff1_reg__2_54({U0_n_1886,U0_n_1887,U0_n_1888,U0_n_1889}),
-        .buff1_reg__2_55({U0_n_1890,U0_n_1891,U0_n_1892,U0_n_1893}),
-        .buff1_reg__2_56(U0_n_1954),
-        .buff1_reg__2_57({U0_n_1959,U0_n_1960,U0_n_1961}),
-        .buff1_reg__2_58({U0_n_1962,U0_n_1963,U0_n_1964,U0_n_1965}),
-        .buff1_reg__2_59({U0_n_1966,U0_n_1967,U0_n_1968,U0_n_1969}),
+        .buff1_reg__2_50(U0_n_1864),
+        .buff1_reg__2_51({U0_n_1869,U0_n_1870,U0_n_1871}),
+        .buff1_reg__2_52({U0_n_1872,U0_n_1873,U0_n_1874,U0_n_1875}),
+        .buff1_reg__2_53({U0_n_1876,U0_n_1877,U0_n_1878,U0_n_1879}),
+        .buff1_reg__2_54({U0_n_1880,U0_n_1881,U0_n_1882,U0_n_1883}),
+        .buff1_reg__2_55({U0_n_1884,U0_n_1885,U0_n_1886,U0_n_1887}),
+        .buff1_reg__2_56(U0_n_1948),
+        .buff1_reg__2_57({U0_n_1953,U0_n_1954,U0_n_1955}),
+        .buff1_reg__2_58({U0_n_1956,U0_n_1957,U0_n_1958,U0_n_1959}),
+        .buff1_reg__2_59({U0_n_1960,U0_n_1961,U0_n_1962,U0_n_1963}),
         .buff1_reg__2_6({U0_n_349,U0_n_350,U0_n_351,U0_n_352,U0_n_353,U0_n_354,U0_n_355,U0_n_356,U0_n_357,U0_n_358,U0_n_359,U0_n_360,U0_n_361,U0_n_362,U0_n_363,U0_n_364,U0_n_365,U0_n_366,U0_n_367}),
-        .buff1_reg__2_60({U0_n_1970,U0_n_1971,U0_n_1972,U0_n_1973}),
-        .buff1_reg__2_61({U0_n_1974,U0_n_1975,U0_n_1976,U0_n_1977}),
-        .buff1_reg__2_62(U0_n_2038),
-        .buff1_reg__2_63({U0_n_2043,U0_n_2044,U0_n_2045}),
-        .buff1_reg__2_64({U0_n_2046,U0_n_2047,U0_n_2048,U0_n_2049}),
-        .buff1_reg__2_65({U0_n_2050,U0_n_2051,U0_n_2052,U0_n_2053}),
-        .buff1_reg__2_66({U0_n_2054,U0_n_2055,U0_n_2056,U0_n_2057}),
-        .buff1_reg__2_67({U0_n_2058,U0_n_2059,U0_n_2060,U0_n_2061}),
-        .buff1_reg__2_68(U0_n_2122),
-        .buff1_reg__2_69({U0_n_2127,U0_n_2128,U0_n_2129}),
+        .buff1_reg__2_60({U0_n_1964,U0_n_1965,U0_n_1966,U0_n_1967}),
+        .buff1_reg__2_61({U0_n_1968,U0_n_1969,U0_n_1970,U0_n_1971}),
+        .buff1_reg__2_62(U0_n_2032),
+        .buff1_reg__2_63({U0_n_2037,U0_n_2038,U0_n_2039}),
+        .buff1_reg__2_64({U0_n_2040,U0_n_2041,U0_n_2042,U0_n_2043}),
+        .buff1_reg__2_65({U0_n_2044,U0_n_2045,U0_n_2046,U0_n_2047}),
+        .buff1_reg__2_66({U0_n_2048,U0_n_2049,U0_n_2050,U0_n_2051}),
+        .buff1_reg__2_67({U0_n_2052,U0_n_2053,U0_n_2054,U0_n_2055}),
+        .buff1_reg__2_68(U0_n_2116),
+        .buff1_reg__2_69({U0_n_2121,U0_n_2122,U0_n_2123}),
         .buff1_reg__2_7({U0_n_368,U0_n_369,U0_n_370,U0_n_371}),
-        .buff1_reg__2_70({U0_n_2130,U0_n_2131,U0_n_2132,U0_n_2133}),
-        .buff1_reg__2_71({U0_n_2134,U0_n_2135,U0_n_2136,U0_n_2137}),
-        .buff1_reg__2_72({U0_n_2138,U0_n_2139,U0_n_2140,U0_n_2141}),
-        .buff1_reg__2_73({U0_n_2142,U0_n_2143,U0_n_2144,U0_n_2145}),
-        .buff1_reg__2_74(U0_n_2206),
-        .buff1_reg__2_75({U0_n_2211,U0_n_2212,U0_n_2213}),
-        .buff1_reg__2_76({U0_n_2214,U0_n_2215,U0_n_2216,U0_n_2217}),
-        .buff1_reg__2_77({U0_n_2218,U0_n_2219,U0_n_2220,U0_n_2221}),
-        .buff1_reg__2_78({U0_n_2222,U0_n_2223,U0_n_2224,U0_n_2225}),
-        .buff1_reg__2_79({U0_n_2226,U0_n_2227,U0_n_2228,U0_n_2229}),
+        .buff1_reg__2_70({U0_n_2124,U0_n_2125,U0_n_2126,U0_n_2127}),
+        .buff1_reg__2_71({U0_n_2128,U0_n_2129,U0_n_2130,U0_n_2131}),
+        .buff1_reg__2_72({U0_n_2132,U0_n_2133,U0_n_2134,U0_n_2135}),
+        .buff1_reg__2_73({U0_n_2136,U0_n_2137,U0_n_2138,U0_n_2139}),
+        .buff1_reg__2_74(U0_n_2200),
+        .buff1_reg__2_75({U0_n_2205,U0_n_2206,U0_n_2207}),
+        .buff1_reg__2_76({U0_n_2208,U0_n_2209,U0_n_2210,U0_n_2211}),
+        .buff1_reg__2_77({U0_n_2212,U0_n_2213,U0_n_2214,U0_n_2215}),
+        .buff1_reg__2_78({U0_n_2216,U0_n_2217,U0_n_2218,U0_n_2219}),
+        .buff1_reg__2_79({U0_n_2220,U0_n_2221,U0_n_2222,U0_n_2223}),
         .buff1_reg__2_8({U0_n_432,U0_n_433,U0_n_434,U0_n_435,U0_n_436,U0_n_437,U0_n_438,U0_n_439,U0_n_440,U0_n_441,U0_n_442,U0_n_443,U0_n_444,U0_n_445,U0_n_446,U0_n_447,U0_n_448,U0_n_449,U0_n_450}),
-        .buff1_reg__2_80(U0_n_2290),
-        .buff1_reg__2_81({U0_n_2295,U0_n_2296,U0_n_2297}),
-        .buff1_reg__2_82({U0_n_2298,U0_n_2299,U0_n_2300,U0_n_2301}),
-        .buff1_reg__2_83({U0_n_2302,U0_n_2303,U0_n_2304,U0_n_2305}),
-        .buff1_reg__2_84({U0_n_2306,U0_n_2307,U0_n_2308,U0_n_2309}),
-        .buff1_reg__2_85({U0_n_2310,U0_n_2311,U0_n_2312,U0_n_2313}),
-        .buff1_reg__2_86(U0_n_2446),
-        .buff1_reg__2_87({U0_n_2451,U0_n_2452,U0_n_2453}),
-        .buff1_reg__2_88({U0_n_2454,U0_n_2455,U0_n_2456,U0_n_2457}),
-        .buff1_reg__2_89({U0_n_2458,U0_n_2459,U0_n_2460,U0_n_2461}),
+        .buff1_reg__2_80(U0_n_2284),
+        .buff1_reg__2_81({U0_n_2289,U0_n_2290,U0_n_2291}),
+        .buff1_reg__2_82({U0_n_2292,U0_n_2293,U0_n_2294,U0_n_2295}),
+        .buff1_reg__2_83({U0_n_2296,U0_n_2297,U0_n_2298,U0_n_2299}),
+        .buff1_reg__2_84({U0_n_2300,U0_n_2301,U0_n_2302,U0_n_2303}),
+        .buff1_reg__2_85({U0_n_2304,U0_n_2305,U0_n_2306,U0_n_2307}),
+        .buff1_reg__2_86(U0_n_2436),
+        .buff1_reg__2_87({U0_n_2441,U0_n_2442,U0_n_2443}),
+        .buff1_reg__2_88({U0_n_2444,U0_n_2445,U0_n_2446,U0_n_2447}),
+        .buff1_reg__2_89({U0_n_2448,U0_n_2449,U0_n_2450,U0_n_2451}),
         .buff1_reg__2_9({U0_n_451,U0_n_452,U0_n_453,U0_n_454}),
-        .buff1_reg__2_90({U0_n_2462,U0_n_2463,U0_n_2464,U0_n_2465}),
-        .buff1_reg__2_91({U0_n_2466,U0_n_2467,U0_n_2468,U0_n_2469}),
-        .buff1_reg__2_92(U0_n_2530),
-        .buff1_reg__2_93({U0_n_2535,U0_n_2536,U0_n_2537}),
-        .buff1_reg__2_94({U0_n_2538,U0_n_2539,U0_n_2540,U0_n_2541}),
-        .buff1_reg__2_95({U0_n_2542,U0_n_2543,U0_n_2544,U0_n_2545}),
-        .buff1_reg__2_96({U0_n_2546,U0_n_2547,U0_n_2548,U0_n_2549}),
-        .buff1_reg__2_97({U0_n_2550,U0_n_2551,U0_n_2552,U0_n_2553}),
-        .buff1_reg__2_98(U0_n_2614),
-        .buff1_reg__2_99({U0_n_2619,U0_n_2620,U0_n_2621}),
+        .buff1_reg__2_90({U0_n_2452,U0_n_2453,U0_n_2454,U0_n_2455}),
+        .buff1_reg__2_91({U0_n_2456,U0_n_2457,U0_n_2458,U0_n_2459}),
+        .buff1_reg__2_92(U0_n_2520),
+        .buff1_reg__2_93({U0_n_2525,U0_n_2526,U0_n_2527}),
+        .buff1_reg__2_94({U0_n_2528,U0_n_2529,U0_n_2530,U0_n_2531}),
+        .buff1_reg__2_95({U0_n_2532,U0_n_2533,U0_n_2534,U0_n_2535}),
+        .buff1_reg__2_96({U0_n_2536,U0_n_2537,U0_n_2538,U0_n_2539}),
+        .buff1_reg__2_97({U0_n_2540,U0_n_2541,U0_n_2542,U0_n_2543}),
+        .buff1_reg__2_98(U0_n_2604),
+        .buff1_reg__2_99({U0_n_2609,U0_n_2610,U0_n_2611}),
         .\buff2_reg[108] (\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 ),
         .\buff2_reg[108]_0 (\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 ),
         .\buff2_reg[108]_1 (\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 ),
@@ -5032,8 +5020,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .\buff2_reg[120]_3 (\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[116]_i_1__3_n_0 ),
         .\buff2_reg[120]_4 (\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[116]_i_1__4_n_0 ),
         .\buff2_reg[120]_5 (\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[116]_i_1__5_n_0 ),
-        .\buff2_reg[96] (\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 ),
-        .\buff2_reg[97] (\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_0 ),
+        .\buff2_reg[92] (\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 ),
+        .\buff2_reg[95] (\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0 ),
         .f(f),
         .sinc(sinc),
         .vout_a(vout_a),
@@ -5055,7 +5043,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_669,U0_n_670,U0_n_671,U0_n_672}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1250,U0_n_1251,U0_n_1252,U0_n_1253}));
+        .S({U0_n_1246,U0_n_1247,U0_n_1248,U0_n_1249}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5063,7 +5051,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_665,U0_n_666,U0_n_667,U0_n_668}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1254,U0_n_1255,U0_n_1256,U0_n_1257}));
+        .S({U0_n_1250,U0_n_1251,U0_n_1252,U0_n_1253}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5071,7 +5059,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_689,U0_n_690,U0_n_691,1'b0}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_1623,U0_n_1624,U0_n_1625,U0_n_692}));
+        .S({U0_n_1617,U0_n_1618,U0_n_1619,U0_n_692}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5079,7 +5067,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_685,U0_n_686,U0_n_687,U0_n_688}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_1626,U0_n_1627,U0_n_1628,U0_n_1629}));
+        .S({U0_n_1620,U0_n_1621,U0_n_1622,U0_n_1623}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5087,7 +5075,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_681,U0_n_682,U0_n_683,U0_n_684}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_1630,U0_n_1631,U0_n_1632,U0_n_1633}));
+        .S({U0_n_1624,U0_n_1625,U0_n_1626,U0_n_1627}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -5095,37 +5083,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_677,U0_n_678,U0_n_679,U0_n_680}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_1634,U0_n_1635,U0_n_1636,U0_n_1637}));
+        .S({U0_n_1628,U0_n_1629,U0_n_1630,U0_n_1631}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1618,U0_n_674,U0_n_675,U0_n_676}),
+        .DI({U0_n_1612,U0_n_674,U0_n_675,U0_n_676}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_1614,U0_n_1615,U0_n_1616,U0_n_1617}));
+        .S({U0_n_1608,U0_n_1609,U0_n_1610,U0_n_1611}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1682,U0_n_1683,U0_n_1684,U0_n_1685}),
+        .DI({U0_n_1676,U0_n_1677,U0_n_1678,U0_n_1679}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_1686,U0_n_1687,U0_n_1688,U0_n_1689}));
+        .S({U0_n_1680,U0_n_1681,U0_n_1682,U0_n_1683}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1690,U0_n_1691,U0_n_1692,U0_n_1693}),
+        .DI({U0_n_1684,U0_n_1685,U0_n_1686,U0_n_1687}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_1694,U0_n_1695,U0_n_1696,U0_n_1697}));
+        .S({U0_n_1688,U0_n_1689,U0_n_1690,U0_n_1691}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1638,U0_n_1639,U0_n_1640,U0_n_1641}),
+        .DI({U0_n_1632,U0_n_1633,U0_n_1634,U0_n_1635}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_973,U0_n_974,U0_n_975,U0_n_976}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -5135,31 +5123,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_977,U0_n_978,U0_n_979,U0_n_980}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_1619,U0_n_1620,U0_n_1621,U0_n_1622}));
+        .S({U0_n_1613,U0_n_1614,U0_n_1615,U0_n_1616}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1646,U0_n_1647,U0_n_1648,U0_n_1649}),
+        .DI({U0_n_1640,U0_n_1641,U0_n_1642,U0_n_1643}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_1642,U0_n_1643,U0_n_1644,U0_n_1645}));
+        .S({U0_n_1636,U0_n_1637,U0_n_1638,U0_n_1639}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1654,U0_n_1655,U0_n_1656,U0_n_1657}),
+        .DI({U0_n_1648,U0_n_1649,U0_n_1650,U0_n_1651}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_1650,U0_n_1651,U0_n_1652,U0_n_1653}));
+        .S({U0_n_1644,U0_n_1645,U0_n_1646,U0_n_1647}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1662,U0_n_1663,U0_n_1664,U0_n_1665}),
+        .DI({U0_n_1656,U0_n_1657,U0_n_1658,U0_n_1659}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_1658,U0_n_1659,U0_n_1660,U0_n_1661}));
+        .S({U0_n_1652,U0_n_1653,U0_n_1654,U0_n_1655}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -5167,7 +5155,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_981,U0_n_982,U0_n_983,U0_n_984}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_1666,U0_n_1667,U0_n_1668,U0_n_1669}));
+        .S({U0_n_1660,U0_n_1661,U0_n_1662,U0_n_1663}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -5175,7 +5163,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_985,U0_n_986,U0_n_987,U0_n_988}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_1670,U0_n_1671,U0_n_1672,U0_n_1673}));
+        .S({U0_n_1664,U0_n_1665,U0_n_1666,U0_n_1667}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -5183,7 +5171,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_989,U0_n_990,U0_n_991,U0_n_992}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_1674,U0_n_1675,U0_n_1676,U0_n_1677}));
+        .S({U0_n_1668,U0_n_1669,U0_n_1670,U0_n_1671}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -5191,7 +5179,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_993,U0_n_994,U0_n_995,U0_n_996}),
         .O(\mul_50s_64s_112_5_1_U10/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_1678,U0_n_1679,U0_n_1680,U0_n_1681}));
+        .S({U0_n_1672,U0_n_1673,U0_n_1674,U0_n_1675}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -5207,7 +5195,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_725,U0_n_726,U0_n_727,U0_n_728}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1266,U0_n_1267,U0_n_1268,U0_n_1269}));
+        .S({U0_n_1262,U0_n_1263,U0_n_1264,U0_n_1265}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5215,7 +5203,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_721,U0_n_722,U0_n_723,U0_n_724}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1270,U0_n_1271,U0_n_1272,U0_n_1273}));
+        .S({U0_n_1266,U0_n_1267,U0_n_1268,U0_n_1269}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5223,7 +5211,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_745,U0_n_746,U0_n_747,1'b0}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_1707,U0_n_1708,U0_n_1709,U0_n_748}));
+        .S({U0_n_1701,U0_n_1702,U0_n_1703,U0_n_748}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5231,7 +5219,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_741,U0_n_742,U0_n_743,U0_n_744}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_1710,U0_n_1711,U0_n_1712,U0_n_1713}));
+        .S({U0_n_1704,U0_n_1705,U0_n_1706,U0_n_1707}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5239,7 +5227,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_737,U0_n_738,U0_n_739,U0_n_740}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_1714,U0_n_1715,U0_n_1716,U0_n_1717}));
+        .S({U0_n_1708,U0_n_1709,U0_n_1710,U0_n_1711}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -5247,37 +5235,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_733,U0_n_734,U0_n_735,U0_n_736}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_1718,U0_n_1719,U0_n_1720,U0_n_1721}));
+        .S({U0_n_1712,U0_n_1713,U0_n_1714,U0_n_1715}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1702,U0_n_730,U0_n_731,U0_n_732}),
+        .DI({U0_n_1696,U0_n_730,U0_n_731,U0_n_732}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_1698,U0_n_1699,U0_n_1700,U0_n_1701}));
+        .S({U0_n_1692,U0_n_1693,U0_n_1694,U0_n_1695}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1766,U0_n_1767,U0_n_1768,U0_n_1769}),
+        .DI({U0_n_1760,U0_n_1761,U0_n_1762,U0_n_1763}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_1770,U0_n_1771,U0_n_1772,U0_n_1773}));
+        .S({U0_n_1764,U0_n_1765,U0_n_1766,U0_n_1767}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1774,U0_n_1775,U0_n_1776,U0_n_1777}),
+        .DI({U0_n_1768,U0_n_1769,U0_n_1770,U0_n_1771}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_1778,U0_n_1779,U0_n_1780,U0_n_1781}));
+        .S({U0_n_1772,U0_n_1773,U0_n_1774,U0_n_1775}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1722,U0_n_1723,U0_n_1724,U0_n_1725}),
+        .DI({U0_n_1716,U0_n_1717,U0_n_1718,U0_n_1719}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_1035,U0_n_1036,U0_n_1037,U0_n_1038}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -5287,31 +5275,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1039,U0_n_1040,U0_n_1041,U0_n_1042}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_1703,U0_n_1704,U0_n_1705,U0_n_1706}));
+        .S({U0_n_1697,U0_n_1698,U0_n_1699,U0_n_1700}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1730,U0_n_1731,U0_n_1732,U0_n_1733}),
+        .DI({U0_n_1724,U0_n_1725,U0_n_1726,U0_n_1727}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_1726,U0_n_1727,U0_n_1728,U0_n_1729}));
+        .S({U0_n_1720,U0_n_1721,U0_n_1722,U0_n_1723}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1738,U0_n_1739,U0_n_1740,U0_n_1741}),
+        .DI({U0_n_1732,U0_n_1733,U0_n_1734,U0_n_1735}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_1734,U0_n_1735,U0_n_1736,U0_n_1737}));
+        .S({U0_n_1728,U0_n_1729,U0_n_1730,U0_n_1731}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1746,U0_n_1747,U0_n_1748,U0_n_1749}),
+        .DI({U0_n_1740,U0_n_1741,U0_n_1742,U0_n_1743}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_1742,U0_n_1743,U0_n_1744,U0_n_1745}));
+        .S({U0_n_1736,U0_n_1737,U0_n_1738,U0_n_1739}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -5319,7 +5307,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1043,U0_n_1044,U0_n_1045,U0_n_1046}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_1750,U0_n_1751,U0_n_1752,U0_n_1753}));
+        .S({U0_n_1744,U0_n_1745,U0_n_1746,U0_n_1747}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -5327,7 +5315,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1047,U0_n_1048,U0_n_1049,U0_n_1050}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_1754,U0_n_1755,U0_n_1756,U0_n_1757}));
+        .S({U0_n_1748,U0_n_1749,U0_n_1750,U0_n_1751}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -5335,7 +5323,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1051,U0_n_1052,U0_n_1053,U0_n_1054}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_1758,U0_n_1759,U0_n_1760,U0_n_1761}));
+        .S({U0_n_1752,U0_n_1753,U0_n_1754,U0_n_1755}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -5343,7 +5331,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1055,U0_n_1056,U0_n_1057,U0_n_1058}),
         .O(\mul_50s_64s_112_5_1_U11/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_1762,U0_n_1763,U0_n_1764,U0_n_1765}));
+        .S({U0_n_1756,U0_n_1757,U0_n_1758,U0_n_1759}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -5359,7 +5347,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_697,U0_n_698,U0_n_699,U0_n_700}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1258,U0_n_1259,U0_n_1260,U0_n_1261}));
+        .S({U0_n_1254,U0_n_1255,U0_n_1256,U0_n_1257}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5367,7 +5355,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_693,U0_n_694,U0_n_695,U0_n_696}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1262,U0_n_1263,U0_n_1264,U0_n_1265}));
+        .S({U0_n_1258,U0_n_1259,U0_n_1260,U0_n_1261}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5375,7 +5363,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_717,U0_n_718,U0_n_719,1'b0}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_1791,U0_n_1792,U0_n_1793,U0_n_720}));
+        .S({U0_n_1785,U0_n_1786,U0_n_1787,U0_n_720}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5383,7 +5371,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_713,U0_n_714,U0_n_715,U0_n_716}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_1794,U0_n_1795,U0_n_1796,U0_n_1797}));
+        .S({U0_n_1788,U0_n_1789,U0_n_1790,U0_n_1791}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5391,7 +5379,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_709,U0_n_710,U0_n_711,U0_n_712}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_1798,U0_n_1799,U0_n_1800,U0_n_1801}));
+        .S({U0_n_1792,U0_n_1793,U0_n_1794,U0_n_1795}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -5399,37 +5387,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_705,U0_n_706,U0_n_707,U0_n_708}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_1802,U0_n_1803,U0_n_1804,U0_n_1805}));
+        .S({U0_n_1796,U0_n_1797,U0_n_1798,U0_n_1799}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1786,U0_n_702,U0_n_703,U0_n_704}),
+        .DI({U0_n_1780,U0_n_702,U0_n_703,U0_n_704}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_1782,U0_n_1783,U0_n_1784,U0_n_1785}));
+        .S({U0_n_1776,U0_n_1777,U0_n_1778,U0_n_1779}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1850,U0_n_1851,U0_n_1852,U0_n_1853}),
+        .DI({U0_n_1844,U0_n_1845,U0_n_1846,U0_n_1847}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_1854,U0_n_1855,U0_n_1856,U0_n_1857}));
+        .S({U0_n_1848,U0_n_1849,U0_n_1850,U0_n_1851}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1858,U0_n_1859,U0_n_1860,U0_n_1861}),
+        .DI({U0_n_1852,U0_n_1853,U0_n_1854,U0_n_1855}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_1862,U0_n_1863,U0_n_1864,U0_n_1865}));
+        .S({U0_n_1856,U0_n_1857,U0_n_1858,U0_n_1859}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1806,U0_n_1807,U0_n_1808,U0_n_1809}),
+        .DI({U0_n_1800,U0_n_1801,U0_n_1802,U0_n_1803}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_1004,U0_n_1005,U0_n_1006,U0_n_1007}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -5439,31 +5427,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1008,U0_n_1009,U0_n_1010,U0_n_1011}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_1787,U0_n_1788,U0_n_1789,U0_n_1790}));
+        .S({U0_n_1781,U0_n_1782,U0_n_1783,U0_n_1784}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1814,U0_n_1815,U0_n_1816,U0_n_1817}),
+        .DI({U0_n_1808,U0_n_1809,U0_n_1810,U0_n_1811}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_1810,U0_n_1811,U0_n_1812,U0_n_1813}));
+        .S({U0_n_1804,U0_n_1805,U0_n_1806,U0_n_1807}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1822,U0_n_1823,U0_n_1824,U0_n_1825}),
+        .DI({U0_n_1816,U0_n_1817,U0_n_1818,U0_n_1819}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_1818,U0_n_1819,U0_n_1820,U0_n_1821}));
+        .S({U0_n_1812,U0_n_1813,U0_n_1814,U0_n_1815}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1830,U0_n_1831,U0_n_1832,U0_n_1833}),
+        .DI({U0_n_1824,U0_n_1825,U0_n_1826,U0_n_1827}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_1826,U0_n_1827,U0_n_1828,U0_n_1829}));
+        .S({U0_n_1820,U0_n_1821,U0_n_1822,U0_n_1823}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -5471,7 +5459,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1012,U0_n_1013,U0_n_1014,U0_n_1015}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_1834,U0_n_1835,U0_n_1836,U0_n_1837}));
+        .S({U0_n_1828,U0_n_1829,U0_n_1830,U0_n_1831}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -5479,7 +5467,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1016,U0_n_1017,U0_n_1018,U0_n_1019}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_1838,U0_n_1839,U0_n_1840,U0_n_1841}));
+        .S({U0_n_1832,U0_n_1833,U0_n_1834,U0_n_1835}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -5487,7 +5475,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1020,U0_n_1021,U0_n_1022,U0_n_1023}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_1842,U0_n_1843,U0_n_1844,U0_n_1845}));
+        .S({U0_n_1836,U0_n_1837,U0_n_1838,U0_n_1839}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -5495,7 +5483,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1024,U0_n_1025,U0_n_1026,U0_n_1027}),
         .O(\mul_50s_64s_112_5_1_U12/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_1846,U0_n_1847,U0_n_1848,U0_n_1849}));
+        .S({U0_n_1840,U0_n_1841,U0_n_1842,U0_n_1843}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -5511,7 +5499,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_753,U0_n_754,U0_n_755,U0_n_756}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1274,U0_n_1275,U0_n_1276,U0_n_1277}));
+        .S({U0_n_1270,U0_n_1271,U0_n_1272,U0_n_1273}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5519,7 +5507,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_749,U0_n_750,U0_n_751,U0_n_752}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1278,U0_n_1279,U0_n_1280,U0_n_1281}));
+        .S({U0_n_1274,U0_n_1275,U0_n_1276,U0_n_1277}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5527,7 +5515,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_773,U0_n_774,U0_n_775,1'b0}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_1875,U0_n_1876,U0_n_1877,U0_n_776}));
+        .S({U0_n_1869,U0_n_1870,U0_n_1871,U0_n_776}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5535,7 +5523,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_769,U0_n_770,U0_n_771,U0_n_772}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_1878,U0_n_1879,U0_n_1880,U0_n_1881}));
+        .S({U0_n_1872,U0_n_1873,U0_n_1874,U0_n_1875}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5543,7 +5531,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_765,U0_n_766,U0_n_767,U0_n_768}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_1882,U0_n_1883,U0_n_1884,U0_n_1885}));
+        .S({U0_n_1876,U0_n_1877,U0_n_1878,U0_n_1879}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -5551,37 +5539,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_761,U0_n_762,U0_n_763,U0_n_764}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_1886,U0_n_1887,U0_n_1888,U0_n_1889}));
+        .S({U0_n_1880,U0_n_1881,U0_n_1882,U0_n_1883}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1870,U0_n_758,U0_n_759,U0_n_760}),
+        .DI({U0_n_1864,U0_n_758,U0_n_759,U0_n_760}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_1866,U0_n_1867,U0_n_1868,U0_n_1869}));
+        .S({U0_n_1860,U0_n_1861,U0_n_1862,U0_n_1863}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1934,U0_n_1935,U0_n_1936,U0_n_1937}),
+        .DI({U0_n_1928,U0_n_1929,U0_n_1930,U0_n_1931}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_1938,U0_n_1939,U0_n_1940,U0_n_1941}));
+        .S({U0_n_1932,U0_n_1933,U0_n_1934,U0_n_1935}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1942,U0_n_1943,U0_n_1944,U0_n_1945}),
+        .DI({U0_n_1936,U0_n_1937,U0_n_1938,U0_n_1939}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_1946,U0_n_1947,U0_n_1948,U0_n_1949}));
+        .S({U0_n_1940,U0_n_1941,U0_n_1942,U0_n_1943}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1890,U0_n_1891,U0_n_1892,U0_n_1893}),
+        .DI({U0_n_1884,U0_n_1885,U0_n_1886,U0_n_1887}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_1066,U0_n_1067,U0_n_1068,U0_n_1069}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -5591,31 +5579,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1070,U0_n_1071,U0_n_1072,U0_n_1073}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_1871,U0_n_1872,U0_n_1873,U0_n_1874}));
+        .S({U0_n_1865,U0_n_1866,U0_n_1867,U0_n_1868}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1898,U0_n_1899,U0_n_1900,U0_n_1901}),
+        .DI({U0_n_1892,U0_n_1893,U0_n_1894,U0_n_1895}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_1894,U0_n_1895,U0_n_1896,U0_n_1897}));
+        .S({U0_n_1888,U0_n_1889,U0_n_1890,U0_n_1891}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1906,U0_n_1907,U0_n_1908,U0_n_1909}),
+        .DI({U0_n_1900,U0_n_1901,U0_n_1902,U0_n_1903}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_1902,U0_n_1903,U0_n_1904,U0_n_1905}));
+        .S({U0_n_1896,U0_n_1897,U0_n_1898,U0_n_1899}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1914,U0_n_1915,U0_n_1916,U0_n_1917}),
+        .DI({U0_n_1908,U0_n_1909,U0_n_1910,U0_n_1911}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_1910,U0_n_1911,U0_n_1912,U0_n_1913}));
+        .S({U0_n_1904,U0_n_1905,U0_n_1906,U0_n_1907}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -5623,7 +5611,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1074,U0_n_1075,U0_n_1076,U0_n_1077}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_1918,U0_n_1919,U0_n_1920,U0_n_1921}));
+        .S({U0_n_1912,U0_n_1913,U0_n_1914,U0_n_1915}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -5631,7 +5619,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1078,U0_n_1079,U0_n_1080,U0_n_1081}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_1922,U0_n_1923,U0_n_1924,U0_n_1925}));
+        .S({U0_n_1916,U0_n_1917,U0_n_1918,U0_n_1919}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -5639,7 +5627,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1082,U0_n_1083,U0_n_1084,U0_n_1085}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_1926,U0_n_1927,U0_n_1928,U0_n_1929}));
+        .S({U0_n_1920,U0_n_1921,U0_n_1922,U0_n_1923}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -5647,7 +5635,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1086,U0_n_1087,U0_n_1088,U0_n_1089}),
         .O(\mul_50s_64s_112_5_1_U13/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_1930,U0_n_1931,U0_n_1932,U0_n_1933}));
+        .S({U0_n_1924,U0_n_1925,U0_n_1926,U0_n_1927}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -5663,7 +5651,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_809,U0_n_810,U0_n_811,U0_n_812}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1290,U0_n_1291,U0_n_1292,U0_n_1293}));
+        .S({U0_n_1286,U0_n_1287,U0_n_1288,U0_n_1289}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5671,7 +5659,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_805,U0_n_806,U0_n_807,U0_n_808}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1294,U0_n_1295,U0_n_1296,U0_n_1297}));
+        .S({U0_n_1290,U0_n_1291,U0_n_1292,U0_n_1293}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5679,7 +5667,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_829,U0_n_830,U0_n_831,1'b0}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_1959,U0_n_1960,U0_n_1961,U0_n_832}));
+        .S({U0_n_1953,U0_n_1954,U0_n_1955,U0_n_832}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5687,7 +5675,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_825,U0_n_826,U0_n_827,U0_n_828}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_1962,U0_n_1963,U0_n_1964,U0_n_1965}));
+        .S({U0_n_1956,U0_n_1957,U0_n_1958,U0_n_1959}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5695,7 +5683,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_821,U0_n_822,U0_n_823,U0_n_824}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_1966,U0_n_1967,U0_n_1968,U0_n_1969}));
+        .S({U0_n_1960,U0_n_1961,U0_n_1962,U0_n_1963}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -5703,37 +5691,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_817,U0_n_818,U0_n_819,U0_n_820}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_1970,U0_n_1971,U0_n_1972,U0_n_1973}));
+        .S({U0_n_1964,U0_n_1965,U0_n_1966,U0_n_1967}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1954,U0_n_814,U0_n_815,U0_n_816}),
+        .DI({U0_n_1948,U0_n_814,U0_n_815,U0_n_816}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_1950,U0_n_1951,U0_n_1952,U0_n_1953}));
+        .S({U0_n_1944,U0_n_1945,U0_n_1946,U0_n_1947}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2018,U0_n_2019,U0_n_2020,U0_n_2021}),
+        .DI({U0_n_2012,U0_n_2013,U0_n_2014,U0_n_2015}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2022,U0_n_2023,U0_n_2024,U0_n_2025}));
+        .S({U0_n_2016,U0_n_2017,U0_n_2018,U0_n_2019}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2026,U0_n_2027,U0_n_2028,U0_n_2029}),
+        .DI({U0_n_2020,U0_n_2021,U0_n_2022,U0_n_2023}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2030,U0_n_2031,U0_n_2032,U0_n_2033}));
+        .S({U0_n_2024,U0_n_2025,U0_n_2026,U0_n_2027}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1974,U0_n_1975,U0_n_1976,U0_n_1977}),
+        .DI({U0_n_1968,U0_n_1969,U0_n_1970,U0_n_1971}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_1128,U0_n_1129,U0_n_1130,U0_n_1131}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -5743,31 +5731,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1132,U0_n_1133,U0_n_1134,U0_n_1135}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_1955,U0_n_1956,U0_n_1957,U0_n_1958}));
+        .S({U0_n_1949,U0_n_1950,U0_n_1951,U0_n_1952}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1982,U0_n_1983,U0_n_1984,U0_n_1985}),
+        .DI({U0_n_1976,U0_n_1977,U0_n_1978,U0_n_1979}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_1978,U0_n_1979,U0_n_1980,U0_n_1981}));
+        .S({U0_n_1972,U0_n_1973,U0_n_1974,U0_n_1975}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1990,U0_n_1991,U0_n_1992,U0_n_1993}),
+        .DI({U0_n_1984,U0_n_1985,U0_n_1986,U0_n_1987}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_1986,U0_n_1987,U0_n_1988,U0_n_1989}));
+        .S({U0_n_1980,U0_n_1981,U0_n_1982,U0_n_1983}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1998,U0_n_1999,U0_n_2000,U0_n_2001}),
+        .DI({U0_n_1992,U0_n_1993,U0_n_1994,U0_n_1995}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_1994,U0_n_1995,U0_n_1996,U0_n_1997}));
+        .S({U0_n_1988,U0_n_1989,U0_n_1990,U0_n_1991}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -5775,7 +5763,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1136,U0_n_1137,U0_n_1138,U0_n_1139}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2002,U0_n_2003,U0_n_2004,U0_n_2005}));
+        .S({U0_n_1996,U0_n_1997,U0_n_1998,U0_n_1999}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -5783,7 +5771,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1140,U0_n_1141,U0_n_1142,U0_n_1143}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2006,U0_n_2007,U0_n_2008,U0_n_2009}));
+        .S({U0_n_2000,U0_n_2001,U0_n_2002,U0_n_2003}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -5791,7 +5779,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1144,U0_n_1145,U0_n_1146,U0_n_1147}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2010,U0_n_2011,U0_n_2012,U0_n_2013}));
+        .S({U0_n_2004,U0_n_2005,U0_n_2006,U0_n_2007}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -5799,7 +5787,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1148,U0_n_1149,U0_n_1150,U0_n_1151}),
         .O(\mul_50s_64s_112_5_1_U14/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2014,U0_n_2015,U0_n_2016,U0_n_2017}));
+        .S({U0_n_2008,U0_n_2009,U0_n_2010,U0_n_2011}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -5815,7 +5803,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_781,U0_n_782,U0_n_783,U0_n_784}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1282,U0_n_1283,U0_n_1284,U0_n_1285}));
+        .S({U0_n_1278,U0_n_1279,U0_n_1280,U0_n_1281}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5823,7 +5811,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_777,U0_n_778,U0_n_779,U0_n_780}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1286,U0_n_1287,U0_n_1288,U0_n_1289}));
+        .S({U0_n_1282,U0_n_1283,U0_n_1284,U0_n_1285}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5831,7 +5819,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_801,U0_n_802,U0_n_803,1'b0}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2043,U0_n_2044,U0_n_2045,U0_n_804}));
+        .S({U0_n_2037,U0_n_2038,U0_n_2039,U0_n_804}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5839,7 +5827,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_797,U0_n_798,U0_n_799,U0_n_800}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2046,U0_n_2047,U0_n_2048,U0_n_2049}));
+        .S({U0_n_2040,U0_n_2041,U0_n_2042,U0_n_2043}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5847,7 +5835,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_793,U0_n_794,U0_n_795,U0_n_796}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2050,U0_n_2051,U0_n_2052,U0_n_2053}));
+        .S({U0_n_2044,U0_n_2045,U0_n_2046,U0_n_2047}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -5855,37 +5843,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_789,U0_n_790,U0_n_791,U0_n_792}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2054,U0_n_2055,U0_n_2056,U0_n_2057}));
+        .S({U0_n_2048,U0_n_2049,U0_n_2050,U0_n_2051}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2038,U0_n_786,U0_n_787,U0_n_788}),
+        .DI({U0_n_2032,U0_n_786,U0_n_787,U0_n_788}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2034,U0_n_2035,U0_n_2036,U0_n_2037}));
+        .S({U0_n_2028,U0_n_2029,U0_n_2030,U0_n_2031}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2102,U0_n_2103,U0_n_2104,U0_n_2105}),
+        .DI({U0_n_2096,U0_n_2097,U0_n_2098,U0_n_2099}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2106,U0_n_2107,U0_n_2108,U0_n_2109}));
+        .S({U0_n_2100,U0_n_2101,U0_n_2102,U0_n_2103}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2110,U0_n_2111,U0_n_2112,U0_n_2113}),
+        .DI({U0_n_2104,U0_n_2105,U0_n_2106,U0_n_2107}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2114,U0_n_2115,U0_n_2116,U0_n_2117}));
+        .S({U0_n_2108,U0_n_2109,U0_n_2110,U0_n_2111}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2058,U0_n_2059,U0_n_2060,U0_n_2061}),
+        .DI({U0_n_2052,U0_n_2053,U0_n_2054,U0_n_2055}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_1097,U0_n_1098,U0_n_1099,U0_n_1100}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -5895,31 +5883,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1101,U0_n_1102,U0_n_1103,U0_n_1104}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2039,U0_n_2040,U0_n_2041,U0_n_2042}));
+        .S({U0_n_2033,U0_n_2034,U0_n_2035,U0_n_2036}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2066,U0_n_2067,U0_n_2068,U0_n_2069}),
+        .DI({U0_n_2060,U0_n_2061,U0_n_2062,U0_n_2063}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2062,U0_n_2063,U0_n_2064,U0_n_2065}));
+        .S({U0_n_2056,U0_n_2057,U0_n_2058,U0_n_2059}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2074,U0_n_2075,U0_n_2076,U0_n_2077}),
+        .DI({U0_n_2068,U0_n_2069,U0_n_2070,U0_n_2071}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2070,U0_n_2071,U0_n_2072,U0_n_2073}));
+        .S({U0_n_2064,U0_n_2065,U0_n_2066,U0_n_2067}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2082,U0_n_2083,U0_n_2084,U0_n_2085}),
+        .DI({U0_n_2076,U0_n_2077,U0_n_2078,U0_n_2079}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2078,U0_n_2079,U0_n_2080,U0_n_2081}));
+        .S({U0_n_2072,U0_n_2073,U0_n_2074,U0_n_2075}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -5927,7 +5915,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1105,U0_n_1106,U0_n_1107,U0_n_1108}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2086,U0_n_2087,U0_n_2088,U0_n_2089}));
+        .S({U0_n_2080,U0_n_2081,U0_n_2082,U0_n_2083}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -5935,7 +5923,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1109,U0_n_1110,U0_n_1111,U0_n_1112}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2090,U0_n_2091,U0_n_2092,U0_n_2093}));
+        .S({U0_n_2084,U0_n_2085,U0_n_2086,U0_n_2087}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -5943,7 +5931,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1113,U0_n_1114,U0_n_1115,U0_n_1116}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2094,U0_n_2095,U0_n_2096,U0_n_2097}));
+        .S({U0_n_2088,U0_n_2089,U0_n_2090,U0_n_2091}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -5951,7 +5939,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_1117,U0_n_1118,U0_n_1119,U0_n_1120}),
         .O(\mul_50s_64s_112_5_1_U15/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2098,U0_n_2099,U0_n_2100,U0_n_2101}));
+        .S({U0_n_2092,U0_n_2093,U0_n_2094,U0_n_2095}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -5967,7 +5955,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_585,U0_n_586,U0_n_587,U0_n_588}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1226,U0_n_1227,U0_n_1228,U0_n_1229}));
+        .S({U0_n_1222,U0_n_1223,U0_n_1224,U0_n_1225}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -5975,7 +5963,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_581,U0_n_582,U0_n_583,U0_n_584}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1230,U0_n_1231,U0_n_1232,U0_n_1233}));
+        .S({U0_n_1226,U0_n_1227,U0_n_1228,U0_n_1229}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -5983,7 +5971,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_605,U0_n_606,U0_n_607,1'b0}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2127,U0_n_2128,U0_n_2129,U0_n_608}));
+        .S({U0_n_2121,U0_n_2122,U0_n_2123,U0_n_608}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -5991,7 +5979,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_601,U0_n_602,U0_n_603,U0_n_604}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2130,U0_n_2131,U0_n_2132,U0_n_2133}));
+        .S({U0_n_2124,U0_n_2125,U0_n_2126,U0_n_2127}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -5999,7 +5987,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_597,U0_n_598,U0_n_599,U0_n_600}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2134,U0_n_2135,U0_n_2136,U0_n_2137}));
+        .S({U0_n_2128,U0_n_2129,U0_n_2130,U0_n_2131}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -6007,37 +5995,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_593,U0_n_594,U0_n_595,U0_n_596}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2138,U0_n_2139,U0_n_2140,U0_n_2141}));
+        .S({U0_n_2132,U0_n_2133,U0_n_2134,U0_n_2135}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2122,U0_n_590,U0_n_591,U0_n_592}),
+        .DI({U0_n_2116,U0_n_590,U0_n_591,U0_n_592}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2118,U0_n_2119,U0_n_2120,U0_n_2121}));
+        .S({U0_n_2112,U0_n_2113,U0_n_2114,U0_n_2115}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2186,U0_n_2187,U0_n_2188,U0_n_2189}),
+        .DI({U0_n_2180,U0_n_2181,U0_n_2182,U0_n_2183}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2190,U0_n_2191,U0_n_2192,U0_n_2193}));
+        .S({U0_n_2184,U0_n_2185,U0_n_2186,U0_n_2187}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2194,U0_n_2195,U0_n_2196,U0_n_2197}),
+        .DI({U0_n_2188,U0_n_2189,U0_n_2190,U0_n_2191}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2198,U0_n_2199,U0_n_2200,U0_n_2201}));
+        .S({U0_n_2192,U0_n_2193,U0_n_2194,U0_n_2195}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2142,U0_n_2143,U0_n_2144,U0_n_2145}),
+        .DI({U0_n_2136,U0_n_2137,U0_n_2138,U0_n_2139}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_880,U0_n_881,U0_n_882,U0_n_883}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -6047,31 +6035,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_884,U0_n_885,U0_n_886,U0_n_887}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2123,U0_n_2124,U0_n_2125,U0_n_2126}));
+        .S({U0_n_2117,U0_n_2118,U0_n_2119,U0_n_2120}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2150,U0_n_2151,U0_n_2152,U0_n_2153}),
+        .DI({U0_n_2144,U0_n_2145,U0_n_2146,U0_n_2147}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2146,U0_n_2147,U0_n_2148,U0_n_2149}));
+        .S({U0_n_2140,U0_n_2141,U0_n_2142,U0_n_2143}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2158,U0_n_2159,U0_n_2160,U0_n_2161}),
+        .DI({U0_n_2152,U0_n_2153,U0_n_2154,U0_n_2155}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2154,U0_n_2155,U0_n_2156,U0_n_2157}));
+        .S({U0_n_2148,U0_n_2149,U0_n_2150,U0_n_2151}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2166,U0_n_2167,U0_n_2168,U0_n_2169}),
+        .DI({U0_n_2160,U0_n_2161,U0_n_2162,U0_n_2163}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2162,U0_n_2163,U0_n_2164,U0_n_2165}));
+        .S({U0_n_2156,U0_n_2157,U0_n_2158,U0_n_2159}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -6079,7 +6067,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_888,U0_n_889,U0_n_890,U0_n_891}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2170,U0_n_2171,U0_n_2172,U0_n_2173}));
+        .S({U0_n_2164,U0_n_2165,U0_n_2166,U0_n_2167}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -6087,7 +6075,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_892,U0_n_893,U0_n_894,U0_n_895}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2174,U0_n_2175,U0_n_2176,U0_n_2177}));
+        .S({U0_n_2168,U0_n_2169,U0_n_2170,U0_n_2171}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -6095,7 +6083,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_896,U0_n_897,U0_n_898,U0_n_899}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2178,U0_n_2179,U0_n_2180,U0_n_2181}));
+        .S({U0_n_2172,U0_n_2173,U0_n_2174,U0_n_2175}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -6103,7 +6091,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_900,U0_n_901,U0_n_902,U0_n_903}),
         .O(\mul_50s_64s_112_5_1_U7/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2182,U0_n_2183,U0_n_2184,U0_n_2185}));
+        .S({U0_n_2176,U0_n_2177,U0_n_2178,U0_n_2179}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -6119,7 +6107,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_641,U0_n_642,U0_n_643,U0_n_644}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1242,U0_n_1243,U0_n_1244,U0_n_1245}));
+        .S({U0_n_1238,U0_n_1239,U0_n_1240,U0_n_1241}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -6127,7 +6115,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_637,U0_n_638,U0_n_639,U0_n_640}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1246,U0_n_1247,U0_n_1248,U0_n_1249}));
+        .S({U0_n_1242,U0_n_1243,U0_n_1244,U0_n_1245}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -6135,7 +6123,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_661,U0_n_662,U0_n_663,1'b0}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2211,U0_n_2212,U0_n_2213,U0_n_664}));
+        .S({U0_n_2205,U0_n_2206,U0_n_2207,U0_n_664}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -6143,7 +6131,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_657,U0_n_658,U0_n_659,U0_n_660}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2214,U0_n_2215,U0_n_2216,U0_n_2217}));
+        .S({U0_n_2208,U0_n_2209,U0_n_2210,U0_n_2211}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -6151,7 +6139,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_653,U0_n_654,U0_n_655,U0_n_656}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2218,U0_n_2219,U0_n_2220,U0_n_2221}));
+        .S({U0_n_2212,U0_n_2213,U0_n_2214,U0_n_2215}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -6159,37 +6147,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_649,U0_n_650,U0_n_651,U0_n_652}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2222,U0_n_2223,U0_n_2224,U0_n_2225}));
+        .S({U0_n_2216,U0_n_2217,U0_n_2218,U0_n_2219}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2206,U0_n_646,U0_n_647,U0_n_648}),
+        .DI({U0_n_2200,U0_n_646,U0_n_647,U0_n_648}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2202,U0_n_2203,U0_n_2204,U0_n_2205}));
+        .S({U0_n_2196,U0_n_2197,U0_n_2198,U0_n_2199}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2270,U0_n_2271,U0_n_2272,U0_n_2273}),
+        .DI({U0_n_2264,U0_n_2265,U0_n_2266,U0_n_2267}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2274,U0_n_2275,U0_n_2276,U0_n_2277}));
+        .S({U0_n_2268,U0_n_2269,U0_n_2270,U0_n_2271}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2278,U0_n_2279,U0_n_2280,U0_n_2281}),
+        .DI({U0_n_2272,U0_n_2273,U0_n_2274,U0_n_2275}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2282,U0_n_2283,U0_n_2284,U0_n_2285}));
+        .S({U0_n_2276,U0_n_2277,U0_n_2278,U0_n_2279}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2226,U0_n_2227,U0_n_2228,U0_n_2229}),
+        .DI({U0_n_2220,U0_n_2221,U0_n_2222,U0_n_2223}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_942,U0_n_943,U0_n_944,U0_n_945}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -6199,31 +6187,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_946,U0_n_947,U0_n_948,U0_n_949}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2207,U0_n_2208,U0_n_2209,U0_n_2210}));
+        .S({U0_n_2201,U0_n_2202,U0_n_2203,U0_n_2204}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2234,U0_n_2235,U0_n_2236,U0_n_2237}),
+        .DI({U0_n_2228,U0_n_2229,U0_n_2230,U0_n_2231}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2230,U0_n_2231,U0_n_2232,U0_n_2233}));
+        .S({U0_n_2224,U0_n_2225,U0_n_2226,U0_n_2227}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2242,U0_n_2243,U0_n_2244,U0_n_2245}),
+        .DI({U0_n_2236,U0_n_2237,U0_n_2238,U0_n_2239}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2238,U0_n_2239,U0_n_2240,U0_n_2241}));
+        .S({U0_n_2232,U0_n_2233,U0_n_2234,U0_n_2235}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2250,U0_n_2251,U0_n_2252,U0_n_2253}),
+        .DI({U0_n_2244,U0_n_2245,U0_n_2246,U0_n_2247}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2246,U0_n_2247,U0_n_2248,U0_n_2249}));
+        .S({U0_n_2240,U0_n_2241,U0_n_2242,U0_n_2243}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -6231,7 +6219,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_950,U0_n_951,U0_n_952,U0_n_953}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2254,U0_n_2255,U0_n_2256,U0_n_2257}));
+        .S({U0_n_2248,U0_n_2249,U0_n_2250,U0_n_2251}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -6239,7 +6227,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_954,U0_n_955,U0_n_956,U0_n_957}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2258,U0_n_2259,U0_n_2260,U0_n_2261}));
+        .S({U0_n_2252,U0_n_2253,U0_n_2254,U0_n_2255}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -6247,7 +6235,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_958,U0_n_959,U0_n_960,U0_n_961}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2262,U0_n_2263,U0_n_2264,U0_n_2265}));
+        .S({U0_n_2256,U0_n_2257,U0_n_2258,U0_n_2259}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -6255,7 +6243,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_962,U0_n_963,U0_n_964,U0_n_965}),
         .O(\mul_50s_64s_112_5_1_U8/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2266,U0_n_2267,U0_n_2268,U0_n_2269}));
+        .S({U0_n_2260,U0_n_2261,U0_n_2262,U0_n_2263}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[100]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1_n_0 ),
@@ -6271,7 +6259,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_613,U0_n_614,U0_n_615,U0_n_616}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1234,U0_n_1235,U0_n_1236,U0_n_1237}));
+        .S({U0_n_1230,U0_n_1231,U0_n_1232,U0_n_1233}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[108]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[104]_i_1_n_0 ),
@@ -6279,7 +6267,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_609,U0_n_610,U0_n_611,U0_n_612}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1238,U0_n_1239,U0_n_1240,U0_n_1241}));
+        .S({U0_n_1234,U0_n_1235,U0_n_1236,U0_n_1237}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1 
        (.CI(1'b0),
@@ -6287,7 +6275,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_633,U0_n_634,U0_n_635,1'b0}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2295,U0_n_2296,U0_n_2297,U0_n_636}));
+        .S({U0_n_2289,U0_n_2290,U0_n_2291,U0_n_636}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[36]_i_1_n_0 ),
@@ -6295,7 +6283,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_629,U0_n_630,U0_n_631,U0_n_632}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2298,U0_n_2299,U0_n_2300,U0_n_2301}));
+        .S({U0_n_2292,U0_n_2293,U0_n_2294,U0_n_2295}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[40]_i_1_n_0 ),
@@ -6303,7 +6291,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_625,U0_n_626,U0_n_627,U0_n_628}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2302,U0_n_2303,U0_n_2304,U0_n_2305}));
+        .S({U0_n_2296,U0_n_2297,U0_n_2298,U0_n_2299}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[44]_i_1_n_0 ),
@@ -6311,37 +6299,37 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_621,U0_n_622,U0_n_623,U0_n_624}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2306,U0_n_2307,U0_n_2308,U0_n_2309}));
+        .S({U0_n_2300,U0_n_2301,U0_n_2302,U0_n_2303}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2290,U0_n_618,U0_n_619,U0_n_620}),
+        .DI({U0_n_2284,U0_n_618,U0_n_619,U0_n_620}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2286,U0_n_2287,U0_n_2288,U0_n_2289}));
+        .S({U0_n_2280,U0_n_2281,U0_n_2282,U0_n_2283}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2354,U0_n_2355,U0_n_2356,U0_n_2357}),
+        .DI({U0_n_2348,U0_n_2349,U0_n_2350,U0_n_2351}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2358,U0_n_2359,U0_n_2360,U0_n_2361}));
+        .S({U0_n_2352,U0_n_2353,U0_n_2354,U0_n_2355}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2362,U0_n_2363,U0_n_2364,U0_n_2365}),
+        .DI({U0_n_2356,U0_n_2357,U0_n_2358,U0_n_2359}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2366,U0_n_2367,U0_n_2368,U0_n_2369}));
+        .S({U0_n_2360,U0_n_2361,U0_n_2362,U0_n_2363}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2310,U0_n_2311,U0_n_2312,U0_n_2313}),
+        .DI({U0_n_2304,U0_n_2305,U0_n_2306,U0_n_2307}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [64:61]),
         .S({U0_n_911,U0_n_912,U0_n_913,U0_n_914}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -6351,31 +6339,31 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_915,U0_n_916,U0_n_917,U0_n_918}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2291,U0_n_2292,U0_n_2293,U0_n_2294}));
+        .S({U0_n_2285,U0_n_2286,U0_n_2287,U0_n_2288}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2318,U0_n_2319,U0_n_2320,U0_n_2321}),
+        .DI({U0_n_2312,U0_n_2313,U0_n_2314,U0_n_2315}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2314,U0_n_2315,U0_n_2316,U0_n_2317}));
+        .S({U0_n_2308,U0_n_2309,U0_n_2310,U0_n_2311}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2326,U0_n_2327,U0_n_2328,U0_n_2329}),
+        .DI({U0_n_2320,U0_n_2321,U0_n_2322,U0_n_2323}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2322,U0_n_2323,U0_n_2324,U0_n_2325}));
+        .S({U0_n_2316,U0_n_2317,U0_n_2318,U0_n_2319}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_1 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_2 ,\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2334,U0_n_2335,U0_n_2336,U0_n_2337}),
+        .DI({U0_n_2328,U0_n_2329,U0_n_2330,U0_n_2331}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2330,U0_n_2331,U0_n_2332,U0_n_2333}));
+        .S({U0_n_2324,U0_n_2325,U0_n_2326,U0_n_2327}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[80]_i_1_n_0 ),
@@ -6383,7 +6371,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_919,U0_n_920,U0_n_921,U0_n_922}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2338,U0_n_2339,U0_n_2340,U0_n_2341}));
+        .S({U0_n_2332,U0_n_2333,U0_n_2334,U0_n_2335}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[84]_i_1_n_0 ),
@@ -6391,7 +6379,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_923,U0_n_924,U0_n_925,U0_n_926}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2342,U0_n_2343,U0_n_2344,U0_n_2345}));
+        .S({U0_n_2336,U0_n_2337,U0_n_2338,U0_n_2339}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[88]_i_1_n_0 ),
@@ -6399,7 +6387,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_927,U0_n_928,U0_n_929,U0_n_930}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2346,U0_n_2347,U0_n_2348,U0_n_2349}));
+        .S({U0_n_2340,U0_n_2341,U0_n_2342,U0_n_2343}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[96]_i_1 
        (.CI(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff2_reg[92]_i_1_n_0 ),
@@ -6407,143 +6395,135 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_931,U0_n_932,U0_n_933,U0_n_934}),
         .O(\mul_50s_64s_112_5_1_U9/sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2350,U0_n_2351,U0_n_2352,U0_n_2353}));
+        .S({U0_n_2344,U0_n_2345,U0_n_2346,U0_n_2347}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_836,U0_n_837,U0_n_838,U0_n_839}),
-        .O({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [48],\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED [2:0]}),
-        .S({U0_n_2386,U0_n_2387,U0_n_2388,U0_n_2389}));
+        .O({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [48],\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_O_UNCONNECTED [2:0]}),
+        .S({U0_n_2380,U0_n_2381,U0_n_2382,U0_n_2383}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12 
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12 
        (.CI(1'b0),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3 }),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_848,U0_n_849,U0_n_850,1'b0}),
-        .O(\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED [3:0]),
-        .S({U0_n_2375,U0_n_2376,U0_n_2377,U0_n_851}));
+        .O(\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_O_UNCONNECTED [3:0]),
+        .S({U0_n_2369,U0_n_2370,U0_n_2371,U0_n_851}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_840,U0_n_841,U0_n_842,U0_n_843}),
-        .O(\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED [3:0]),
-        .S({U0_n_2382,U0_n_2383,U0_n_2384,U0_n_2385}));
+        .O(\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_2_O_UNCONNECTED [3:0]),
+        .S({U0_n_2376,U0_n_2377,U0_n_2378,U0_n_2379}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_12_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_844,U0_n_845,U0_n_846,U0_n_847}),
-        .O(\NLW_mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED [3:0]),
-        .S({U0_n_2378,U0_n_2379,U0_n_2380,U0_n_2381}));
+        .O(\NLW_mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_7_O_UNCONNECTED [3:0]),
+        .S({U0_n_2372,U0_n_2373,U0_n_2374,U0_n_2375}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[48]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2374,U0_n_833,U0_n_834,U0_n_835}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [52:49]),
-        .S({U0_n_2370,U0_n_2371,U0_n_2372,U0_n_2373}));
+        .DI({U0_n_2368,U0_n_833,U0_n_834,U0_n_835}),
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [52:49]),
+        .S({U0_n_2364,U0_n_2365,U0_n_2366,U0_n_2367}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[52]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2426,U0_n_2427,U0_n_2428,U0_n_2429}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [56:53]),
-        .S({U0_n_2430,U0_n_2431,U0_n_2432,U0_n_2433}));
+        .DI({U0_n_2416,U0_n_2417,U0_n_2418,U0_n_2419}),
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [56:53]),
+        .S({U0_n_2420,U0_n_2421,U0_n_2422,U0_n_2423}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[56]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2434,U0_n_2435,U0_n_2436,U0_n_2437}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [60:57]),
-        .S({U0_n_2438,U0_n_2439,U0_n_2440,U0_n_2441}));
+        .DI({U0_n_2424,U0_n_2425,U0_n_2426,U0_n_2427}),
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [60:57]),
+        .S({U0_n_2428,U0_n_2429,U0_n_2430,U0_n_2431}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[60]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2390,U0_n_2391,U0_n_2392,U0_n_2393}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [64:61]),
+        .DI({U0_n_2384,U0_n_2385,U0_n_2386,U0_n_2387}),
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [64:61]),
         .S({U0_n_1159,U0_n_1160,U0_n_1161,U0_n_1162}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[64]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1163,U0_n_1164,U0_n_1165,U0_n_1166}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [68:65]),
-        .S({U0_n_2394,U0_n_2395,U0_n_2396,U0_n_2397}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [68:65]),
+        .S({U0_n_2388,U0_n_2389,U0_n_2390,U0_n_2391}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[68]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1167,U0_n_1168,U0_n_1169,U0_n_1170}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [72:69]),
-        .S({U0_n_2398,U0_n_2399,U0_n_2400,U0_n_2401}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [72:69]),
+        .S({U0_n_2392,U0_n_2393,U0_n_2394,U0_n_2395}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[72]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1171,U0_n_1172,U0_n_1173,U0_n_1174}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [76:73]),
-        .S({U0_n_2402,U0_n_2403,U0_n_2404,U0_n_2405}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [76:73]),
+        .S({U0_n_2396,U0_n_2397,U0_n_2398,U0_n_2399}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[76]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1175,U0_n_1176,U0_n_1177,U0_n_1178}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [80:77]),
-        .S({U0_n_2406,U0_n_2407,U0_n_2408,U0_n_2409}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [80:77]),
+        .S({U0_n_2400,U0_n_2401,U0_n_2402,U0_n_2403}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[80]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1179,U0_n_1180,U0_n_1181,U0_n_1182}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [84:81]),
-        .S({U0_n_2410,U0_n_2411,U0_n_2412,U0_n_2413}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [84:81]),
+        .S({U0_n_2404,U0_n_2405,U0_n_2406,U0_n_2407}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[84]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1183,U0_n_1184,U0_n_1185,U0_n_1186}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [88:85]),
-        .S({U0_n_2414,U0_n_2415,U0_n_2416,U0_n_2417}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [88:85]),
+        .S({U0_n_2408,U0_n_2409,U0_n_2410,U0_n_2411}));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3 }),
+  CARRY4 \mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1 
+       (.CI(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[88]_i_1_n_0 ),
+        .CO({\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_1 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_2 ,\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_3 }),
         .CYINIT(1'b0),
         .DI({U0_n_1187,U0_n_1188,U0_n_1189,U0_n_1190}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [92:89]),
-        .S({U0_n_2418,U0_n_2419,U0_n_2420,U0_n_2421}));
-  (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1 
-       (.CI(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[92]_i_1_n_0 ),
-        .CO({\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_0 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_1 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_2 ,\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff2_reg[96]_i_1_n_3 }),
-        .CYINIT(1'b0),
-        .DI({U0_n_1191,U0_n_1192,U0_n_1193,U0_n_1194}),
-        .O(\mul_64s_35ns_98_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U/buff1_reg__2 [96:93]),
-        .S({U0_n_2422,U0_n_2423,U0_n_2424,U0_n_2425}));
+        .O(\mul_64s_33ns_96_5_1_U5/sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U/buff1_reg__2 [92:89]),
+        .S({U0_n_2412,U0_n_2413,U0_n_2414,U0_n_2415}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_860,U0_n_1219,U0_n_1220,U0_n_1221}),
+        .DI({U0_n_860,U0_n_1215,U0_n_1216,U0_n_1217}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [100:97]),
-        .S({U0_n_1222,U0_n_1223,U0_n_1224,U0_n_1225}));
+        .S({U0_n_1218,U0_n_1219,U0_n_1220,U0_n_1221}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[104]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[100]_i_1_n_0 ),
@@ -6551,7 +6531,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_856,U0_n_857,U0_n_858,U0_n_859}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [104:101]),
-        .S({U0_n_1298,U0_n_1299,U0_n_1300,U0_n_1301}));
+        .S({U0_n_1294,U0_n_1295,U0_n_1296,U0_n_1297}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[108]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[104]_i_1_n_0 ),
@@ -6559,7 +6539,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_852,U0_n_853,U0_n_854,U0_n_855}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [108:105]),
-        .S({U0_n_1302,U0_n_1303,U0_n_1304,U0_n_1305}));
+        .S({U0_n_1298,U0_n_1299,U0_n_1300,U0_n_1301}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2_n_0 ),
@@ -6567,7 +6547,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_864,U0_n_865,U0_n_866,U0_n_867}),
         .O({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [48],\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1_O_UNCONNECTED [2:0]}),
-        .S({U0_n_2462,U0_n_2463,U0_n_2464,U0_n_2465}));
+        .S({U0_n_2452,U0_n_2453,U0_n_2454,U0_n_2455}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12 
        (.CI(1'b0),
@@ -6575,7 +6555,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_876,U0_n_877,U0_n_878,1'b0}),
         .O(\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12_O_UNCONNECTED [3:0]),
-        .S({U0_n_2451,U0_n_2452,U0_n_2453,U0_n_879}));
+        .S({U0_n_2441,U0_n_2442,U0_n_2443,U0_n_879}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_7_n_0 ),
@@ -6583,7 +6563,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_868,U0_n_869,U0_n_870,U0_n_871}),
         .O(\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_2_O_UNCONNECTED [3:0]),
-        .S({U0_n_2458,U0_n_2459,U0_n_2460,U0_n_2461}));
+        .S({U0_n_2448,U0_n_2449,U0_n_2450,U0_n_2451}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_7 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_12_n_0 ),
@@ -6591,103 +6571,103 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_872,U0_n_873,U0_n_874,U0_n_875}),
         .O(\NLW_mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_7_O_UNCONNECTED [3:0]),
-        .S({U0_n_2454,U0_n_2455,U0_n_2456,U0_n_2457}));
+        .S({U0_n_2444,U0_n_2445,U0_n_2446,U0_n_2447}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2446,U0_n_861,U0_n_862,U0_n_863}),
+        .DI({U0_n_2436,U0_n_861,U0_n_862,U0_n_863}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2442,U0_n_2443,U0_n_2444,U0_n_2445}));
+        .S({U0_n_2432,U0_n_2433,U0_n_2434,U0_n_2435}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2510,U0_n_2511,U0_n_2512,U0_n_2513}),
+        .DI({U0_n_2500,U0_n_2501,U0_n_2502,U0_n_2503}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2514,U0_n_2515,U0_n_2516,U0_n_2517}));
+        .S({U0_n_2504,U0_n_2505,U0_n_2506,U0_n_2507}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2518,U0_n_2519,U0_n_2520,U0_n_2521}),
+        .DI({U0_n_2508,U0_n_2509,U0_n_2510,U0_n_2511}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2522,U0_n_2523,U0_n_2524,U0_n_2525}));
+        .S({U0_n_2512,U0_n_2513,U0_n_2514,U0_n_2515}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2466,U0_n_2467,U0_n_2468,U0_n_2469}),
+        .DI({U0_n_2456,U0_n_2457,U0_n_2458,U0_n_2459}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [64:61]),
-        .S({U0_n_1195,U0_n_1196,U0_n_1197,U0_n_1198}));
+        .S({U0_n_1191,U0_n_1192,U0_n_1193,U0_n_1194}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[64]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1199,U0_n_1200,U0_n_1201,U0_n_1202}),
+        .DI({U0_n_1195,U0_n_1196,U0_n_1197,U0_n_1198}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2447,U0_n_2448,U0_n_2449,U0_n_2450}));
+        .S({U0_n_2437,U0_n_2438,U0_n_2439,U0_n_2440}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2474,U0_n_2475,U0_n_2476,U0_n_2477}),
+        .DI({U0_n_2464,U0_n_2465,U0_n_2466,U0_n_2467}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2470,U0_n_2471,U0_n_2472,U0_n_2473}));
+        .S({U0_n_2460,U0_n_2461,U0_n_2462,U0_n_2463}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2482,U0_n_2483,U0_n_2484,U0_n_2485}),
+        .DI({U0_n_2472,U0_n_2473,U0_n_2474,U0_n_2475}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2478,U0_n_2479,U0_n_2480,U0_n_2481}));
+        .S({U0_n_2468,U0_n_2469,U0_n_2470,U0_n_2471}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2490,U0_n_2491,U0_n_2492,U0_n_2493}),
+        .DI({U0_n_2480,U0_n_2481,U0_n_2482,U0_n_2483}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2486,U0_n_2487,U0_n_2488,U0_n_2489}));
+        .S({U0_n_2476,U0_n_2477,U0_n_2478,U0_n_2479}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[80]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1203,U0_n_1204,U0_n_1205,U0_n_1206}),
+        .DI({U0_n_1199,U0_n_1200,U0_n_1201,U0_n_1202}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2494,U0_n_2495,U0_n_2496,U0_n_2497}));
+        .S({U0_n_2484,U0_n_2485,U0_n_2486,U0_n_2487}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[84]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1207,U0_n_1208,U0_n_1209,U0_n_1210}),
+        .DI({U0_n_1203,U0_n_1204,U0_n_1205,U0_n_1206}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2498,U0_n_2499,U0_n_2500,U0_n_2501}));
+        .S({U0_n_2488,U0_n_2489,U0_n_2490,U0_n_2491}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[88]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1211,U0_n_1212,U0_n_1213,U0_n_1214}),
+        .DI({U0_n_1207,U0_n_1208,U0_n_1209,U0_n_1210}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2502,U0_n_2503,U0_n_2504,U0_n_2505}));
+        .S({U0_n_2492,U0_n_2493,U0_n_2494,U0_n_2495}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1 
        (.CI(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[92]_i_1_n_0 ),
         .CO({\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_0 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_1 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_2 ,\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff2_reg[96]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_1215,U0_n_1216,U0_n_1217,U0_n_1218}),
+        .DI({U0_n_1211,U0_n_1212,U0_n_1213,U0_n_1214}),
         .O(\mul_64s_52ns_112_5_1_U6/sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2506,U0_n_2507,U0_n_2508,U0_n_2509}));
+        .S({U0_n_2496,U0_n_2497,U0_n_2498,U0_n_2499}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[100]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1_n_0 ),
@@ -6975,7 +6955,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_32,U0_n_33,U0_n_34,1'b0}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2535,U0_n_2536,U0_n_2537,U0_n_35}));
+        .S({U0_n_2525,U0_n_2526,U0_n_2527,U0_n_35}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__0 
        (.CI(1'b0),
@@ -6983,7 +6963,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_115,U0_n_116,U0_n_117,1'b0}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2619,U0_n_2620,U0_n_2621,U0_n_118}));
+        .S({U0_n_2609,U0_n_2610,U0_n_2611,U0_n_118}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__1 
        (.CI(1'b0),
@@ -6991,7 +6971,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_198,U0_n_199,U0_n_200,1'b0}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2703,U0_n_2704,U0_n_2705,U0_n_201}));
+        .S({U0_n_2693,U0_n_2694,U0_n_2695,U0_n_201}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__2 
        (.CI(1'b0),
@@ -6999,7 +6979,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_281,U0_n_282,U0_n_283,1'b0}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2787,U0_n_2788,U0_n_2789,U0_n_284}));
+        .S({U0_n_2777,U0_n_2778,U0_n_2779,U0_n_284}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__3 
        (.CI(1'b0),
@@ -7007,7 +6987,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_364,U0_n_365,U0_n_366,1'b0}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2871,U0_n_2872,U0_n_2873,U0_n_367}));
+        .S({U0_n_2861,U0_n_2862,U0_n_2863,U0_n_367}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__4 
        (.CI(1'b0),
@@ -7015,7 +6995,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_447,U0_n_448,U0_n_449,1'b0}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_2955,U0_n_2956,U0_n_2957,U0_n_450}));
+        .S({U0_n_2945,U0_n_2946,U0_n_2947,U0_n_450}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__5 
        (.CI(1'b0),
@@ -7023,7 +7003,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_530,U0_n_531,U0_n_532,1'b0}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [36:33]),
-        .S({U0_n_3039,U0_n_3040,U0_n_3041,U0_n_533}));
+        .S({U0_n_3029,U0_n_3030,U0_n_3031,U0_n_533}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1_n_0 ),
@@ -7031,7 +7011,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_28,U0_n_29,U0_n_30,U0_n_31}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2538,U0_n_2539,U0_n_2540,U0_n_2541}));
+        .S({U0_n_2528,U0_n_2529,U0_n_2530,U0_n_2531}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__0_n_0 ),
@@ -7039,7 +7019,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_111,U0_n_112,U0_n_113,U0_n_114}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2622,U0_n_2623,U0_n_2624,U0_n_2625}));
+        .S({U0_n_2612,U0_n_2613,U0_n_2614,U0_n_2615}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__1_n_0 ),
@@ -7047,7 +7027,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_194,U0_n_195,U0_n_196,U0_n_197}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2706,U0_n_2707,U0_n_2708,U0_n_2709}));
+        .S({U0_n_2696,U0_n_2697,U0_n_2698,U0_n_2699}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__2_n_0 ),
@@ -7055,7 +7035,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_277,U0_n_278,U0_n_279,U0_n_280}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2790,U0_n_2791,U0_n_2792,U0_n_2793}));
+        .S({U0_n_2780,U0_n_2781,U0_n_2782,U0_n_2783}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__3_n_0 ),
@@ -7063,7 +7043,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_360,U0_n_361,U0_n_362,U0_n_363}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2874,U0_n_2875,U0_n_2876,U0_n_2877}));
+        .S({U0_n_2864,U0_n_2865,U0_n_2866,U0_n_2867}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__4_n_0 ),
@@ -7071,7 +7051,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_443,U0_n_444,U0_n_445,U0_n_446}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_2958,U0_n_2959,U0_n_2960,U0_n_2961}));
+        .S({U0_n_2948,U0_n_2949,U0_n_2950,U0_n_2951}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[36]_i_1__5_n_0 ),
@@ -7079,7 +7059,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_526,U0_n_527,U0_n_528,U0_n_529}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [40:37]),
-        .S({U0_n_3042,U0_n_3043,U0_n_3044,U0_n_3045}));
+        .S({U0_n_3032,U0_n_3033,U0_n_3034,U0_n_3035}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1_n_0 ),
@@ -7087,7 +7067,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_24,U0_n_25,U0_n_26,U0_n_27}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2542,U0_n_2543,U0_n_2544,U0_n_2545}));
+        .S({U0_n_2532,U0_n_2533,U0_n_2534,U0_n_2535}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__0_n_0 ),
@@ -7095,7 +7075,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_107,U0_n_108,U0_n_109,U0_n_110}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2626,U0_n_2627,U0_n_2628,U0_n_2629}));
+        .S({U0_n_2616,U0_n_2617,U0_n_2618,U0_n_2619}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__1_n_0 ),
@@ -7103,7 +7083,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_190,U0_n_191,U0_n_192,U0_n_193}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2710,U0_n_2711,U0_n_2712,U0_n_2713}));
+        .S({U0_n_2700,U0_n_2701,U0_n_2702,U0_n_2703}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__2_n_0 ),
@@ -7111,7 +7091,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_273,U0_n_274,U0_n_275,U0_n_276}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2794,U0_n_2795,U0_n_2796,U0_n_2797}));
+        .S({U0_n_2784,U0_n_2785,U0_n_2786,U0_n_2787}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__3_n_0 ),
@@ -7119,7 +7099,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_356,U0_n_357,U0_n_358,U0_n_359}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2878,U0_n_2879,U0_n_2880,U0_n_2881}));
+        .S({U0_n_2868,U0_n_2869,U0_n_2870,U0_n_2871}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__4_n_0 ),
@@ -7127,7 +7107,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_439,U0_n_440,U0_n_441,U0_n_442}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_2962,U0_n_2963,U0_n_2964,U0_n_2965}));
+        .S({U0_n_2952,U0_n_2953,U0_n_2954,U0_n_2955}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[40]_i_1__5_n_0 ),
@@ -7135,7 +7115,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_522,U0_n_523,U0_n_524,U0_n_525}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [44:41]),
-        .S({U0_n_3046,U0_n_3047,U0_n_3048,U0_n_3049}));
+        .S({U0_n_3036,U0_n_3037,U0_n_3038,U0_n_3039}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1_n_0 ),
@@ -7143,7 +7123,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_20,U0_n_21,U0_n_22,U0_n_23}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2546,U0_n_2547,U0_n_2548,U0_n_2549}));
+        .S({U0_n_2536,U0_n_2537,U0_n_2538,U0_n_2539}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__0_n_0 ),
@@ -7151,7 +7131,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_103,U0_n_104,U0_n_105,U0_n_106}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2630,U0_n_2631,U0_n_2632,U0_n_2633}));
+        .S({U0_n_2620,U0_n_2621,U0_n_2622,U0_n_2623}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__1_n_0 ),
@@ -7159,7 +7139,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_186,U0_n_187,U0_n_188,U0_n_189}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2714,U0_n_2715,U0_n_2716,U0_n_2717}));
+        .S({U0_n_2704,U0_n_2705,U0_n_2706,U0_n_2707}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__2_n_0 ),
@@ -7167,7 +7147,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_269,U0_n_270,U0_n_271,U0_n_272}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2798,U0_n_2799,U0_n_2800,U0_n_2801}));
+        .S({U0_n_2788,U0_n_2789,U0_n_2790,U0_n_2791}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__3_n_0 ),
@@ -7175,7 +7155,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_352,U0_n_353,U0_n_354,U0_n_355}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2882,U0_n_2883,U0_n_2884,U0_n_2885}));
+        .S({U0_n_2872,U0_n_2873,U0_n_2874,U0_n_2875}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__4_n_0 ),
@@ -7183,7 +7163,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_435,U0_n_436,U0_n_437,U0_n_438}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_2966,U0_n_2967,U0_n_2968,U0_n_2969}));
+        .S({U0_n_2956,U0_n_2957,U0_n_2958,U0_n_2959}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[44]_i_1__5_n_0 ),
@@ -7191,181 +7171,181 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_518,U0_n_519,U0_n_520,U0_n_521}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [48:45]),
-        .S({U0_n_3050,U0_n_3051,U0_n_3052,U0_n_3053}));
+        .S({U0_n_3040,U0_n_3041,U0_n_3042,U0_n_3043}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2530,U0_n_17,U0_n_18,U0_n_19}),
+        .DI({U0_n_2520,U0_n_17,U0_n_18,U0_n_19}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2526,U0_n_2527,U0_n_2528,U0_n_2529}));
+        .S({U0_n_2516,U0_n_2517,U0_n_2518,U0_n_2519}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2614,U0_n_100,U0_n_101,U0_n_102}),
+        .DI({U0_n_2604,U0_n_100,U0_n_101,U0_n_102}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2610,U0_n_2611,U0_n_2612,U0_n_2613}));
+        .S({U0_n_2600,U0_n_2601,U0_n_2602,U0_n_2603}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2698,U0_n_183,U0_n_184,U0_n_185}),
+        .DI({U0_n_2688,U0_n_183,U0_n_184,U0_n_185}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2694,U0_n_2695,U0_n_2696,U0_n_2697}));
+        .S({U0_n_2684,U0_n_2685,U0_n_2686,U0_n_2687}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2782,U0_n_266,U0_n_267,U0_n_268}),
+        .DI({U0_n_2772,U0_n_266,U0_n_267,U0_n_268}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2778,U0_n_2779,U0_n_2780,U0_n_2781}));
+        .S({U0_n_2768,U0_n_2769,U0_n_2770,U0_n_2771}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2866,U0_n_349,U0_n_350,U0_n_351}),
+        .DI({U0_n_2856,U0_n_349,U0_n_350,U0_n_351}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2862,U0_n_2863,U0_n_2864,U0_n_2865}));
+        .S({U0_n_2852,U0_n_2853,U0_n_2854,U0_n_2855}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2950,U0_n_432,U0_n_433,U0_n_434}),
+        .DI({U0_n_2940,U0_n_432,U0_n_433,U0_n_434}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_2946,U0_n_2947,U0_n_2948,U0_n_2949}));
+        .S({U0_n_2936,U0_n_2937,U0_n_2938,U0_n_2939}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[48]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3034,U0_n_515,U0_n_516,U0_n_517}),
+        .DI({U0_n_3024,U0_n_515,U0_n_516,U0_n_517}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [52:49]),
-        .S({U0_n_3030,U0_n_3031,U0_n_3032,U0_n_3033}));
+        .S({U0_n_3020,U0_n_3021,U0_n_3022,U0_n_3023}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2594,U0_n_2595,U0_n_2596,U0_n_2597}),
+        .DI({U0_n_2584,U0_n_2585,U0_n_2586,U0_n_2587}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2598,U0_n_2599,U0_n_2600,U0_n_2601}));
+        .S({U0_n_2588,U0_n_2589,U0_n_2590,U0_n_2591}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2678,U0_n_2679,U0_n_2680,U0_n_2681}),
+        .DI({U0_n_2668,U0_n_2669,U0_n_2670,U0_n_2671}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2682,U0_n_2683,U0_n_2684,U0_n_2685}));
+        .S({U0_n_2672,U0_n_2673,U0_n_2674,U0_n_2675}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2762,U0_n_2763,U0_n_2764,U0_n_2765}),
+        .DI({U0_n_2752,U0_n_2753,U0_n_2754,U0_n_2755}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2766,U0_n_2767,U0_n_2768,U0_n_2769}));
+        .S({U0_n_2756,U0_n_2757,U0_n_2758,U0_n_2759}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2846,U0_n_2847,U0_n_2848,U0_n_2849}),
+        .DI({U0_n_2836,U0_n_2837,U0_n_2838,U0_n_2839}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2850,U0_n_2851,U0_n_2852,U0_n_2853}));
+        .S({U0_n_2840,U0_n_2841,U0_n_2842,U0_n_2843}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2930,U0_n_2931,U0_n_2932,U0_n_2933}),
+        .DI({U0_n_2920,U0_n_2921,U0_n_2922,U0_n_2923}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_2934,U0_n_2935,U0_n_2936,U0_n_2937}));
+        .S({U0_n_2924,U0_n_2925,U0_n_2926,U0_n_2927}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3014,U0_n_3015,U0_n_3016,U0_n_3017}),
+        .DI({U0_n_3004,U0_n_3005,U0_n_3006,U0_n_3007}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_3018,U0_n_3019,U0_n_3020,U0_n_3021}));
+        .S({U0_n_3008,U0_n_3009,U0_n_3010,U0_n_3011}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[52]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3098,U0_n_3099,U0_n_3100,U0_n_3101}),
+        .DI({U0_n_3088,U0_n_3089,U0_n_3090,U0_n_3091}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [56:53]),
-        .S({U0_n_3102,U0_n_3103,U0_n_3104,U0_n_3105}));
+        .S({U0_n_3092,U0_n_3093,U0_n_3094,U0_n_3095}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2602,U0_n_2603,U0_n_2604,U0_n_2605}),
+        .DI({U0_n_2592,U0_n_2593,U0_n_2594,U0_n_2595}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2606,U0_n_2607,U0_n_2608,U0_n_2609}));
+        .S({U0_n_2596,U0_n_2597,U0_n_2598,U0_n_2599}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2686,U0_n_2687,U0_n_2688,U0_n_2689}),
+        .DI({U0_n_2676,U0_n_2677,U0_n_2678,U0_n_2679}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2690,U0_n_2691,U0_n_2692,U0_n_2693}));
+        .S({U0_n_2680,U0_n_2681,U0_n_2682,U0_n_2683}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2770,U0_n_2771,U0_n_2772,U0_n_2773}),
+        .DI({U0_n_2760,U0_n_2761,U0_n_2762,U0_n_2763}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2774,U0_n_2775,U0_n_2776,U0_n_2777}));
+        .S({U0_n_2764,U0_n_2765,U0_n_2766,U0_n_2767}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2854,U0_n_2855,U0_n_2856,U0_n_2857}),
+        .DI({U0_n_2844,U0_n_2845,U0_n_2846,U0_n_2847}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2858,U0_n_2859,U0_n_2860,U0_n_2861}));
+        .S({U0_n_2848,U0_n_2849,U0_n_2850,U0_n_2851}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2938,U0_n_2939,U0_n_2940,U0_n_2941}),
+        .DI({U0_n_2928,U0_n_2929,U0_n_2930,U0_n_2931}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_2942,U0_n_2943,U0_n_2944,U0_n_2945}));
+        .S({U0_n_2932,U0_n_2933,U0_n_2934,U0_n_2935}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3022,U0_n_3023,U0_n_3024,U0_n_3025}),
+        .DI({U0_n_3012,U0_n_3013,U0_n_3014,U0_n_3015}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_3026,U0_n_3027,U0_n_3028,U0_n_3029}));
+        .S({U0_n_3016,U0_n_3017,U0_n_3018,U0_n_3019}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[56]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3106,U0_n_3107,U0_n_3108,U0_n_3109}),
+        .DI({U0_n_3096,U0_n_3097,U0_n_3098,U0_n_3099}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [60:57]),
-        .S({U0_n_3110,U0_n_3111,U0_n_3112,U0_n_3113}));
+        .S({U0_n_3100,U0_n_3101,U0_n_3102,U0_n_3103}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2550,U0_n_2551,U0_n_2552,U0_n_2553}),
+        .DI({U0_n_2540,U0_n_2541,U0_n_2542,U0_n_2543}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_36,U0_n_37,U0_n_38,U0_n_39}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7373,7 +7353,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2634,U0_n_2635,U0_n_2636,U0_n_2637}),
+        .DI({U0_n_2624,U0_n_2625,U0_n_2626,U0_n_2627}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_119,U0_n_120,U0_n_121,U0_n_122}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7381,7 +7361,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2718,U0_n_2719,U0_n_2720,U0_n_2721}),
+        .DI({U0_n_2708,U0_n_2709,U0_n_2710,U0_n_2711}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_202,U0_n_203,U0_n_204,U0_n_205}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7389,7 +7369,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2802,U0_n_2803,U0_n_2804,U0_n_2805}),
+        .DI({U0_n_2792,U0_n_2793,U0_n_2794,U0_n_2795}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_285,U0_n_286,U0_n_287,U0_n_288}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7397,7 +7377,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2886,U0_n_2887,U0_n_2888,U0_n_2889}),
+        .DI({U0_n_2876,U0_n_2877,U0_n_2878,U0_n_2879}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_368,U0_n_369,U0_n_370,U0_n_371}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7405,7 +7385,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2970,U0_n_2971,U0_n_2972,U0_n_2973}),
+        .DI({U0_n_2960,U0_n_2961,U0_n_2962,U0_n_2963}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_451,U0_n_452,U0_n_453,U0_n_454}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7413,7 +7393,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[60]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3054,U0_n_3055,U0_n_3056,U0_n_3057}),
+        .DI({U0_n_3044,U0_n_3045,U0_n_3046,U0_n_3047}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [64:61]),
         .S({U0_n_534,U0_n_535,U0_n_536,U0_n_537}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -7423,7 +7403,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_40,U0_n_41,U0_n_42,U0_n_43}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2531,U0_n_2532,U0_n_2533,U0_n_2534}));
+        .S({U0_n_2521,U0_n_2522,U0_n_2523,U0_n_2524}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__0_n_0 ),
@@ -7431,7 +7411,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_123,U0_n_124,U0_n_125,U0_n_126}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2615,U0_n_2616,U0_n_2617,U0_n_2618}));
+        .S({U0_n_2605,U0_n_2606,U0_n_2607,U0_n_2608}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__1_n_0 ),
@@ -7439,7 +7419,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_206,U0_n_207,U0_n_208,U0_n_209}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2699,U0_n_2700,U0_n_2701,U0_n_2702}));
+        .S({U0_n_2689,U0_n_2690,U0_n_2691,U0_n_2692}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__2_n_0 ),
@@ -7447,7 +7427,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_289,U0_n_290,U0_n_291,U0_n_292}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2783,U0_n_2784,U0_n_2785,U0_n_2786}));
+        .S({U0_n_2773,U0_n_2774,U0_n_2775,U0_n_2776}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__3_n_0 ),
@@ -7455,7 +7435,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_372,U0_n_373,U0_n_374,U0_n_375}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2867,U0_n_2868,U0_n_2869,U0_n_2870}));
+        .S({U0_n_2857,U0_n_2858,U0_n_2859,U0_n_2860}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__4_n_0 ),
@@ -7463,7 +7443,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_455,U0_n_456,U0_n_457,U0_n_458}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_2951,U0_n_2952,U0_n_2953,U0_n_2954}));
+        .S({U0_n_2941,U0_n_2942,U0_n_2943,U0_n_2944}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[64]_i_1__5_n_0 ),
@@ -7471,175 +7451,175 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_538,U0_n_539,U0_n_540,U0_n_541}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [68:65]),
-        .S({U0_n_3035,U0_n_3036,U0_n_3037,U0_n_3038}));
+        .S({U0_n_3025,U0_n_3026,U0_n_3027,U0_n_3028}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2558,U0_n_2559,U0_n_2560,U0_n_2561}),
+        .DI({U0_n_2548,U0_n_2549,U0_n_2550,U0_n_2551}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2554,U0_n_2555,U0_n_2556,U0_n_2557}));
+        .S({U0_n_2544,U0_n_2545,U0_n_2546,U0_n_2547}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2642,U0_n_2643,U0_n_2644,U0_n_2645}),
+        .DI({U0_n_2632,U0_n_2633,U0_n_2634,U0_n_2635}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2638,U0_n_2639,U0_n_2640,U0_n_2641}));
+        .S({U0_n_2628,U0_n_2629,U0_n_2630,U0_n_2631}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2726,U0_n_2727,U0_n_2728,U0_n_2729}),
+        .DI({U0_n_2716,U0_n_2717,U0_n_2718,U0_n_2719}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2722,U0_n_2723,U0_n_2724,U0_n_2725}));
+        .S({U0_n_2712,U0_n_2713,U0_n_2714,U0_n_2715}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2810,U0_n_2811,U0_n_2812,U0_n_2813}),
+        .DI({U0_n_2800,U0_n_2801,U0_n_2802,U0_n_2803}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2806,U0_n_2807,U0_n_2808,U0_n_2809}));
+        .S({U0_n_2796,U0_n_2797,U0_n_2798,U0_n_2799}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2894,U0_n_2895,U0_n_2896,U0_n_2897}),
+        .DI({U0_n_2884,U0_n_2885,U0_n_2886,U0_n_2887}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2890,U0_n_2891,U0_n_2892,U0_n_2893}));
+        .S({U0_n_2880,U0_n_2881,U0_n_2882,U0_n_2883}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2978,U0_n_2979,U0_n_2980,U0_n_2981}),
+        .DI({U0_n_2968,U0_n_2969,U0_n_2970,U0_n_2971}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_2974,U0_n_2975,U0_n_2976,U0_n_2977}));
+        .S({U0_n_2964,U0_n_2965,U0_n_2966,U0_n_2967}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[68]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3062,U0_n_3063,U0_n_3064,U0_n_3065}),
+        .DI({U0_n_3052,U0_n_3053,U0_n_3054,U0_n_3055}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [72:69]),
-        .S({U0_n_3058,U0_n_3059,U0_n_3060,U0_n_3061}));
+        .S({U0_n_3048,U0_n_3049,U0_n_3050,U0_n_3051}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2566,U0_n_2567,U0_n_2568,U0_n_2569}),
+        .DI({U0_n_2556,U0_n_2557,U0_n_2558,U0_n_2559}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2562,U0_n_2563,U0_n_2564,U0_n_2565}));
+        .S({U0_n_2552,U0_n_2553,U0_n_2554,U0_n_2555}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2650,U0_n_2651,U0_n_2652,U0_n_2653}),
+        .DI({U0_n_2640,U0_n_2641,U0_n_2642,U0_n_2643}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2646,U0_n_2647,U0_n_2648,U0_n_2649}));
+        .S({U0_n_2636,U0_n_2637,U0_n_2638,U0_n_2639}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2734,U0_n_2735,U0_n_2736,U0_n_2737}),
+        .DI({U0_n_2724,U0_n_2725,U0_n_2726,U0_n_2727}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2730,U0_n_2731,U0_n_2732,U0_n_2733}));
+        .S({U0_n_2720,U0_n_2721,U0_n_2722,U0_n_2723}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2818,U0_n_2819,U0_n_2820,U0_n_2821}),
+        .DI({U0_n_2808,U0_n_2809,U0_n_2810,U0_n_2811}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2814,U0_n_2815,U0_n_2816,U0_n_2817}));
+        .S({U0_n_2804,U0_n_2805,U0_n_2806,U0_n_2807}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2902,U0_n_2903,U0_n_2904,U0_n_2905}),
+        .DI({U0_n_2892,U0_n_2893,U0_n_2894,U0_n_2895}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2898,U0_n_2899,U0_n_2900,U0_n_2901}));
+        .S({U0_n_2888,U0_n_2889,U0_n_2890,U0_n_2891}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2986,U0_n_2987,U0_n_2988,U0_n_2989}),
+        .DI({U0_n_2976,U0_n_2977,U0_n_2978,U0_n_2979}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_2982,U0_n_2983,U0_n_2984,U0_n_2985}));
+        .S({U0_n_2972,U0_n_2973,U0_n_2974,U0_n_2975}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[72]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3070,U0_n_3071,U0_n_3072,U0_n_3073}),
+        .DI({U0_n_3060,U0_n_3061,U0_n_3062,U0_n_3063}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [76:73]),
-        .S({U0_n_3066,U0_n_3067,U0_n_3068,U0_n_3069}));
+        .S({U0_n_3056,U0_n_3057,U0_n_3058,U0_n_3059}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2574,U0_n_2575,U0_n_2576,U0_n_2577}),
+        .DI({U0_n_2564,U0_n_2565,U0_n_2566,U0_n_2567}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2570,U0_n_2571,U0_n_2572,U0_n_2573}));
+        .S({U0_n_2560,U0_n_2561,U0_n_2562,U0_n_2563}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__0_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2658,U0_n_2659,U0_n_2660,U0_n_2661}),
+        .DI({U0_n_2648,U0_n_2649,U0_n_2650,U0_n_2651}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2654,U0_n_2655,U0_n_2656,U0_n_2657}));
+        .S({U0_n_2644,U0_n_2645,U0_n_2646,U0_n_2647}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__1_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2742,U0_n_2743,U0_n_2744,U0_n_2745}),
+        .DI({U0_n_2732,U0_n_2733,U0_n_2734,U0_n_2735}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2738,U0_n_2739,U0_n_2740,U0_n_2741}));
+        .S({U0_n_2728,U0_n_2729,U0_n_2730,U0_n_2731}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__2_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2826,U0_n_2827,U0_n_2828,U0_n_2829}),
+        .DI({U0_n_2816,U0_n_2817,U0_n_2818,U0_n_2819}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2822,U0_n_2823,U0_n_2824,U0_n_2825}));
+        .S({U0_n_2812,U0_n_2813,U0_n_2814,U0_n_2815}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__3_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2910,U0_n_2911,U0_n_2912,U0_n_2913}),
+        .DI({U0_n_2900,U0_n_2901,U0_n_2902,U0_n_2903}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2906,U0_n_2907,U0_n_2908,U0_n_2909}));
+        .S({U0_n_2896,U0_n_2897,U0_n_2898,U0_n_2899}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__4_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_2994,U0_n_2995,U0_n_2996,U0_n_2997}),
+        .DI({U0_n_2984,U0_n_2985,U0_n_2986,U0_n_2987}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_2990,U0_n_2991,U0_n_2992,U0_n_2993}));
+        .S({U0_n_2980,U0_n_2981,U0_n_2982,U0_n_2983}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[76]_i_1__5_n_0 ),
         .CO({\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_0 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_1 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_2 ,\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_3 }),
         .CYINIT(1'b0),
-        .DI({U0_n_3078,U0_n_3079,U0_n_3080,U0_n_3081}),
+        .DI({U0_n_3068,U0_n_3069,U0_n_3070,U0_n_3071}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [80:77]),
-        .S({U0_n_3074,U0_n_3075,U0_n_3076,U0_n_3077}));
+        .S({U0_n_3064,U0_n_3065,U0_n_3066,U0_n_3067}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1_n_0 ),
@@ -7647,7 +7627,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_44,U0_n_45,U0_n_46,U0_n_47}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2578,U0_n_2579,U0_n_2580,U0_n_2581}));
+        .S({U0_n_2568,U0_n_2569,U0_n_2570,U0_n_2571}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__0_n_0 ),
@@ -7655,7 +7635,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_127,U0_n_128,U0_n_129,U0_n_130}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2662,U0_n_2663,U0_n_2664,U0_n_2665}));
+        .S({U0_n_2652,U0_n_2653,U0_n_2654,U0_n_2655}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__1_n_0 ),
@@ -7663,7 +7643,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_210,U0_n_211,U0_n_212,U0_n_213}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2746,U0_n_2747,U0_n_2748,U0_n_2749}));
+        .S({U0_n_2736,U0_n_2737,U0_n_2738,U0_n_2739}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__2_n_0 ),
@@ -7671,7 +7651,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_293,U0_n_294,U0_n_295,U0_n_296}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2830,U0_n_2831,U0_n_2832,U0_n_2833}));
+        .S({U0_n_2820,U0_n_2821,U0_n_2822,U0_n_2823}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__3_n_0 ),
@@ -7679,7 +7659,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_376,U0_n_377,U0_n_378,U0_n_379}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2914,U0_n_2915,U0_n_2916,U0_n_2917}));
+        .S({U0_n_2904,U0_n_2905,U0_n_2906,U0_n_2907}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__4_n_0 ),
@@ -7687,7 +7667,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_459,U0_n_460,U0_n_461,U0_n_462}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_2998,U0_n_2999,U0_n_3000,U0_n_3001}));
+        .S({U0_n_2988,U0_n_2989,U0_n_2990,U0_n_2991}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[80]_i_1__5_n_0 ),
@@ -7695,7 +7675,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_542,U0_n_543,U0_n_544,U0_n_545}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [84:81]),
-        .S({U0_n_3082,U0_n_3083,U0_n_3084,U0_n_3085}));
+        .S({U0_n_3072,U0_n_3073,U0_n_3074,U0_n_3075}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1_n_0 ),
@@ -7703,7 +7683,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_48,U0_n_49,U0_n_50,U0_n_51}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2582,U0_n_2583,U0_n_2584,U0_n_2585}));
+        .S({U0_n_2572,U0_n_2573,U0_n_2574,U0_n_2575}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__0_n_0 ),
@@ -7711,7 +7691,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_131,U0_n_132,U0_n_133,U0_n_134}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2666,U0_n_2667,U0_n_2668,U0_n_2669}));
+        .S({U0_n_2656,U0_n_2657,U0_n_2658,U0_n_2659}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__1_n_0 ),
@@ -7719,7 +7699,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_214,U0_n_215,U0_n_216,U0_n_217}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2750,U0_n_2751,U0_n_2752,U0_n_2753}));
+        .S({U0_n_2740,U0_n_2741,U0_n_2742,U0_n_2743}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__2_n_0 ),
@@ -7727,7 +7707,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_297,U0_n_298,U0_n_299,U0_n_300}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2834,U0_n_2835,U0_n_2836,U0_n_2837}));
+        .S({U0_n_2824,U0_n_2825,U0_n_2826,U0_n_2827}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__3_n_0 ),
@@ -7735,7 +7715,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_380,U0_n_381,U0_n_382,U0_n_383}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_2918,U0_n_2919,U0_n_2920,U0_n_2921}));
+        .S({U0_n_2908,U0_n_2909,U0_n_2910,U0_n_2911}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__4_n_0 ),
@@ -7743,7 +7723,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_463,U0_n_464,U0_n_465,U0_n_466}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_3002,U0_n_3003,U0_n_3004,U0_n_3005}));
+        .S({U0_n_2992,U0_n_2993,U0_n_2994,U0_n_2995}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[84]_i_1__5_n_0 ),
@@ -7751,7 +7731,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_546,U0_n_547,U0_n_548,U0_n_549}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [88:85]),
-        .S({U0_n_3086,U0_n_3087,U0_n_3088,U0_n_3089}));
+        .S({U0_n_3076,U0_n_3077,U0_n_3078,U0_n_3079}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1_n_0 ),
@@ -7759,7 +7739,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_52,U0_n_53,U0_n_54,U0_n_55}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2586,U0_n_2587,U0_n_2588,U0_n_2589}));
+        .S({U0_n_2576,U0_n_2577,U0_n_2578,U0_n_2579}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__0_n_0 ),
@@ -7767,7 +7747,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_135,U0_n_136,U0_n_137,U0_n_138}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2670,U0_n_2671,U0_n_2672,U0_n_2673}));
+        .S({U0_n_2660,U0_n_2661,U0_n_2662,U0_n_2663}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__1_n_0 ),
@@ -7775,7 +7755,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_218,U0_n_219,U0_n_220,U0_n_221}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2754,U0_n_2755,U0_n_2756,U0_n_2757}));
+        .S({U0_n_2744,U0_n_2745,U0_n_2746,U0_n_2747}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__2_n_0 ),
@@ -7783,7 +7763,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_301,U0_n_302,U0_n_303,U0_n_304}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2838,U0_n_2839,U0_n_2840,U0_n_2841}));
+        .S({U0_n_2828,U0_n_2829,U0_n_2830,U0_n_2831}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__3_n_0 ),
@@ -7791,7 +7771,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_384,U0_n_385,U0_n_386,U0_n_387}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_2922,U0_n_2923,U0_n_2924,U0_n_2925}));
+        .S({U0_n_2912,U0_n_2913,U0_n_2914,U0_n_2915}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__4_n_0 ),
@@ -7799,7 +7779,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_467,U0_n_468,U0_n_469,U0_n_470}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_3006,U0_n_3007,U0_n_3008,U0_n_3009}));
+        .S({U0_n_2996,U0_n_2997,U0_n_2998,U0_n_2999}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[88]_i_1__5_n_0 ),
@@ -7807,7 +7787,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_550,U0_n_551,U0_n_552,U0_n_553}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [92:89]),
-        .S({U0_n_3090,U0_n_3091,U0_n_3092,U0_n_3093}));
+        .S({U0_n_3080,U0_n_3081,U0_n_3082,U0_n_3083}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1_n_0 ),
@@ -7815,7 +7795,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_56,U0_n_57,U0_n_58,U0_n_59}),
         .O(\grp_sin_2000_fu_191/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2590,U0_n_2591,U0_n_2592,U0_n_2593}));
+        .S({U0_n_2580,U0_n_2581,U0_n_2582,U0_n_2583}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__0 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__0_n_0 ),
@@ -7823,7 +7803,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_139,U0_n_140,U0_n_141,U0_n_142}),
         .O(\grp_sin_2000_fu_198/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2674,U0_n_2675,U0_n_2676,U0_n_2677}));
+        .S({U0_n_2664,U0_n_2665,U0_n_2666,U0_n_2667}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__1 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__1_n_0 ),
@@ -7831,7 +7811,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_222,U0_n_223,U0_n_224,U0_n_225}),
         .O(\grp_sin_2000_fu_205/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2758,U0_n_2759,U0_n_2760,U0_n_2761}));
+        .S({U0_n_2748,U0_n_2749,U0_n_2750,U0_n_2751}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__2 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__2_n_0 ),
@@ -7839,7 +7819,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_305,U0_n_306,U0_n_307,U0_n_308}),
         .O(\grp_sin_2000_fu_212/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2842,U0_n_2843,U0_n_2844,U0_n_2845}));
+        .S({U0_n_2832,U0_n_2833,U0_n_2834,U0_n_2835}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__3 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__3_n_0 ),
@@ -7847,7 +7827,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_388,U0_n_389,U0_n_390,U0_n_391}),
         .O(\grp_sin_2000_fu_219/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_2926,U0_n_2927,U0_n_2928,U0_n_2929}));
+        .S({U0_n_2916,U0_n_2917,U0_n_2918,U0_n_2919}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__4 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__4_n_0 ),
@@ -7855,7 +7835,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_471,U0_n_472,U0_n_473,U0_n_474}),
         .O(\grp_sin_2000_fu_226/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_3010,U0_n_3011,U0_n_3012,U0_n_3013}));
+        .S({U0_n_3000,U0_n_3001,U0_n_3002,U0_n_3003}));
   (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[96]_i_1__5 
        (.CI(\mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff2_reg[92]_i_1__5_n_0 ),
@@ -7863,9 +7843,10 @@ module design_3_sin_gen_varAmp2_3phi_0_0
         .CYINIT(1'b0),
         .DI({U0_n_554,U0_n_555,U0_n_556,U0_n_557}),
         .O(\grp_sin_2000_fu_233/mul_64s_58ns_121_5_1_U1/sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0_U/buff1_reg__3 [96:93]),
-        .S({U0_n_3094,U0_n_3095,U0_n_3096,U0_n_3097}));
+        .S({U0_n_3084,U0_n_3085,U0_n_3086,U0_n_3087}));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
    (P,
     buff1_reg__2,
@@ -8066,14 +8047,14 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_110,
     buff1_reg_111,
     buff1_reg_112,
-    buff1_reg_113,
     buff1_reg__2_31,
     buff1_reg__0_30,
     \buff1_reg[14]_15 ,
+    buff1_reg_113,
     buff1_reg_114,
     buff1_reg_115,
-    buff1_reg_116,
     buff1_reg__0_31,
+    buff1_reg_116,
     buff1_reg_117,
     buff1_reg_118,
     buff1_reg_119,
@@ -8094,7 +8075,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_134,
     buff1_reg_135,
     buff1_reg_136,
-    buff1_reg_137,
     ap_idle,
     Q,
     vout_a,
@@ -8314,12 +8294,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_117,
     buff1_reg__0_118,
     buff1_reg__0_119,
-    buff1_reg__0_120,
     \buff1_reg[4]_8 ,
     \buff1_reg[5] ,
     \buff1_reg[8]_8 ,
     \buff1_reg[9] ,
-    buff1_reg__0_121,
+    buff1_reg__0_120,
     buff1_reg__2_86,
     buff1_reg__1_16,
     buff1_reg__2_87,
@@ -8333,6 +8312,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_8 ,
     \buff1_reg[12]_8 ,
     \buff1_reg[11]_8 ,
+    buff1_reg__0_121,
     buff1_reg__0_122,
     buff1_reg__0_123,
     buff1_reg__0_124,
@@ -8341,7 +8321,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_127,
     buff1_reg__0_128,
     buff1_reg__0_129,
-    buff1_reg__0_130,
     buff1_reg__2_92,
     buff1_reg__1_17,
     buff1_reg__2_93,
@@ -8355,6 +8334,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_9 ,
     \buff1_reg[12]_9 ,
     \buff1_reg[11]_9 ,
+    buff1_reg__0_130,
     buff1_reg__0_131,
     buff1_reg__0_132,
     buff1_reg__0_133,
@@ -8363,7 +8343,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_136,
     buff1_reg__0_137,
     buff1_reg__0_138,
-    buff1_reg__0_139,
     buff1_reg__2_98,
     buff1_reg__1_18,
     buff1_reg__2_99,
@@ -8377,6 +8356,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_10 ,
     \buff1_reg[12]_10 ,
     \buff1_reg[11]_10 ,
+    buff1_reg__0_139,
     buff1_reg__0_140,
     buff1_reg__0_141,
     buff1_reg__0_142,
@@ -8385,7 +8365,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_145,
     buff1_reg__0_146,
     buff1_reg__0_147,
-    buff1_reg__0_148,
     buff1_reg__2_104,
     buff1_reg__1_19,
     buff1_reg__2_105,
@@ -8399,6 +8378,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_11 ,
     \buff1_reg[12]_11 ,
     \buff1_reg[11]_11 ,
+    buff1_reg__0_148,
     buff1_reg__0_149,
     buff1_reg__0_150,
     buff1_reg__0_151,
@@ -8407,7 +8387,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_154,
     buff1_reg__0_155,
     buff1_reg__0_156,
-    buff1_reg__0_157,
     buff1_reg__2_110,
     buff1_reg__1_20,
     buff1_reg__2_111,
@@ -8421,6 +8400,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_12 ,
     \buff1_reg[12]_12 ,
     \buff1_reg[11]_12 ,
+    buff1_reg__0_157,
     buff1_reg__0_158,
     buff1_reg__0_159,
     buff1_reg__0_160,
@@ -8429,7 +8409,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_163,
     buff1_reg__0_164,
     buff1_reg__0_165,
-    buff1_reg__0_166,
     buff1_reg__2_116,
     buff1_reg__1_21,
     buff1_reg__2_117,
@@ -8443,6 +8422,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_13 ,
     \buff1_reg[12]_13 ,
     \buff1_reg[11]_13 ,
+    buff1_reg__0_166,
     buff1_reg__0_167,
     buff1_reg__0_168,
     buff1_reg__0_169,
@@ -8451,7 +8431,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_172,
     buff1_reg__0_173,
     buff1_reg__0_174,
-    buff1_reg__0_175,
     buff1_reg__2_122,
     buff1_reg__1_22,
     buff1_reg__2_123,
@@ -8465,6 +8444,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_14 ,
     \buff1_reg[12]_14 ,
     \buff1_reg[11]_14 ,
+    buff1_reg__0_175,
     buff1_reg__0_176,
     buff1_reg__0_177,
     buff1_reg__0_178,
@@ -8473,7 +8453,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_181,
     buff1_reg__0_182,
     buff1_reg__0_183,
-    buff1_reg__0_184,
     buff1_reg__2_128,
     buff1_reg__1_23,
     buff1_reg__2_129,
@@ -8487,6 +8466,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff1_reg[7]_15 ,
     \buff1_reg[12]_15 ,
     \buff1_reg[11]_15 ,
+    buff1_reg__0_184,
     buff1_reg__0_185,
     buff1_reg__0_186,
     buff1_reg__0_187,
@@ -8494,7 +8474,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_189,
     buff1_reg__0_190,
     buff1_reg__0_191,
-    buff1_reg__0_192,
     ap_clk,
     A_1p,
     A_5n,
@@ -8521,8 +8500,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     \buff2_reg[111]_5 ,
     \buff2_reg[108]_6 ,
     \buff2_reg[111]_6 ,
-    \buff2_reg[96] ,
-    \buff2_reg[97] ,
+    \buff2_reg[92] ,
+    \buff2_reg[95] ,
     \buff2_reg[108]_7 ,
     \buff2_reg[111]_7 ,
     \buff2_reg[116] ,
@@ -8741,14 +8720,14 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg_110;
   output [3:0]buff1_reg_111;
   output [3:0]buff1_reg_112;
-  output [3:0]buff1_reg_113;
   output [3:0]buff1_reg__2_31;
   output [3:0]buff1_reg__0_30;
   output [3:0]\buff1_reg[14]_15 ;
+  output [3:0]buff1_reg_113;
   output [3:0]buff1_reg_114;
   output [3:0]buff1_reg_115;
-  output [3:0]buff1_reg_116;
   output [2:0]buff1_reg__0_31;
+  output [3:0]buff1_reg_116;
   output [3:0]buff1_reg_117;
   output [3:0]buff1_reg_118;
   output [3:0]buff1_reg_119;
@@ -8769,9 +8748,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg_134;
   output [3:0]buff1_reg_135;
   output [3:0]buff1_reg_136;
-  output [3:0]buff1_reg_137;
   output ap_idle;
-  output [49:0]Q;
+  output [47:0]Q;
   output [63:0]vout_a;
   output ap_done;
   output [63:0]vout_b;
@@ -8989,12 +8967,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_117;
   output [3:0]buff1_reg__0_118;
   output [3:0]buff1_reg__0_119;
-  output [3:0]buff1_reg__0_120;
   output [3:0]\buff1_reg[4]_8 ;
   output [3:0]\buff1_reg[5] ;
   output [3:0]\buff1_reg[8]_8 ;
   output [3:0]\buff1_reg[9] ;
-  output [3:0]buff1_reg__0_121;
+  output [3:0]buff1_reg__0_120;
   output [0:0]buff1_reg__2_86;
   output [3:0]buff1_reg__1_16;
   output [2:0]buff1_reg__2_87;
@@ -9008,6 +8985,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_8 ;
   output [3:0]\buff1_reg[12]_8 ;
   output [3:0]\buff1_reg[11]_8 ;
+  output [3:0]buff1_reg__0_121;
   output [3:0]buff1_reg__0_122;
   output [3:0]buff1_reg__0_123;
   output [3:0]buff1_reg__0_124;
@@ -9016,7 +8994,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_127;
   output [3:0]buff1_reg__0_128;
   output [3:0]buff1_reg__0_129;
-  output [3:0]buff1_reg__0_130;
   output [0:0]buff1_reg__2_92;
   output [3:0]buff1_reg__1_17;
   output [2:0]buff1_reg__2_93;
@@ -9030,6 +9007,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_9 ;
   output [3:0]\buff1_reg[12]_9 ;
   output [3:0]\buff1_reg[11]_9 ;
+  output [3:0]buff1_reg__0_130;
   output [3:0]buff1_reg__0_131;
   output [3:0]buff1_reg__0_132;
   output [3:0]buff1_reg__0_133;
@@ -9038,7 +9016,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_136;
   output [3:0]buff1_reg__0_137;
   output [3:0]buff1_reg__0_138;
-  output [3:0]buff1_reg__0_139;
   output [0:0]buff1_reg__2_98;
   output [3:0]buff1_reg__1_18;
   output [2:0]buff1_reg__2_99;
@@ -9052,6 +9029,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_10 ;
   output [3:0]\buff1_reg[12]_10 ;
   output [3:0]\buff1_reg[11]_10 ;
+  output [3:0]buff1_reg__0_139;
   output [3:0]buff1_reg__0_140;
   output [3:0]buff1_reg__0_141;
   output [3:0]buff1_reg__0_142;
@@ -9060,7 +9038,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_145;
   output [3:0]buff1_reg__0_146;
   output [3:0]buff1_reg__0_147;
-  output [3:0]buff1_reg__0_148;
   output [0:0]buff1_reg__2_104;
   output [3:0]buff1_reg__1_19;
   output [2:0]buff1_reg__2_105;
@@ -9074,6 +9051,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_11 ;
   output [3:0]\buff1_reg[12]_11 ;
   output [3:0]\buff1_reg[11]_11 ;
+  output [3:0]buff1_reg__0_148;
   output [3:0]buff1_reg__0_149;
   output [3:0]buff1_reg__0_150;
   output [3:0]buff1_reg__0_151;
@@ -9082,7 +9060,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_154;
   output [3:0]buff1_reg__0_155;
   output [3:0]buff1_reg__0_156;
-  output [3:0]buff1_reg__0_157;
   output [0:0]buff1_reg__2_110;
   output [3:0]buff1_reg__1_20;
   output [2:0]buff1_reg__2_111;
@@ -9096,6 +9073,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_12 ;
   output [3:0]\buff1_reg[12]_12 ;
   output [3:0]\buff1_reg[11]_12 ;
+  output [3:0]buff1_reg__0_157;
   output [3:0]buff1_reg__0_158;
   output [3:0]buff1_reg__0_159;
   output [3:0]buff1_reg__0_160;
@@ -9104,7 +9082,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_163;
   output [3:0]buff1_reg__0_164;
   output [3:0]buff1_reg__0_165;
-  output [3:0]buff1_reg__0_166;
   output [0:0]buff1_reg__2_116;
   output [3:0]buff1_reg__1_21;
   output [2:0]buff1_reg__2_117;
@@ -9118,6 +9095,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_13 ;
   output [3:0]\buff1_reg[12]_13 ;
   output [3:0]\buff1_reg[11]_13 ;
+  output [3:0]buff1_reg__0_166;
   output [3:0]buff1_reg__0_167;
   output [3:0]buff1_reg__0_168;
   output [3:0]buff1_reg__0_169;
@@ -9126,7 +9104,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_172;
   output [3:0]buff1_reg__0_173;
   output [3:0]buff1_reg__0_174;
-  output [3:0]buff1_reg__0_175;
   output [0:0]buff1_reg__2_122;
   output [3:0]buff1_reg__1_22;
   output [2:0]buff1_reg__2_123;
@@ -9140,6 +9117,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_14 ;
   output [3:0]\buff1_reg[12]_14 ;
   output [3:0]\buff1_reg[11]_14 ;
+  output [3:0]buff1_reg__0_175;
   output [3:0]buff1_reg__0_176;
   output [3:0]buff1_reg__0_177;
   output [3:0]buff1_reg__0_178;
@@ -9148,7 +9126,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_181;
   output [3:0]buff1_reg__0_182;
   output [3:0]buff1_reg__0_183;
-  output [3:0]buff1_reg__0_184;
   output [0:0]buff1_reg__2_128;
   output [3:0]buff1_reg__1_23;
   output [2:0]buff1_reg__2_129;
@@ -9162,6 +9139,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]\buff1_reg[7]_15 ;
   output [3:0]\buff1_reg[12]_15 ;
   output [3:0]\buff1_reg[11]_15 ;
+  output [3:0]buff1_reg__0_184;
   output [3:0]buff1_reg__0_185;
   output [3:0]buff1_reg__0_186;
   output [3:0]buff1_reg__0_187;
@@ -9169,7 +9147,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_189;
   output [3:0]buff1_reg__0_190;
   output [3:0]buff1_reg__0_191;
-  output [3:0]buff1_reg__0_192;
   input ap_clk;
   input [63:0]A_1p;
   input [63:0]A_5n;
@@ -9196,8 +9173,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   input [0:0]\buff2_reg[111]_5 ;
   input [75:0]\buff2_reg[108]_6 ;
   input [0:0]\buff2_reg[111]_6 ;
-  input [48:0]\buff2_reg[96] ;
-  input [0:0]\buff2_reg[97] ;
+  input [44:0]\buff2_reg[92] ;
+  input [0:0]\buff2_reg[95] ;
   input [60:0]\buff2_reg[108]_7 ;
   input [0:0]\buff2_reg[111]_7 ;
   input [83:0]\buff2_reg[116] ;
@@ -9228,7 +9205,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [75:0]D;
   wire [3:0]DI;
   wire [16:0]P;
-  wire [49:0]Q;
+  wire [47:0]Q;
   wire [3:0]S;
   wire [63:0]add_ln703_1_fu_332_p2;
   wire [63:0]add_ln703_1_reg_632;
@@ -10405,7 +10382,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg_134;
   wire [3:0]buff1_reg_135;
   wire [3:0]buff1_reg_136;
-  wire [3:0]buff1_reg_137;
   wire [3:0]buff1_reg_14;
   wire [3:0]buff1_reg_15;
   wire [16:0]buff1_reg_16;
@@ -10605,7 +10581,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [2:0]buff1_reg__0_19;
   wire [3:0]buff1_reg__0_190;
   wire [3:0]buff1_reg__0_191;
-  wire [3:0]buff1_reg__0_192;
   wire [3:0]buff1_reg__0_2;
   wire [3:0]buff1_reg__0_20;
   wire [2:0]buff1_reg__0_21;
@@ -10886,8 +10861,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [0:0]\buff2_reg[120]_3 ;
   wire [0:0]\buff2_reg[120]_4 ;
   wire [0:0]\buff2_reg[120]_5 ;
-  wire [48:0]\buff2_reg[96] ;
-  wire [0:0]\buff2_reg[97] ;
+  wire [44:0]\buff2_reg[92] ;
+  wire [0:0]\buff2_reg[95] ;
   wire [63:0]f;
   wire grp_sin_2000_fu_191_ap_done;
   wire [49:1]grp_sin_2000_fu_191_ap_return;
@@ -12012,7 +11987,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [0:0]out_sin_V_6_reg_656_3;
   wire [0:0]out_sin_V_6_reg_656_4;
   wire [0:0]out_sin_V_6_reg_656_5;
-  wire [49:0]p_0_in;
+  wire [47:0]p_0_in;
   wire [111:0]r_V_10_reg_827;
   wire [111:0]r_V_11_reg_832;
   wire \r_V_1_reg_614[0]_i_2_n_0 ;
@@ -20805,22 +20780,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .R(1'b0));
   FDRE #(
     .INIT(1'b0)) 
-    \dwt_V_reg[48] 
-       (.C(ap_clk),
-        .CE(ap_CS_fsm_state5),
-        .D(p_0_in[48]),
-        .Q(Q[48]),
-        .R(1'b0));
-  FDRE #(
-    .INIT(1'b0)) 
-    \dwt_V_reg[49] 
-       (.C(ap_clk),
-        .CE(ap_CS_fsm_state5),
-        .D(p_0_in[49]),
-        .Q(Q[49]),
-        .R(1'b0));
-  FDRE #(
-    .INIT(1'b0)) 
     \dwt_V_reg[4] 
        (.C(ap_clk),
         .CE(ap_CS_fsm_state5),
@@ -20910,15 +20869,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_5(buff1_reg_5),
         .buff1_reg_6(buff1_reg_6),
         .buff1_reg__0(buff1_reg__0),
-        .buff1_reg__0_0(buff1_reg__0_130),
-        .buff1_reg__0_1(buff1_reg__0_131),
-        .buff1_reg__0_2(buff1_reg__0_132),
-        .buff1_reg__0_3(buff1_reg__0_133),
-        .buff1_reg__0_4(buff1_reg__0_134),
-        .buff1_reg__0_5(buff1_reg__0_135),
-        .buff1_reg__0_6(buff1_reg__0_136),
-        .buff1_reg__0_7(buff1_reg__0_137),
-        .buff1_reg__0_8(buff1_reg__0_138),
+        .buff1_reg__0_0(buff1_reg__0_129),
+        .buff1_reg__0_1(buff1_reg__0_130),
+        .buff1_reg__0_2(buff1_reg__0_131),
+        .buff1_reg__0_3(buff1_reg__0_132),
+        .buff1_reg__0_4(buff1_reg__0_133),
+        .buff1_reg__0_5(buff1_reg__0_134),
+        .buff1_reg__0_6(buff1_reg__0_135),
+        .buff1_reg__0_7(buff1_reg__0_136),
+        .buff1_reg__0_8(buff1_reg__0_137),
         .buff1_reg__1(buff1_reg__1_17),
         .buff1_reg__2(buff1_reg__2),
         .buff1_reg__2_0(buff1_reg__2_92),
@@ -20979,15 +20938,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_7(buff1_reg_15),
         .buff1_reg__0(buff1_reg__0_0),
         .buff1_reg__0_0(buff1_reg__0_1),
-        .buff1_reg__0_1(buff1_reg__0_139),
-        .buff1_reg__0_2(buff1_reg__0_140),
-        .buff1_reg__0_3(buff1_reg__0_141),
-        .buff1_reg__0_4(buff1_reg__0_142),
-        .buff1_reg__0_5(buff1_reg__0_143),
-        .buff1_reg__0_6(buff1_reg__0_144),
-        .buff1_reg__0_7(buff1_reg__0_145),
-        .buff1_reg__0_8(buff1_reg__0_146),
-        .buff1_reg__0_9(buff1_reg__0_147),
+        .buff1_reg__0_1(buff1_reg__0_138),
+        .buff1_reg__0_2(buff1_reg__0_139),
+        .buff1_reg__0_3(buff1_reg__0_140),
+        .buff1_reg__0_4(buff1_reg__0_141),
+        .buff1_reg__0_5(buff1_reg__0_142),
+        .buff1_reg__0_6(buff1_reg__0_143),
+        .buff1_reg__0_7(buff1_reg__0_144),
+        .buff1_reg__0_8(buff1_reg__0_145),
+        .buff1_reg__0_9(buff1_reg__0_146),
         .buff1_reg__1(buff1_reg__1_18),
         .buff1_reg__2(buff1_reg__2_0),
         .buff1_reg__2_0(buff1_reg__2_1),
@@ -21051,15 +21010,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_7(buff1_reg_24),
         .buff1_reg__0(buff1_reg__0_2),
         .buff1_reg__0_0(buff1_reg__0_3),
-        .buff1_reg__0_1(buff1_reg__0_148),
-        .buff1_reg__0_2(buff1_reg__0_149),
-        .buff1_reg__0_3(buff1_reg__0_150),
-        .buff1_reg__0_4(buff1_reg__0_151),
-        .buff1_reg__0_5(buff1_reg__0_152),
-        .buff1_reg__0_6(buff1_reg__0_153),
-        .buff1_reg__0_7(buff1_reg__0_154),
-        .buff1_reg__0_8(buff1_reg__0_155),
-        .buff1_reg__0_9(buff1_reg__0_156),
+        .buff1_reg__0_1(buff1_reg__0_147),
+        .buff1_reg__0_2(buff1_reg__0_148),
+        .buff1_reg__0_3(buff1_reg__0_149),
+        .buff1_reg__0_4(buff1_reg__0_150),
+        .buff1_reg__0_5(buff1_reg__0_151),
+        .buff1_reg__0_6(buff1_reg__0_152),
+        .buff1_reg__0_7(buff1_reg__0_153),
+        .buff1_reg__0_8(buff1_reg__0_154),
+        .buff1_reg__0_9(buff1_reg__0_155),
         .buff1_reg__1(buff1_reg__1_19),
         .buff1_reg__2(buff1_reg__2_2),
         .buff1_reg__2_0(buff1_reg__2_3),
@@ -21110,15 +21069,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_7(buff1_reg_33),
         .buff1_reg__0(buff1_reg__0_4),
         .buff1_reg__0_0(buff1_reg__0_5),
-        .buff1_reg__0_1(buff1_reg__0_157),
-        .buff1_reg__0_2(buff1_reg__0_158),
-        .buff1_reg__0_3(buff1_reg__0_159),
-        .buff1_reg__0_4(buff1_reg__0_160),
-        .buff1_reg__0_5(buff1_reg__0_161),
-        .buff1_reg__0_6(buff1_reg__0_162),
-        .buff1_reg__0_7(buff1_reg__0_163),
-        .buff1_reg__0_8(buff1_reg__0_164),
-        .buff1_reg__0_9(buff1_reg__0_165),
+        .buff1_reg__0_1(buff1_reg__0_156),
+        .buff1_reg__0_2(buff1_reg__0_157),
+        .buff1_reg__0_3(buff1_reg__0_158),
+        .buff1_reg__0_4(buff1_reg__0_159),
+        .buff1_reg__0_5(buff1_reg__0_160),
+        .buff1_reg__0_6(buff1_reg__0_161),
+        .buff1_reg__0_7(buff1_reg__0_162),
+        .buff1_reg__0_8(buff1_reg__0_163),
+        .buff1_reg__0_9(buff1_reg__0_164),
         .buff1_reg__1(buff1_reg__1_20),
         .buff1_reg__2(buff1_reg__2_4),
         .buff1_reg__2_0(buff1_reg__2_5),
@@ -21165,15 +21124,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_7(buff1_reg_42),
         .buff1_reg__0(buff1_reg__0_6),
         .buff1_reg__0_0(buff1_reg__0_7),
-        .buff1_reg__0_1(buff1_reg__0_166),
-        .buff1_reg__0_2(buff1_reg__0_167),
-        .buff1_reg__0_3(buff1_reg__0_168),
-        .buff1_reg__0_4(buff1_reg__0_169),
-        .buff1_reg__0_5(buff1_reg__0_170),
-        .buff1_reg__0_6(buff1_reg__0_171),
-        .buff1_reg__0_7(buff1_reg__0_172),
-        .buff1_reg__0_8(buff1_reg__0_173),
-        .buff1_reg__0_9(buff1_reg__0_174),
+        .buff1_reg__0_1(buff1_reg__0_165),
+        .buff1_reg__0_2(buff1_reg__0_166),
+        .buff1_reg__0_3(buff1_reg__0_167),
+        .buff1_reg__0_4(buff1_reg__0_168),
+        .buff1_reg__0_5(buff1_reg__0_169),
+        .buff1_reg__0_6(buff1_reg__0_170),
+        .buff1_reg__0_7(buff1_reg__0_171),
+        .buff1_reg__0_8(buff1_reg__0_172),
+        .buff1_reg__0_9(buff1_reg__0_173),
         .buff1_reg__1(buff1_reg__1_21),
         .buff1_reg__2(buff1_reg__2_6),
         .buff1_reg__2_0(buff1_reg__2_7),
@@ -21220,15 +21179,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_7(buff1_reg_51),
         .buff1_reg__0(buff1_reg__0_8),
         .buff1_reg__0_0(buff1_reg__0_9),
-        .buff1_reg__0_1(buff1_reg__0_175),
-        .buff1_reg__0_2(buff1_reg__0_176),
-        .buff1_reg__0_3(buff1_reg__0_177),
-        .buff1_reg__0_4(buff1_reg__0_178),
-        .buff1_reg__0_5(buff1_reg__0_179),
-        .buff1_reg__0_6(buff1_reg__0_180),
-        .buff1_reg__0_7(buff1_reg__0_181),
-        .buff1_reg__0_8(buff1_reg__0_182),
-        .buff1_reg__0_9(buff1_reg__0_183),
+        .buff1_reg__0_1(buff1_reg__0_174),
+        .buff1_reg__0_2(buff1_reg__0_175),
+        .buff1_reg__0_3(buff1_reg__0_176),
+        .buff1_reg__0_4(buff1_reg__0_177),
+        .buff1_reg__0_5(buff1_reg__0_178),
+        .buff1_reg__0_6(buff1_reg__0_179),
+        .buff1_reg__0_7(buff1_reg__0_180),
+        .buff1_reg__0_8(buff1_reg__0_181),
+        .buff1_reg__0_9(buff1_reg__0_182),
         .buff1_reg__1(buff1_reg__1_22),
         .buff1_reg__2(buff1_reg__2_8),
         .buff1_reg__2_0(buff1_reg__2_9),
@@ -21276,15 +21235,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_7(buff1_reg_60),
         .buff1_reg__0(buff1_reg__0_10),
         .buff1_reg__0_0(buff1_reg__0_11),
-        .buff1_reg__0_1(buff1_reg__0_184),
-        .buff1_reg__0_2(buff1_reg__0_185),
-        .buff1_reg__0_3(buff1_reg__0_186),
-        .buff1_reg__0_4(buff1_reg__0_187),
-        .buff1_reg__0_5(buff1_reg__0_188),
-        .buff1_reg__0_6(buff1_reg__0_189),
-        .buff1_reg__0_7(buff1_reg__0_190),
-        .buff1_reg__0_8(buff1_reg__0_191),
-        .buff1_reg__0_9(buff1_reg__0_192),
+        .buff1_reg__0_1(buff1_reg__0_183),
+        .buff1_reg__0_2(buff1_reg__0_184),
+        .buff1_reg__0_3(buff1_reg__0_185),
+        .buff1_reg__0_4(buff1_reg__0_186),
+        .buff1_reg__0_5(buff1_reg__0_187),
+        .buff1_reg__0_6(buff1_reg__0_188),
+        .buff1_reg__0_7(buff1_reg__0_189),
+        .buff1_reg__0_8(buff1_reg__0_190),
+        .buff1_reg__0_9(buff1_reg__0_191),
         .buff1_reg__1(buff1_reg__1_23),
         .buff1_reg__2(buff1_reg__2_10),
         .buff1_reg__2_0(buff1_reg__2_11),
@@ -21325,8 +21284,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_83),
         .buff1_reg_2(buff1_reg_84),
         .buff1_reg_3(buff1_reg_85),
-        .buff1_reg_4(buff1_reg_124),
-        .buff1_reg_5(buff1_reg_125),
+        .buff1_reg_4(buff1_reg_123),
+        .buff1_reg_5(buff1_reg_124),
         .buff1_reg__0(buff1_reg__0_32),
         .buff1_reg__0_0(buff1_reg__0_18),
         .buff1_reg__0_1(buff1_reg__0_33),
@@ -21366,8 +21325,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_91),
         .buff1_reg_2(buff1_reg_92),
         .buff1_reg_3(buff1_reg_93),
-        .buff1_reg_4(buff1_reg_128),
-        .buff1_reg_5(buff1_reg_129),
+        .buff1_reg_4(buff1_reg_127),
+        .buff1_reg_5(buff1_reg_128),
         .buff1_reg__0(buff1_reg__0_41),
         .buff1_reg__0_0(buff1_reg__0_22),
         .buff1_reg__0_1(buff1_reg__0_42),
@@ -21409,8 +21368,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_87),
         .buff1_reg_2(buff1_reg_88),
         .buff1_reg_3(buff1_reg_89),
-        .buff1_reg_4(buff1_reg_126),
-        .buff1_reg_5(buff1_reg_127),
+        .buff1_reg_4(buff1_reg_125),
+        .buff1_reg_5(buff1_reg_126),
         .buff1_reg__0(buff1_reg__0_50),
         .buff1_reg__0_0(buff1_reg__0_20),
         .buff1_reg__0_1(buff1_reg__0_51),
@@ -21452,8 +21411,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_95),
         .buff1_reg_2(buff1_reg_96),
         .buff1_reg_3(buff1_reg_97),
-        .buff1_reg_4(buff1_reg_130),
-        .buff1_reg_5(buff1_reg_131),
+        .buff1_reg_4(buff1_reg_129),
+        .buff1_reg_5(buff1_reg_130),
         .buff1_reg__0(buff1_reg__0_59),
         .buff1_reg__0_0(buff1_reg__0_24),
         .buff1_reg__0_1(buff1_reg__0_60),
@@ -21495,8 +21454,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_103),
         .buff1_reg_2(buff1_reg_104),
         .buff1_reg_3(buff1_reg_105),
-        .buff1_reg_4(buff1_reg_134),
-        .buff1_reg_5(buff1_reg_135),
+        .buff1_reg_4(buff1_reg_133),
+        .buff1_reg_5(buff1_reg_134),
         .buff1_reg__0(buff1_reg__0_68),
         .buff1_reg__0_0(buff1_reg__0_28),
         .buff1_reg__0_1(buff1_reg__0_69),
@@ -21538,8 +21497,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_99),
         .buff1_reg_2(buff1_reg_100),
         .buff1_reg_3(buff1_reg_101),
-        .buff1_reg_4(buff1_reg_132),
-        .buff1_reg_5(buff1_reg_133),
+        .buff1_reg_4(buff1_reg_131),
+        .buff1_reg_5(buff1_reg_132),
         .buff1_reg__0(buff1_reg__0_77),
         .buff1_reg__0_0(buff1_reg__0_26),
         .buff1_reg__0_1(buff1_reg__0_78),
@@ -21581,8 +21540,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_71),
         .buff1_reg_2(buff1_reg_72),
         .buff1_reg_3(buff1_reg_73),
-        .buff1_reg_4(buff1_reg_118),
-        .buff1_reg_5(buff1_reg_119),
+        .buff1_reg_4(buff1_reg_117),
+        .buff1_reg_5(buff1_reg_118),
         .buff1_reg__0(buff1_reg__0_86),
         .buff1_reg__0_0(buff1_reg__0_12),
         .buff1_reg__0_1(buff1_reg__0_87),
@@ -21624,8 +21583,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_79),
         .buff1_reg_2(buff1_reg_80),
         .buff1_reg_3(buff1_reg_81),
-        .buff1_reg_4(buff1_reg_122),
-        .buff1_reg_5(buff1_reg_123),
+        .buff1_reg_4(buff1_reg_121),
+        .buff1_reg_5(buff1_reg_122),
         .buff1_reg__0(buff1_reg__0_95),
         .buff1_reg__0_0(buff1_reg__0_16),
         .buff1_reg__0_1(buff1_reg__0_96),
@@ -21667,8 +21626,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_1(buff1_reg_75),
         .buff1_reg_2(buff1_reg_76),
         .buff1_reg_3(buff1_reg_77),
-        .buff1_reg_4(buff1_reg_120),
-        .buff1_reg_5(buff1_reg_121),
+        .buff1_reg_4(buff1_reg_119),
+        .buff1_reg_5(buff1_reg_120),
         .buff1_reg__0(buff1_reg__0_104),
         .buff1_reg__0_0(buff1_reg__0_14),
         .buff1_reg__0_1(buff1_reg__0_105),
@@ -21693,7 +21652,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .\buff2_reg[108] (\buff2_reg[108]_6 ),
         .\buff2_reg[111] (\buff2_reg[111]_6 ),
         .grp_sin_2000_fu_191_ap_return(grp_sin_2000_fu_191_ap_return));
-  design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1 mul_64s_35ns_98_5_1_U5
+  design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1 mul_64s_33ns_96_5_1_U5
        (.Q(p_0_in),
         .ap_clk(ap_clk),
         .buff1_reg(buff1_reg_107),
@@ -21708,7 +21667,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_2(buff1_reg_110),
         .buff1_reg_3(buff1_reg_111),
         .buff1_reg_4(buff1_reg_112),
-        .buff1_reg_5(buff1_reg_113),
         .buff1_reg__0(buff1_reg__0_113),
         .buff1_reg__0_0(buff1_reg__0_114),
         .buff1_reg__0_1(buff1_reg__0_115),
@@ -21716,7 +21674,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg__0_3(buff1_reg__0_117),
         .buff1_reg__0_4(buff1_reg__0_118),
         .buff1_reg__0_5(buff1_reg__0_119),
-        .buff1_reg__0_6(buff1_reg__0_120),
         .buff1_reg__1(buff1_reg__1),
         .buff1_reg__1_0(buff1_reg__1_10),
         .buff1_reg__1_1(buff1_reg__1_11),
@@ -21725,8 +21682,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg__1_4(buff1_reg__1_14),
         .buff1_reg__1_5(buff1_reg__1_0),
         .buff1_reg__1_6(buff1_reg__1_15),
-        .\buff2_reg[96] (\buff2_reg[96] ),
-        .\buff2_reg[97] (\buff2_reg[97] ),
+        .\buff2_reg[92] (\buff2_reg[92] ),
+        .\buff2_reg[95] (\buff2_reg[95] ),
         .f(f));
   design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1 mul_64s_52ns_112_5_1_U6
        (.CO(mul_64s_52ns_112_5_1_U6_n_151),
@@ -21740,25 +21697,25 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .\buff1_reg[4] (\buff1_reg[4]_9 ),
         .\buff1_reg[7] (\buff1_reg[7]_8 ),
         .\buff1_reg[8] (\buff1_reg[8]_9 ),
-        .buff1_reg_0(buff1_reg_117),
-        .buff1_reg_1(buff1_reg_114),
-        .buff1_reg_2(buff1_reg_115),
-        .buff1_reg_3(buff1_reg_116),
-        .buff1_reg_4(buff1_reg_136),
-        .buff1_reg_5(buff1_reg_137),
-        .buff1_reg__0(buff1_reg__0_121),
+        .buff1_reg_0(buff1_reg_116),
+        .buff1_reg_1(buff1_reg_113),
+        .buff1_reg_2(buff1_reg_114),
+        .buff1_reg_3(buff1_reg_115),
+        .buff1_reg_4(buff1_reg_135),
+        .buff1_reg_5(buff1_reg_136),
+        .buff1_reg__0(buff1_reg__0_120),
         .buff1_reg__0_0(buff1_reg__0_30),
-        .buff1_reg__0_1(buff1_reg__0_122),
-        .buff1_reg__0_10(Q),
-        .buff1_reg__0_2(buff1_reg__0_123),
-        .buff1_reg__0_3(buff1_reg__0_124),
-        .buff1_reg__0_4(buff1_reg__0_125),
+        .buff1_reg__0_1(buff1_reg__0_121),
+        .buff1_reg__0_2(buff1_reg__0_122),
+        .buff1_reg__0_3(buff1_reg__0_123),
+        .buff1_reg__0_4(buff1_reg__0_124),
         .buff1_reg__0_5(buff1_reg__0_31),
-        .buff1_reg__0_6(buff1_reg__0_126),
-        .buff1_reg__0_7(buff1_reg__0_127),
-        .buff1_reg__0_8(buff1_reg__0_128),
-        .buff1_reg__0_9(buff1_reg__0_129),
+        .buff1_reg__0_6(buff1_reg__0_125),
+        .buff1_reg__0_7(buff1_reg__0_126),
+        .buff1_reg__0_8(buff1_reg__0_127),
+        .buff1_reg__0_9(buff1_reg__0_128),
         .buff1_reg__1(buff1_reg__1_16),
+        .buff1_reg__1_0(Q),
         .buff1_reg__2(buff1_reg__2_21),
         .buff1_reg__2_0(buff1_reg__2_86),
         .buff1_reg__2_1(buff1_reg__2_87),
@@ -23639,51 +23596,51 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h8)) 
     \r_V_1_reg_614[48]_i_2 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[48]_i_2_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[48]_i_3 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[48]_i_3_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[48]_i_4 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[48]_i_4_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[48]_i_5 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[48]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[48]_i_5_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[48]_i_6 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[51]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[48]_i_6_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[48]_i_7 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[50]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[48]_i_7_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[48]_i_8 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[49]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[48]_i_8_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[48]_i_9 
-       (.I0(Q[48]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[48]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[48]_i_9_n_0 ));
@@ -23743,51 +23700,51 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h8)) 
     \r_V_1_reg_614[52]_i_2 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[52]_i_2_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[52]_i_3 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[52]_i_3_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[52]_i_4 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[52]_i_4_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[52]_i_5 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[52]_i_5_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[52]_i_6 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[55]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[52]_i_6_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[52]_i_7 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[54]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[52]_i_7_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[52]_i_8 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[53]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[52]_i_8_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[52]_i_9 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[52]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[52]_i_9_n_0 ));
@@ -23795,51 +23752,51 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h8)) 
     \r_V_1_reg_614[56]_i_2 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[56]_i_2_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[56]_i_3 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[56]_i_3_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[56]_i_4 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[56]_i_4_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[56]_i_5 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[56]_i_5_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[56]_i_6 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[59]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[56]_i_6_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[56]_i_7 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[58]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[56]_i_7_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[56]_i_8 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[57]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[56]_i_8_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[56]_i_9 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[56]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[56]_i_9_n_0 ));
@@ -23847,45 +23804,45 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h8)) 
     \r_V_1_reg_614[60]_i_2 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[60]_i_2_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[60]_i_3 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[60]_i_3_n_0 ));
   LUT2 #(
     .INIT(4'h8)) 
     \r_V_1_reg_614[60]_i_4 
        (.I0(mul_64s_52ns_112_5_1_U6_n_151),
-        .I1(Q[49]),
+        .I1(Q[47]),
         .O(\r_V_1_reg_614[60]_i_4_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[60]_i_5 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[63]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[60]_i_5_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[60]_i_6 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[62]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[60]_i_6_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[60]_i_7 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[61]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[60]_i_7_n_0 ));
   LUT3 #(
     .INIT(8'h60)) 
     \r_V_1_reg_614[60]_i_8 
-       (.I0(Q[49]),
+       (.I0(Q[47]),
         .I1(r_V_1_reg_614_reg[60]),
         .I2(mul_64s_52ns_112_5_1_U6_n_151),
         .O(\r_V_1_reg_614[60]_i_8_n_0 ));
@@ -36717,17 +36674,17 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT3 #(
     .INIT(8'hE8)) 
     \vout_c[19]_INST_0_i_3 
-       (.I0(r_V_11_reg_832[65]),
-        .I1(r_V_10_reg_827[65]),
-        .I2(r_V_9_reg_822[65]),
+       (.I0(r_V_10_reg_827[65]),
+        .I1(r_V_9_reg_822[65]),
+        .I2(r_V_11_reg_832[65]),
         .O(\vout_c[19]_INST_0_i_3_n_0 ));
   (* HLUTNM = "lutpair482" *) 
   LUT3 #(
     .INIT(8'hE8)) 
     \vout_c[19]_INST_0_i_4 
-       (.I0(r_V_10_reg_827[64]),
-        .I1(r_V_9_reg_822[64]),
-        .I2(r_V_11_reg_832[64]),
+       (.I0(r_V_11_reg_832[64]),
+        .I1(r_V_10_reg_827[64]),
+        .I2(r_V_9_reg_822[64]),
         .O(\vout_c[19]_INST_0_i_4_n_0 ));
   (* HLUTNM = "lutpair481" *) 
   LUT3 #(
@@ -36759,18 +36716,18 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT4 #(
     .INIT(16'h6996)) 
     \vout_c[19]_INST_0_i_8 
-       (.I0(r_V_11_reg_832[65]),
-        .I1(r_V_10_reg_827[65]),
-        .I2(r_V_9_reg_822[65]),
+       (.I0(r_V_10_reg_827[65]),
+        .I1(r_V_9_reg_822[65]),
+        .I2(r_V_11_reg_832[65]),
         .I3(\vout_c[19]_INST_0_i_4_n_0 ),
         .O(\vout_c[19]_INST_0_i_8_n_0 ));
   (* HLUTNM = "lutpair482" *) 
   LUT4 #(
     .INIT(16'h6996)) 
     \vout_c[19]_INST_0_i_9 
-       (.I0(r_V_10_reg_827[64]),
-        .I1(r_V_9_reg_822[64]),
-        .I2(r_V_11_reg_832[64]),
+       (.I0(r_V_11_reg_832[64]),
+        .I1(r_V_10_reg_827[64]),
+        .I2(r_V_9_reg_822[64]),
         .I3(\vout_c[19]_INST_0_i_5_n_0 ),
         .O(\vout_c[19]_INST_0_i_9_n_0 ));
   LUT4 #(
@@ -36857,9 +36814,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT4 #(
     .INIT(16'h6996)) 
     \vout_c[23]_INST_0_i_6 
-       (.I0(r_V_10_reg_827[71]),
-        .I1(r_V_9_reg_822[71]),
-        .I2(r_V_11_reg_832[71]),
+       (.I0(r_V_11_reg_832[71]),
+        .I1(r_V_10_reg_827[71]),
+        .I2(r_V_9_reg_822[71]),
         .I3(\vout_c[23]_INST_0_i_2_n_0 ),
         .O(\vout_c[23]_INST_0_i_6_n_0 ));
   (* HLUTNM = "lutpair488" *) 
@@ -36949,17 +36906,17 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT3 #(
     .INIT(8'hE8)) 
     \vout_c[27]_INST_0_i_4 
-       (.I0(r_V_11_reg_832[72]),
-        .I1(r_V_10_reg_827[72]),
-        .I2(r_V_9_reg_822[72]),
+       (.I0(r_V_10_reg_827[72]),
+        .I1(r_V_9_reg_822[72]),
+        .I2(r_V_11_reg_832[72]),
         .O(\vout_c[27]_INST_0_i_4_n_0 ));
   (* HLUTNM = "lutpair489" *) 
   LUT3 #(
     .INIT(8'hE8)) 
     \vout_c[27]_INST_0_i_5 
-       (.I0(r_V_10_reg_827[71]),
-        .I1(r_V_9_reg_822[71]),
-        .I2(r_V_11_reg_832[71]),
+       (.I0(r_V_11_reg_832[71]),
+        .I1(r_V_10_reg_827[71]),
+        .I2(r_V_9_reg_822[71]),
         .O(\vout_c[27]_INST_0_i_5_n_0 ));
   (* HLUTNM = "lutpair493" *) 
   LUT4 #(
@@ -36992,9 +36949,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT4 #(
     .INIT(16'h6996)) 
     \vout_c[27]_INST_0_i_9 
-       (.I0(r_V_11_reg_832[72]),
-        .I1(r_V_10_reg_827[72]),
-        .I2(r_V_9_reg_822[72]),
+       (.I0(r_V_10_reg_827[72]),
+        .I1(r_V_9_reg_822[72]),
+        .I2(r_V_11_reg_832[72]),
         .I3(\vout_c[27]_INST_0_i_5_n_0 ),
         .O(\vout_c[27]_INST_0_i_9_n_0 ));
   LUT4 #(
@@ -38468,9 +38425,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT3 #(
     .INIT(8'hE8)) 
     \vout_c[47]_INST_0_i_2 
-       (.I0(r_V_10_reg_827[94]),
-        .I1(r_V_9_reg_822[94]),
-        .I2(r_V_11_reg_832[94]),
+       (.I0(r_V_11_reg_832[94]),
+        .I1(r_V_10_reg_827[94]),
+        .I2(r_V_9_reg_822[94]),
         .O(\vout_c[47]_INST_0_i_2_n_0 ));
   (* HLUTNM = "lutpair511" *) 
   LUT3 #(
@@ -38509,9 +38466,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT4 #(
     .INIT(16'h6996)) 
     \vout_c[47]_INST_0_i_7 
-       (.I0(r_V_10_reg_827[94]),
-        .I1(r_V_9_reg_822[94]),
-        .I2(r_V_11_reg_832[94]),
+       (.I0(r_V_11_reg_832[94]),
+        .I1(r_V_10_reg_827[94]),
+        .I2(r_V_9_reg_822[94]),
         .I3(\vout_c[47]_INST_0_i_3_n_0 ),
         .O(\vout_c[47]_INST_0_i_7_n_0 ));
   (* HLUTNM = "lutpair511" *) 
@@ -38600,9 +38557,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT3 #(
     .INIT(8'hE8)) 
     \vout_c[51]_INST_0_i_4 
-       (.I0(r_V_11_reg_832[96]),
-        .I1(r_V_10_reg_827[96]),
-        .I2(r_V_9_reg_822[96]),
+       (.I0(r_V_10_reg_827[96]),
+        .I1(r_V_9_reg_822[96]),
+        .I2(r_V_11_reg_832[96]),
         .O(\vout_c[51]_INST_0_i_4_n_0 ));
   (* HLUTNM = "lutpair513" *) 
   LUT3 #(
@@ -38643,9 +38600,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT4 #(
     .INIT(16'h6996)) 
     \vout_c[51]_INST_0_i_9 
-       (.I0(r_V_11_reg_832[96]),
-        .I1(r_V_10_reg_827[96]),
-        .I2(r_V_9_reg_822[96]),
+       (.I0(r_V_10_reg_827[96]),
+        .I1(r_V_9_reg_822[96]),
+        .I2(r_V_11_reg_832[96]),
         .I3(\vout_c[51]_INST_0_i_5_n_0 ),
         .O(\vout_c[51]_INST_0_i_9_n_0 ));
   LUT4 #(
@@ -40034,6 +39991,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .R(1'b0));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1
    (buff1_reg,
     buff1_reg__2,
@@ -41608,6 +41566,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .grp_sin_2000_fu_226_ap_return(grp_sin_2000_fu_226_ap_return));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_50s_64s_112_5_1_Multiplier_3
    (buff1_reg_0,
     buff1_reg__2_0,
@@ -75888,7 +75847,8 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .UNDERFLOW(NLW_tmp_product__2_UNDERFLOW_UNCONNECTED));
 endmodule
 
-module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1" *) 
+module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1
    (buff1_reg__1,
     \buff1_reg[1] ,
     buff1_reg__1_0,
@@ -75905,7 +75865,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_3,
     buff1_reg__0_4,
     buff1_reg__0_5,
-    buff1_reg__0_6,
     \buff1_reg[15] ,
     \buff1_reg[4] ,
     \buff1_reg[5] ,
@@ -75917,12 +75876,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_2,
     buff1_reg_3,
     buff1_reg_4,
-    buff1_reg_5,
     Q,
     ap_clk,
     f,
-    \buff2_reg[97] ,
-    \buff2_reg[96] );
+    \buff2_reg[95] ,
+    \buff2_reg[92] );
   output [18:0]buff1_reg__1;
   output [3:0]\buff1_reg[1] ;
   output [0:0]buff1_reg__1_0;
@@ -75939,7 +75897,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_3;
   output [3:0]buff1_reg__0_4;
   output [3:0]buff1_reg__0_5;
-  output [3:0]buff1_reg__0_6;
   output [3:0]\buff1_reg[15] ;
   output [3:0]\buff1_reg[4] ;
   output [3:0]\buff1_reg[5] ;
@@ -75951,14 +75908,13 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg_2;
   output [3:0]buff1_reg_3;
   output [3:0]buff1_reg_4;
-  output [3:0]buff1_reg_5;
-  output [49:0]Q;
+  output [47:0]Q;
   input ap_clk;
   input [63:0]f;
-  input [0:0]\buff2_reg[97] ;
-  input [48:0]\buff2_reg[96] ;
+  input [0:0]\buff2_reg[95] ;
+  input [44:0]\buff2_reg[92] ;
 
-  wire [49:0]Q;
+  wire [47:0]Q;
   wire ap_clk;
   wire [3:0]buff1_reg;
   wire [3:0]\buff1_reg[15] ;
@@ -75972,7 +75928,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg_2;
   wire [3:0]buff1_reg_3;
   wire [3:0]buff1_reg_4;
-  wire [3:0]buff1_reg_5;
   wire [3:0]buff1_reg__0;
   wire [3:0]buff1_reg__0_0;
   wire [3:0]buff1_reg__0_1;
@@ -75980,7 +75935,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg__0_3;
   wire [3:0]buff1_reg__0_4;
   wire [3:0]buff1_reg__0_5;
-  wire [3:0]buff1_reg__0_6;
   wire [18:0]buff1_reg__1;
   wire [0:0]buff1_reg__1_0;
   wire [2:0]buff1_reg__1_1;
@@ -75989,11 +75943,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg__1_4;
   wire [3:0]buff1_reg__1_5;
   wire [3:0]buff1_reg__1_6;
-  wire [48:0]\buff2_reg[96] ;
-  wire [0:0]\buff2_reg[97] ;
+  wire [44:0]\buff2_reg[92] ;
+  wire [0:0]\buff2_reg[95] ;
   wire [63:0]f;
 
-  design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1 sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1_U
+  design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1 sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1_U
        (.Q(Q),
         .ap_clk(ap_clk),
         .\buff1_reg[15]_0 (\buff1_reg[15] ),
@@ -76008,7 +75962,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg_3(buff1_reg_2),
         .buff1_reg_4(buff1_reg_3),
         .buff1_reg_5(buff1_reg_4),
-        .buff1_reg_6(buff1_reg_5),
         .buff1_reg__0_0(buff1_reg__0),
         .buff1_reg__0_1(buff1_reg__0_0),
         .buff1_reg__0_2(buff1_reg__0_1),
@@ -76016,7 +75969,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg__0_4(buff1_reg__0_3),
         .buff1_reg__0_5(buff1_reg__0_4),
         .buff1_reg__0_6(buff1_reg__0_5),
-        .buff1_reg__0_7(buff1_reg__0_6),
         .buff1_reg__1_0(buff1_reg__1),
         .buff1_reg__1_1(buff1_reg__1_0),
         .buff1_reg__1_2(buff1_reg__1_1),
@@ -76025,12 +75977,13 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg__1_5(buff1_reg__1_4),
         .buff1_reg__1_6(buff1_reg__1_5),
         .buff1_reg__1_7(buff1_reg__1_6),
-        .\buff2_reg[96]_0 (\buff2_reg[96] ),
-        .\buff2_reg[97]_0 (\buff2_reg[97] ),
+        .\buff2_reg[92]_0 (\buff2_reg[92] ),
+        .\buff2_reg[95]_0 (\buff2_reg[95] ),
         .f(f));
 endmodule
 
-module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_35ns_98_5_1_Multiplier_1
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1" *) 
+module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_33ns_96_5_1_Multiplier_1
    (buff1_reg__1_0,
     \buff1_reg[1]_0 ,
     buff1_reg__1_1,
@@ -76047,7 +76000,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg__0_4,
     buff1_reg__0_5,
     buff1_reg__0_6,
-    buff1_reg__0_7,
     \buff1_reg[15]_0 ,
     \buff1_reg[4]_0 ,
     \buff1_reg[5]_0 ,
@@ -76059,12 +76011,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff1_reg_3,
     buff1_reg_4,
     buff1_reg_5,
-    buff1_reg_6,
     Q,
     ap_clk,
     f,
-    \buff2_reg[97]_0 ,
-    \buff2_reg[96]_0 );
+    \buff2_reg[95]_0 ,
+    \buff2_reg[92]_0 );
   output [18:0]buff1_reg__1_0;
   output [3:0]\buff1_reg[1]_0 ;
   output [0:0]buff1_reg__1_1;
@@ -76081,7 +76032,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg__0_4;
   output [3:0]buff1_reg__0_5;
   output [3:0]buff1_reg__0_6;
-  output [3:0]buff1_reg__0_7;
   output [3:0]\buff1_reg[15]_0 ;
   output [3:0]\buff1_reg[4]_0 ;
   output [3:0]\buff1_reg[5]_0 ;
@@ -76093,14 +76043,13 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   output [3:0]buff1_reg_3;
   output [3:0]buff1_reg_4;
   output [3:0]buff1_reg_5;
-  output [3:0]buff1_reg_6;
-  output [49:0]Q;
+  output [47:0]Q;
   input ap_clk;
   input [63:0]f;
-  input [0:0]\buff2_reg[97]_0 ;
-  input [48:0]\buff2_reg[96]_0 ;
+  input [0:0]\buff2_reg[95]_0 ;
+  input [44:0]\buff2_reg[92]_0 ;
 
-  wire [49:0]Q;
+  wire [47:0]Q;
   wire ap_clk;
   wire buff0_reg__0_n_106;
   wire buff0_reg__0_n_107;
@@ -76204,6 +76153,36 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire buff0_reg__1_n_151;
   wire buff0_reg__1_n_152;
   wire buff0_reg__1_n_153;
+  wire buff0_reg__1_n_24;
+  wire buff0_reg__1_n_25;
+  wire buff0_reg__1_n_26;
+  wire buff0_reg__1_n_27;
+  wire buff0_reg__1_n_28;
+  wire buff0_reg__1_n_29;
+  wire buff0_reg__1_n_30;
+  wire buff0_reg__1_n_31;
+  wire buff0_reg__1_n_32;
+  wire buff0_reg__1_n_33;
+  wire buff0_reg__1_n_34;
+  wire buff0_reg__1_n_35;
+  wire buff0_reg__1_n_36;
+  wire buff0_reg__1_n_37;
+  wire buff0_reg__1_n_38;
+  wire buff0_reg__1_n_39;
+  wire buff0_reg__1_n_40;
+  wire buff0_reg__1_n_41;
+  wire buff0_reg__1_n_42;
+  wire buff0_reg__1_n_43;
+  wire buff0_reg__1_n_44;
+  wire buff0_reg__1_n_45;
+  wire buff0_reg__1_n_46;
+  wire buff0_reg__1_n_47;
+  wire buff0_reg__1_n_48;
+  wire buff0_reg__1_n_49;
+  wire buff0_reg__1_n_50;
+  wire buff0_reg__1_n_51;
+  wire buff0_reg__1_n_52;
+  wire buff0_reg__1_n_53;
   wire buff0_reg__1_n_58;
   wire buff0_reg__1_n_59;
   wire buff0_reg__1_n_60;
@@ -76371,7 +76350,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg_3;
   wire [3:0]buff1_reg_4;
   wire [3:0]buff1_reg_5;
-  wire [3:0]buff1_reg_6;
   wire [3:0]buff1_reg__0_0;
   wire [3:0]buff1_reg__0_1;
   wire [3:0]buff1_reg__0_2;
@@ -76379,7 +76357,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg__0_4;
   wire [3:0]buff1_reg__0_5;
   wire [3:0]buff1_reg__0_6;
-  wire [3:0]buff1_reg__0_7;
   wire buff1_reg__0_n_100;
   wire buff1_reg__0_n_101;
   wire buff1_reg__0_n_102;
@@ -76465,7 +76442,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire buff1_reg__1_n_97;
   wire buff1_reg__1_n_98;
   wire buff1_reg__1_n_99;
-  wire [97:97]buff1_reg__2;
+  wire [95:93]buff1_reg__2;
   wire \buff1_reg_n_0_[0] ;
   wire \buff1_reg_n_0_[10] ;
   wire \buff1_reg_n_0_[11] ;
@@ -76531,9 +76508,15 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire buff1_reg_n_97;
   wire buff1_reg_n_98;
   wire buff1_reg_n_99;
-  wire \buff2[97]_i_2_n_0 ;
-  wire [48:0]\buff2_reg[96]_0 ;
-  wire [0:0]\buff2_reg[97]_0 ;
+  wire \buff2[95]_i_2_n_0 ;
+  wire \buff2[95]_i_3_n_0 ;
+  wire \buff2[95]_i_4_n_0 ;
+  wire \buff2[95]_i_5_n_0 ;
+  wire \buff2[95]_i_6_n_0 ;
+  wire [44:0]\buff2_reg[92]_0 ;
+  wire [0:0]\buff2_reg[95]_0 ;
+  wire \buff2_reg[95]_i_1_n_2 ;
+  wire \buff2_reg[95]_i_1_n_3 ;
   wire [63:0]f;
   wire tmp_product__0_n_106;
   wire tmp_product__0_n_107;
@@ -76637,6 +76620,36 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire tmp_product_n_151;
   wire tmp_product_n_152;
   wire tmp_product_n_153;
+  wire tmp_product_n_24;
+  wire tmp_product_n_25;
+  wire tmp_product_n_26;
+  wire tmp_product_n_27;
+  wire tmp_product_n_28;
+  wire tmp_product_n_29;
+  wire tmp_product_n_30;
+  wire tmp_product_n_31;
+  wire tmp_product_n_32;
+  wire tmp_product_n_33;
+  wire tmp_product_n_34;
+  wire tmp_product_n_35;
+  wire tmp_product_n_36;
+  wire tmp_product_n_37;
+  wire tmp_product_n_38;
+  wire tmp_product_n_39;
+  wire tmp_product_n_40;
+  wire tmp_product_n_41;
+  wire tmp_product_n_42;
+  wire tmp_product_n_43;
+  wire tmp_product_n_44;
+  wire tmp_product_n_45;
+  wire tmp_product_n_46;
+  wire tmp_product_n_47;
+  wire tmp_product_n_48;
+  wire tmp_product_n_49;
+  wire tmp_product_n_50;
+  wire tmp_product_n_51;
+  wire tmp_product_n_52;
+  wire tmp_product_n_53;
   wire tmp_product_n_58;
   wire tmp_product_n_59;
   wire tmp_product_n_60;
@@ -76704,7 +76717,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire NLW_buff0_reg__1_PATTERNBDETECT_UNCONNECTED;
   wire NLW_buff0_reg__1_PATTERNDETECT_UNCONNECTED;
   wire NLW_buff0_reg__1_UNDERFLOW_UNCONNECTED;
-  wire [29:0]NLW_buff0_reg__1_ACOUT_UNCONNECTED;
   wire [17:0]NLW_buff0_reg__1_BCOUT_UNCONNECTED;
   wire [3:0]NLW_buff0_reg__1_CARRYOUT_UNCONNECTED;
   wire NLW_buff1_reg_CARRYCASCOUT_UNCONNECTED;
@@ -76737,15 +76749,14 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [17:0]NLW_buff1_reg__1_BCOUT_UNCONNECTED;
   wire [3:0]NLW_buff1_reg__1_CARRYOUT_UNCONNECTED;
   wire [47:0]NLW_buff1_reg__1_PCOUT_UNCONNECTED;
-  wire [3:0]\NLW_buff2_reg[97]_i_1_CO_UNCONNECTED ;
-  wire [3:1]\NLW_buff2_reg[97]_i_1_O_UNCONNECTED ;
+  wire [3:2]\NLW_buff2_reg[95]_i_1_CO_UNCONNECTED ;
+  wire [3:3]\NLW_buff2_reg[95]_i_1_O_UNCONNECTED ;
   wire NLW_tmp_product_CARRYCASCOUT_UNCONNECTED;
   wire NLW_tmp_product_MULTSIGNOUT_UNCONNECTED;
   wire NLW_tmp_product_OVERFLOW_UNCONNECTED;
   wire NLW_tmp_product_PATTERNBDETECT_UNCONNECTED;
   wire NLW_tmp_product_PATTERNDETECT_UNCONNECTED;
   wire NLW_tmp_product_UNDERFLOW_UNCONNECTED;
-  wire [29:0]NLW_tmp_product_ACOUT_UNCONNECTED;
   wire [17:0]NLW_tmp_product_BCOUT_UNCONNECTED;
   wire [3:0]NLW_tmp_product_CARRYOUT_UNCONNECTED;
   wire NLW_tmp_product__0_CARRYCASCOUT_UNCONNECTED;
@@ -76787,7 +76798,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .USE_PATTERN_DETECT("NO_PATDET"),
     .USE_SIMD("ONE48")) 
     buff0_reg
-       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b0}),
+       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b1,1'b0,1'b0}),
         .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .ACOUT(NLW_buff0_reg_ACOUT_UNCONNECTED[29:0]),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
@@ -76836,16 +76847,16 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .RSTM(1'b0),
         .RSTP(1'b0),
         .UNDERFLOW(NLW_buff0_reg_UNDERFLOW_UNCONNECTED));
-  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x19 8}}" *) 
+  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x17 8}}" *) 
   DSP48E1 #(
-    .ACASCREG(0),
+    .ACASCREG(1),
     .ADREG(1),
     .ALUMODEREG(0),
-    .AREG(0),
+    .AREG(1),
     .AUTORESET_PATDET("NO_RESET"),
     .A_INPUT("DIRECT"),
-    .BCASCREG(1),
-    .BREG(1),
+    .BCASCREG(0),
+    .BREG(0),
     .B_INPUT("DIRECT"),
     .CARRYINREG(0),
     .CARRYINSELREG(0),
@@ -76864,11 +76875,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .USE_PATTERN_DETECT("NO_PATDET"),
     .USE_SIMD("ONE48")) 
     buff0_reg__0
-       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b1,1'b1,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1}),
+       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,f[33:17]}),
         .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .ACOUT(NLW_buff0_reg__0_ACOUT_UNCONNECTED[29:0]),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
-        .B({1'b0,f[33:17]}),
+        .B({1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b1,1'b0}),
         .BCIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .BCOUT(NLW_buff0_reg__0_BCOUT_UNCONNECTED[17:0]),
         .C({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
@@ -76878,11 +76889,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .CARRYINSEL({1'b0,1'b0,1'b0}),
         .CARRYOUT(NLW_buff0_reg__0_CARRYOUT_UNCONNECTED[3:0]),
         .CEA1(1'b0),
-        .CEA2(1'b0),
+        .CEA2(1'b1),
         .CEAD(1'b0),
         .CEALUMODE(1'b0),
         .CEB1(1'b0),
-        .CEB2(1'b1),
+        .CEB2(1'b0),
         .CEC(1'b0),
         .CECARRYIN(1'b0),
         .CECTRL(1'b0),
@@ -76943,9 +76954,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     buff0_reg__1
        (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,f[16:0]}),
         .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
-        .ACOUT(NLW_buff0_reg__1_ACOUT_UNCONNECTED[29:0]),
+        .ACOUT({buff0_reg__1_n_24,buff0_reg__1_n_25,buff0_reg__1_n_26,buff0_reg__1_n_27,buff0_reg__1_n_28,buff0_reg__1_n_29,buff0_reg__1_n_30,buff0_reg__1_n_31,buff0_reg__1_n_32,buff0_reg__1_n_33,buff0_reg__1_n_34,buff0_reg__1_n_35,buff0_reg__1_n_36,buff0_reg__1_n_37,buff0_reg__1_n_38,buff0_reg__1_n_39,buff0_reg__1_n_40,buff0_reg__1_n_41,buff0_reg__1_n_42,buff0_reg__1_n_43,buff0_reg__1_n_44,buff0_reg__1_n_45,buff0_reg__1_n_46,buff0_reg__1_n_47,buff0_reg__1_n_48,buff0_reg__1_n_49,buff0_reg__1_n_50,buff0_reg__1_n_51,buff0_reg__1_n_52,buff0_reg__1_n_53}),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
-        .B({1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b0}),
+        .B({1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b1,1'b0,1'b0}),
         .BCIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .BCOUT(NLW_buff0_reg__1_BCOUT_UNCONNECTED[17:0]),
         .C({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
@@ -76990,7 +77001,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .RSTM(1'b0),
         .RSTP(1'b0),
         .UNDERFLOW(NLW_buff0_reg__1_UNDERFLOW_UNCONNECTED));
-  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 13x19 8}}" *) 
+  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 13x17 8}}" *) 
   DSP48E1 #(
     .ACASCREG(0),
     .ADREG(1),
@@ -77018,7 +77029,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .USE_PATTERN_DETECT("NO_PATDET"),
     .USE_SIMD("ONE48")) 
     buff1_reg
-       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b1,1'b1,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1}),
+       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b1,1'b0}),
         .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .ACOUT(NLW_buff1_reg_ACOUT_UNCONNECTED[29:0]),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
@@ -77271,16 +77282,16 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .D(tmp_product_n_96),
         .Q(\buff1_reg[9]__0_n_0 ),
         .R(1'b0));
-  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x19 8}}" *) 
+  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x17 8}}" *) 
   DSP48E1 #(
     .ACASCREG(0),
     .ADREG(1),
     .ALUMODEREG(0),
     .AREG(0),
     .AUTORESET_PATDET("NO_RESET"),
-    .A_INPUT("DIRECT"),
-    .BCASCREG(1),
-    .BREG(1),
+    .A_INPUT("CASCADE"),
+    .BCASCREG(0),
+    .BREG(0),
     .B_INPUT("DIRECT"),
     .CARRYINREG(0),
     .CARRYINSELREG(0),
@@ -77299,11 +77310,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .USE_PATTERN_DETECT("NO_PATDET"),
     .USE_SIMD("ONE48")) 
     buff1_reg__0
-       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b1,1'b1,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1}),
-        .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .ACIN({tmp_product_n_24,tmp_product_n_25,tmp_product_n_26,tmp_product_n_27,tmp_product_n_28,tmp_product_n_29,tmp_product_n_30,tmp_product_n_31,tmp_product_n_32,tmp_product_n_33,tmp_product_n_34,tmp_product_n_35,tmp_product_n_36,tmp_product_n_37,tmp_product_n_38,tmp_product_n_39,tmp_product_n_40,tmp_product_n_41,tmp_product_n_42,tmp_product_n_43,tmp_product_n_44,tmp_product_n_45,tmp_product_n_46,tmp_product_n_47,tmp_product_n_48,tmp_product_n_49,tmp_product_n_50,tmp_product_n_51,tmp_product_n_52,tmp_product_n_53}),
         .ACOUT(NLW_buff1_reg__0_ACOUT_UNCONNECTED[29:0]),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
-        .B({1'b0,f[50:34]}),
+        .B({1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b1,1'b0}),
         .BCIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .BCOUT(NLW_buff1_reg__0_BCOUT_UNCONNECTED[17:0]),
         .C({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
@@ -77317,7 +77328,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .CEAD(1'b0),
         .CEALUMODE(1'b0),
         .CEB1(1'b0),
-        .CEB2(1'b1),
+        .CEB2(1'b0),
         .CEC(1'b0),
         .CECARRYIN(1'b0),
         .CECTRL(1'b0),
@@ -77380,7 +77391,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .ACOUT(NLW_buff1_reg__1_ACOUT_UNCONNECTED[29:0]),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
-        .B({1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b0}),
+        .B({1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b1,1'b0,1'b0}),
         .BCIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .BCOUT(NLW_buff1_reg__1_BCOUT_UNCONNECTED[17:0]),
         .C({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
@@ -78258,394 +78269,346 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(buff1_reg__0_6[0]));
   LUT4 #(
     .INIT(16'hE00E)) 
-    \buff2[96]_i_2__8 
-       (.I0(buff1_reg_n_79),
-        .I1(buff1_reg__0_n_62),
-        .I2(buff1_reg_n_78),
-        .I3(buff1_reg__0_n_61),
-        .O(buff1_reg_6[3]));
-  LUT4 #(
-    .INIT(16'hE00E)) 
-    \buff2[96]_i_3__8 
-       (.I0(buff1_reg_n_80),
-        .I1(buff1_reg__0_n_63),
-        .I2(buff1_reg_n_79),
-        .I3(buff1_reg__0_n_62),
-        .O(buff1_reg_6[2]));
-  LUT4 #(
-    .INIT(16'hE00E)) 
-    \buff2[96]_i_4__8 
+    \buff2[95]_i_2 
        (.I0(buff1_reg_n_81),
         .I1(buff1_reg__0_n_64),
         .I2(buff1_reg_n_80),
         .I3(buff1_reg__0_n_63),
-        .O(buff1_reg_6[1]));
+        .O(\buff2[95]_i_2_n_0 ));
   LUT4 #(
     .INIT(16'hE00E)) 
-    \buff2[96]_i_5__8 
+    \buff2[95]_i_3 
        (.I0(buff1_reg_n_82),
         .I1(buff1_reg__0_n_65),
         .I2(buff1_reg_n_81),
         .I3(buff1_reg__0_n_64),
-        .O(buff1_reg_6[0]));
+        .O(\buff2[95]_i_3_n_0 ));
   LUT6 #(
     .INIT(64'hE11E0FF00FF01EE1)) 
-    \buff2[96]_i_6 
-       (.I0(buff1_reg__0_n_62),
-        .I1(buff1_reg_n_79),
-        .I2(buff1_reg__0_n_60),
-        .I3(buff1_reg_n_77),
-        .I4(buff1_reg__0_n_61),
-        .I5(buff1_reg_n_78),
-        .O(buff1_reg__0_7[3]));
-  LUT6 #(
-    .INIT(64'hE11E0FF00FF01EE1)) 
-    \buff2[96]_i_7 
+    \buff2[95]_i_4 
        (.I0(buff1_reg__0_n_63),
         .I1(buff1_reg_n_80),
         .I2(buff1_reg__0_n_61),
         .I3(buff1_reg_n_78),
         .I4(buff1_reg__0_n_62),
         .I5(buff1_reg_n_79),
-        .O(buff1_reg__0_7[2]));
+        .O(\buff2[95]_i_4_n_0 ));
   LUT6 #(
     .INIT(64'hE11E0FF00FF01EE1)) 
-    \buff2[96]_i_8 
+    \buff2[95]_i_5 
        (.I0(buff1_reg__0_n_64),
         .I1(buff1_reg_n_81),
         .I2(buff1_reg__0_n_62),
         .I3(buff1_reg_n_79),
         .I4(buff1_reg__0_n_63),
         .I5(buff1_reg_n_80),
-        .O(buff1_reg__0_7[1]));
+        .O(\buff2[95]_i_5_n_0 ));
   LUT6 #(
     .INIT(64'hE11E0FF00FF01EE1)) 
-    \buff2[96]_i_9 
+    \buff2[95]_i_6 
        (.I0(buff1_reg__0_n_65),
         .I1(buff1_reg_n_82),
         .I2(buff1_reg__0_n_63),
         .I3(buff1_reg_n_80),
         .I4(buff1_reg__0_n_64),
         .I5(buff1_reg_n_81),
-        .O(buff1_reg__0_7[0]));
-  LUT6 #(
-    .INIT(64'hE11E0FF00FF01EE1)) 
-    \buff2[97]_i_2 
-       (.I0(buff1_reg__0_n_61),
-        .I1(buff1_reg_n_78),
-        .I2(buff1_reg__0_n_59),
-        .I3(buff1_reg_n_76),
-        .I4(buff1_reg__0_n_60),
-        .I5(buff1_reg_n_77),
-        .O(\buff2[97]_i_2_n_0 ));
+        .O(\buff2[95]_i_6_n_0 ));
   FDRE \buff2_reg[48] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [0]),
+        .D(\buff2_reg[92]_0 [0]),
         .Q(Q[0]),
         .R(1'b0));
   FDRE \buff2_reg[49] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [1]),
+        .D(\buff2_reg[92]_0 [1]),
         .Q(Q[1]),
         .R(1'b0));
   FDRE \buff2_reg[50] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [2]),
+        .D(\buff2_reg[92]_0 [2]),
         .Q(Q[2]),
         .R(1'b0));
   FDRE \buff2_reg[51] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [3]),
+        .D(\buff2_reg[92]_0 [3]),
         .Q(Q[3]),
         .R(1'b0));
   FDRE \buff2_reg[52] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [4]),
+        .D(\buff2_reg[92]_0 [4]),
         .Q(Q[4]),
         .R(1'b0));
   FDRE \buff2_reg[53] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [5]),
+        .D(\buff2_reg[92]_0 [5]),
         .Q(Q[5]),
         .R(1'b0));
   FDRE \buff2_reg[54] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [6]),
+        .D(\buff2_reg[92]_0 [6]),
         .Q(Q[6]),
         .R(1'b0));
   FDRE \buff2_reg[55] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [7]),
+        .D(\buff2_reg[92]_0 [7]),
         .Q(Q[7]),
         .R(1'b0));
   FDRE \buff2_reg[56] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [8]),
+        .D(\buff2_reg[92]_0 [8]),
         .Q(Q[8]),
         .R(1'b0));
   FDRE \buff2_reg[57] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [9]),
+        .D(\buff2_reg[92]_0 [9]),
         .Q(Q[9]),
         .R(1'b0));
   FDRE \buff2_reg[58] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [10]),
+        .D(\buff2_reg[92]_0 [10]),
         .Q(Q[10]),
         .R(1'b0));
   FDRE \buff2_reg[59] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [11]),
+        .D(\buff2_reg[92]_0 [11]),
         .Q(Q[11]),
         .R(1'b0));
   FDRE \buff2_reg[60] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [12]),
+        .D(\buff2_reg[92]_0 [12]),
         .Q(Q[12]),
         .R(1'b0));
   FDRE \buff2_reg[61] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [13]),
+        .D(\buff2_reg[92]_0 [13]),
         .Q(Q[13]),
         .R(1'b0));
   FDRE \buff2_reg[62] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [14]),
+        .D(\buff2_reg[92]_0 [14]),
         .Q(Q[14]),
         .R(1'b0));
   FDRE \buff2_reg[63] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [15]),
+        .D(\buff2_reg[92]_0 [15]),
         .Q(Q[15]),
         .R(1'b0));
   FDRE \buff2_reg[64] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [16]),
+        .D(\buff2_reg[92]_0 [16]),
         .Q(Q[16]),
         .R(1'b0));
   FDRE \buff2_reg[65] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [17]),
+        .D(\buff2_reg[92]_0 [17]),
         .Q(Q[17]),
         .R(1'b0));
   FDRE \buff2_reg[66] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [18]),
+        .D(\buff2_reg[92]_0 [18]),
         .Q(Q[18]),
         .R(1'b0));
   FDRE \buff2_reg[67] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [19]),
+        .D(\buff2_reg[92]_0 [19]),
         .Q(Q[19]),
         .R(1'b0));
   FDRE \buff2_reg[68] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [20]),
+        .D(\buff2_reg[92]_0 [20]),
         .Q(Q[20]),
         .R(1'b0));
   FDRE \buff2_reg[69] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [21]),
+        .D(\buff2_reg[92]_0 [21]),
         .Q(Q[21]),
         .R(1'b0));
   FDRE \buff2_reg[70] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [22]),
+        .D(\buff2_reg[92]_0 [22]),
         .Q(Q[22]),
         .R(1'b0));
   FDRE \buff2_reg[71] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [23]),
+        .D(\buff2_reg[92]_0 [23]),
         .Q(Q[23]),
         .R(1'b0));
   FDRE \buff2_reg[72] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [24]),
+        .D(\buff2_reg[92]_0 [24]),
         .Q(Q[24]),
         .R(1'b0));
   FDRE \buff2_reg[73] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [25]),
+        .D(\buff2_reg[92]_0 [25]),
         .Q(Q[25]),
         .R(1'b0));
   FDRE \buff2_reg[74] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [26]),
+        .D(\buff2_reg[92]_0 [26]),
         .Q(Q[26]),
         .R(1'b0));
   FDRE \buff2_reg[75] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [27]),
+        .D(\buff2_reg[92]_0 [27]),
         .Q(Q[27]),
         .R(1'b0));
   FDRE \buff2_reg[76] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [28]),
+        .D(\buff2_reg[92]_0 [28]),
         .Q(Q[28]),
         .R(1'b0));
   FDRE \buff2_reg[77] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [29]),
+        .D(\buff2_reg[92]_0 [29]),
         .Q(Q[29]),
         .R(1'b0));
   FDRE \buff2_reg[78] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [30]),
+        .D(\buff2_reg[92]_0 [30]),
         .Q(Q[30]),
         .R(1'b0));
   FDRE \buff2_reg[79] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [31]),
+        .D(\buff2_reg[92]_0 [31]),
         .Q(Q[31]),
         .R(1'b0));
   FDRE \buff2_reg[80] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [32]),
+        .D(\buff2_reg[92]_0 [32]),
         .Q(Q[32]),
         .R(1'b0));
   FDRE \buff2_reg[81] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [33]),
+        .D(\buff2_reg[92]_0 [33]),
         .Q(Q[33]),
         .R(1'b0));
   FDRE \buff2_reg[82] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [34]),
+        .D(\buff2_reg[92]_0 [34]),
         .Q(Q[34]),
         .R(1'b0));
   FDRE \buff2_reg[83] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [35]),
+        .D(\buff2_reg[92]_0 [35]),
         .Q(Q[35]),
         .R(1'b0));
   FDRE \buff2_reg[84] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [36]),
+        .D(\buff2_reg[92]_0 [36]),
         .Q(Q[36]),
         .R(1'b0));
   FDRE \buff2_reg[85] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [37]),
+        .D(\buff2_reg[92]_0 [37]),
         .Q(Q[37]),
         .R(1'b0));
   FDRE \buff2_reg[86] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [38]),
+        .D(\buff2_reg[92]_0 [38]),
         .Q(Q[38]),
         .R(1'b0));
   FDRE \buff2_reg[87] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [39]),
+        .D(\buff2_reg[92]_0 [39]),
         .Q(Q[39]),
         .R(1'b0));
   FDRE \buff2_reg[88] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [40]),
+        .D(\buff2_reg[92]_0 [40]),
         .Q(Q[40]),
         .R(1'b0));
   FDRE \buff2_reg[89] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [41]),
+        .D(\buff2_reg[92]_0 [41]),
         .Q(Q[41]),
         .R(1'b0));
   FDRE \buff2_reg[90] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [42]),
+        .D(\buff2_reg[92]_0 [42]),
         .Q(Q[42]),
         .R(1'b0));
   FDRE \buff2_reg[91] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [43]),
+        .D(\buff2_reg[92]_0 [43]),
         .Q(Q[43]),
         .R(1'b0));
   FDRE \buff2_reg[92] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [44]),
+        .D(\buff2_reg[92]_0 [44]),
         .Q(Q[44]),
         .R(1'b0));
   FDRE \buff2_reg[93] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [45]),
+        .D(buff1_reg__2[93]),
         .Q(Q[45]),
         .R(1'b0));
   FDRE \buff2_reg[94] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [46]),
+        .D(buff1_reg__2[94]),
         .Q(Q[46]),
         .R(1'b0));
   FDRE \buff2_reg[95] 
        (.C(ap_clk),
         .CE(1'b1),
-        .D(\buff2_reg[96]_0 [47]),
+        .D(buff1_reg__2[95]),
         .Q(Q[47]),
         .R(1'b0));
-  FDRE \buff2_reg[96] 
-       (.C(ap_clk),
-        .CE(1'b1),
-        .D(\buff2_reg[96]_0 [48]),
-        .Q(Q[48]),
-        .R(1'b0));
-  FDRE \buff2_reg[97] 
-       (.C(ap_clk),
-        .CE(1'b1),
-        .D(buff1_reg__2),
-        .Q(Q[49]),
-        .R(1'b0));
   (* ADDER_THRESHOLD = "35" *) 
-  CARRY4 \buff2_reg[97]_i_1 
-       (.CI(\buff2_reg[97]_0 ),
-        .CO(\NLW_buff2_reg[97]_i_1_CO_UNCONNECTED [3:0]),
+  CARRY4 \buff2_reg[95]_i_1 
+       (.CI(\buff2_reg[95]_0 ),
+        .CO({\NLW_buff2_reg[95]_i_1_CO_UNCONNECTED [3:2],\buff2_reg[95]_i_1_n_2 ,\buff2_reg[95]_i_1_n_3 }),
         .CYINIT(1'b0),
-        .DI({1'b0,1'b0,1'b0,1'b0}),
-        .O({\NLW_buff2_reg[97]_i_1_O_UNCONNECTED [3:1],buff1_reg__2}),
-        .S({1'b0,1'b0,1'b0,\buff2[97]_i_2_n_0 }));
+        .DI({1'b0,1'b0,\buff2[95]_i_2_n_0 ,\buff2[95]_i_3_n_0 }),
+        .O({\NLW_buff2_reg[95]_i_1_O_UNCONNECTED [3],buff1_reg__2}),
+        .S({1'b0,\buff2[95]_i_4_n_0 ,\buff2[95]_i_5_n_0 ,\buff2[95]_i_6_n_0 }));
   (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x18 8}}" *) 
   DSP48E1 #(
     .ACASCREG(1),
@@ -78676,9 +78639,9 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     tmp_product
        (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,f[50:34]}),
         .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
-        .ACOUT(NLW_tmp_product_ACOUT_UNCONNECTED[29:0]),
+        .ACOUT({tmp_product_n_24,tmp_product_n_25,tmp_product_n_26,tmp_product_n_27,tmp_product_n_28,tmp_product_n_29,tmp_product_n_30,tmp_product_n_31,tmp_product_n_32,tmp_product_n_33,tmp_product_n_34,tmp_product_n_35,tmp_product_n_36,tmp_product_n_37,tmp_product_n_38,tmp_product_n_39,tmp_product_n_40,tmp_product_n_41,tmp_product_n_42,tmp_product_n_43,tmp_product_n_44,tmp_product_n_45,tmp_product_n_46,tmp_product_n_47,tmp_product_n_48,tmp_product_n_49,tmp_product_n_50,tmp_product_n_51,tmp_product_n_52,tmp_product_n_53}),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
-        .B({1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b0}),
+        .B({1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b1,1'b1,1'b0,1'b0}),
         .BCIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .BCOUT(NLW_tmp_product_BCOUT_UNCONNECTED[17:0]),
         .C({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
@@ -78723,16 +78686,16 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .RSTM(1'b0),
         .RSTP(1'b0),
         .UNDERFLOW(NLW_tmp_product_UNDERFLOW_UNCONNECTED));
-  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x19 8}}" *) 
+  (* METHODOLOGY_DRC_VIOS = "{SYNTH-10 {cell *THIS*} {string 18x17 8}}" *) 
   DSP48E1 #(
     .ACASCREG(0),
     .ADREG(1),
     .ALUMODEREG(0),
     .AREG(0),
     .AUTORESET_PATDET("NO_RESET"),
-    .A_INPUT("DIRECT"),
-    .BCASCREG(1),
-    .BREG(1),
+    .A_INPUT("CASCADE"),
+    .BCASCREG(0),
+    .BREG(0),
     .B_INPUT("DIRECT"),
     .CARRYINREG(0),
     .CARRYINSELREG(0),
@@ -78751,11 +78714,11 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .USE_PATTERN_DETECT("NO_PATDET"),
     .USE_SIMD("ONE48")) 
     tmp_product__0
-       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b0,1'b0,1'b0,1'b1,1'b1,1'b1,1'b1,1'b0,1'b0,1'b0,1'b1,1'b0,1'b0,1'b1}),
-        .ACIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+       (.A({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .ACIN({buff0_reg__1_n_24,buff0_reg__1_n_25,buff0_reg__1_n_26,buff0_reg__1_n_27,buff0_reg__1_n_28,buff0_reg__1_n_29,buff0_reg__1_n_30,buff0_reg__1_n_31,buff0_reg__1_n_32,buff0_reg__1_n_33,buff0_reg__1_n_34,buff0_reg__1_n_35,buff0_reg__1_n_36,buff0_reg__1_n_37,buff0_reg__1_n_38,buff0_reg__1_n_39,buff0_reg__1_n_40,buff0_reg__1_n_41,buff0_reg__1_n_42,buff0_reg__1_n_43,buff0_reg__1_n_44,buff0_reg__1_n_45,buff0_reg__1_n_46,buff0_reg__1_n_47,buff0_reg__1_n_48,buff0_reg__1_n_49,buff0_reg__1_n_50,buff0_reg__1_n_51,buff0_reg__1_n_52,buff0_reg__1_n_53}),
         .ACOUT(NLW_tmp_product__0_ACOUT_UNCONNECTED[29:0]),
         .ALUMODE({1'b0,1'b0,1'b0,1'b0}),
-        .B({1'b0,f[16:0]}),
+        .B({1'b0,1'b0,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b0,1'b1,1'b0,1'b1,1'b1,1'b0,1'b1,1'b0,1'b1,1'b0}),
         .BCIN({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
         .BCOUT(NLW_tmp_product__0_BCOUT_UNCONNECTED[17:0]),
         .C({1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1,1'b1}),
@@ -78769,7 +78732,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .CEAD(1'b0),
         .CEALUMODE(1'b0),
         .CEB1(1'b0),
-        .CEB2(1'b1),
+        .CEB2(1'b0),
         .CEC(1'b0),
         .CECARRYIN(1'b0),
         .CECTRL(1'b0),
@@ -78802,6 +78765,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .UNDERFLOW(NLW_tmp_product__0_UNDERFLOW_UNCONNECTED));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1
    (buff1_reg,
     buff1_reg__2,
@@ -78843,7 +78807,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     ap_clk,
     \buff2_reg[111]_0 ,
     r_V_1_reg_614_reg,
-    buff1_reg__0_10,
+    buff1_reg__1_0,
     \buff2_reg[108] );
   output [8:0]buff1_reg;
   output [18:0]buff1_reg__2;
@@ -78885,7 +78849,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   input ap_clk;
   input [0:0]\buff2_reg[111]_0 ;
   input [63:0]r_V_1_reg_614_reg;
-  input [49:0]buff1_reg__0_10;
+  input [47:0]buff1_reg__1_0;
   input [60:0]\buff2_reg[108] ;
 
   wire [0:0]CO;
@@ -78908,7 +78872,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg__0;
   wire [3:0]buff1_reg__0_0;
   wire [3:0]buff1_reg__0_1;
-  wire [49:0]buff1_reg__0_10;
   wire [3:0]buff1_reg__0_2;
   wire [3:0]buff1_reg__0_3;
   wire [3:0]buff1_reg__0_4;
@@ -78918,6 +78881,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg__0_8;
   wire [3:0]buff1_reg__0_9;
   wire [3:0]buff1_reg__1;
+  wire [47:0]buff1_reg__1_0;
   wire [18:0]buff1_reg__2;
   wire [0:0]buff1_reg__2_0;
   wire [2:0]buff1_reg__2_1;
@@ -78952,7 +78916,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg__0_0(buff1_reg__0),
         .buff1_reg__0_1(buff1_reg__0_0),
         .buff1_reg__0_10(buff1_reg__0_9),
-        .buff1_reg__0_11(buff1_reg__0_10),
         .buff1_reg__0_2(buff1_reg__0_1),
         .buff1_reg__0_3(buff1_reg__0_2),
         .buff1_reg__0_4(buff1_reg__0_3),
@@ -78962,6 +78925,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .buff1_reg__0_8(buff1_reg__0_7),
         .buff1_reg__0_9(buff1_reg__0_8),
         .buff1_reg__1_0(buff1_reg__1),
+        .buff1_reg__1_1(buff1_reg__1_0),
         .buff1_reg__2_0(buff1_reg__2),
         .buff1_reg__2_1(buff1_reg__2_0),
         .buff1_reg__2_2(buff1_reg__2_1),
@@ -78976,6 +78940,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .r_V_1_reg_614_reg(r_V_1_reg_614_reg));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_52ns_112_5_1_Multiplier_2
    (buff1_reg_0,
     buff1_reg__2_0,
@@ -79017,7 +78982,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     ap_clk,
     \buff2_reg[111]_1 ,
     r_V_1_reg_614_reg,
-    buff1_reg__0_11,
+    buff1_reg__1_1,
     \buff2_reg[108]_0 );
   output [8:0]buff1_reg_0;
   output [18:0]buff1_reg__2_0;
@@ -79059,7 +79024,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   input ap_clk;
   input [0:0]\buff2_reg[111]_1 ;
   input [63:0]r_V_1_reg_614_reg;
-  input [49:0]buff1_reg__0_11;
+  input [47:0]buff1_reg__1_1;
   input [60:0]\buff2_reg[108]_0 ;
 
   wire [0:0]CO;
@@ -79528,7 +79493,6 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire [3:0]buff1_reg__0_0;
   wire [3:0]buff1_reg__0_1;
   wire [3:0]buff1_reg__0_10;
-  wire [49:0]buff1_reg__0_11;
   wire [3:0]buff1_reg__0_2;
   wire [3:0]buff1_reg__0_3;
   wire [3:0]buff1_reg__0_4;
@@ -79586,6 +79550,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   wire buff1_reg__0_n_98;
   wire buff1_reg__0_n_99;
   wire [3:0]buff1_reg__1_0;
+  wire [47:0]buff1_reg__1_1;
   wire buff1_reg__1_n_100;
   wire buff1_reg__1_n_101;
   wire buff1_reg__1_n_102;
@@ -80411,49 +80376,49 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h6)) 
     buff0_reg__0_i_22__6
        (.I0(r_V_1_reg_614_reg[31]),
-        .I1(buff1_reg__0_11[31]),
+        .I1(buff1_reg__1_1[31]),
         .O(buff0_reg__0_i_22__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_23__6
        (.I0(r_V_1_reg_614_reg[30]),
-        .I1(buff1_reg__0_11[30]),
+        .I1(buff1_reg__1_1[30]),
         .O(buff0_reg__0_i_23__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_24__6
        (.I0(r_V_1_reg_614_reg[29]),
-        .I1(buff1_reg__0_11[29]),
+        .I1(buff1_reg__1_1[29]),
         .O(buff0_reg__0_i_24__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_25__6
        (.I0(r_V_1_reg_614_reg[28]),
-        .I1(buff1_reg__0_11[28]),
+        .I1(buff1_reg__1_1[28]),
         .O(buff0_reg__0_i_25__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_26__6
        (.I0(r_V_1_reg_614_reg[27]),
-        .I1(buff1_reg__0_11[27]),
+        .I1(buff1_reg__1_1[27]),
         .O(buff0_reg__0_i_26__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_27__6
        (.I0(r_V_1_reg_614_reg[26]),
-        .I1(buff1_reg__0_11[26]),
+        .I1(buff1_reg__1_1[26]),
         .O(buff0_reg__0_i_27__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_28__6
        (.I0(r_V_1_reg_614_reg[25]),
-        .I1(buff1_reg__0_11[25]),
+        .I1(buff1_reg__1_1[25]),
         .O(buff0_reg__0_i_28__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_29__6
        (.I0(r_V_1_reg_614_reg[24]),
-        .I1(buff1_reg__0_11[24]),
+        .I1(buff1_reg__1_1[24]),
         .O(buff0_reg__0_i_29__6_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -80465,49 +80430,49 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h6)) 
     buff0_reg__0_i_30__6
        (.I0(r_V_1_reg_614_reg[23]),
-        .I1(buff1_reg__0_11[23]),
+        .I1(buff1_reg__1_1[23]),
         .O(buff0_reg__0_i_30__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_31__6
        (.I0(r_V_1_reg_614_reg[22]),
-        .I1(buff1_reg__0_11[22]),
+        .I1(buff1_reg__1_1[22]),
         .O(buff0_reg__0_i_31__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_32__6
        (.I0(r_V_1_reg_614_reg[21]),
-        .I1(buff1_reg__0_11[21]),
+        .I1(buff1_reg__1_1[21]),
         .O(buff0_reg__0_i_32__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_33__6
        (.I0(r_V_1_reg_614_reg[20]),
-        .I1(buff1_reg__0_11[20]),
+        .I1(buff1_reg__1_1[20]),
         .O(buff0_reg__0_i_33__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_34__6
        (.I0(r_V_1_reg_614_reg[19]),
-        .I1(buff1_reg__0_11[19]),
+        .I1(buff1_reg__1_1[19]),
         .O(buff0_reg__0_i_34__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_35__6
        (.I0(r_V_1_reg_614_reg[18]),
-        .I1(buff1_reg__0_11[18]),
+        .I1(buff1_reg__1_1[18]),
         .O(buff0_reg__0_i_35__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_36__6
        (.I0(r_V_1_reg_614_reg[17]),
-        .I1(buff1_reg__0_11[17]),
+        .I1(buff1_reg__1_1[17]),
         .O(buff0_reg__0_i_36__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__0_i_37__6
        (.I0(r_V_1_reg_614_reg[16]),
-        .I1(buff1_reg__0_11[16]),
+        .I1(buff1_reg__1_1[16]),
         .O(buff0_reg__0_i_37__6_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -80718,49 +80683,49 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h6)) 
     buff0_reg__1_i_22
        (.I0(r_V_1_reg_614_reg[15]),
-        .I1(buff1_reg__0_11[15]),
+        .I1(buff1_reg__1_1[15]),
         .O(buff0_reg__1_i_22_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_23
        (.I0(r_V_1_reg_614_reg[14]),
-        .I1(buff1_reg__0_11[14]),
+        .I1(buff1_reg__1_1[14]),
         .O(buff0_reg__1_i_23_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_24
        (.I0(r_V_1_reg_614_reg[13]),
-        .I1(buff1_reg__0_11[13]),
+        .I1(buff1_reg__1_1[13]),
         .O(buff0_reg__1_i_24_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_25
        (.I0(r_V_1_reg_614_reg[12]),
-        .I1(buff1_reg__0_11[12]),
+        .I1(buff1_reg__1_1[12]),
         .O(buff0_reg__1_i_25_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_26
        (.I0(r_V_1_reg_614_reg[11]),
-        .I1(buff1_reg__0_11[11]),
+        .I1(buff1_reg__1_1[11]),
         .O(buff0_reg__1_i_26_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_27
        (.I0(r_V_1_reg_614_reg[10]),
-        .I1(buff1_reg__0_11[10]),
+        .I1(buff1_reg__1_1[10]),
         .O(buff0_reg__1_i_27_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_28
        (.I0(r_V_1_reg_614_reg[9]),
-        .I1(buff1_reg__0_11[9]),
+        .I1(buff1_reg__1_1[9]),
         .O(buff0_reg__1_i_28_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_29
        (.I0(r_V_1_reg_614_reg[8]),
-        .I1(buff1_reg__0_11[8]),
+        .I1(buff1_reg__1_1[8]),
         .O(buff0_reg__1_i_29_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -80772,49 +80737,49 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h6)) 
     buff0_reg__1_i_30
        (.I0(r_V_1_reg_614_reg[7]),
-        .I1(buff1_reg__0_11[7]),
+        .I1(buff1_reg__1_1[7]),
         .O(buff0_reg__1_i_30_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_31
        (.I0(r_V_1_reg_614_reg[6]),
-        .I1(buff1_reg__0_11[6]),
+        .I1(buff1_reg__1_1[6]),
         .O(buff0_reg__1_i_31_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_32
        (.I0(r_V_1_reg_614_reg[5]),
-        .I1(buff1_reg__0_11[5]),
+        .I1(buff1_reg__1_1[5]),
         .O(buff0_reg__1_i_32_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_33
        (.I0(r_V_1_reg_614_reg[4]),
-        .I1(buff1_reg__0_11[4]),
+        .I1(buff1_reg__1_1[4]),
         .O(buff0_reg__1_i_33_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_34
        (.I0(r_V_1_reg_614_reg[3]),
-        .I1(buff1_reg__0_11[3]),
+        .I1(buff1_reg__1_1[3]),
         .O(buff0_reg__1_i_34_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_35
        (.I0(r_V_1_reg_614_reg[2]),
-        .I1(buff1_reg__0_11[2]),
+        .I1(buff1_reg__1_1[2]),
         .O(buff0_reg__1_i_35_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_36
        (.I0(r_V_1_reg_614_reg[1]),
-        .I1(buff1_reg__0_11[1]),
+        .I1(buff1_reg__1_1[1]),
         .O(buff0_reg__1_i_36_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg__1_i_37
        (.I0(r_V_1_reg_614_reg[0]),
-        .I1(buff1_reg__0_11[0]),
+        .I1(buff1_reg__1_1[0]),
         .O(buff0_reg__1_i_37_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -81014,7 +80979,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
        (.CI(buff0_reg_i_20_n_0),
         .CO({buff0_reg_i_19_n_0,buff0_reg_i_19_n_1,buff0_reg_i_19_n_2,buff0_reg_i_19_n_3}),
         .CYINIT(1'b0),
-        .DI({r_V_1_reg_614_reg[50],buff0_reg_i_29__6_n_0,buff1_reg__0_11[49],r_V_1_reg_614_reg[48]}),
+        .DI({r_V_1_reg_614_reg[50:48],buff0_reg_i_29__6_n_0}),
         .O(add_ln703_fu_294_p2[51:48]),
         .S({buff0_reg_i_30__6_n_0,buff0_reg_i_31__6_n_0,buff0_reg_i_32__6_n_0,buff0_reg_i_33__6_n_0}));
   LUT2 #(
@@ -81028,7 +80993,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
        (.CI(buff0_reg_i_21_n_0),
         .CO({buff0_reg_i_20_n_0,buff0_reg_i_20_n_1,buff0_reg_i_20_n_2,buff0_reg_i_20_n_3}),
         .CYINIT(1'b0),
-        .DI(r_V_1_reg_614_reg[47:44]),
+        .DI({buff1_reg__1_1[47],r_V_1_reg_614_reg[46:44]}),
         .O(add_ln703_fu_294_p2[47:44]),
         .S({buff0_reg_i_34__6_n_0,buff0_reg_i_35__6_n_0,buff0_reg_i_36__6_n_0,buff0_reg_i_37__6_n_0}));
   (* ADDER_THRESHOLD = "35" *) 
@@ -81090,7 +81055,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
   LUT1 #(
     .INIT(2'h1)) 
     buff0_reg_i_29__6
-       (.I0(r_V_1_reg_614_reg[50]),
+       (.I0(r_V_1_reg_614_reg[48]),
         .O(buff0_reg_i_29__6_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -81105,58 +81070,58 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .I1(r_V_1_reg_614_reg[51]),
         .O(buff0_reg_i_30__6_n_0));
   LUT2 #(
-    .INIT(4'h6)) 
+    .INIT(4'h9)) 
     buff0_reg_i_31__6
-       (.I0(buff1_reg__0_11[49]),
+       (.I0(r_V_1_reg_614_reg[49]),
         .I1(r_V_1_reg_614_reg[50]),
         .O(buff0_reg_i_31__6_n_0));
   LUT2 #(
-    .INIT(4'h6)) 
+    .INIT(4'h9)) 
     buff0_reg_i_32__6
-       (.I0(buff1_reg__0_11[49]),
+       (.I0(r_V_1_reg_614_reg[48]),
         .I1(r_V_1_reg_614_reg[49]),
         .O(buff0_reg_i_32__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_33__6
-       (.I0(r_V_1_reg_614_reg[48]),
-        .I1(buff1_reg__0_11[48]),
+       (.I0(buff1_reg__1_1[47]),
+        .I1(r_V_1_reg_614_reg[48]),
         .O(buff0_reg_i_33__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_34__6
-       (.I0(r_V_1_reg_614_reg[47]),
-        .I1(buff1_reg__0_11[47]),
+       (.I0(buff1_reg__1_1[47]),
+        .I1(r_V_1_reg_614_reg[47]),
         .O(buff0_reg_i_34__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_35__6
        (.I0(r_V_1_reg_614_reg[46]),
-        .I1(buff1_reg__0_11[46]),
+        .I1(buff1_reg__1_1[46]),
         .O(buff0_reg_i_35__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_36__6
        (.I0(r_V_1_reg_614_reg[45]),
-        .I1(buff1_reg__0_11[45]),
+        .I1(buff1_reg__1_1[45]),
         .O(buff0_reg_i_36__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_37__6
        (.I0(r_V_1_reg_614_reg[44]),
-        .I1(buff1_reg__0_11[44]),
+        .I1(buff1_reg__1_1[44]),
         .O(buff0_reg_i_37__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_38__6
        (.I0(r_V_1_reg_614_reg[43]),
-        .I1(buff1_reg__0_11[43]),
+        .I1(buff1_reg__1_1[43]),
         .O(buff0_reg_i_38__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_39__6
        (.I0(r_V_1_reg_614_reg[42]),
-        .I1(buff1_reg__0_11[42]),
+        .I1(buff1_reg__1_1[42]),
         .O(buff0_reg_i_39__6_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -81168,61 +81133,61 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
     .INIT(4'h6)) 
     buff0_reg_i_40__6
        (.I0(r_V_1_reg_614_reg[41]),
-        .I1(buff1_reg__0_11[41]),
+        .I1(buff1_reg__1_1[41]),
         .O(buff0_reg_i_40__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_41__6
        (.I0(r_V_1_reg_614_reg[40]),
-        .I1(buff1_reg__0_11[40]),
+        .I1(buff1_reg__1_1[40]),
         .O(buff0_reg_i_41__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_42__6
        (.I0(r_V_1_reg_614_reg[39]),
-        .I1(buff1_reg__0_11[39]),
+        .I1(buff1_reg__1_1[39]),
         .O(buff0_reg_i_42__6_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_43
        (.I0(r_V_1_reg_614_reg[38]),
-        .I1(buff1_reg__0_11[38]),
+        .I1(buff1_reg__1_1[38]),
         .O(buff0_reg_i_43_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_44
        (.I0(r_V_1_reg_614_reg[37]),
-        .I1(buff1_reg__0_11[37]),
+        .I1(buff1_reg__1_1[37]),
         .O(buff0_reg_i_44_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_45
        (.I0(r_V_1_reg_614_reg[36]),
-        .I1(buff1_reg__0_11[36]),
+        .I1(buff1_reg__1_1[36]),
         .O(buff0_reg_i_45_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_46
        (.I0(r_V_1_reg_614_reg[35]),
-        .I1(buff1_reg__0_11[35]),
+        .I1(buff1_reg__1_1[35]),
         .O(buff0_reg_i_46_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_47
        (.I0(r_V_1_reg_614_reg[34]),
-        .I1(buff1_reg__0_11[34]),
+        .I1(buff1_reg__1_1[34]),
         .O(buff0_reg_i_47_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_48
        (.I0(r_V_1_reg_614_reg[33]),
-        .I1(buff1_reg__0_11[33]),
+        .I1(buff1_reg__1_1[33]),
         .O(buff0_reg_i_48_n_0));
   LUT2 #(
     .INIT(4'h6)) 
     buff0_reg_i_49
        (.I0(r_V_1_reg_614_reg[32]),
-        .I1(buff1_reg__0_11[32]),
+        .I1(buff1_reg__1_1[32]),
         .O(buff0_reg_i_49_n_0));
   LUT2 #(
     .INIT(4'h8)) 
@@ -82969,7 +82934,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(buff1_reg__0_4[0]));
   LUT4 #(
     .INIT(16'hE00E)) 
-    \buff2[96]_i_2__9 
+    \buff2[96]_i_2__8 
        (.I0(buff1_reg_n_96),
         .I1(buff1_reg__0_n_62),
         .I2(buff1_reg_n_95),
@@ -82977,7 +82942,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(buff1_reg_4[3]));
   LUT4 #(
     .INIT(16'hE00E)) 
-    \buff2[96]_i_3__9 
+    \buff2[96]_i_3__8 
        (.I0(buff1_reg_n_97),
         .I1(buff1_reg__0_n_63),
         .I2(buff1_reg_n_96),
@@ -82985,7 +82950,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(buff1_reg_4[2]));
   LUT4 #(
     .INIT(16'hE00E)) 
-    \buff2[96]_i_4__9 
+    \buff2[96]_i_4__8 
        (.I0(buff1_reg_n_98),
         .I1(buff1_reg__0_n_64),
         .I2(buff1_reg_n_97),
@@ -82993,7 +82958,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(buff1_reg_4[1]));
   LUT4 #(
     .INIT(16'hE00E)) 
-    \buff2[96]_i_5__9 
+    \buff2[96]_i_5__8 
        (.I0(buff1_reg_n_99),
         .I1(buff1_reg__0_n_65),
         .I2(buff1_reg_n_98),
@@ -83915,6 +83880,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(r_V_1_fu_299_p3[55]));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1
    (P,
     buff1_reg__2,
@@ -85643,6 +85609,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .tmp_product__2_2(tmp_product__2_1));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_mul_64s_58ns_121_5_1_Multiplier_0
    (P,
     buff1_reg__2_0,
@@ -116253,6 +116220,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .O(theta_abs_V_fu_370_p3[54]));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000
    (P,
     buff1_reg__2,
@@ -221892,6 +221860,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .R(1'b0));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r
    (D,
     S,
@@ -222976,6 +222945,7 @@ module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64
         .q2_reg_1_0(q2_reg_1));
 endmodule
 
+(* ORIG_REF_NAME = "xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r_rom" *) 
 module design_3_sin_gen_varAmp2_3phi_0_0_xil_defaultlib_sin_gen_varAmp2_3phi_x64_sin_2000_table_r_rom
    (D,
     S,

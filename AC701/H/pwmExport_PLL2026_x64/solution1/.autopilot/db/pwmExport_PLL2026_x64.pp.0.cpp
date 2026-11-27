@@ -5600,7 +5600,8 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
     data_t IN_theta,
     data_t IN_Amp_pos,
     data_t IN_Amp_neg,
-    uint1_t *pwm0, uint1_t *pwm0_n, uint1_t *pwm1, uint1_t *pwm1_n, data_t *trig);
+    uint1_t *pwm0, uint1_t *pwm0_n, uint1_t *pwm1, uint1_t *pwm1_n, data_t *trig,
+ data_t *mod0, data_t *mod0_n, data_t *mod1, data_t *mod1_n);
 # 2 "../../C-Codes/Fixed_x64/pwmExport_PLL2026_x64.cpp" 2
 
 
@@ -5616,9 +5617,10 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
     data_t IN_theta,
     data_t IN_Amp_pos,
     data_t IN_Amp_neg,
-    uint1_t *pwm0, uint1_t *pwm0_n, uint1_t *pwm1, uint1_t *pwm1_n, data_t *trig){
+    uint1_t *pwm0, uint1_t *pwm0_n, uint1_t *pwm1, uint1_t *pwm1_n, data_t *trig,
+ data_t *mod0, data_t *mod0_n, data_t *mod1, data_t *mod1_n){
 #pragma HLS TOP name=pwmExport_PLL2026_x64
-# 16 "../../C-Codes/Fixed_x64/pwmExport_PLL2026_x64.cpp"
+# 17 "../../C-Codes/Fixed_x64/pwmExport_PLL2026_x64.cpp"
 
 
     static data_t aux0;
@@ -5639,7 +5641,7 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
     static uint1_t aux1_pwm_n;
 
     static uint1_t aux_sinc;
-# 44 "../../C-Codes/Fixed_x64/pwmExport_PLL2026_x64.cpp"
+# 45 "../../C-Codes/Fixed_x64/pwmExport_PLL2026_x64.cpp"
     if(aux_sinc == sinc){
 
     }
@@ -5669,12 +5671,12 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
         if(Sel[0]){
             if(Sel[1]){
 
-                aux0 = IN_Amp_pos * data_t(1);
+                aux0 = IN_Amp_pos * data_t(1.5);
                 aux0_n = -aux0;
 
             }
             else{
-                aux0 = IN_wout * data_t(0.1);
+                aux0 = IN_wout * data_t(0.16);
                 aux0_n = -aux0;
             }
         }
@@ -5691,26 +5693,26 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
 
 
 
-        if(Sel[0]){
-            if(Sel[1]){
+        if(Sel[2]){
+            if(Sel[3]){
 
-                aux0 = IN_Amp_neg * data_t(1);
-                aux0_n = -aux0;
+                aux1 = IN_Amp_neg * data_t(1.5);
+                aux1_n = -aux1;
 
             }
             else{
-                aux0 = IN_theta * data_t(14.3239448783);
-                aux0_n = -aux0;
+                aux1 = IN_theta * data_t(14.3239448783);
+                aux1_n = -aux1;
             }
         }
         else{
-            if(Sel[1]){
-                aux0 = IN_vin_alpha * data_t(1.5);
-                aux0_n = -aux0;
+            if(Sel[3]){
+                aux1 = IN_vin_alpha * data_t(1.5);
+                aux1_n = -aux1;
             }
             else{
-                aux0 = IN_pll_beta * data_t(1.5);
-                aux0_n = -aux0;
+                aux1 = IN_pll_beta * data_t(1.5);
+                aux1_n = -aux1;
             }
         }
 
@@ -5748,7 +5750,10 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
         else{
          aux1_pwm_n = 0;
         }
-# 160 "../../C-Codes/Fixed_x64/pwmExport_PLL2026_x64.cpp"
+
+
+
+
     }
 
     *pwm0 = aux0_pwm;
@@ -5756,6 +5761,12 @@ __attribute__((sdx_kernel("pwmExport_PLL2026_x64", 0))) void pwmExport_PLL2026_x
     *pwm1 = aux1_pwm;
     *pwm1_n = aux1_pwm_n;
     *trig = aux_trig;
+
+
+    *mod0 = aux0;
+    *mod0_n = aux0_n;
+    *mod1 = aux1;
+    *mod1_n = aux1_n;
 
 
 

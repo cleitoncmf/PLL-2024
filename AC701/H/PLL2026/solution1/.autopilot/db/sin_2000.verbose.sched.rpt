@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'sin_2000'
 ================================================================
-* Date:           Wed Nov 18 15:13:08 2026
+* Date:           Fri Nov 27 10:09:32 2026
 
 * Version:        2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)
 * Project:        PLL2026
@@ -185,8 +185,7 @@ Target clock period: 20ns, clock uncertainty: 5.4ns.
  <State 1>: 11ns
 The critical path consists of the following:
 	wire read on port 'theta_in' (../../C-Codes/Fixed_x64/PLL2026_x64.cpp:341) [4]  (0 ns)
-	'add' operation ('angulo.V') [23]  (3 ns)
-	'select' operation ('select_ln364', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:364) [24]  (0 ns)
+	'add' operation ('angulo.V') [6]  (3 ns)
 	'select' operation ('angulo.V') [25]  (0.831 ns)
 	'select' operation ('angulo.V', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:352) [28]  (0.831 ns)
 	'select' operation ('angulo.V', ../../C-Codes/Fixed_x64/PLL2026_x64.cpp:355) [32]  (0.831 ns)

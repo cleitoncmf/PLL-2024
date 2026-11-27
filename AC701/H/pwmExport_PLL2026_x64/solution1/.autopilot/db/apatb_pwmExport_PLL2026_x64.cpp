@@ -62,6 +62,18 @@ using namespace sc_dt;
 // wrapc file define:
 #define AUTOTB_TVIN_trig "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvin_trig.dat"
 #define AUTOTB_TVOUT_trig "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvout_trig.dat"
+// wrapc file define:
+#define AUTOTB_TVIN_mod0 "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvin_mod0.dat"
+#define AUTOTB_TVOUT_mod0 "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvout_mod0.dat"
+// wrapc file define:
+#define AUTOTB_TVIN_mod0_n "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvin_mod0_n.dat"
+#define AUTOTB_TVOUT_mod0_n "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvout_mod0_n.dat"
+// wrapc file define:
+#define AUTOTB_TVIN_mod1 "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvin_mod1.dat"
+#define AUTOTB_TVOUT_mod1 "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvout_mod1.dat"
+// wrapc file define:
+#define AUTOTB_TVIN_mod1_n "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvin_mod1_n.dat"
+#define AUTOTB_TVOUT_mod1_n "../tv/cdatafile/c.pwmExport_PLL2026_x64.autotvout_mod1_n.dat"
 
 #define INTER_TCL "../tv/cdatafile/ref.tcl"
 
@@ -95,6 +107,14 @@ using namespace sc_dt;
 #define AUTOTB_TVOUT_PC_pwm1_n "../tv/rtldatafile/rtl.pwmExport_PLL2026_x64.autotvout_pwm1_n.dat"
 // tvout file define:
 #define AUTOTB_TVOUT_PC_trig "../tv/rtldatafile/rtl.pwmExport_PLL2026_x64.autotvout_trig.dat"
+// tvout file define:
+#define AUTOTB_TVOUT_PC_mod0 "../tv/rtldatafile/rtl.pwmExport_PLL2026_x64.autotvout_mod0.dat"
+// tvout file define:
+#define AUTOTB_TVOUT_PC_mod0_n "../tv/rtldatafile/rtl.pwmExport_PLL2026_x64.autotvout_mod0_n.dat"
+// tvout file define:
+#define AUTOTB_TVOUT_PC_mod1 "../tv/rtldatafile/rtl.pwmExport_PLL2026_x64.autotvout_mod1.dat"
+// tvout file define:
+#define AUTOTB_TVOUT_PC_mod1_n "../tv/rtldatafile/rtl.pwmExport_PLL2026_x64.autotvout_mod1_n.dat"
 
 class INTER_TCL_FILE {
   public:
@@ -115,6 +135,10 @@ INTER_TCL_FILE(const char* name) {
   pwm1_depth = 0;
   pwm1_n_depth = 0;
   trig_depth = 0;
+  mod0_depth = 0;
+  mod0_n_depth = 0;
+  mod1_depth = 0;
+  mod1_n_depth = 0;
   trans_num =0;
 }
 ~INTER_TCL_FILE() {
@@ -147,6 +171,10 @@ string get_depth_list () {
   total_list << "{pwm1 " << pwm1_depth << "}\n";
   total_list << "{pwm1_n " << pwm1_n_depth << "}\n";
   total_list << "{trig " << trig_depth << "}\n";
+  total_list << "{mod0 " << mod0_depth << "}\n";
+  total_list << "{mod0_n " << mod0_n_depth << "}\n";
+  total_list << "{mod1 " << mod1_depth << "}\n";
+  total_list << "{mod1_n " << mod1_n_depth << "}\n";
   return total_list.str();
 }
 void set_num (int num , int* class_num) {
@@ -171,6 +199,10 @@ void set_string(std::string list, std::string* class_list) {
     int pwm1_depth;
     int pwm1_n_depth;
     int trig_depth;
+    int mod0_depth;
+    int mod0_n_depth;
+    int mod1_depth;
+    int mod1_n_depth;
     int trans_num;
   private:
     ofstream mFile;
@@ -214,9 +246,9 @@ static void RTLOutputCheckAndReplacement(std::string &AESL_token, std::string Po
 }
 struct __cosim_s1__ { char data[1]; };
 struct __cosim_s8__ { char data[8]; };
-extern "C" void pwmExport_PLL2026_x64_hw_stub_wrapper(__cosim_s1__*, __cosim_s1__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *);
+extern "C" void pwmExport_PLL2026_x64_hw_stub_wrapper(__cosim_s1__*, __cosim_s1__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, __cosim_s8__*, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *);
 
-extern "C" void apatb_pwmExport_PLL2026_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc, __cosim_s1__* __xlx_apatb_param_Sel, __cosim_s8__* __xlx_apatb_param_IN_pll_alpha, __cosim_s8__* __xlx_apatb_param_IN_pll_beta, __cosim_s8__* __xlx_apatb_param_IN_vin_alpha, __cosim_s8__* __xlx_apatb_param_IN_vin_beta, __cosim_s8__* __xlx_apatb_param_IN_wout, __cosim_s8__* __xlx_apatb_param_IN_theta, __cosim_s8__* __xlx_apatb_param_IN_Amp_pos, __cosim_s8__* __xlx_apatb_param_IN_Amp_neg, volatile void * __xlx_apatb_param_pwm0, volatile void * __xlx_apatb_param_pwm0_n, volatile void * __xlx_apatb_param_pwm1, volatile void * __xlx_apatb_param_pwm1_n, volatile void * __xlx_apatb_param_trig) {
+extern "C" void apatb_pwmExport_PLL2026_x64_hw(__cosim_s1__* __xlx_apatb_param_sinc, __cosim_s1__* __xlx_apatb_param_Sel, __cosim_s8__* __xlx_apatb_param_IN_pll_alpha, __cosim_s8__* __xlx_apatb_param_IN_pll_beta, __cosim_s8__* __xlx_apatb_param_IN_vin_alpha, __cosim_s8__* __xlx_apatb_param_IN_vin_beta, __cosim_s8__* __xlx_apatb_param_IN_wout, __cosim_s8__* __xlx_apatb_param_IN_theta, __cosim_s8__* __xlx_apatb_param_IN_Amp_pos, __cosim_s8__* __xlx_apatb_param_IN_Amp_neg, volatile void * __xlx_apatb_param_pwm0, volatile void * __xlx_apatb_param_pwm0_n, volatile void * __xlx_apatb_param_pwm1, volatile void * __xlx_apatb_param_pwm1_n, volatile void * __xlx_apatb_param_trig, volatile void * __xlx_apatb_param_mod0, volatile void * __xlx_apatb_param_mod0_n, volatile void * __xlx_apatb_param_mod1, volatile void * __xlx_apatb_param_mod1_n) {
   refine_signal_handler();
   fstream wrapc_switch_file_token;
   wrapc_switch_file_token.open(".hls_cosim_wrapc_switch.log");
@@ -442,6 +474,178 @@ extern "C" void apatb_pwmExport_PLL2026_x64_hw(__cosim_s1__* __xlx_apatb_param_s
         } // end transaction
       } // end file is good
     } // end post check logic bolck
+  {
+      static ifstream rtl_tv_out_file;
+      if (!rtl_tv_out_file.is_open()) {
+        rtl_tv_out_file.open(AUTOTB_TVOUT_PC_mod0);
+        if (rtl_tv_out_file.good()) {
+          rtl_tv_out_file >> AESL_token;
+          if (AESL_token != "[[[runtime]]]")
+            exit(1);
+        }
+      }
+  
+      if (rtl_tv_out_file.good()) {
+        rtl_tv_out_file >> AESL_token; 
+        rtl_tv_out_file >> AESL_num;  // transaction number
+        if (AESL_token != "[[transaction]]") {
+          cerr << "Unexpected token: " << AESL_token << endl;
+          exit(1);
+        }
+        if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
+          std::vector<sc_bv<64> > mod0_pc_buffer(1);
+          int i = 0;
+
+          rtl_tv_out_file >> AESL_token; //data
+          while (AESL_token != "[[/transaction]]"){
+
+            RTLOutputCheckAndReplacement(AESL_token, "mod0");
+  
+            // push token into output port buffer
+            if (AESL_token != "") {
+              mod0_pc_buffer[i] = AESL_token.c_str();;
+              i++;
+            }
+  
+            rtl_tv_out_file >> AESL_token; //data or [[/transaction]]
+            if (AESL_token == "[[[/runtime]]]" || rtl_tv_out_file.eof())
+              exit(1);
+          }
+          if (i > 0) {
+            ((long long*)__xlx_apatb_param_mod0)[0] = mod0_pc_buffer[0].to_int64();
+          }
+        } // end transaction
+      } // end file is good
+    } // end post check logic bolck
+  {
+      static ifstream rtl_tv_out_file;
+      if (!rtl_tv_out_file.is_open()) {
+        rtl_tv_out_file.open(AUTOTB_TVOUT_PC_mod0_n);
+        if (rtl_tv_out_file.good()) {
+          rtl_tv_out_file >> AESL_token;
+          if (AESL_token != "[[[runtime]]]")
+            exit(1);
+        }
+      }
+  
+      if (rtl_tv_out_file.good()) {
+        rtl_tv_out_file >> AESL_token; 
+        rtl_tv_out_file >> AESL_num;  // transaction number
+        if (AESL_token != "[[transaction]]") {
+          cerr << "Unexpected token: " << AESL_token << endl;
+          exit(1);
+        }
+        if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
+          std::vector<sc_bv<64> > mod0_n_pc_buffer(1);
+          int i = 0;
+
+          rtl_tv_out_file >> AESL_token; //data
+          while (AESL_token != "[[/transaction]]"){
+
+            RTLOutputCheckAndReplacement(AESL_token, "mod0_n");
+  
+            // push token into output port buffer
+            if (AESL_token != "") {
+              mod0_n_pc_buffer[i] = AESL_token.c_str();;
+              i++;
+            }
+  
+            rtl_tv_out_file >> AESL_token; //data or [[/transaction]]
+            if (AESL_token == "[[[/runtime]]]" || rtl_tv_out_file.eof())
+              exit(1);
+          }
+          if (i > 0) {
+            ((long long*)__xlx_apatb_param_mod0_n)[0] = mod0_n_pc_buffer[0].to_int64();
+          }
+        } // end transaction
+      } // end file is good
+    } // end post check logic bolck
+  {
+      static ifstream rtl_tv_out_file;
+      if (!rtl_tv_out_file.is_open()) {
+        rtl_tv_out_file.open(AUTOTB_TVOUT_PC_mod1);
+        if (rtl_tv_out_file.good()) {
+          rtl_tv_out_file >> AESL_token;
+          if (AESL_token != "[[[runtime]]]")
+            exit(1);
+        }
+      }
+  
+      if (rtl_tv_out_file.good()) {
+        rtl_tv_out_file >> AESL_token; 
+        rtl_tv_out_file >> AESL_num;  // transaction number
+        if (AESL_token != "[[transaction]]") {
+          cerr << "Unexpected token: " << AESL_token << endl;
+          exit(1);
+        }
+        if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
+          std::vector<sc_bv<64> > mod1_pc_buffer(1);
+          int i = 0;
+
+          rtl_tv_out_file >> AESL_token; //data
+          while (AESL_token != "[[/transaction]]"){
+
+            RTLOutputCheckAndReplacement(AESL_token, "mod1");
+  
+            // push token into output port buffer
+            if (AESL_token != "") {
+              mod1_pc_buffer[i] = AESL_token.c_str();;
+              i++;
+            }
+  
+            rtl_tv_out_file >> AESL_token; //data or [[/transaction]]
+            if (AESL_token == "[[[/runtime]]]" || rtl_tv_out_file.eof())
+              exit(1);
+          }
+          if (i > 0) {
+            ((long long*)__xlx_apatb_param_mod1)[0] = mod1_pc_buffer[0].to_int64();
+          }
+        } // end transaction
+      } // end file is good
+    } // end post check logic bolck
+  {
+      static ifstream rtl_tv_out_file;
+      if (!rtl_tv_out_file.is_open()) {
+        rtl_tv_out_file.open(AUTOTB_TVOUT_PC_mod1_n);
+        if (rtl_tv_out_file.good()) {
+          rtl_tv_out_file >> AESL_token;
+          if (AESL_token != "[[[runtime]]]")
+            exit(1);
+        }
+      }
+  
+      if (rtl_tv_out_file.good()) {
+        rtl_tv_out_file >> AESL_token; 
+        rtl_tv_out_file >> AESL_num;  // transaction number
+        if (AESL_token != "[[transaction]]") {
+          cerr << "Unexpected token: " << AESL_token << endl;
+          exit(1);
+        }
+        if (atoi(AESL_num.c_str()) == AESL_transaction_pc) {
+          std::vector<sc_bv<64> > mod1_n_pc_buffer(1);
+          int i = 0;
+
+          rtl_tv_out_file >> AESL_token; //data
+          while (AESL_token != "[[/transaction]]"){
+
+            RTLOutputCheckAndReplacement(AESL_token, "mod1_n");
+  
+            // push token into output port buffer
+            if (AESL_token != "") {
+              mod1_n_pc_buffer[i] = AESL_token.c_str();;
+              i++;
+            }
+  
+            rtl_tv_out_file >> AESL_token; //data or [[/transaction]]
+            if (AESL_token == "[[[/runtime]]]" || rtl_tv_out_file.eof())
+              exit(1);
+          }
+          if (i > 0) {
+            ((long long*)__xlx_apatb_param_mod1_n)[0] = mod1_n_pc_buffer[0].to_int64();
+          }
+        } // end transaction
+      } // end file is good
+    } // end post check logic bolck
   
     AESL_transaction_pc++;
     return ;
@@ -496,6 +700,18 @@ aesl_fh.touch(AUTOTB_TVOUT_pwm1_n);
 //trig
 aesl_fh.touch(AUTOTB_TVIN_trig);
 aesl_fh.touch(AUTOTB_TVOUT_trig);
+//mod0
+aesl_fh.touch(AUTOTB_TVIN_mod0);
+aesl_fh.touch(AUTOTB_TVOUT_mod0);
+//mod0_n
+aesl_fh.touch(AUTOTB_TVIN_mod0_n);
+aesl_fh.touch(AUTOTB_TVOUT_mod0_n);
+//mod1
+aesl_fh.touch(AUTOTB_TVIN_mod1);
+aesl_fh.touch(AUTOTB_TVOUT_mod1);
+//mod1_n
+aesl_fh.touch(AUTOTB_TVIN_mod1_n);
+aesl_fh.touch(AUTOTB_TVOUT_mod1_n);
 CodeState = DUMP_INPUTS;
 // print sinc Transactions
 {
@@ -707,8 +923,64 @@ CodeState = DUMP_INPUTS;
   sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
   aesl_fh.write(AUTOTB_TVIN_trig, __xlx_sprintf_buffer.data());
 }
+// print mod0 Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVIN_mod0, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod0);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVIN_mod0, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod0_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVIN_mod0, __xlx_sprintf_buffer.data());
+}
+// print mod0_n Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVIN_mod0_n, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod0_n);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVIN_mod0_n, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod0_n_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVIN_mod0_n, __xlx_sprintf_buffer.data());
+}
+// print mod1 Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVIN_mod1, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod1);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVIN_mod1, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod1_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVIN_mod1, __xlx_sprintf_buffer.data());
+}
+// print mod1_n Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVIN_mod1_n, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod1_n);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVIN_mod1_n, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod1_n_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVIN_mod1_n, __xlx_sprintf_buffer.data());
+}
 CodeState = CALL_C_DUT;
-pwmExport_PLL2026_x64_hw_stub_wrapper(__xlx_apatb_param_sinc, __xlx_apatb_param_Sel, __xlx_apatb_param_IN_pll_alpha, __xlx_apatb_param_IN_pll_beta, __xlx_apatb_param_IN_vin_alpha, __xlx_apatb_param_IN_vin_beta, __xlx_apatb_param_IN_wout, __xlx_apatb_param_IN_theta, __xlx_apatb_param_IN_Amp_pos, __xlx_apatb_param_IN_Amp_neg, __xlx_apatb_param_pwm0, __xlx_apatb_param_pwm0_n, __xlx_apatb_param_pwm1, __xlx_apatb_param_pwm1_n, __xlx_apatb_param_trig);
+pwmExport_PLL2026_x64_hw_stub_wrapper(__xlx_apatb_param_sinc, __xlx_apatb_param_Sel, __xlx_apatb_param_IN_pll_alpha, __xlx_apatb_param_IN_pll_beta, __xlx_apatb_param_IN_vin_alpha, __xlx_apatb_param_IN_vin_beta, __xlx_apatb_param_IN_wout, __xlx_apatb_param_IN_theta, __xlx_apatb_param_IN_Amp_pos, __xlx_apatb_param_IN_Amp_neg, __xlx_apatb_param_pwm0, __xlx_apatb_param_pwm0_n, __xlx_apatb_param_pwm1, __xlx_apatb_param_pwm1_n, __xlx_apatb_param_trig, __xlx_apatb_param_mod0, __xlx_apatb_param_mod0_n, __xlx_apatb_param_mod1, __xlx_apatb_param_mod1_n);
 CodeState = DUMP_OUTPUTS;
 // print pwm0 Transactions
 {
@@ -779,6 +1051,62 @@ CodeState = DUMP_OUTPUTS;
   tcl_file.set_num(1, &tcl_file.trig_depth);
   sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
   aesl_fh.write(AUTOTB_TVOUT_trig, __xlx_sprintf_buffer.data());
+}
+// print mod0 Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVOUT_mod0, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod0);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVOUT_mod0, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod0_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVOUT_mod0, __xlx_sprintf_buffer.data());
+}
+// print mod0_n Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVOUT_mod0_n, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod0_n);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVOUT_mod0_n, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod0_n_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVOUT_mod0_n, __xlx_sprintf_buffer.data());
+}
+// print mod1 Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVOUT_mod1, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod1);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVOUT_mod1, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod1_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVOUT_mod1, __xlx_sprintf_buffer.data());
+}
+// print mod1_n Transactions
+{
+  sprintf(__xlx_sprintf_buffer.data(), "[[transaction]] %d\n", AESL_transaction);
+  aesl_fh.write(AUTOTB_TVOUT_mod1_n, __xlx_sprintf_buffer.data());
+  {
+    sc_bv<64> __xlx_tmp_lv = *((long long*)__xlx_apatb_param_mod1_n);
+
+    sprintf(__xlx_sprintf_buffer.data(), "%s\n", __xlx_tmp_lv.to_string(SC_HEX).c_str());
+    aesl_fh.write(AUTOTB_TVOUT_mod1_n, __xlx_sprintf_buffer.data()); 
+  }
+  tcl_file.set_num(1, &tcl_file.mod1_n_depth);
+  sprintf(__xlx_sprintf_buffer.data(), "[[/transaction]] \n");
+  aesl_fh.write(AUTOTB_TVOUT_mod1_n, __xlx_sprintf_buffer.data());
 }
 CodeState = DELETE_CHAR_BUFFERS;
 AESL_transaction++;

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'PLL2026_x64'" level="0">
-<item name = "Date">Wed Nov 18 15:13:12 2026
+<item name = "Date">Fri Nov 27 10:09:35 2026
 </item>
 <item name = "Version">2020.2 (Build 3064766 on Wed Nov 18 09:12:45 MST 2020)</item>
 <item name = "Project">PLL2026</item>
@@ -31,11 +31,11 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_ATAN2_LUT_fu_553">ATAN2_LUT, ?, ?, ?, ?, ?, ?, none</column>
-<column name="grp_cos_2000_fu_571">cos_2000, 4, 4, 80.000 ns, 80.000 ns, 4, 4, none</column>
-<column name="grp_cos_2000_fu_578">cos_2000, 4, 4, 80.000 ns, 80.000 ns, 4, 4, none</column>
-<column name="grp_sin_2000_fu_585">sin_2000, 3, 3, 60.000 ns, 60.000 ns, 3, 3, none</column>
-<column name="grp_sin_2000_fu_592">sin_2000, 3, 3, 60.000 ns, 60.000 ns, 3, 3, none</column>
+<column name="grp_ATAN2_LUT_fu_555">ATAN2_LUT, ?, ?, ?, ?, ?, ?, none</column>
+<column name="grp_cos_2000_fu_573">cos_2000, 4, 4, 80.000 ns, 80.000 ns, 4, 4, none</column>
+<column name="grp_cos_2000_fu_580">cos_2000, 4, 4, 80.000 ns, 80.000 ns, 4, 4, none</column>
+<column name="grp_sin_2000_fu_587">sin_2000, 3, 3, 60.000 ns, 60.000 ns, 3, 3, none</column>
+<column name="grp_sin_2000_fu_594">sin_2000, 3, 3, 60.000 ns, 60.000 ns, 3, 3, none</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

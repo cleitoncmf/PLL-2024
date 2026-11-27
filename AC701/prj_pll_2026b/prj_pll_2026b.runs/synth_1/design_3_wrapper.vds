@@ -2,8 +2,8 @@
 # Vivado v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Wed Nov 18 16:36:53 2026
-# Process ID: 19020
+# Start of session at: Fri Nov 27 14:06:19 2026
+# Process ID: 9776
 # Current directory: C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1
 # Command line: vivado.exe -log design_3_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_3_wrapper.tcl
 # Log file: C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/design_3_wrapper.vds
@@ -29,157 +29,190 @@ INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200
 INFO: [Device 21-403] Loading part xc7a200tfbg676-2
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 20588
+INFO: [Synth 8-7075] Helper process launched with PID 23988
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'design_3_wrapper' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/hdl/design_3_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'design_3_wrapper' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/hdl/design_3_wrapper.v:12]
 INFO: [Synth 8-6157] synthesizing module 'design_3' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:13]
-INFO: [Synth 8-6157] synthesizing module 'design_3_FreqDiV_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_FreqDiV_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_FreqDiV_0_0' (1#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_FreqDiV_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:85]
-WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:85]
-WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:85]
-WARNING: [Synth 8-7071] port 'outPulse_ap_vld' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:85]
-WARNING: [Synth 8-7023] instance 'FreqDiV_0' of module 'design_3_FreqDiV_0_0' has 10 connections declared, but only 6 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:85]
-INFO: [Synth 8-6157] synthesizing module 'design_3_PLL2026_x64_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_PLL2026_x64_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_PLL2026_x64_0_0' (2#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_PLL2026_x64_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'w_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'wi_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'wi_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'theta_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'pll_alpha_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'pll_beta_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'amp_vPos_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'Amp_vneg_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'delta_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'delta_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v_alfa_in_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v_beta_in' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v_beta_in_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'Amp_vneg_raw_base_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'Amp_vneg_raw_base_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'q_inv_d_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'q_inv_d_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_d_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_d_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_q_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_q_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_d_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_d_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_q_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_q_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_d_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_d_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_q_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v1_q_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_d_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_d_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_q_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7071] port 'v2_q_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-WARNING: [Synth 8-7023] instance 'PLL2026_x64_0' of module 'design_3_PLL2026_x64_0_0' has 50 connections declared, but only 14 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:92]
-INFO: [Synth 8-6157] synthesizing module 'design_3_clk_wiz_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_clk_wiz_0_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_clk_wiz_0_0' (3#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_clk_wiz_0_0_stub.v:5]
-WARNING: [Synth 8-7071] port 'locked' of module 'design_3_clk_wiz_0_0' is unconnected for instance 'clk_wiz_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:107]
-WARNING: [Synth 8-7023] instance 'clk_wiz_0' of module 'design_3_clk_wiz_0_0' has 7 connections declared, but only 6 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:107]
-INFO: [Synth 8-6157] synthesizing module 'design_3_config_source_x64_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_config_source_x64_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_config_source_x64_0_0' (4#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_config_source_x64_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'f_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'A_1p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'Ang_1p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'A_1n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'Ang_1n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'A_5p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'Ang_5p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'A_5n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'Ang_5n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'A_7p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'Ang_7p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'A_7n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7071] port 'Ang_7n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-WARNING: [Synth 8-7023] instance 'config_source_x64_0' of module 'design_3_config_source_x64_0_0' has 34 connections declared, but only 18 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:114]
-INFO: [Synth 8-6157] synthesizing module 'design_3_pwmExport_PLL2026_x64_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_pwmExport_PLL2026_x64_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_pwmExport_PLL2026_x64_0_0' (5#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_pwmExport_PLL2026_x64_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'pwm0_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'pwm0_n_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'pwm1_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'pwm1_n_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'trig' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7071] port 'trig_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-WARNING: [Synth 8-7023] instance 'pwmExport_PLL2026_x64_0' of module 'design_3_pwmExport_PLL2026_x64_0_0' has 26 connections declared, but only 17 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:133]
-INFO: [Synth 8-6157] synthesizing module 'design_3_sin_gen_varAmp2_3phi_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_sin_gen_varAmp2_3phi_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_sin_gen_varAmp2_3phi_0_0' (6#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-19020-CMF-UERJ-GB4/realtime/design_3_sin_gen_varAmp2_3phi_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'vout_a_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'vout_b_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'vout_c_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'wtout' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'wtout_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'dwtout' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7071] port 'dwtout_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
-WARNING: [Synth 8-7023] instance 'sin_gen_varAmp2_3phi_0' of module 'design_3_sin_gen_varAmp2_3phi_0_0' has 31 connections declared, but only 21 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:151]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+INFO: [Synth 8-6157] synthesizing module 'design_3_FreqDiV_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_FreqDiV_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_FreqDiV_0_0' (1#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_FreqDiV_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+WARNING: [Synth 8-7071] port 'outPulse' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+WARNING: [Synth 8-7071] port 'outPulse_ap_vld' of module 'design_3_FreqDiV_0_0' is unconnected for instance 'FreqDiV_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+WARNING: [Synth 8-7023] instance 'FreqDiV_0' of module 'design_3_FreqDiV_0_0' has 10 connections declared, but only 5 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:87]
+INFO: [Synth 8-6157] synthesizing module 'design_3_FreqDiV_0_1' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_FreqDiV_0_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_FreqDiV_0_1' (2#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_FreqDiV_0_1_stub.v:6]
+WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_FreqDiV_0_1' is unconnected for instance 'FreqDiV_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:93]
+WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_FreqDiV_0_1' is unconnected for instance 'FreqDiV_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:93]
+WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_FreqDiV_0_1' is unconnected for instance 'FreqDiV_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:93]
+WARNING: [Synth 8-7071] port 'outPulse_ap_vld' of module 'design_3_FreqDiV_0_1' is unconnected for instance 'FreqDiV_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:93]
+WARNING: [Synth 8-7023] instance 'FreqDiV_1' of module 'design_3_FreqDiV_0_1' has 10 connections declared, but only 6 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:93]
+INFO: [Synth 8-6157] synthesizing module 'design_3_PLL2026_x64_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_PLL2026_x64_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_PLL2026_x64_0_0' (3#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_PLL2026_x64_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'w_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'wi_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'wi_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'theta_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'pll_alpha_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'pll_beta_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'amp_vPos_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'Amp_vneg_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'delta_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'delta_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v_alfa_in_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v_beta_in_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'Amp_vneg_raw_base_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'Amp_vneg_raw_base_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'q_inv_d_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'q_inv_d_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_d_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_d_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_q_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_q_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_d_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_d_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_q_limpo_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_q_limpo_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_d_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_d_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_q_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v1_q_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_d_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_d_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_q_out' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7071] port 'v2_q_out_ap_vld' of module 'design_3_PLL2026_x64_0_0' is unconnected for instance 'PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+WARNING: [Synth 8-7023] instance 'PLL2026_x64_0' of module 'design_3_PLL2026_x64_0_0' has 50 connections declared, but only 15 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:100]
+INFO: [Synth 8-6157] synthesizing module 'design_3_clk_wiz_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_clk_wiz_0_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_clk_wiz_0_0' (4#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_clk_wiz_0_0_stub.v:5]
+WARNING: [Synth 8-7071] port 'locked' of module 'design_3_clk_wiz_0_0' is unconnected for instance 'clk_wiz_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:116]
+WARNING: [Synth 8-7023] instance 'clk_wiz_0' of module 'design_3_clk_wiz_0_0' has 7 connections declared, but only 6 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:116]
+INFO: [Synth 8-6157] synthesizing module 'design_3_config_source_x64_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_config_source_x64_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_config_source_x64_0_0' (5#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_config_source_x64_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'f_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'A_1p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'Ang_1p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'A_1n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'Ang_1n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'A_5p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'Ang_5p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'A_5n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'Ang_5n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'A_7p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'Ang_7p_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'A_7n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7071] port 'Ang_7n_ap_vld' of module 'design_3_config_source_x64_0_0' is unconnected for instance 'config_source_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+WARNING: [Synth 8-7023] instance 'config_source_x64_0' of module 'design_3_config_source_x64_0_0' has 34 connections declared, but only 18 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:123]
+INFO: [Synth 8-6157] synthesizing module 'design_3_pwmExport_PLL2026_x64_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_pwmExport_PLL2026_x64_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_pwmExport_PLL2026_x64_0_0' (6#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_pwmExport_PLL2026_x64_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'pwm0_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'pwm0_n_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'pwm1_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'pwm1_n_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'trig' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'trig_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod0' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod0_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod0_n' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod0_n_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod1' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod1_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod1_n' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7071] port 'mod1_n_ap_vld' of module 'design_3_pwmExport_PLL2026_x64_0_0' is unconnected for instance 'pwmExport_PLL2026_x64_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+WARNING: [Synth 8-7023] instance 'pwmExport_PLL2026_x64_0' of module 'design_3_pwmExport_PLL2026_x64_0_0' has 34 connections declared, but only 17 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:142]
+INFO: [Synth 8-6157] synthesizing module 'design_3_sin_gen_varAmp2_3phi_0_0' [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_sin_gen_varAmp2_3phi_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_sin_gen_varAmp2_3phi_0_0' (7#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/.Xil/Vivado-9776-CMF-UERJ-GB4/realtime/design_3_sin_gen_varAmp2_3phi_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'ap_done' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'ap_idle' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'ap_ready' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'vout_a_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'vout_b_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'vout_c_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'wtout' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'wtout_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'dwtout' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7071] port 'dwtout_ap_vld' of module 'design_3_sin_gen_varAmp2_3phi_0_0' is unconnected for instance 'sin_gen_varAmp2_3phi_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
+WARNING: [Synth 8-7023] instance 'sin_gen_varAmp2_3phi_0' of module 'design_3_sin_gen_varAmp2_3phi_0_0' has 31 connections declared, but only 21 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:160]
 INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_0_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_0_0/synth/design_3_xlconstant_0_0.v:57]
 INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_7_xlconstant' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
 	Parameter CONST_VAL bound to: 1'b1 
 	Parameter CONST_WIDTH bound to: 1 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_7_xlconstant' (7#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_0_0' (8#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_0_0/synth/design_3_xlconstant_0_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_7_xlconstant' (8#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_0_0' (9#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_0_0/synth/design_3_xlconstant_0_0.v:57]
 INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_13_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_13_0/synth/design_3_xlconstant_13_0.v:57]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_13_0' (9#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_13_0/synth/design_3_xlconstant_13_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_13_0' (10#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_13_0/synth/design_3_xlconstant_13_0.v:57]
 INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_16_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_16_0/synth/design_3_xlconstant_16_0.v:57]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_16_0' (10#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_16_0/synth/design_3_xlconstant_16_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_16_0' (11#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_16_0/synth/design_3_xlconstant_16_0.v:57]
 INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_17_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_17_0/synth/design_3_xlconstant_17_0.v:57]
 INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
 	Parameter CONST_VAL bound to: 10 - type: integer 
 	Parameter CONST_WIDTH bound to: 32 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized0' (10#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_17_0' (11#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_17_0/synth/design_3_xlconstant_17_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized0' (11#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_17_0' (12#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_17_0/synth/design_3_xlconstant_17_0.v:57]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:190]
+INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_16_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_16_1/synth/design_3_xlconstant_16_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
+	Parameter CONST_VAL bound to: 1'b0 
+	Parameter CONST_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized1' (12#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_16_1' (13#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_16_1/synth/design_3_xlconstant_16_1.v:57]
+WARNING: [Synth 8-7071] port 'dout' of module 'design_3_xlconstant_16_1' is unconnected for instance 'xlconstant_18' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:190]
+WARNING: [Synth 8-7023] instance 'xlconstant_18' of module 'design_3_xlconstant_16_1' has 1 connections declared, but only 0 given [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:190]
+INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_17_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_17_1/synth/design_3_xlconstant_17_1.v:57]
+INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized2' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
+	Parameter CONST_VAL bound to: 40 - type: integer 
+	Parameter CONST_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_7_xlconstant__parameterized2' (13#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ipshared/fcfc/hdl/xlconstant_v1_1_vl_rfs.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_17_1' (14#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_17_1/synth/design_3_xlconstant_17_1.v:57]
 INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_6_0' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_6_0/synth/design_3_xlconstant_6_0.v:57]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_6_0' (12#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_6_0/synth/design_3_xlconstant_6_0.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_6_0' (15#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_6_0/synth/design_3_xlconstant_6_0.v:57]
 INFO: [Synth 8-6157] synthesizing module 'design_3_xlconstant_6_1' [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_6_1/synth/design_3_xlconstant_6_1.v:57]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_6_1' (13#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_6_1/synth/design_3_xlconstant_6_1.v:57]
-INFO: [Synth 8-6155] done synthesizing module 'design_3' (14#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:13]
-INFO: [Synth 8-6155] done synthesizing module 'design_3_wrapper' (15#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/hdl/design_3_wrapper.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_xlconstant_6_1' (16#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_xlconstant_6_1/synth/design_3_xlconstant_6_1.v:57]
+INFO: [Synth 8-6155] done synthesizing module 'design_3' (17#1) [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/synth/design_3.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_3_wrapper' (18#1) [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/hdl/design_3_wrapper.v:12]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1004.582 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
 Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_FreqDiV_0_0/design_3_FreqDiV_0_0/design_2_FreqDiV_0_0_in_context.xdc] for cell 'design_3_i/FreqDiV_0'
 Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_FreqDiV_0_0/design_3_FreqDiV_0_0/design_2_FreqDiV_0_0_in_context.xdc] for cell 'design_3_i/FreqDiV_0'
-Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0_in_context.xdc] for cell 'design_3_i/PLL2026_x64_0'
-Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0_in_context.xdc] for cell 'design_3_i/PLL2026_x64_0'
 Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0_in_context.xdc] for cell 'design_3_i/clk_wiz_0'
 Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0_in_context.xdc] for cell 'design_3_i/clk_wiz_0'
-Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0/design_2_config_source_x64_0_0_in_context.xdc] for cell 'design_3_i/config_source_x64_0'
-Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0/design_2_config_source_x64_0_0_in_context.xdc] for cell 'design_3_i/config_source_x64_0'
-Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0/design_2_sin_gen_varAmp2_3phi_0_0_in_context.xdc] for cell 'design_3_i/sin_gen_varAmp2_3phi_0'
-Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0/design_2_sin_gen_varAmp2_3phi_0_0_in_context.xdc] for cell 'design_3_i/sin_gen_varAmp2_3phi_0'
+Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0_in_context.xdc] for cell 'design_3_i/config_source_x64_0'
+Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0/design_3_config_source_x64_0_0_in_context.xdc] for cell 'design_3_i/config_source_x64_0'
 Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_pwmExport_PLL2026_x64_0_0/design_3_pwmExport_PLL2026_x64_0_0/design_3_pwmExport_PLL2026_x64_0_0_in_context.xdc] for cell 'design_3_i/pwmExport_PLL2026_x64_0'
 Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_pwmExport_PLL2026_x64_0_0/design_3_pwmExport_PLL2026_x64_0_0/design_3_pwmExport_PLL2026_x64_0_0_in_context.xdc] for cell 'design_3_i/pwmExport_PLL2026_x64_0'
+Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0_in_context.xdc] for cell 'design_3_i/PLL2026_x64_0'
+Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0/design_3_PLL2026_x64_0_0_in_context.xdc] for cell 'design_3_i/PLL2026_x64_0'
+Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_FreqDiV_0_1/design_3_FreqDiV_0_1/design_2_FreqDiV_0_0_in_context.xdc] for cell 'design_3_i/FreqDiV_1'
+Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_FreqDiV_0_1/design_3_FreqDiV_0_1/design_2_FreqDiV_0_0_in_context.xdc] for cell 'design_3_i/FreqDiV_1'
+Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0_in_context.xdc] for cell 'design_3_i/sin_gen_varAmp2_3phi_0'
+Finished Parsing XDC File [c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0/design_3_sin_gen_varAmp2_3phi_0_0_in_context.xdc] for cell 'design_3_i/sin_gen_varAmp2_3phi_0'
 Parsing XDC File [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.srcs/constrs_1/new/cmf_constraints.xdc]
 Finished Parsing XDC File [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.srcs/constrs_1/new/cmf_constraints.xdc]
 INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.srcs/constrs_1/new/cmf_constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_3_wrapper_propImpl.xdc].
@@ -188,20 +221,20 @@ Parsing XDC File [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pl
 Finished Parsing XDC File [C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1004.582 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a200tfbg676-2
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -212,22 +245,25 @@ Applied set_property IO_BUFFER_TYPE = NONE for sys_diff_clock_clk_p. (constraint
 Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_diff_clock_clk_p. (constraint file  c:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.gen/sources_1/bd/design_3/ip/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0/design_3_clk_wiz_0_0_in_context.xdc, line 8).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/FreqDiV_0. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/PLL2026_x64_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/clk_wiz_0. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/config_source_x64_0. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/sin_gen_varAmp2_3phi_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_13. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_16. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_17. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_6. (constraint file  auto generated constraint).
-Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/pwmExport_PLL2026_x64_0. (constraint file  auto generated constraint).
 Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_7. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_18. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/config_source_x64_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/pwmExport_PLL2026_x64_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/PLL2026_x64_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/FreqDiV_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/xlconstant_19. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_3_i/sin_gen_varAmp2_3phi_0. (constraint file  auto generated constraint).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -249,25 +285,25 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 1002.707 ; gain = 0.000
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1004.582 ; gain = 0.000
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1013.688 ; gain = 10.980
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1015.363 ; gain = 10.781
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1013.762 ; gain = 11.055
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1015.586 ; gain = 11.004
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 1033.363 ; gain = 30.656
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1035.156 ; gain = 30.574
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -285,37 +321,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -326,44 +362,45 @@ Report BlackBoxes:
 |      |BlackBox name                      |Instances |
 +------+-----------------------------------+----------+
 |1     |design_3_FreqDiV_0_0               |         1|
-|2     |design_3_PLL2026_x64_0_0           |         1|
-|3     |design_3_clk_wiz_0_0               |         1|
-|4     |design_3_config_source_x64_0_0     |         1|
-|5     |design_3_pwmExport_PLL2026_x64_0_0 |         1|
-|6     |design_3_sin_gen_varAmp2_3phi_0_0  |         1|
+|2     |design_3_FreqDiV_0_1               |         1|
+|3     |design_3_PLL2026_x64_0_0           |         1|
+|4     |design_3_clk_wiz_0_0               |         1|
+|5     |design_3_config_source_x64_0_0     |         1|
+|6     |design_3_pwmExport_PLL2026_x64_0_0 |         1|
+|7     |design_3_sin_gen_varAmp2_3phi_0_0  |         1|
 +------+-----------------------------------+----------+
 
 Report Cell Usage: 
 +------+---------------------------------+------+
 |      |Cell                             |Count |
 +------+---------------------------------+------+
-|1     |design_3_FreqDiV_0               |     1|
-|2     |design_3_PLL2026_x64_0           |     1|
-|3     |design_3_clk_wiz_0               |     1|
-|4     |design_3_config_source_x64_0     |     1|
-|5     |design_3_pwmExport_PLL2026_x64_0 |     1|
-|6     |design_3_sin_gen_varAmp2_3phi_0  |     1|
-|7     |IBUF                             |    10|
-|8     |OBUF                             |     4|
+|1     |design_3_FreqDiV_0               |     2|
+|3     |design_3_PLL2026_x64_0           |     1|
+|4     |design_3_clk_wiz_0               |     1|
+|5     |design_3_config_source_x64_0     |     1|
+|6     |design_3_pwmExport_PLL2026_x64_0 |     1|
+|7     |design_3_sin_gen_varAmp2_3phi_0  |     1|
+|8     |IBUF                             |    10|
+|9     |OBUF                             |     4|
 +------+---------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1040.367 ; gain = 35.785
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 1038.168 ; gain = 35.461
-Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1038.168 ; gain = 35.461
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:07 ; elapsed = 00:00:12 . Memory (MB): peak = 1040.367 ; gain = 35.785
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 1040.367 ; gain = 35.785
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1051.203 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1054.418 ; gain = 0.000
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1062.137 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1063.316 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
 INFO: [Common 17-83] Releasing license: Synthesis
-55 Infos, 83 Warnings, 0 Critical Warnings and 0 Errors encountered.
+65 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1062.137 ; gain = 59.430
+synth_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1063.316 ; gain = 58.734
 INFO: [Common 17-1381] The checkpoint 'C:/Users/cleit/OneDrive/Documents/GitHub/PLL-2024/AC701/prj_pll_2026b/prj_pll_2026b.runs/synth_1/design_3_wrapper.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file design_3_wrapper_utilization_synth.rpt -pb design_3_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Wed Nov 18 16:37:15 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 14:06:41 2026...
