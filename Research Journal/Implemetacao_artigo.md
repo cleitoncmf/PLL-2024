@@ -4,6 +4,18 @@
 
 
 
+- [IP pwmExport\_PLL2026\_x64](#ip-pwmexport_pll2026_x64)
+- [IP PLL2026\_x64](#ip-pll2026_x64)
+- [Bancada de montagem](#bancada-de-montagem)
+- [Metodologia para captura do transitório inicial](#metodologia-para-captura-do-transitório-inicial)
+- [Resultados de osciloscópio para transitório inicial](#resultados-de-osciloscópio-para-transitório-inicial)
+- [Metodologia para captura do de variação](#metodologia-para-captura-do-de-variação)
+- [Resultados de osciloscópio para transitórios de variação](#resultados-de-osciloscópio-para-transitórios-de-variação)
+  - [Variação de seq negativa](#variação-de-seq-negativa)
+  - [Variação de frequência](#variação-de-frequência)
+  - [Variação da amplitude da componente de sequência positiva](#variação-da-amplitude-da-componente-de-sequência-positiva)
+  - [Variação de fase de componente de sequência positiva](#variação-de-fase-de-componente-de-sequência-positiva)
+
 
 
 
@@ -117,66 +129,139 @@ Procedimento utilizado para extração dos resultados no osciloscópio <code>Tek
 
 
 
+## Resultados de osciloscópio para transitórios de variação
 
-## Resultados de osciloscópio para transitório de variação de seq negativa
+Esta seção apresenta os resultados obtidos a partir da variação de algum parâmetro do gerador de sinais do sistema. Os resultados foram obtidos segundo a metodologia apresentada na seção anterior e armazenados na pasta <code>./Dados/variacao - osciloscopio - 01-12-2026/</code>.
 
-1. amp pos e neg
-2. amp pos e neg
+### Variação de seq negativa
 
-
-9. pll alfa e beta
-10. pll alfa e beta
-11. pll alfa e beta
+Neste case, a fonte foi comandada para incluir uma componente de sequência negativa quando um dos push bottons do FPGA é pressionado.
 
 
-21. theta e omega
-22. theta e omega
+A próxima figura apresenta as amplitudes das componentes de sequência positiva e negativa, $V_p$ e $V_n$, traqueadas pelo PLL, respectivamente em amarelo e azul.
 
-
-29. vin alfpa beta
-30. vin alfpa beta
-31. vin alfpa beta
-
-
-## Resultados de osciloscópio para transitório de variação de freq
-
-3. amp pos e neg
-4. amp pos e neg
-
-
-12. pll alfa e beta
-13. pll alfa e beta
-14. pll alfa e beta
-
-
-23. theta e omega
-24. theta e omega
-
-
-## Resultados de osciloscópio para transitório de variação de amplitude de seq positiva
-
-5. amp pos e neg
-6. amp pos e neg
-
-15. pll alfa e beta
-16. pll alfa e beta
-17. pll alfa e beta
-
-
-25. theta e omega
-26. theta e omega
-
-
-## Resultados de osciloscópio para transitório de variação de fase de seq positiva
-
-7. amp pos e neg
-8. amp pos e neg
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0008/F0008TEK.BMP)       | ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0009/F0009TEK.BMP)       |
 
 
 
-18. pll alfa e beta
-19. pll alfa e beta
-20. pll alfa e beta
 
-27. theta e omega
-28. theta e omega
+As próximas figuras apresentam os sinais $pll_\alpha$ e $pll_\beta$, respectivamente em amarelo e azul.
+
+
+| Intervalo de 25 ms | Intervalo de 10 ms | Regime permanente |
+|----------|----------|----------|
+| ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0016/F0016TEK.BMP)      | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0017/F0017TEK.BMP)       | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0018/F0018TEK.BMP)       |
+
+
+
+As próximas figuras apresentam os resultados de $\omega$ e $\theta$, respectivamente em amarelo e azul.
+ 
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0027/F0027TEK.BMP)       | ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0028/F0028TEK.BMP)       |
+
+
+
+As próximas figuras apresentam os resultados para $v_{in,\alpha}$ e $v_{in,\alpha}$, respectivamente em azul e amarelo.
+
+| Intervalo de 25 ms | Intervalo de 10 ms | Regime permanente |
+|----------|----------|----------|
+| ![vin](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0035/F0035TEK.BMP)       | ![vin](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0036/F0036TEK.BMP)       | ![vin](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0037/F0037TEK.BMP)       |
+
+
+
+
+### Variação de frequência
+
+
+Neste case, a fonte foi comandada para variar a frequência em 2Hz quando um dos push buttons do FPGA é pressionado.
+
+A próxima figura apresenta as amplitudes das componentes de sequência positiva e negativa, $V_p$ e $V_n$, traqueadas pelo PLL, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0010/F0010TEK.BMP)       | ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0011/F0011TEK.BMP)       |
+
+
+
+
+As próximas figuras apresentam os sinais $pll_\alpha$ e $pll_\beta$, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms | Regime permanente |
+|----------|----------|----------|
+| ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0019/F0019TEK.BMP)       | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0020/F0020TEK.BMP)       | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0021/F0021TEK.BMP)       |
+
+
+
+As próximas figuras apresentam os resultados de $\omega$ e $\theta$, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0029/F0029TEK.BMP)        | ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0030/F0030TEK.BMP)        |
+
+
+
+
+
+### Variação da amplitude da componente de sequência positiva
+
+
+
+
+A próxima figura apresenta as amplitudes das componentes de sequência positiva e negativa, $V_p$ e $V_n$, traqueadas pelo PLL, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0012/F0012TEK.BMP)      | ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0013/F0013TEK.BMP)       |
+
+
+
+As próximas figuras apresentam os sinais $pll_\alpha$ e $pll_\beta$, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms | Regime permanente |
+|----------|----------|----------|
+| ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0023/F0023TEK.BMP)       | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0022/F0022TEK.BMP)       | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0024/F0024TEK.BMP)       |
+
+
+
+As próximas figuras apresentam os resultados de $\omega$ e $\theta$, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0031/F0031TEK.BMP)       | ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0032/F0032TEK.BMP)       |
+
+
+
+
+
+
+### Variação de fase de componente de sequência positiva
+
+
+
+A próxima figura apresenta as amplitudes das componentes de sequência positiva e negativa, $V_p$ e $V_n$, traqueadas pelo PLL, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0014/F0014TEK.BMP)       | ![Amp pos e neg](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0015/F0015TEK.BMP)       |
+
+
+
+As próximas figuras apresentam os sinais $pll_\alpha$ e $pll_\beta$, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms | 
+|----------|----------|
+| ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0025/F0025TEK.BMP)       | ![pll](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0026/F0026TEK.BMP)      | 
+
+
+As próximas figuras apresentam os resultados de $\omega$ e $\theta$, respectivamente em amarelo e azul.
+
+| Intervalo de 25 ms | Intervalo de 10 ms |
+|----------|----------|
+| ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0033/F0033TEK.BMP)        | ![omega e theta](/Dados/variacao%20-%20osciloscopio%20-%2001-12-2026/ALL0034/F0034TEK.BMP)        |
+
+
+

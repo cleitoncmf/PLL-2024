@@ -1,0 +1,2 @@
+amarelo - w
+azul - theta
