@@ -1,0 +1,102 @@
+\begin{thebibliography}{999}
+
+\bibitem[Hans et~al.(2018)Hans, Schumacher, and Harnefors]{Hans_2018}
+Hans, F.; Schumacher, W.; Harnefors, L.
+\newblock Small-Signal Modeling of Three-Phase Synchronous Reference Frame
+  Phase-Locked Loops.
+\newblock {\em IEEE Transactions on Power Electronics} {\bf 2018}, {\em
+  33},~5556--5560.
+\newblock {\url{https://doi.org/10.1109/TPEL.2017.2783189}}.
+
+\bibitem[Dai et~al.(2022)Dai, Li, Fan, Huang, Yang, and Hang]{Dai_2022}
+Dai, Z.; Li, G.; Fan, M.; Huang, J.; Yang, Y.; Hang, W.
+\newblock Global Stability Analysis for Synchronous Reference Frame
+  Phase-Locked Loops.
+\newblock {\em IEEE Transactions on Industrial Electronics} {\bf 2022}, {\em
+  69},~10182--10191.
+\newblock {\url{https://doi.org/10.1109/TIE.2021.3125655}}.
+
+\bibitem[Nagam et~al.(2025)Nagam, Pal, Wu, and Blaabjerg]{Nagam_2025}
+Nagam, S.S.; Pal, B.C.; Wu, H.; Blaabjerg, F.
+\newblock Synchronization Stability Analysis of SRF-PLL and DSOGI-PLL Using
+  Port-Hamiltonian Framework.
+\newblock {\em IEEE Transactions on Control Systems Technology} {\bf 2025},
+  {\em 33},~952--962.
+\newblock {\url{https://doi.org/10.1109/TCST.2024.3523711}}.
+
+\bibitem[Karimi-Ghartemani et~al.(2013)Karimi-Ghartemani, Mojiri, Safaee,
+  Walseth, Khajehoddin, Jain, and Bakhshai]{karimi_2006}
+Karimi-Ghartemani, M.; Mojiri, M.; Safaee, A.; Walseth, J.A.; Khajehoddin,
+  S.A.; Jain, P.; Bakhshai, A.
+\newblock A New Phase-Locked Loop System for Three-Phase Applications.
+\newblock {\em IEEE Transactions on Power Electronics} {\bf 2013}, {\em
+  28},~1208--1218.
+\newblock {\url{https://doi.org/10.1109/TPEL.2012.2207967}}.
+
+\bibitem[Wang and Li(2013)]{Wang2013}
+Wang, Y.F.; Li, Y.W.
+\newblock Three-Phase Cascaded Delayed Signal Cancellation PLL for Fast
+  Selective Harmonic Detection.
+\newblock {\em IEEE Transactions on Industrial Electronics} {\bf 2013}, {\em
+  60},~1452--1463.
+\newblock {\url{https://doi.org/10.1109/TIE.2011.2162715}}.
+
+\bibitem[Reza et~al.(2019)Reza, Sadeque, Hossain, Ghias, and
+  Agelidis]{Reza2019}
+Reza, M.S.; Sadeque, F.; Hossain, M.M.; Ghias, A.M.Y.M.; Agelidis, V.G.
+\newblock Three-Phase PLL for Grid-Connected Power Converters Under Both
+  Amplitude and Phase Unbalanced Conditions.
+\newblock {\em IEEE Transactions on Industrial Electronics} {\bf 2019}, {\em
+  66},~8881--8891.
+\newblock {\url{https://doi.org/10.1109/TIE.2019.2893857}}.
+
+\bibitem[Islam et~al.(2021)Islam, Reza, Hossain, and Ciobotaru]{islam_2021}
+Islam, M.Z.; Reza, M.S.; Hossain, M.M.; Ciobotaru, M.
+\newblock Three-phase PLL based on adaptive Clarke transform under unbalanced
+  condition.
+\newblock {\em IEEE Journal of Emerging and Selected Topics in Industrial
+  Electronics} {\bf 2021}, {\em 3},~382--387.
+\newblock {\url{https://doi.org/10.1109/JESTIE.2021.3065205}}.
+
+\bibitem[Islam et~al.(2022)Islam, Reza, Hossain, and Ciobotaru]{Islam_2022}
+Islam, M.Z.; Reza, M.S.; Hossain, M.M.; Ciobotaru, M.
+\newblock Accurate Estimation of Phase Angle for Three-Phase Systems in
+  Presence of Unbalances and Distortions.
+\newblock {\em IEEE Transactions on Instrumentation and Measurement} {\bf
+  2022}, {\em 71},~1--12.
+\newblock {\url{https://doi.org/10.1109/TIM.2021.3132831}}.
+
+\bibitem[Zhao et~al.(2023)Zhao, Li, Zhang, Zhou, Dai, and Meng]{Zhao_2023}
+Zhao, P.; Li, B.; Zhang, Z.; Zhou, X.; Dai, Z.; Meng, Y.
+\newblock Accurate Estimation of Positive- and Negative-Sequence Components for
+  Three-Phase Grid Voltage Under Disturbances.
+\newblock {\em IEEE Journal of Emerging and Selected Topics in Power
+  Electronics} {\bf 2023}, {\em 11},~2952--2962.
+\newblock {\url{https://doi.org/10.1109/JESTPE.2022.3187752}}.
+
+\bibitem[Mirhosseini(2023)]{MIRHOSSEINI_IJEPES_2023}
+Mirhosseini, M.
+\newblock Modified park transformation of three-phase signals for harmonic
+  extraction with frequency-adaptive capability.
+\newblock {\em International Journal of Electrical Power {\&} Energy Systems}
+  {\bf 2023}, {\em 150},~109069.
+\newblock {\url{https://doi.org/10.1016/j.ijepes.2023.109069}}.
+
+\bibitem[Rodriguez et~al.(2007)Rodriguez, Pou, Bergas, Candela, Burgos, and
+  Boroyevich]{Rodriguez_2011}
+Rodriguez, P.; Pou, J.; Bergas, J.; Candela, J.I.; Burgos, R.P.; Boroyevich, D.
+\newblock Decoupled Double Synchronous Reference Frame PLL for Power Converters
+  Control.
+\newblock {\em IEEE Transactions on Power Electronics} {\bf 2007}, {\em
+  22},~584--592.
+\newblock {\url{https://doi.org/10.1109/TPEL.2006.890000}}.
+
+\bibitem[Elboushi et~al.(2023)Elboushi, Al-Sarkhi, and Mosa]{Elboushi2023}
+Elboushi, A.A.; Al-Sarkhi, M.A.; Mosa, A.
+\newblock High-Precision Non-Uniform Piecewise Linear Approximation for
+  Non-Linear Functions in FPGA-Based Digital Control.
+\newblock {\em IEEE Transactions on Industrial Electronics} {\bf 2023}, {\em
+  70},~8452--8461.
+\newblock {\url{https://doi.org/10.1109/TIE.2022.3217431}}.
+
+\end{thebibliography}

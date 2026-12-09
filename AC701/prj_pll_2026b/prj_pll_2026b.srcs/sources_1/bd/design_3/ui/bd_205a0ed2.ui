@@ -1,7 +1,7 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.890446",
-   "Default View_TopLeft":"-64,-11",
+   "Default View_ScaleFactor":"0.337416",
+   "Default View_TopLeft":"-15,-148",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
 #  -string -flagsOSRD
@@ -68,8 +68,8 @@ preplace netloc PLL2026_x64_0_theta_out 1 5 2 NJ 200 2240
 preplace netloc PLL2026_x64_0_amp_vPos_out 1 5 2 2040J 300 2220
 preplace netloc PLL2026_x64_0_Amp_vneg_out 1 5 2 2040J 420 2210
 preplace netloc xlconstant_19_dout 1 1 1 550 510n
-preplace netloc FreqDiV_1_outPulse 1 2 3 830 470 1150J 480 N
 preplace netloc PLL2026_x64_0_v_beta_in 1 5 2 NJ 480 N
+preplace netloc FreqDiV_1_outPulse 1 2 3 830 470 1150 480 NJ
 preplace netloc sys_diff_clock_1 1 0 1 NJ 110
 levelinfo -pg 1 0 420 690 970 1530 1870 2130 2460 2650
 pagesize -pg 1 -db -bbox -sgen -140 -220 2800 1250
